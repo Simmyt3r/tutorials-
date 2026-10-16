@@ -63,11 +63,6 @@
 - [ ] **I10** — Scams, privacy and digital footprints
 - [ ] **I11** — Collaboration and digital organization
 - [ ] **IG** — L1 practical gate
-- [ ] **IOT01** — Electricity, components and safe handling at a basic level.
-- [ ] **IOT02** — Switches, inputs, outputs and block diagrams.
-- [ ] **IOT03** — Simple microcontroller or simulator programming.
-- [ ] **IOT04** — Sensors, readings, calibration and reliability.
-- [ ] **IOT05** — Basic automation logic, documentation and testing.
 
 ### L2: Shared general technology foundation
 
@@ -84,11 +79,6 @@
 - [ ] **F11** — Money and business fundamentals
 - [ ] **F12** — Research, communication and teamwork
 - [ ] **FG** — L2 practical gate
-- [ ] **FIN01** — Payments, wallets, bank transfers, balances and ledgers.
-- [ ] **FIN02** — Payment initiation, asynchronous confirmations and webhooks.
-- [ ] **FIN03** — Idempotency, reconciliation, retries and dispute handling.
-- [ ] **FIN04** — Authentication, fraud prevention, data minimization and applicable compliance overview.
-- [ ] **FIN05** — Sandbox integration, failure testing and customer support flows.
 
 ### L3: Field samplers
 
@@ -105,11 +95,6 @@
 - [ ] **E11** — Media and content production
 - [ ] **E12** — Hardware and automation
 - [ ] **E13** — Office and digital operations
-- [ ] **EDU01** — Learner needs, learning objectives and prerequisite mapping.
-- [ ] **EDU02** — Lesson sequencing, demonstrations, practice and cognitive load.
-- [ ] **EDU03** — Quizzes, demonstrations of mastery and useful feedback.
-- [ ] **EDU04** — Learning platforms, accessibility, offline delivery and analytics ethics.
-- [ ] **EDU05** — Pilot with beginners, document confusion and revise.
 - [ ] **EG** — Exploration decision
 
 ## Parallel learner-development strands
@@ -488,37 +473,8 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### SFT: Soft skills, communication and leadership
 
-- [ ] **SFT-C** — Professional soft-skills capstone
-- [ ] **SFT01** — Self-expression and asking for help
-- [ ] **SFT02** — Active listening
-- [ ] **SFT03** — Respect, empathy and boundaries
-- [ ] **SFT04** — Basic confidence and self-efficacy
-- [ ] **SFT05** — Personal responsibility and honesty
-- [ ] **SFT06** — Time awareness and reliability
-- [ ] **SFT07** — Clear oral, written and visual communication
-- [ ] **SFT08** — Critical thinking and evidence
-- [ ] **SFT09** — Practical problem-solving
-- [ ] **SFT10** — Creative thinking
-- [ ] **SFT11** — Emotional awareness and self-regulation
-- [ ] **SFT12** — Collaboration and role clarity
-- [ ] **SFT13** — Constructive feedback
-- [ ] **SFT14** — Receiving correction and improving work
-- [ ] **SFT15** — Decision-making and prioritization
-- [ ] **SFT16** — Personal organization and initiative
-- [ ] **SFT17** — Professional writing and messaging
-- [ ] **SFT18** — Presentation and explanation
-- [ ] **SFT19** — Collaboration across differences
-- [ ] **SFT20** — Conflict resolution and difficult conversations
-- [ ] **SFT21** — Customer service and complaint handling
-- [ ] **SFT22** — Adaptability and learning from failure
-- [ ] **SFT23** — Leadership without intimidation
-- [ ] **SFT24** — Facilitation and effective meetings
-- [ ] **SFT25** — Negotiation and ethical persuasion
-- [ ] **SFT26** — Stakeholder management and expectation setting
-- [ ] **SFT27** — Ethical judgement and integrity
-- [ ] **SFT28** — Mentoring, coaching and teaching peers
-- [ ] **SFT29** — Resilience, constructive stress management and boundaries
-- [ ] **SFT30** — Cross-cultural collaboration and inclusive teamwork
+SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learner-development strands → Soft skills**. They form the SFT specialization as well as the cross-cutting skills sequence. Maintain **one canonical checklist item per skill**; do not count the track twice.
+
 
 ### TWR: Technical writing, documentation and instruction
 
@@ -889,9 +845,9 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 | Workstream | Checklist entries | Published now |
 | --- | ---: | ---: |
-| Absolute-zero ICT, technology foundation and exploration | 61 | 0 |
+| Absolute-zero ICT, technology foundation and exploration | 46 | 0 |
 | Cross-cutting learning, literacy and soft-skills modules | 52 | 0 |
-| Specialty conceptual modules and capstones | 256 | 0 |
+| Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 0 |
 | Named hands-on software tool tutorials | 206 | 0 |
 | DFD series | 5 | 1 |
 | **Total specialties represented** | **37 tracks** | Not equivalent to published lessons |
