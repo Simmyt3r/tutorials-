@@ -96,6 +96,8 @@ For **every** tutorial:
 
 **Entry requirement:** None. A borrowed device or a supervised demonstration is enough to begin.
 
+**Authored lesson sequence:** [Z01: What is technology?](tutorials/Z01.md) → [Z02: Meet a phone and a computer](tutorials/Z02.md) → [Z03: Turn on, unlock and navigate](tutorials/Z03.md). These are available as complete Markdown lessons with text-described diagrams, practice exercises, offline alternatives and assessments. **Beginner classroom verification remains pending.** The remaining Z04–ZG nodes below are planned.
+
 | ID | Mini-module | Learner can... |
 | --- | --- | --- |
 | **Z01** | What is technology? | Identify technology in everyday life without equating everything with coding |
