@@ -199,6 +199,7 @@ flowchart TB
     P1 -->|"Initial capability record"| D3
     D3 -->|"Demonstrated prior competencies"| P2
     D1 -->|"Prerequisites and available nodes"| P2
+    P2 -->|"Eligible learning route"| Learner
     P2 -->|"Next eligible module ID"| P3
     D2 -->|"Reviewed concepts, lab guide and sample data"| P3
     P3 -->|"Accessible lesson and instructions"| Learner
@@ -230,7 +231,7 @@ flowchart TB
 ### Text-only walkthrough (if the diagram does not render)
 
 1. The learner provides **goals and a starting demonstration** to process 1.0; it writes a capability record to D3.
-2. Process 2.0 reads the learner's demonstrated skills from D3 and prerequisite rules from D1; it chooses a next eligible module.
+2. Process 2.0 reads the learner's demonstrated skills from D3 and prerequisite rules from D1; it sends an eligible learning route to the learner and chooses a next module for lesson delivery.
 3. Process 3.0 reads the lesson content from D2; it sends the learner instructions and sends safe exercise inputs to a practice lab.
 4. The learner submits their work to process 4.0. The lab sends its outputs and errors to the same process.
 5. Process 4.0 sends evidence to process 5.0, which reads rubric criteria from D4 and accepts tutor observations.
@@ -257,7 +258,7 @@ flowchart TB
 | Tool receives practice inputs | 3.0 → Lab |
 | Tool sends outputs and errors | Lab → 4.0 |
 
-**Design refinement for precise balancing:** When an externally explicit *learning-route summary* must be distinct from the delivered lesson, add a named flow from process 2.0 to the Learner, labeled **Eligible learning route**. The teaching graph's high-level Level 1 diagram currently bundles the selected module into delivery. In a formal balanced drawing, explicit correspondence with context labels is preferable. Add this arrow to your final assessed version if a standalone route is an output requirement.
+**Design refinement for precise balancing:** The full Level 1 drawing explicitly sends an **Eligible learning route** from process 2.0 to the Learner. This should not be silently bundled into lesson delivery because the context-level diagram independently promises a learning path. The fragment below isolates the route decision so you can see this correspondence clearly.
 
 ### Improved balancing diagram fragment
 
@@ -397,16 +398,16 @@ A DFD is especially useful **before** software implementation because it can be 
 | Treat every tool as a stored dataset | A lab or third-party tool may be external | Choose boundary deliberately and explain it |
 | Confuse a diagram with a working application | A planned information flow is not implemented code | State what exists versus what is proposed |
 
-## 14. Guided exercise: add one missing requirement
+## 14. Guided exercise: restore a missing data flow
 
-**Change request:** The learning service should give the learner their **eligible learning route** before the first lesson is opened.
+**Scenario:** A classmate copied our Level 1 drawing but accidentally **left out the arrow giving the learner their eligible route**. Compare that incomplete copy with Section 7 and restore the missing exchange.
 
 **Your task:**
 
 1. Identify which process knows that information.
-2. Add an appropriately labelled outgoing data flow to the learner.
+2. Draw the missing, appropriately labelled outgoing data flow to the learner on the classmate's incomplete copy.
 3. Explain why D1 and D3 still remain internal stores.
-4. Verify that the modified Level 1 diagram corresponds with the context-level promise of a “learning path.”
+4. Verify that the corrected Level 1 diagram corresponds with the context-level promise of a “learning path.”
 
 **Guided solution:**
 - Process **2.0** chooses the eligible route.
