@@ -10,6 +10,10 @@ The goal of **Tutorials** is to help learners move from understanding a concept 
 
 The specific topics, technologies, and learning paths will be documented as tutorials are published. Nothing in the proposed structure below should be mistaken for content that already exists.
 
+## Learning roadmap
+
+Start with the [Tutorial Graph](tutorial%20graph.md) for the **zero-to-specialization** curriculum, including foundational ICT, hands-on exploration and specialization prerequisites. The graph is a planning document: modules become available only after their individual lessons are written and tested.
+
 ## Getting started
 
 Clone the repository:
