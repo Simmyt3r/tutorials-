@@ -3,13 +3,13 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. Only the checked DFD01 lesson below has been written so far; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01, DFD02 and DFD03 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
-- [ ] **DFD02** — Level 2 DFD: decompose learner assessment into observation, rubric comparison, feedback, recovery and mastery.
-- [ ] **DFD03** — DFD balancing, error patterns and data dictionaries: practice cases and marking scheme.
+- [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
+- [x] **DFD03** — [Balancing, defect detection and data dictionaries](tutorials/DFD03.md), with shop and appointment case studies, fault finding, data definitions, independent assessment and solutions.
 - [ ] **DFD04** — Draw DFDs in diagrams.net from scratch (individual clicks, symbols, saved source, accessible export).
 - [ ] **DFD05** — Draw and revise DFDs in Mermaid Markdown and explain its notation limitations.
 - [ ] Conduct an initial learner pilot of Z01 once its Markdown tutorial is authored; record misconceptions and revise the lesson.
@@ -849,7 +849,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 | Cross-cutting learning, literacy and soft-skills modules | 52 | 0 |
 | Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 0 |
 | Named hands-on software tool tutorials | 206 | 0 |
-| DFD series | 5 | 1 |
+| DFD series | 5 | 3 |
 | **Total specialties represented** | **37 tracks** | Not equivalent to published lessons |
 
 **Important:** These are named curriculum items and counts of planned deliverables, not a substitute for reviewing each .md file. Sublesson expansions, missing intermediary prerequisites and additional vendor alternatives will increase the total. Some modules appear in multiple educational contexts but should have just one canonical ID and one authored lesson.
