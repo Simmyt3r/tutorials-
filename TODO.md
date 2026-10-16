@@ -13,7 +13,7 @@
 - [ ] **DFD04** — Draw DFDs in diagrams.net from scratch (individual clicks, symbols, saved source, accessible export).
 - [ ] **DFD05** — Draw and revise DFDs in Mermaid Markdown and explain its notation limitations.
 - [ ] **Z01** — Write and beginner-test the first absolute-zero technology lesson (priority after the requested DFD lesson).
-- [ ] Create a consistent, comprehensive Markdown tutorial authoring template.
+- [x] Create a consistent, comprehensive [Markdown tutorial authoring template](TUTORIAL_TEMPLATE.md).
 - [ ] Establish a real inventory/manifest with module ID, path, prerequisites, reviewed status, tools and links; **do not** mark inventory-only nodes as published.
 - [ ] Add automated checks for duplicate IDs, missing published files, broken internal Markdown links and prerequisite cycles.
 - [ ] Organize novice-review sessions and record where instructions caused confusion.
