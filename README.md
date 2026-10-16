@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05) all seven L0 modules (Z01–Z06 and ZG), and I01–I02 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05) all seven L0 modules (Z01–Z06 and ZG), and I01–I04 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -40,8 +40,10 @@ Each lesson offers a paper or low-connectivity pathway. These are complete **wri
 
 - **[I01: Files, Folders and Storage](tutorials/I01.md):** create and organize files, rename, copy, move, search, verify a second-storage backup and practice restoration on Windows/Android.
 - **[I02: Internet, Wi-Fi and Mobile Data](tutorials/I02.md):** join an approved Wi-Fi network, distinguish Wi-Fi from internet access, troubleshoot connectivity, understand prepaid data use and protect privacy.
+- **[I03: Browsers and Useful Searches](tutorials/I03.md):** browser navigation, better search queries, source evaluation, tabs, downloads and safe web research.
+- **[I04: Accounts, Passwords and Verification](tutorials/I04.md):** unique-password strategy, password managers, MFA, passkeys, phishing resistance and recovery planning.
 
-Both are authored Markdown lessons with practical activities, diagrams, exercises, marking rubrics and offline alternatives. Live novice testing remains outstanding.
+The authored Level 1 sequence now covers I01–I04, each with practical activities, diagrams, exercises, marking rubrics and offline/low-access alternatives. Live novice testing remains outstanding.
 - **[TODO.md](TODO.md):** full production checklist for foundational lessons, all 37 specialties, software tools and remaining lesson production.
 - **[TUTORIAL_TEMPLATE.md](TUTORIAL_TEMPLATE.md):** mandatory beginner-friendly structure for every future tutorial file.
 
@@ -58,7 +60,7 @@ cd tutorials-
 
 There is no application to install, build, or run. To work through an available Markdown tutorial:
 
-1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md), [Z03](tutorials/Z03.md), [Z04](tutorials/Z04.md), [Z05](tutorials/Z05.md), [Z06](tutorials/Z06.md) and [ZG](tutorials/ZG.md), then take [I01](tutorials/I01.md) and [I02](tutorials/I02.md). To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
+1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md), [Z03](tutorials/Z03.md), [Z04](tutorials/Z04.md), [Z05](tutorials/Z05.md), [Z06](tutorials/Z06.md) and [ZG](tutorials/ZG.md), then take [I01](tutorials/I01.md), [I02](tutorials/I02.md), [I03](tutorials/I03.md) and [I04](tutorials/I04.md). To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
 2. Read the objectives, prerequisites and practical demonstration.
 3. Follow diagrams, complete the guided exercise and attempt the independent task.
 4. Compare your results with the answer key and assessment rubric.
@@ -87,7 +89,9 @@ tutorials-/
 │   ├── Z06.md                   # Present: safe recovery from mistakes
 │   ├── ZG.md                    # Present: L0 observed skills gate
 │   ├── I01.md                   # Present: files, folders and backups
-│   └── I02.md                   # Present: Wi-Fi, internet and mobile data
+│   ├── I02.md                   # Present: Wi-Fi, internet and mobile data
+│   ├── I03.md                   # Present: browsers and useful searches
+│   └── I04.md                   # Present: accounts, MFA and passkeys
 └── assets/                      # Planned: optional supporting visuals/sample files
     └── diagrams/                # Planned: reusable images if necessary
 ~~~
@@ -138,7 +142,7 @@ A formal contribution guide may be introduced as the project develops.
 - [x] Map 206 named software-specific practice lessons and three learning-flow DFDs.
 - [x] Add parallel soft-skills, learning strategies, media literacy, computer hardware and computer science pathways.
 - [x] Author the five comprehensive Markdown DFD tutorials (DFD01–DFD05).
-- [ ] Run novice-teaching pilots of DFD01–DFD05, Z01–ZG and I01–I02, then refine confusing steps.
+- [ ] Run novice-teaching pilots of DFD01–DFD05, Z01–ZG and I01–I04, then refine confusing steps.
 - [x] Establish practical exercises, worked diagrams and assessments in DFD01–DFD05.
 - [ ] Add and verify real screenshots and other assets where helpful.
 - [ ] Add automated validation where executable examples require it.
