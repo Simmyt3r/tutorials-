@@ -8,11 +8,13 @@ A growing collection of practical, step-by-step technical tutorials, examples, a
 
 The goal of **Tutorials** is to help learners move from understanding a concept to using it in practice. Lessons will focus on clear explanations, reproducible steps, and hands-on exercises.
 
-The specific topics, technologies, and learning paths will be documented as tutorials are published. Nothing in the proposed structure below should be mistaken for content that already exists.
+The curriculum is defined in a living roadmap, but lessons and applications are published separately after testing. Do not mistake a planned course or tool exercise for an available tutorial.
 
 ## Learning roadmap
 
-Start with the [Tutorial Graph](tutorial%20graph.md) for the **zero-to-specialization** curriculum, including foundational ICT, hands-on exploration and specialization prerequisites. The graph is a planning document: modules become available only after their individual lessons are written and tested.
+Start with **[Tutorial Graph v0.2](tutorial%20graph.md)**, our **zero-to-specialization** roadmap for learners who may never have used a computer. It currently defines **34 specialization tracks**, **183 individually indexed software-practice tutorial nodes**, prerequisite bridges, hands-on gates, and two Mermaid **data-flow diagrams (DFDs)**.
+
+The journey is **device confidence → everyday ICT → general technology understanding → field exploration → specialization → a practical portfolio**. Every software module follows **meet the tool → safe access → guided task → independent repetition → mini-project → troubleshooting and sharing**. The graph is a plan: nodes are available only when their lessons have been written and tested.
 
 ## Getting started
 
@@ -36,7 +38,8 @@ This is a **proposed layout**, not a list of existing files:
 
 ```text
 tutorials-/
-├── README.md
+├── README.md                      # Present
+├── tutorial graph.md              # Present, living curriculum
 ├── tutorials/
 │   └── topic-name/
 │       ├── README.md       # Lesson and setup instructions
@@ -88,11 +91,12 @@ A formal contribution guide may be introduced as the project develops.
 ## Roadmap
 
 - [x] Establish the project README and content standards.
-- [ ] Define initial tutorial topics and target audiences.
+- [x] Define beginner-first learning stages and 34 specialization tracks.
+- [x] Map software-specific practice lessons and a learning-flow DFD.
 - [ ] Publish the first complete tutorial.
 - [ ] Add sample projects, screenshots, and practical exercises.
 - [ ] Add automated validation where executable examples require it.
-- [ ] Organize lessons into beginner, intermediate, and advanced paths.
+- [x] Organize planned paths into foundations, exploration and specializations.
 
 ## License
 
