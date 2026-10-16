@@ -40,27 +40,24 @@ There is no application to install, build, or run. To work through an available 
 3. Follow diagrams, complete the guided exercise and attempt the independent task.
 4. Compare your results with the answer key and assessment rubric.
 
-## Planned repository structure
+## Current and planned repository layout
 
-This is a **proposed layout**, not a list of existing files:
+**Present and planned files are labelled explicitly.** All learner tutorials are standalone Markdown files; there are no mandatory per-topic README folders.
 
-```text
+~~~text
 tutorials-/
-├── README.md                      # Present
-├── tutorial graph.md              # Present, living curriculum
-├── TODO.md                        # Present, production checklist
-├── TUTORIAL_TEMPLATE.md           # Present, lesson standard
+├── README.md                    # Present: project entry point
+├── tutorial graph.md            # Present: full curriculum map
+├── TODO.md                      # Present: writing tracker
+├── TUTORIAL_TEMPLATE.md         # Present: lesson authoring standard
 ├── tutorials/
-│   └── DFD01.md                   # Present, published Level 1 DFD tutorial
-│   └── topic-name/
-│       ├── README.md       # Lesson and setup instructions
-│       ├── examples/       # Working sample code
-│       └── exercises/      # Practice tasks
-└── assets/
-    └── images/             # Shared diagrams and screenshots
-```
+│   ├── DFD01.md                 # Present: Level 1 DFD lesson
+│   └── Z01.md                   # Planned: first absolute-zero lesson
+└── assets/                      # Planned: optional supporting visuals/sample files
+    └── diagrams/                # Planned: reusable images if necessary
+~~~
 
-Folders should be created only when their content is ready.
+Only create additional paths as their actual lesson content and support assets are authored.
 
 ## Tutorial format
 
