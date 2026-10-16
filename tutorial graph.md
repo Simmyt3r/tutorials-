@@ -1478,6 +1478,10 @@ Other required fields: objective, location of the actual lesson, concept referen
 
 ## 19. Data flow diagrams (DFD): curriculum, learning and assessment
 
+**First authored tutorial:** [DFD01: Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md) includes the underlying concepts, diagrams, guided software drawing exercises, data dictionary, common errors, independent assignment and rubric. [DFD02 (Level 2 DFD) remains on the production TODO](TODO.md).
+
+**Production tracker:** [TODO.md](TODO.md) · **Lesson standard:** [TUTORIAL_TEMPLATE.md](TUTORIAL_TEMPLATE.md).
+
 **Why both diagrams and arrows?** The prerequisite graph shows **learning order**; a **data-flow diagram** shows **which information moves** between people, lessons, practice tools, progress records, tutor feedback and published curriculum. DFD processes are numbered; named data stores keep different categories of evidence separate.
 
 ### DFD Level 0: Overall learning service
