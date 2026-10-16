@@ -91,14 +91,14 @@ A **fence** is a line of repeated characters surrounding a code block. A Mermaid
 
 Type the following *literally* into your file (the three tildes are a valid Markdown fenced-code delimiter):
 
-~~~text
+~~~~text
 # My First Diagram
 
 ~~~mermaid
 flowchart LR
     A["Learner"] -->|"Practice answers"| B(("Assess work"))
 ~~~
-~~~
+~~~~
 
 **What should appear in a Mermaid-compatible preview:** One rectangle labelled Learner and a rounded assessment process, with an arrow labelled Practice answers pointing from the learner to the assessment.
 
