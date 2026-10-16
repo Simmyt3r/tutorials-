@@ -224,7 +224,7 @@ A score of 25 with **no successful reopening** is **not a pass**. A paper-only p
 
 | Outcome | When recorded | Next step |
 | --- | --- | --- |
-| **Demonstrated** | At least 24/30 **and** all critical conditions met | Continue to [I01](I01.md) **when published**; keep practising |
+| **Demonstrated** | At least 24/30 **and** all critical conditions met | Continue to I01 (Files, Folders and Storage) **when its Markdown tutorial is published**; keep practising |
 | **Developing** | Some skills observed but score below threshold or critical step missing | Use module-specific recovery and reattempt |
 | **Conceptual readiness** | Learner explains/simulates correctly without real device observation | Arrange appropriate observed device practice |
 | **Not assessed** | No valid evidence yet, including unsuitable equipment | Provide access or schedule a supported evaluation |
