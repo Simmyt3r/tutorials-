@@ -115,7 +115,7 @@ For **every** tutorial:
 
 **Prerequisite:** ZG.
 
-**Authored Level 1 lessons:** [I01: Files, Folders and Storage](tutorials/I01.md) → [I02: Internet, Wi-Fi and Mobile Data](tutorials/I02.md). These Markdown tutorials cover desktop and mobile routes, data-cost/security considerations, diagrams, practice exercises and assessment. **Beginner classroom and live device validation remain outstanding.** I03–IG remain planned curriculum nodes.
+**Authored Level 1 lessons:** [I01: Files, Folders and Storage](tutorials/I01.md) → [I02: Internet, Wi-Fi and Mobile Data](tutorials/I02.md) → [I03: Browsers and Useful Searches](tutorials/I03.md) → [I04: Accounts, Passwords and Verification](tutorials/I04.md). These Markdown tutorials cover desktop/mobile routes, practical safety, diagrams, independent exercises and assessment. **Beginner classroom and live device validation remain outstanding.** I05–IG remain planned curriculum nodes.
 
 | ID | Mini-module | Learner can... |
 | --- | --- | --- |
