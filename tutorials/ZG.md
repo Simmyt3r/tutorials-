@@ -399,7 +399,7 @@ Assessor: [authorized role]
 - [ ] My tutor recorded the actual type of demonstration.
 
 **Previous:** [Z06: Practice Without Fear](Z06.md)  
-**Next planned Level 1 tutorial:** **I01 — Files, Folders and Storage**. The [curriculum graph](../tutorial%20graph.md) specifies it, but this repository does not yet contain \`tutorials/I01.md\`. Do not treat a planned file as published.
+**Next authored Level 1 tutorial:** [I01: Files, Folders and Storage](I01.md). Continue with [I02: Internet, Wi-Fi and Mobile Data](I02.md) after completing the necessary practice.
 
 ---
 
