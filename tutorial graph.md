@@ -1478,7 +1478,7 @@ Other required fields: objective, location of the actual lesson, concept referen
 
 ## 19. Data flow diagrams (DFD): curriculum, learning and assessment
 
-**Authored DFD tutorial sequence:** [DFD01: Level 1 fundamentals](tutorials/DFD01.md) → [DFD02: Level 2 learner assessment and recovery](tutorials/DFD02.md) → [DFD03: balancing, errors and data dictionaries](tutorials/DFD03.md). All are standalone Markdown lessons containing diagrams, worked tasks, practice and assessment. DFD04–DFD05 remain planned; classroom/novice validation is outstanding.
+**Authored DFD tutorial series (complete written sequence):** [DFD01: Level 1 fundamentals](tutorials/DFD01.md) → [DFD02: Level 2 learner assessment and recovery](tutorials/DFD02.md) → [DFD03: balancing, errors and dictionaries](tutorials/DFD03.md) → [DFD04: practical diagrams.net drawing](tutorials/DFD04.md) → [DFD05: practical Mermaid Markdown](tutorials/DFD05.md). All five are standalone Markdown lessons with worked diagrams, text descriptions, practical assignments and assessment rubrics. **Novice classroom validation remains outstanding.**
 
 **Production tracker:** [TODO.md](TODO.md) · **Lesson standard:** [TUTORIAL_TEMPLATE.md](TUTORIAL_TEMPLATE.md).
 
