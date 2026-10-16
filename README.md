@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. The first complete written tutorial (DFD01) is available; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Three written DFD tutorials (DFD01–DFD03) are available; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -18,7 +18,9 @@ The journey is **device confidence → everyday ICT → general technology under
 
 ## Published tutorials and authoring roadmap
 
-- **[DFD01: Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md):** worked diagrams, data dictionary, editable drawing instructions, exercises, answer key and assessment rubric.
+- **[DFD01: Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md):** DFD fundamentals, Level 1 learning-system model, diagrams, examples and assessment rubric.
+- **[DFD02: Level 2 Assessment, Feedback and Learner Recovery DFD](tutorials/DFD02.md):** seven subprocesses, parent–child balancing, practice and worked solutions.
+- **[DFD03: Balancing, Error Detection and Data Dictionaries](tutorials/DFD03.md):** repair flawed diagrams, analyze real-world cases and document flows precisely.
 - **[TODO.md](TODO.md):** full production checklist for foundational lessons, all 37 specialties, software tools and upcoming DFD lessons.
 - **[TUTORIAL_TEMPLATE.md](TUTORIAL_TEMPLATE.md):** mandatory beginner-friendly structure for every future tutorial file.
 
@@ -35,7 +37,7 @@ cd tutorials-
 
 There is no application to install, build, or run. To work through an available Markdown tutorial:
 
-1. Open [the published DFD Level 1 tutorial](tutorials/DFD01.md) or browse the tutorials/ directory.
+1. Open [DFD01](tutorials/DFD01.md), continue to [DFD02](tutorials/DFD02.md) and [DFD03](tutorials/DFD03.md), or browse the tutorials/ directory.
 2. Read the objectives, prerequisites and practical demonstration.
 3. Follow diagrams, complete the guided exercise and attempt the independent task.
 4. Compare your results with the answer key and assessment rubric.
@@ -52,6 +54,8 @@ tutorials-/
 ├── TUTORIAL_TEMPLATE.md         # Present: lesson authoring standard
 ├── tutorials/
 │   ├── DFD01.md                 # Present: Level 1 DFD lesson
+│   ├── DFD02.md                 # Present: Level 2 assessment DFD lesson
+│   ├── DFD03.md                 # Present: balancing and dictionaries
 │   └── Z01.md                   # Planned: first absolute-zero lesson
 └── assets/                      # Planned: optional supporting visuals/sample files
     └── diagrams/                # Planned: reusable images if necessary
@@ -102,9 +106,9 @@ A formal contribution guide may be introduced as the project develops.
 - [x] Define beginner-first learning stages and 37 specialization tracks.
 - [x] Map 206 named software-specific practice lessons and three learning-flow DFDs.
 - [x] Add parallel soft-skills, learning strategies, media literacy, computer hardware and computer science pathways.
-- [x] Publish the first comprehensive Markdown tutorial (DFD01).
-- [ ] Run a novice-teaching pilot of DFD01 and refine confusing steps.
-- [x] Establish practical exercises, worked diagrams and assessments in DFD01.
+- [x] Author the first three comprehensive Markdown DFD tutorials (DFD01–DFD03).
+- [ ] Run novice-teaching pilots of DFD01–DFD03 and refine confusing steps.
+- [x] Establish practical exercises, worked diagrams and assessments in DFD01–DFD03.
 - [ ] Add and verify real screenshots and other assets where helpful.
 - [ ] Add automated validation where executable examples require it.
 - [x] Organize planned paths into foundations, exploration and specializations.
