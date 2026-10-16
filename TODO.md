@@ -3,16 +3,18 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05 and Z01–Z05 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05 and all seven L0 modules (Z01–Z06 plus ZG) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
+
+**New next writing priority:** I01, Files, Folders and Storage, followed by I02. The seven Level 0 Markdown modules are authored, but formal learner pilots and evidence-based release reviews are not yet complete.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
 - [x] **DFD03** — [Balancing, defect detection and data dictionaries](tutorials/DFD03.md), with shop and appointment case studies, fault finding, data definitions, independent assessment and solutions.
 - [x] **DFD04** — [Practical diagrams.net DFD tutorial](tutorials/DFD04.md): start from a blank canvas, build a balanced print-service DFD, save .drawio, reopen/export, handle errors, and complete a library capstone.
 - [x] **DFD05** — [Practical Mermaid Markdown DFD tutorial](tutorials/DFD05.md): author .md diagrams, learn syntax, render/debug, compare changes, balance context/Level 1, and complete a library capstone.
-- [ ] Conduct novice classroom pilots of Z01–Z05; record misconceptions, accessibility barriers and unclear steps, then revise.
+- [ ] Conduct novice classroom pilots of Z01–ZG; record misconceptions, accessibility barriers and unclear steps, then revise.
 - [x] Create a consistent, comprehensive [Markdown tutorial authoring template](TUTORIAL_TEMPLATE.md).
 - [ ] Establish a real inventory/manifest with module ID, path, prerequisites, reviewed status, tools and links; **do not** mark inventory-only nodes as published.
 - [ ] Add automated checks for duplicate IDs, missing published files, broken internal Markdown links and prerequisite cycles.
@@ -46,8 +48,8 @@
 - [x] **Z03** — [Turn on, unlock and navigate](tutorials/Z03.md) — authored lesson with diagrams, guided practice, independent task and mastery check; novice classroom validation pending.
 - [x] **Z04** — [Touch, type, click and scroll](tutorials/Z04.md) — complete written tutorial with diagrams, Android/Windows practice, exercises and mastery rubric; classroom verification pending.
 - [x] **Z05** — [What are apps and files?](tutorials/Z05.md) — complete written tutorial with diagrams, Android/Windows practice, exercises and mastery rubric; classroom verification pending.
-- [ ] **Z06** — Practice without fear
-- [ ] **ZG** — L0 practical gate
+- [x] **Z06** — [Practice without fear](tutorials/Z06.md) — complete Markdown safe troubleshooting lesson with diagrams, guided exercises and independent practice; classroom/learner validation pending.
+- [x] **ZG** — [L0 practical gate](tutorials/ZG.md) — complete Markdown observed-device assessment guide, 30-point mastery rubric and recovery map; classroom/learner validation pending.
 
 ### L1: Essential ICT
 
@@ -845,7 +847,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 | Workstream | Checklist entries | Published now |
 | --- | ---: | ---: |
-| Absolute-zero ICT, technology foundation and exploration | 46 | 5 |
+| Absolute-zero ICT, technology foundation and exploration | 46 | 7 |
 | Cross-cutting learning, literacy and soft-skills modules | 52 | 0 |
 | Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 0 |
 | Named hands-on software tool tutorials | 206 | 0 |
