@@ -12,9 +12,9 @@ The curriculum is defined in a living roadmap, but lessons and applications are 
 
 ## Learning roadmap
 
-Start with **[Tutorial Graph v0.2](tutorial%20graph.md)**, our **zero-to-specialization** roadmap for learners who may never have used a computer. It currently defines **34 specialization tracks**, **183 individually indexed software-practice tutorial nodes**, prerequisite bridges, hands-on gates, and two Mermaid **data-flow diagrams (DFDs)**.
+Start with **[Tutorial Graph v0.3](tutorial%20graph.md)**, our **zero-to-specialization** roadmap for learners who may never have used a computer. It currently defines **37 specialization tracks**, **206 individually named software-practice tutorial nodes**, prerequisite bridges, hands-on gates, and three Mermaid **data-flow diagrams (DFDs)**. It now also defines **30 soft-skills modules**, learning-to-learn and media-literacy strands, plus new computer hardware and computer science pathways.
 
-The journey is **device confidence → everyday ICT → general technology understanding → field exploration → specialization → a practical portfolio**. Every software module follows **meet the tool → safe access → guided task → independent repetition → mini-project → troubleshooting and sharing**. The graph is a plan: nodes are available only when their lessons have been written and tested.
+The journey is **device confidence → everyday ICT → general technology understanding → field exploration → specialization → a practical portfolio**. **Soft skills, critical thinking, study habits and digital citizenship run alongside every stage**, instead of waiting until the end. Every software module follows **meet the tool → safe access → guided task → independent repetition → mini-project → troubleshooting and sharing**. The graph is a plan: nodes are available only when their lessons have been written and tested.
 
 ## Getting started
 
@@ -91,8 +91,9 @@ A formal contribution guide may be introduced as the project develops.
 ## Roadmap
 
 - [x] Establish the project README and content standards.
-- [x] Define beginner-first learning stages and 34 specialization tracks.
-- [x] Map software-specific practice lessons and a learning-flow DFD.
+- [x] Define beginner-first learning stages and 37 specialization tracks.
+- [x] Map 206 named software-specific practice lessons and three learning-flow DFDs.
+- [x] Add parallel soft-skills, learning strategies, media literacy, computer hardware and computer science pathways.
 - [ ] Publish the first complete tutorial.
 - [ ] Add sample projects, screenshots, and practical exercises.
 - [ ] Add automated validation where executable examples require it.
