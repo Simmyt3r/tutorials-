@@ -1085,9 +1085,9 @@ Before adding a node, check: prerequisite path from Z01; target learner; one eve
 | Minimum per-tool depth | T.1–T.6 plus practical gate where appropriate | Templates/plans only |
 | Data-flow diagrams | Overall and Level 1 DFD below | Diagram specification in this file |
 
-**Careful counting:** v0.3 expands the catalogue with SFT-T01–T12 and named HWS/CSC software labs. Tool rows represent planned software tutorials; detailed sublesson expansion is exemplary, not yet authored. Avoid reporting the graph's planned IDs as completed classes. A future machine-readable registry should store ID, title, status, prerequisite IDs, tools, alternate pathways and review date, and automatically detect missing references and prerequisite cycles.
+**Careful counting:** v0.3 expands the catalogue from **183 to 206 unique named software-practice tutorial IDs** (12 SFT, 6 HWS and 5 CSC additions). Tool rows represent planned software tutorials; detailed sublesson expansion is exemplary, not yet authored. Avoid reporting the graph's planned IDs as completed classes. A future machine-readable registry should store ID, title, status, prerequisite IDs, tools, alternate pathways and review date, and automatically detect missing references and prerequisite cycles.
 
-**Prioritized writing waves after the foundation:** first **ICT software labs**; then the general F/E samplers; then full AIA-T01 and ICT-T10 demonstrations; next one complete specialty capstone; then fill the rest of the 34 tracks based on beginner testing and learner demand. Do not let broad coverage dilute beginner explanations.
+**Prioritized writing waves after the foundation:** first **ICT software labs**; then the general F/E samplers; then full AIA-T01 and ICT-T10 demonstrations; next one complete specialty capstone; then fill the rest of the 37 tracks based on beginner testing and learner demand. Do not let broad coverage dilute beginner explanations.
 
 ### Authoring template for every new node
 
@@ -1229,7 +1229,7 @@ Teaching people to search the internet is not enough; they must learn what deser
 | **SFT22** | Adaptability and learning from failure | Change an approach after a failed small experiment | Explains adjustment based on feedback |
 | **SFT-G3** | **Exploration gate** | Conduct a brief team demo, discussion and feedback cycle | Clear, respectful interaction and documented improvements |
 
-**Preconditions:** SFT-G2 + EG → SFT17–SFT22 → SFT-G3. Learners may complete SFT-G3 during an E-level sampler instead of creating a separate high-pressure examination.
+**Preconditions:** SFT-G2 + at least one E-level sampler → SFT17–SFT22 → SFT-G3. The full EG exploration decision can be completed alongside SFT-G3, rather than requiring two separate high-pressure assessments.
 
 ### SFT Stage D: Leadership, negotiation and professional growth (L4/L5)
 
@@ -1452,7 +1452,7 @@ An optional **tutor-led practice group** is particularly important for beginners
 
 ### 18.5 Future machine-readable curriculum registry (design only)
 
-A later companion file such as \`curriculum/modules.json\` can make the graph verifiable and support an LMS. **It does not exist merely because it is named here.**
+A later companion file such as `curriculum/modules.json` can make the graph verifiable and support an LMS. **It does not exist merely because it is named here.**
 
 ~~~json
 {
