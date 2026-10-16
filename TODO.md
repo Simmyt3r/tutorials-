@@ -3,7 +3,7 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05 and Z01–Z03 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05 and Z01–Z05 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
@@ -12,7 +12,7 @@
 - [x] **DFD03** — [Balancing, defect detection and data dictionaries](tutorials/DFD03.md), with shop and appointment case studies, fault finding, data definitions, independent assessment and solutions.
 - [x] **DFD04** — [Practical diagrams.net DFD tutorial](tutorials/DFD04.md): start from a blank canvas, build a balanced print-service DFD, save .drawio, reopen/export, handle errors, and complete a library capstone.
 - [x] **DFD05** — [Practical Mermaid Markdown DFD tutorial](tutorials/DFD05.md): author .md diagrams, learn syntax, render/debug, compare changes, balance context/Level 1, and complete a library capstone.
-- [ ] Conduct novice classroom pilots of Z01–Z03; record misconceptions, accessibility barriers and unclear steps, then revise.
+- [ ] Conduct novice classroom pilots of Z01–Z05; record misconceptions, accessibility barriers and unclear steps, then revise.
 - [x] Create a consistent, comprehensive [Markdown tutorial authoring template](TUTORIAL_TEMPLATE.md).
 - [ ] Establish a real inventory/manifest with module ID, path, prerequisites, reviewed status, tools and links; **do not** mark inventory-only nodes as published.
 - [ ] Add automated checks for duplicate IDs, missing published files, broken internal Markdown links and prerequisite cycles.
@@ -44,8 +44,8 @@
 - [x] **Z01** — [What is technology?](tutorials/Z01.md) — authored lesson with diagrams, guided practice, independent task and mastery check; novice classroom validation pending.
 - [x] **Z02** — [Meet a phone and computer](tutorials/Z02.md) — authored lesson with diagrams, guided practice, independent task and mastery check; novice classroom validation pending.
 - [x] **Z03** — [Turn on, unlock and navigate](tutorials/Z03.md) — authored lesson with diagrams, guided practice, independent task and mastery check; novice classroom validation pending.
-- [ ] **Z04** — Touch, type, click and scroll
-- [ ] **Z05** — What are apps and files?
+- [x] **Z04** — [Touch, type, click and scroll](tutorials/Z04.md) — complete written tutorial with diagrams, Android/Windows practice, exercises and mastery rubric; classroom verification pending.
+- [x] **Z05** — [What are apps and files?](tutorials/Z05.md) — complete written tutorial with diagrams, Android/Windows practice, exercises and mastery rubric; classroom verification pending.
 - [ ] **Z06** — Practice without fear
 - [ ] **ZG** — L0 practical gate
 
@@ -845,7 +845,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 | Workstream | Checklist entries | Published now |
 | --- | ---: | ---: |
-| Absolute-zero ICT, technology foundation and exploration | 46 | 3 |
+| Absolute-zero ICT, technology foundation and exploration | 46 | 5 |
 | Cross-cutting learning, literacy and soft-skills modules | 52 | 0 |
 | Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 0 |
 | Named hands-on software tool tutorials | 206 | 0 |
