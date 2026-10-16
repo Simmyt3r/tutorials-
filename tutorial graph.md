@@ -1,22 +1,24 @@
 # Tutorial Graph: From Zero to Specialization
 
-**Version:** 0.2 (expanded living curriculum blueprint)  
+**Version:** 0.3 (human skills, hardware, CS and learner-support expansion)  
 **Updated:** 2026-10-16  
 **Audience:** Complete beginners, including learners with little or no prior computer experience  
 **Status:** Planning. Modules listed here are **not** published lessons until their individual tutorial files exist and pass review.
 
 > **North star:** Take a learner from "I do not know how to use this" to "I understand the wider digital world, can choose a direction, and can independently build something useful in that field."
 
+**v0.3 additions:** [Gap audit](#15-curriculum-gap-audit-what-v02-did-not-yet-adequately-teach) · [Soft skills](#16-soft-skills-are-a-mandatory-parallel-learning-strand) · [Hardware, computer science, and soft-skills specializations](#17-three-additional-specializations-total-now-37) · [Learning operations](#18-make-the-graph-deliver-actual-learning-not-just-headings) · [DFDs](#19-data-flow-diagrams-dfd-curriculum-learning-and-assessment).
+
 ## 1. How to read and maintain this graph
 
-This is a **learning dependency graph**, not a fixed classroom timetable. Every learner first builds digital confidence, completes a shared general foundation, and samples several fields before choosing a specialization.
+This is a **learning dependency graph**, not a fixed classroom timetable. **Soft skills and learning-to-learn practice run in parallel from the beginning; they are not postponed until after technical training.** Every learner first builds digital confidence, completes a shared general foundation, and samples several fields before choosing a specialization.
 
 - **Node** = one small learning module with a concrete outcome.
 - **Arrow (A → B)** = learn A before B.
 - **Gate** = a practical demonstration of readiness, not just a quiz score.
 - **Bridge** = a short prerequisite module that lets someone change fields without restarting.
 - **Capstone** = a real-world project completed mostly independently.
-- **Status** = planned, drafting, review, published, or needs-update. All nodes in v0.2 are **planned**.
+- **Status** = planned, drafting, review, published, or needs-update. All nodes in v0.3 are **planned**.
 
 **Principle:** Never assume a learner already understands a term, a device, a button, a command, or a mathematical symbol. Teach the missing prerequisite without embarrassment.
 
@@ -189,6 +191,8 @@ Ask: **What problem do you enjoy solving?** **What do you prefer doing: explaini
 
 ## 7. L4: Specialization map
 
+**v0.3 note:** Three additional specializations (HWS, CSC, SFT) are detailed in Sections 16–17, bringing the current planned total to **37**. The soft-skills strand is also embedded across all learning levels.
+
 All specializations start after **FG + EG**. The "extra prerequisite" column is the track-specific bridge or knowledge to acquire **before the indicated module**, not an excuse to refuse admission. Paths are suggested orders, not promises of employment.
 
 ### Track index and prerequisites
@@ -213,6 +217,9 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 | **MED** | Video, audio and digital media | E11 | Accessible short media project |
 | **IOT** | Hardware, sensors and automation | E12; F07 reinforced | Simulated or physical sensor prototype |
 | **OPS** | Office productivity and digital administration | E13; I06–I08 reinforced | Functional digital office workflow |
+| **HWS** | Computer hardware and technical support | ZG + IG + NET01 | Diagnosed, documented device-service case |
+| **CSC** | Computer science fundamentals | F02 + F03 + SDE02 | Tested algorithm and performance explanation |
+| **SFT** | Soft skills, communication and leadership | Introduced at L0; advanced path after SFT-G3 | Facilitated team/client project |
 
 ### WEB: Web development
 
@@ -538,7 +545,7 @@ Track progress by **published and tested lessons**, not by the number of planned
 | L1 essential ICT | 12 | 0 |
 | L2 shared foundation | 13 | 0 |
 | L3 exploration | 14 | 0 |
-| L4 specializations | 34 tracks (18 original + 16 additional) | 0 |
+| L4 specializations | 37 tracks (18 original + 16 added in v0.2 + 3 added in v0.3) | 0 |
 
 **Counting note:** These are planning estimates; see Section 14 for the 16 additional tracks and app-level practice. New recovery lessons and sublessons will change counts. Keep a future machine-readable module registry as the source of truth once publishing begins.
 
@@ -993,7 +1000,7 @@ The learner should encounter these in this order, using what they already have. 
 | **IOT-T02** | Arduino IDE (optional kit) | Read sample sensor values from a safe low-voltage setup | IOT03 |
 | **IOT-T03** | ESP32-compatible simulator / development tools | Simulate a basic notification/automation workflow | IOT05 |
 
-The curriculum covers **concept mastery**, **software fluency**, and **portfolio work** independently. Knowing a software menu is not the same as understanding why the method is appropriate.
+The curriculum covers **concept mastery**, **software fluency**, **professional/human skills**, and **portfolio work** independently. Knowing a software menu is not the same as understanding why the method is appropriate.
 
 ## 13. Hands-on tutorial depth: from clicking to independent work
 
@@ -1070,13 +1077,15 @@ Before adding a node, check: prerequisite path from Z01; target learner; one eve
 | --- | --- | --- |
 | Shared beginning | Z, I, F, E levels and gates | Unpublished |
 | Original specialties | 18 named specializations with capstones | Unpublished |
-| Newly included specialties | 16 named specializations with capstones | Unpublished |
-| Total specialization choices | **34 tracks**, with bridges and independent final projects | Unpublished |
+| Newly included specialties (v0.2) | 16 named specializations with capstones | Unpublished |
+| Additional specialties (v0.3) | 3 tracks: HWS, CSC and SFT | Unpublished |
+| Cross-cutting foundations (v0.3) | LRN, DCL and SFT practical skills across levels | Unpublished |
+| Total specialization choices | **37 tracks**, with bridges and independent final projects | Unpublished |
 | App-specific practice | Individual software tutorial IDs across beginner, software, data, creative, business, AI and advanced tool areas | Unpublished |
 | Minimum per-tool depth | T.1–T.6 plus practical gate where appropriate | Templates/plans only |
 | Data-flow diagrams | Overall and Level 1 DFD below | Diagram specification in this file |
 
-**Careful counting:** Tool rows represent planned software tutorials; detailed sublesson expansion is exemplary, not yet authored. Avoid reporting the graph's planned IDs as completed classes. A future machine-readable registry should store ID, title, status, prerequisite IDs, tools, alternate pathways and review date, and automatically detect missing references and prerequisite cycles.
+**Careful counting:** v0.3 expands the catalogue with SFT-T01–T12 and named HWS/CSC software labs. Tool rows represent planned software tutorials; detailed sublesson expansion is exemplary, not yet authored. Avoid reporting the graph's planned IDs as completed classes. A future machine-readable registry should store ID, title, status, prerequisite IDs, tools, alternate pathways and review date, and automatically detect missing references and prerequisite cycles.
 
 **Prioritized writing waves after the foundation:** first **ICT software labs**; then the general F/E samplers; then full AIA-T01 and ICT-T10 demonstrations; next one complete specialty capstone; then fill the rest of the 34 tracks based on beginner testing and learner demand. Do not let broad coverage dilute beginner explanations.
 
@@ -1107,68 +1116,474 @@ Reviewed by / last checked:
 
 **Governance:** Keep foundational lessons stable and easy to navigate. Add specialized tool versions and electives without breaking learners' existing routes. Periodically retire stale tutorials with a replacement link instead of quietly changing their meanings.
 
-## 15. Data flow diagrams (DFD) of the learning graph
+## 15. Curriculum gap audit: what v0.2 did not yet adequately teach
 
-A **prerequisite graph** answers *"What must I learn before this?"* A **data flow diagram** answers *"What information moves between people, the curriculum system, activities, assessment and progress records?"* They are related but **not interchangeable**.
+**Version 0.3 gap assessment:** The 34-track graph offers breadth, but skills do not become employable simply because learners can operate software. The gaps below are promoted to **real prerequisite nodes, practice activities, cross-track exercises and assessment criteria**, rather than another "future topics" list.
 
-### DFD Level 0: The whole learning ecosystem
+| Gap | What was underdeveloped | v0.3 remedy | Where it belongs |
+| --- | --- | --- | --- |
+| Human skills | Communication, emotional intelligence, confidence, conflict resolution, teamwork | **SFT01–SFT30**, grouped by learner stage, plus **SFT-C** | All levels; optional full SFT specialty |
+| Learning to learn | Goal-setting, reading instructions, memory, note-taking and overcoming confusion | **LRN01–LRN08** with recovery and independent study checkpoints | From L0 through L5 |
+| Critical media literacy | Evidence quality, misinformation, digital citizenship and online conduct | **DCL01–DCL08** linked to I03, I10, F10 and AIA03 | Shared foundation and all specializations |
+| Physical computing | Maintaining devices, diagnosing hardware and safely handling printers/peripherals | **HWS01–HWS07** and tool labs | New technical support specialty |
+| Computer science depth | Algorithmic reasoning, structures, complexity, systems and abstraction | **CSC01–CSC07** and software labs | New CS specialty and bridge to advanced software |
+| Real project behaviour | Handling requirements, meetings, deadlines, peer review, change requests and customer feedback | Role-based team capstones and SFT practice gates | Across all specialty projects |
+| Learner support | Learners stuck in a prerequisite, limited devices, language or accessibility challenges | Explicit diagnostic, recovery, mentoring and flexible-access protocol | Across teaching operations |
+| Assessment trust | Unclear evidence for soft skills, masteries and credentials | Rubrics, project evidence, assessor review, reasonable adjustments and credential policy | All levels |
+| Community relevance | Too few tasks grounded in local needs, users and realistic constraints | Contextual project briefs, safe field data and community stakeholder feedback | Samplers and capstones |
+| Curriculum integrity | Manual cross-references, prerequisites that may be stale, no systematic impact checks | Registry and graph validation rules | Curriculum maintenance |
+
+**What we are not adding as separate tracks:** Cybersecurity, GIS, office apps, data literacy, research, marketing and AI already have full pathways. We strengthen their practical and human dimensions rather than duplicating names for inflated counts.
+
+### Foundational learner-support modules: LRN (learning how to learn)
+
+These are **cross-cutting foundations**, not a new specialization. They are deliberately practical and introduce study skills before learners feel overwhelmed.
+
+| ID | Best entry stage | Specific learner outcome | Practice and evidence |
+| --- | --- | --- | --- |
+| **LRN01** | L0, after Z03 | Ask for help, describe a difficulty and retry calmly | Tell the tutor what went wrong using one sentence or an agreed communication method |
+| **LRN02** | L0, after Z04 | Follow short written, pictured or spoken instructions | Complete a three-step device task and explain it back |
+| **LRN03** | L1, after I01 | Keep a learning notebook and organize practice files | Store one note, screenshot and corrected example |
+| **LRN04** | L1, after I11 | Plan short learning sessions and breaks | Follow a realistic weekly practice schedule |
+| **LRN05** | L2, after F01 | Learn through recall, spaced practice and interleaving | Revisit a skill later on different example data |
+| **LRN06** | L2, after F12 | Read unfamiliar explanations and identify what is not understood | Annotate instructions and formulate two useful questions |
+| **LRN07** | L3, after FG | Set goals, monitor progress and choose recovery lessons | Keep a skills journal showing a corrected error |
+| **LRN08** | L4/L5 | Independently learn, assess and document a new tool | Complete an unfamiliar but safe mini-project with sources |
+| **LRN-G** | L3 onward | Study independence | Demonstrate a previously taught skill after a delay without step-by-step hints |
+
+**Dependencies:** Z03 → LRN01; Z04 → LRN02; I01 → LRN03; I11 → LRN04; F01 → LRN05; F12 → LRN06; FG → LRN07 → LRN08. LRN-G uses evidence from the learner's primary path. Recovery is not punishment; learners may repeat and re-enter at a comfortable pace.
+
+### Digital citizenship and media reasoning: DCL
+
+Teaching people to search the internet is not enough; they must learn what deserves trust and how to behave responsibly online.
+
+| ID | Stage | Essential skill | Independent practice |
+| --- | --- | --- | --- |
+| **DCL01** | L1 | Separate a claim, opinion, advertisement and verifiable fact | Sort example statements and explain the difference |
+| **DCL02** | L1 | Evaluate a website's purpose, source and date | Compare two harmless sources and identify missing evidence |
+| **DCL03** | L2 | Spot manipulation, false urgency, clickbait and misleading images | Review a fictional forwarded-message scenario |
+| **DCL04** | L2 | Understand copyright, citation, licensing, plagiarism and attribution | Credit images and sources correctly in a small presentation |
+| **DCL05** | L2 | Demonstrate respectful online conduct, consent and boundaries | Rewrite a harmful group message constructively |
+| **DCL06** | L2 | Differentiate association, correlation, causation and uncertainty | Critique one misleading graph or claim |
+| **DCL07** | L3 | Verify AI-generated or synthetic media and understand deepfake risks | Record a cautious verification checklist |
+| **DCL08** | L4/L5 | Consider technology's consequences for users, communities and the environment | Write a brief ethical-impact note for a capstone |
+| **DCL-G** | L3 onward | Evidence-based digital judgement | Investigate a fictional claim, cite sources and communicate an appropriately uncertain conclusion |
+
+**Dependencies:** I03 + I10 → DCL01 → DCL02; F04 + F10 → DCL03 → DCL04 → DCL05 → DCL06 → DCL07 → DCL08. Gate DCL-G requires DCL01–DCL07. DCL08 is then reinforced in advanced projects.
+
+## 16. Soft skills are a mandatory parallel learning strand
+
+**Central rule:** Soft skills run **alongside** technical lessons. They are not a standalone "motivational talk," nor an obstacle preventing a learner from opening a spreadsheet. Learners regularly practise communication, listening, thinking, collaboration, emotional awareness and ethical decisions while they use real tools. For a career in coaching, communication, facilitation or customer-facing management, learners may also take the complete **SFT specialization**.
+
+**Teaching rules:**
+- Teach the **observable action**, not vague traits such as "good personality." Use "restated a client's requirement correctly," not "is confident."
+- Explain the behaviour, demonstrate it, role-play or practise in a realistic case, then review and repeat.
+- Assess communication through *several acceptable modes*: spoken, signed, typed, assisted or recorded, as appropriate to the skill; never assume eye contact, accent, social ease, extraversion or public speaking comfort equals competence.
+- Offer small-pair practice before large-group activities. Provide clear opt-outs from public personal disclosure and emotionally intrusive role-plays.
+- Do not reward obedience or penalize neurodivergence, shyness, disability, language background or culturally different but respectful expression.
+- Teach accountability and constructive feedback without humiliation or forced personal storytelling.
+- Keep case studies age-appropriate; do not use real client details in role-play without permission.
+- Evaluate with evidence on a rubric and opportunities to retry, not with arbitrary personality scores.
+
+### SFT Stage A: Confidence and interpersonal basics (L0/L1)
+
+| ID | Skill | First practice | Demonstration of mastery |
+| --- | --- | --- | --- |
+| **SFT01** | Self-expression and asking for help | Describe a device problem to a partner or tutor | Gives a useful description of a problem and request |
+| **SFT02** | Active listening | Listen to three short instructions and paraphrase them | Accurately reflects the task without inventing details |
+| **SFT03** | Respect, empathy and boundaries | Help a peer who made a simple mistake | Offers respectful support without blame |
+| **SFT04** | Basic confidence and self-efficacy | Show a small task learned today | Attempts a new task and asks for support when needed |
+| **SFT05** | Personal responsibility and honesty | Report a mistake in a practice file | Describes what happened and corrects it |
+| **SFT06** | Time awareness and reliability | Agree on one small practice deadline | Communicates progress or renegotiates when necessary |
+| **SFT-G1** | **Foundation gate** | Complete a shared file activity with one peer | Clear communication, basic respect, ownership |
+
+**Preconditions:** Z03 → SFT01; Z04 → SFT02–SFT04; I01 → SFT05–SFT06. SFT-G1 should normally be completed by the end of L1; it is supported by reasonable adjustments.
+
+### SFT Stage B: Thinking and working with people (L2)
+
+| ID | Skill | First practice | Demonstration of mastery |
+| --- | --- | --- | --- |
+| **SFT07** | Clear oral, written and visual communication | Explain a process to a beginner using words or diagrams | Listener/reader understands and can repeat it |
+| **SFT08** | Critical thinking and evidence | Ask what supports a claim before accepting it | States evidence, assumptions and uncertainty |
+| **SFT09** | Practical problem-solving | Break a school/shop problem into smaller decisions | Offers two feasible approaches and their trade-offs |
+| **SFT10** | Creative thinking | Generate three ways to reduce a recurring inconvenience | Produces and tests one useful alternative |
+| **SFT11** | Emotional awareness and self-regulation | Notice frustration during a difficult practice | Uses a constructive coping strategy or requests a break |
+| **SFT12** | Collaboration and role clarity | Work in a pair with assigned responsibilities | Delivers their contribution and explains dependencies |
+| **SFT13** | Constructive feedback | Review a peer's draft using evidence | Gives specific, respectful, actionable suggestions |
+| **SFT14** | Receiving correction and improving work | Revise a small artifact after feedback | Shows what changed and why |
+| **SFT15** | Decision-making and prioritization | Choose tasks under a limited time or resource budget | States criteria and rational trade-offs |
+| **SFT16** | Personal organization and initiative | Plan, track and finish a small independent task | Keeps progress notes and follows through |
+| **SFT-G2** | **General foundation gate** | Solve and present a small community problem in a pair | Evidence of thinking, role-sharing and responsive revision |
+
+**Preconditions:** F01 + F12 → SFT07, SFT09, SFT12, SFT13, SFT14, SFT16; F04 + DCL02 → SFT08; F08 + F09 → SFT10; SFT01–SFT06 → SFT11; F11 → SFT15. SFT-G2 uses SFT07–SFT16. Behavioural accommodations must preserve the task's outcome rather than a single performance style.
+
+### SFT Stage C: Workplace readiness and community interaction (L3)
+
+| ID | Skill | First practice | Demonstration of mastery |
+| --- | --- | --- | --- |
+| **SFT17** | Professional writing and messaging | Write a clear status update and follow-up email | Reader can tell action, owner and deadline |
+| **SFT18** | Presentation and explanation | Present a three-minute product idea or accessible equivalent | Conveys problem, evidence and proposed solution |
+| **SFT19** | Collaboration across differences | Resolve a misunderstood responsibility | Restates each perspective and agrees on next steps |
+| **SFT20** | Conflict resolution and difficult conversations | Role-play a missed delivery without personal attacks | Separates facts, feelings, interests and repair steps |
+| **SFT21** | Customer service and complaint handling | Reply to a fictional customer complaint | Acknowledges issue, provides truthful next action |
+| **SFT22** | Adaptability and learning from failure | Change an approach after a failed small experiment | Explains adjustment based on feedback |
+| **SFT-G3** | **Exploration gate** | Conduct a brief team demo, discussion and feedback cycle | Clear, respectful interaction and documented improvements |
+
+**Preconditions:** SFT-G2 + EG → SFT17–SFT22 → SFT-G3. Learners may complete SFT-G3 during an E-level sampler instead of creating a separate high-pressure examination.
+
+### SFT Stage D: Leadership, negotiation and professional growth (L4/L5)
+
+| ID | Skill | First practice | Demonstration of mastery |
+| --- | --- | --- | --- |
+| **SFT23** | Leadership without intimidation | Coordinate a tiny task with defined roles | Team understands purpose and shared decisions |
+| **SFT24** | Facilitation and effective meetings | Prepare agenda, moderate discussion and summarize actions | An accessible record of decisions and owners exists |
+| **SFT25** | Negotiation and ethical persuasion | Agree a fictional service scope and price | Reaches a transparent, voluntary agreement or respectful no-deal |
+| **SFT26** | Stakeholder management and expectation setting | Communicate delays and options for a project | Stakeholders have accurate, timely information |
+| **SFT27** | Ethical judgement and integrity | Handle a request to falsify results in a scenario | Chooses an honest, safe escalation path |
+| **SFT28** | Mentoring, coaching and teaching peers | Support a beginner without taking over their task | Learner completes the task with increasing independence |
+| **SFT29** | Resilience, constructive stress management and boundaries | Plan a realistic recovery after a failed deliverable | Identifies support, rest, priorities and next action |
+| **SFT30** | Cross-cultural collaboration and inclusive teamwork | Work on a case involving language and access differences | Ensures participation without stereotypes or exclusion |
+| **SFT-C** | **Professional soft-skills capstone** | Facilitate a realistic team/client project end-to-end | Demonstrates communication, ethics, feedback, conflict handling and documented delivery |
+
+**Preconditions:** SFT-G3 + at least one domain sampler → SFT23–SFT30 → SFT-C. **SFT-C is optional as a stand-alone specialization** but all domain capstones must include the smaller cross-cutting soft-skills evidence described below.
+
+### SFT learning graph: parallel, not postponed
 
 ~~~mermaid
 flowchart LR
-    L["External entity: Learner"]
-    T["External entity: Tutor / Reviewer"]
-    SW["External entity: Software / practice environment"]
-    P0(("P0: Beginner-to-specialist learning programme"))
-
-    L -->|"Goals, initial ability, practice submissions"| P0
-    P0 -->|"Learning route, lessons, feedback, credentials if earned"| L
-    T -->|"Curriculum edits, assessment judgement"| P0
-    P0 -->|"Work for review, learner support requests"| T
-    P0 -->|"Exercise inputs and tool instructions"| SW
-    SW -->|"Practice artifacts, execution results, errors"| P0
+    L0["L0: Device confidence"] --> L1["L1: Essential ICT"] --> L2["L2: Technology foundation"] --> L3["L3: Explore fields"] --> L4["L4: Specialize"] --> L5["L5: Portfolio & next step"]
+    L0 --> S1["SFT01–SFT04"]
+    L1 --> S1
+    S1 --> S2["SFT05–SFT06, Gate 1"]
+    L2 --> S3["SFT07–SFT16, Gate 2"]
+    S2 --> S3
+    S3 --> S4["SFT17–SFT22, Gate 3"]
+    L3 --> S4
+    S4 --> S5["SFT23–SFT30"]
+    L4 --> S5
+    S5 --> SC["SFT-C: optional deep specialization"]
+    S4 --> P["Human-skills evidence in every domain capstone"]
+    S5 --> P
+    L5 --> P
 ~~~
 
-### DFD Level 1: Lesson selection, tool practice, assessment and publication
+**Accessibility:** The graph shows when skills are introduced, **not** a requirement to pass social-behaviour assessments before being allowed to learn technical subjects. Provide coaching, accommodations and multiple ways to demonstrate the same competence.
+
+### Assessing soft skills without a personality test
+
+Use this evidence-based four-level rubric for each explicitly taught behaviour:
+
+| Level | Meaning | Example for active listening |
+| --- | --- | --- |
+| **1. Supported** | Learner attempts skill with clear prompts | Repeats part of a requirement when coached |
+| **2. Developing** | Learner performs part of the behaviour independently | Summarizes most requirements but misses one |
+| **3. Demonstrated** | Learner performs the defined task independently in an accessible format | Restates requirement and confirms a missing detail |
+| **4. Transferable** | Learner applies the same behaviour in an unfamiliar situation | Uses clarification appropriately with a new client scenario |
+
+Keep a **short narrative record** and artifacts rather than an aggregate "confidence percentage." Reassess after feedback; avoid ranking or shaming. Support multiple modes of communication.
+
+### Software-backed soft-skills labs: one practical tool at a time
+
+Human skills are not learned by clicking through productivity apps, but digital tools can give learners **real practice contexts**.
+
+| Tool ID | Tool or environment | Real interpersonal task | Prerequisite |
+| --- | --- | --- | --- |
+| **SFT-T01** | Notes / document editor | Write a calm clarification and describe a problem | SFT01 |
+| **SFT-T02** | Email client (Gmail or alternative) | Compose a clear professional follow-up | SFT17 |
+| **SFT-T03** | Google Docs comments / offline peer review | Give constructive feedback on a sample draft | SFT13 |
+| **SFT-T04** | Google Meet / Teams / face-to-face simulation | Practise listening, turns, agendas and summaries | SFT24 |
+| **SFT-T05** | Trello / paper task board | Agree roles, assign tasks and report status | SFT12 |
+| **SFT-T06** | Slides / accessible presentation method | Explain a simple proposal clearly | SFT18 |
+| **SFT-T07** | Spreadsheet | Estimate effort and negotiate a small project scope | SFT25 |
+| **SFT-T08** | Canva / diagramming tool | Explain a problem using a visual rather than a speech | SFT07 |
+| **SFT-T09** | Sample support inbox / offline role-play | Acknowledge and resolve a fictional complaint | SFT21 |
+| **SFT-T10** | Shared decision log / plain text | Document disagreement, options and agreement | SFT20 |
+| **SFT-T11** | Calendar / planner / paper timetable | Communicate workload and realistic deadlines | SFT06 |
+| **SFT-T12** | Simple teaching screen recording / in-person demo | Coach a peer while preserving their independence | SFT28 |
+
+**All 12 are planned tool-context lessons.** Offline role-play, paper tasks or equivalent accessible formats are valid where accounts, bandwidth, hardware or disability make a platform unsuitable.
+
+### Attach soft skills to technical capstones
+
+| Specialization family | Required example of human-skills evidence | Suggested IDs |
+| --- | --- | --- |
+| Web, software, mobile, databases, DevOps, computer science | Client requirements, status updates, peer review, honest incident report | SFT07, SFT13, SFT17, SFT26 |
+| AI, ML, data science, data analysis, research, mathematics | Critical examination of evidence, communicating uncertainty, handling correction | SFT08, SFT14, SFT18, SFT27 |
+| Graphic design, UI/UX, media, games and accessibility | User interview, constructive critique, revisions, inclusive collaboration | SFT03, SFT10, SFT13, SFT30 |
+| Business, marketing, finance, administration and career development | Listening, negotiation, service recovery and transparent reporting | SFT02, SFT17, SFT21, SFT25 |
+| GIS, agriculture, health, public services, education and technical support | Community communication, empathy, accessible explanation and ethical decisions | SFT03, SFT19, SFT27, SFT28 |
+| Cybersecurity, network operations, IoT and hardware | Clear troubleshooting notes, respectful customer communication and safe escalation | SFT05, SFT09, SFT17, SFT27 |
+
+Do not hold software learners hostage to irrelevant subjective "personality ratings": assess the subset of behaviours genuinely required by the role, with equivalent accessible demonstrations.
+
+## 17. Three additional specializations: total now 37
+
+These correct substantive gaps while keeping the existing 34 tracks intact.
+
+### HWS: Computer hardware, maintenance and technical support
+
+**Entry bridge:** ZG + IG + NET01 (network fundamentals); SFT01 and SFT21 recommended for customer-facing support.
+
+| ID | Topic | Hands-on outcome |
+| --- | --- | --- |
+| **HWS01** | Computers, components, ports, storage, RAM and peripherals | Name basic parts and explain their functions |
+| **HWS02** | Safe work, ergonomics, static electricity and fault recording | Complete a low-risk inspection checklist |
+| **HWS03** | Operating system setup, updates, drivers and storage management | Restore a deliberately misconfigured setting on a supervised test device |
+| **HWS04** | Printers, scanners, keyboards, connectivity and common device errors | Diagnose a fictional printer/driver problem without guessing |
+| **HWS05** | Malware awareness, backup, restoration and data privacy | Safely restore a disposable practice file |
+| **HWS06** | Troubleshooting method, logs, decision trees and customer communication | Write a clear, repeatable issue-resolution report |
+| **HWS07** | Repair-or-replace decisions, service quality, e-waste and responsible disposal | Compare repair costs and document safe handover |
+| **HWS-C** | **Capstone:** support a fictional office with several device faults | Deliver issue tickets, resolutions and a recovery checklist |
+
+**Chain:** ZG + IG + NET01 → HWS01 → HWS02 → HWS03 → HWS04 → HWS05 → HWS06 → HWS07 → HWS-C.
+
+**Safety:** Learners must not work inside mains power supplies, CRTs, damaged lithium batteries or live high-voltage equipment. Physical repair is simulated or supervised by qualified staff with appropriate equipment. Respect device ownership and protect personal data.
+
+**Software tool labs:** HWS-T01 (Windows Device Manager: inspect a practice driver); HWS-T02 (Windows Settings / Update: safe update and restore); HWS-T03 (Print queue: inspect, cancel and test a job); HWS-T04 (disk/backup tools: practice recovery of non-sensitive files); HWS-T05 (event/log viewer: record evidence without indiscriminately deleting system logs); HWS-T06 (ticket tracker or spreadsheet: document support request and closeout).
+
+### CSC: Computer science and algorithmic foundations
+
+**Entry bridge:** F02 + F03 + SDE02; MAT01 before advanced mathematical reasoning.
+
+| ID | Topic | Hands-on outcome |
+| --- | --- | --- |
+| **CSC01** | Information representation, bits, encodings and computational models | Explain text and number representation with examples |
+| **CSC02** | Algorithms, inputs, outputs, correctness and test cases | Compare two algorithms solving the same everyday task |
+| **CSC03** | Lists, stacks, queues, maps, graphs and data representations | Implement a small queue or catalog |
+| **CSC04** | Time/space complexity and performance intuition | Measure growth of a simple search process |
+| **CSC05** | Decomposition, recursion, abstraction and interfaces | Refactor a large task into manageable functions |
+| **CSC06** | Operating systems, concurrency, networking and databases in context | Explain how a real request travels through components |
+| **CSC07** | Security, reliability, testing and responsible computing | Defend a small design with explicit trade-offs |
+| **CSC-C** | **Capstone:** small algorithmically interesting program | Show correctness tests, performance notes and written explanation |
+
+**Chain:** F02 + F03 + SDE02 → CSC01 → CSC02 → CSC03 → CSC04 → CSC05 → CSC06 → CSC07 → CSC-C. CSC04 benefits from MAT01, but no advanced mathematics is forced on beginners at entry.
+
+**Software tool labs:** CSC-T01 (Scratch: visual algorithm); CSC-T02 (Thonny/Python: inspect code execution); CSC-T03 (VS Code debugger: breakpoints and variables); CSC-T04 (Python timeit or benchmark script: measure search cost); CSC-T05 (draw.io / diagrams.net: diagram data structures and architecture).
+
+### SFT: Communication, teamwork, leadership and human development
+
+**Entry bridge:** From L0; there is no software prerequisite.
+
+The **SFT full specialization** follows SFT01–SFT30 and ends at SFT-C, designed for people interested in facilitation, management, mentoring, support, training, entrepreneurship and collaborative technical work. Its first three stages remain universal practice opportunities for learners on *all* tracks. This avoids treating humanity like a software plugin.
+
+### New specialty graph
+
+~~~mermaid
+flowchart TD
+    ZERO["From zero: Z + I foundations"] --> FD["F shared foundation"]
+    FD --> EX["E field exploration"]
+    EX --> OLD["34 existing technical / professional tracks"]
+    ZERO --> SFT["SFT01–SFT06: interpersonal basics"]
+    SFT --> SF2["SFT07–SFT16: thinking and teamwork"]
+    SF2 --> SF3["SFT17–SFT22: practical workplace skills"]
+    SF3 --> SF4["SFT23–SFT30: leadership, negotiation, ethics"]
+    SF4 --> SFC["SFT specialization capstone"]
+    EX --> HWS["HWS: hardware and technical support"]
+    EX --> CSC["CSC: computer science"]
+    HWS --> P["Integrated real-world capstones"]
+    CSC --> P
+    OLD --> P
+    SF3 --> P
+    P --> NEXT["Portfolio + feedback + further learning"]
+~~~
+
+### Updated total and status
+
+- **Existing 34 tracks** remain.
+- **HWS, CSC and SFT** add **3 explicit specializations**.
+- **Total: 37 planned specialization tracks**, all with practical capstone routes.
+- **LRN and DCL** are mandatory/shared *strands*, not inflated into additional specializations.
+- **SFT includes 30 teachable skill nodes, three intermediate gates and one specialist capstone.**
+- All v0.3 lesson/tool additions have status **planned**, not published.
+
+## 18. Make the graph deliver actual learning, not just headings
+
+### 18.1 Entry and progression policy
+
+Start with a **gentle practical diagnostic**, not a literacy-heavy written admission test. Note device access, language preferences, accessible communication modes, existing skills, time constraints and goals. Avoid collecting unnecessary identity or sensitive personal details.
+
+1. **Orient:** learner demonstrates a safe, simple task (or receives a guided demonstration).
+2. **Place:** map demonstrated competencies to Z/I/F nodes; bypass prerequisites already competently demonstrated.
+3. **Teach:** deliver concept, single-tool practice and one relevant human skill.
+4. **Practise:** first guided, then independent, then a slightly changed example.
+5. **Review:** record the exact demonstrated skill, error and improvement.
+6. **Recover:** if blocked, return to the specific missing subskill with a fresh demonstration.
+7. **Advance:** open only the next concept/tool dependencies needed for the selected path.
+8. **Apply:** conclude with portfolio work that combines a technical outcome and collaboration.
+9. **Revisit:** recommend a delayed practice check and personal growth plan.
+
+An optional **tutor-led practice group** is particularly important for beginners with limited access. Peer support is encouraged but should not give fellow learners uncontrolled access to private information.
+
+### 18.2 Four evidence dimensions for each specialization
+
+| Dimension | What must be independently demonstrated | What must not count |
+| --- | --- | --- |
+| **Concept understanding** | Explain why a method works and when it is appropriate | Repeating definitions with no comprehension |
+| **Software/tool fluency** | Launch, perform, save/export, troubleshoot and repeat a real task | Watching a demonstration |
+| **Human/professional behaviour** | Communicate clearly, take feedback and make an ethical choice within a realistic task | Personality, accent, extraversion or eye contact |
+| **Independent delivery** | Complete a capstone, show test evidence and explain limitations | Copying an unverified template |
+
+**All dimensions must be assessed, with suitable accommodations, but can use different evidence formats.** Keep tool fees and high-end hardware optional where another accessible route can prove the same skill.
+
+### 18.3 Learning operations and credential integrity
+
+- **Learner progress:** track stable learner pseudonymous ID, module ID, attempt date, evidence reference, assessor, skill result and next recommended lesson; secure access and retention.
+- **Support:** tutors can offer one-to-one recovery, alternative media, offline kits, printed practice sheets and borrowed devices where available. Record educational support needs minimally and only with appropriate privacy protections.
+- **Mastery rubric:** use supported / developing / demonstrated / transferable, with skill-specific examples and repeat opportunities.
+- **Certificate policy:** do not issue claims of accredited professional qualifications without real accreditation. A course-completion record means only the listed modules and assessments have been passed.
+- **Portfolio proof:** prefer working artifacts, process screenshots, tests, source documentation and explanation, not decorative certificates alone.
+- **Team projects:** track individual contributions so a strong teammate cannot conceal another learner's unmet prerequisite.
+- **Versioning:** each tutorial records tool version, access mode, last verification date, screenshots version and whether it is currently working.
+- **Curriculum QA:** before publishing changes, check duplicate IDs, invalid prerequisite references, dependency cycles, inaccessible mandatory tools, misleading completion claims and outdated links.
+- **Regional realism:** sample activities can use Nigerian classrooms, shops, farms, SMEs, government offices and local challenges. They must not assume every learner has a laptop, unlimited data or a subscription.
+- **Privacy and consent:** use synthetic public data by default. Avoid storing real personal health details, IDs, credentials, children's photos and confidential client material in learning systems.
+
+### 18.4 Learner scenarios that test the graph
+
+| Entry situation | Allowed path | Supporting adaptation |
+| --- | --- | --- |
+| Learner has only an Android phone | Z → I phone-compatible lessons → F/E → phone-accessible specialty exercises | Paper, browser and cloud-free practice alternatives where possible |
+| Learner finds technical vocabulary difficult | Z/I → illustrated F → one E sampler at a time | Plain language, glossary, voice or bilingual support if available |
+| Learner is excellent with spreadsheets but cannot code | Demonstrate I07/DAN02 → L2 gaps → DAN → optional SDE02 → DSC | Bypass already-mastered lessons; add programming bridge |
+| Learner can code but struggles with clients | Confirm technical competence → SFT17/SFT21/SFT26 + specialty project | Explicit role-play and feedback without restarting ICT |
+| Learner is interested in AI but has a weak laptop | F10 → AIA literacy route → lightweight API/demo or tiny datasets | No forced local large-model setup |
+| Learner wants to repair computers | Z/I + NET01 → HWS + SFT21 | Supervised physical work and safe device practices |
+| Learner prefers non-verbal communication | Complete concepts and projects using typed, signed, visual or assistive methods where valid | Assess clarity and outcomes, not conventional speech style |
+
+### 18.5 Future machine-readable curriculum registry (design only)
+
+A later companion file such as \`curriculum/modules.json\` can make the graph verifiable and support an LMS. **It does not exist merely because it is named here.**
+
+~~~json
+{
+  "id": "SFT17",
+  "title": "Professional writing and messaging",
+  "strand": "soft-skills",
+  "level": "L3",
+  "prerequisites": ["SFT-G2"],
+  "recommended_with": ["E06", "WEB05", "BUS05"],
+  "status": "planned",
+  "outcome": "Write a clear update with action, owner and deadline",
+  "evidence": ["realistic-mock-email", "peer-feedback"],
+  "access_modes": ["typed", "dictated", "assistive"],
+  "tool_lessons": ["SFT-T02"]
+}
+~~~
+
+Other required fields: objective, location of the actual lesson, concept references, tools, tool gate, alternative path, skill rubric, capstone link, reviewers, last-tested date, and safety/accessibility notes.
+
+**Automatable checks:** unique ID; no missing local references; acyclic strict prerequisite edges; at least one path from Z01 or eligible demonstrated entry to every track; each specialization has a capstone; every required tool has an access alternative or is explicitly resource-gated; links and published lesson assets exist; status is honest.
+
+**Update policy:** Changes to a prerequisite must trigger review of descendant modules, not silently strand active learners. Maintain redirect maps for retired IDs and document migrations.
+
+## 19. Data flow diagrams (DFD): curriculum, learning and assessment
+
+**Why both diagrams and arrows?** The prerequisite graph shows **learning order**; a **data-flow diagram** shows **which information moves** between people, lessons, practice tools, progress records, tutor feedback and published curriculum. DFD processes are numbered; named data stores keep different categories of evidence separate.
+
+### DFD Level 0: Overall learning service
+
+~~~mermaid
+flowchart LR
+    L["External: Learner"]
+    R["External: Tutor / Assessor"]
+    A["External: Curriculum Author / Reviewer"]
+    X["External: Software / Offline Practice Context"]
+    P0(("P0: Zero-to-specialist learning service"))
+    L -->|"Goals, existing skills, tool practice, project submissions"| P0
+    P0 -->|"Lessons, accessible alternatives, feedback, progress, next step"| L
+    R -->|"Coaching, assessment, accommodations where applicable"| P0
+    P0 -->|"Submissions for review, learner support needs"| R
+    A -->|"New modules, tool guides, prerequisite changes"| P0
+    P0 -->|"Validation results and review requests"| A
+    P0 -->|"Safe practice exercises / setup data"| X
+    X -->|"Practice artifacts, outputs and errors"| P0
+~~~
+
+### DFD Level 1: Step-by-step information flows
 
 ~~~mermaid
 flowchart TB
     Learner["External: Learner"]
-    Author["External: Tutor / Curriculum author"]
-    Tools["External: Practice software / sandbox"]
+    Tutor["External: Tutor / Assessor"]
+    Author["External: Curriculum Author / Reviewer"]
+    Tool["External: Software / Lab"]
 
-    P1(("1. Assess entry skills"))
-    P2(("2. Select valid learning path"))
-    P3(("3. Deliver concept + one-tool lesson"))
-    P4(("4. Run practice and collect evidence"))
-    P5(("5. Evaluate mastery and recommend recovery"))
-    P6(("6. Review and publish tutorials"))
-    P7(("7. Assemble portfolio and completion summary"))
+    P1(("1. Diagnose entry capability and access"))
+    P2(("2. Validate prerequisites and route"))
+    P3(("3. Deliver concept + one-tool lesson + human skill"))
+    P4(("4. Practise, collaborate and submit evidence"))
+    P5(("5. Assess, coach and remediate"))
+    P6(("6. Review content and verify dependencies"))
+    P7(("7. Build portfolio and issue accurate completion record"))
 
-    D1[("D1: Curriculum nodes + prerequisite edges")]
-    D2[("D2: Lessons, tool guides + sample assets")]
-    D3[("D3: Learner progress + mastery evidence")]
-    D4[("D4: Reviewed project + portfolio records")]
+    D1[("D1: Module and prerequisite registry")]
+    D2[("D2: Reviewed lessons + software guides")]
+    D3[("D3: Learner progress and evidence")]
+    D4[("D4: Rubrics + assessment decisions")]
+    D5[("D5: Portfolio artifacts and completion records")]
 
-    Learner -->|"Goals and entry demonstration"| P1
-    P1 -->|"Initial capability profile"| D3
-    D3 -->|"Mastery status and missing prerequisites"| P2
-    D1 -->|"Available nodes, gates and prerequisite edges"| P2
-    P2 -->|"Selected learning route"| Learner
-    P2 -->|"Next approved module ID"| P3
-    D2 -->|"Concept lessons, instructions and assets"| P3
-    P3 -->|"Lesson and guided instructions"| Learner
-    P3 -->|"Safe practice inputs"| Tools
-    Learner -->|"Independent task submission"| P4
-    Tools -->|"Output, errors and files"| P4
-    P4 -->|"Artifact and demonstration evidence"| P5
-    P5 -->|"Assessment decision and feedback"| Learner
-    P5 -->|"Mastery, retries and recovery needs"| D3
-    P5 -->|"Successful project evidence"| P7
-    D3 -->|"Verified completion history"| P7
-    P7 -->|"Portfolio summary and next-path advice"| Learner
-    P7 -->|"Project record"| D4
-    Author -->|"Draft lessons, prerequisites, review decisions"| P6
-    P6 -->|"Validated nodes and edges"| D1
-    P6 -->|"Published tutorials and tool guides"| D2
-    D4 -->|"Learner project feedback, with consent"| P6
+    Learner -->|"Goals, entry demonstration, access preferences"| P1
+    P1 -->|"Documented entry evidence"| D3
+    D3 -->|"Demonstrated competencies"| P2
+    D1 -->|"Prerequisites, tracks, gates and alternatives"| P2
+    P2 -->|"Proposed next approved lesson"| P3
+    D2 -->|"Concept lesson, tool tutorial, practice assets"| P3
+    P3 -->|"Accessible instructions, practice tasks"| Learner
+    P3 -->|"Lab inputs and safe task instructions"| Tool
+    Learner -->|"Individual and team submissions"| P4
+    Tool -->|"Outputs, files and execution errors"| P4
+    P4 -->|"Learner artifact + explanation + collaboration evidence"| P5
+    D4 -->|"Skill-specific rubrics"| P5
+    Tutor -->|"Feedback, observed evidence, reasonable adjustments"| P5
+    P5 -->|"Assessment and recommended recovery"| Learner
+    P5 -->|"Demonstrated/needs practice outcomes"| D3
+    P5 -->|"Assessment rationale"| D4
+    D3 -->|"Verified mastery + completed gates"| P7
+    P4 -->|"Approved project artifacts"| P7
+    P7 -->|"Portfolio + truthful completion summary"| Learner
+    P7 -->|"Reviewed portfolio and completion evidence"| D5
+    Author -->|"Drafts, new prerequisites, tool updates"| P6
+    D1 -->|"Current graph and references"| P6
+    D2 -->|"Existing lessons for QA"| P6
+    D4 -->|"Anonymized confusion/error patterns where appropriate"| P6
+    P6 -->|"Validated node IDs + edges"| D1
+    P6 -->|"Reviewed lessons and tool guides"| D2
+    P6 -->|"Review findings and required fixes"| Author
 ~~~
+
+### DFD Level 2: Struggling learner, soft-skill practice and mastery loop
+
+~~~mermaid
+flowchart LR
+    L["Learner"]
+    T["Tutor / Peer, with appropriate consent"]
+    D3[("D3: Learner progress")]
+    D4[("D4: Skill rubrics and evidence")]
+    D2[("D2: Prerequisite and recovery lessons")]
+    P51(("5.1 Observe a real task"))
+    P52(("5.2 Compare with clear rubric"))
+    P53{"5.3 Evidence demonstrates target skill?"}
+    P54(("5.4 Select missing prerequisite"))
+    P55(("5.5 Coach and practise an accessible alternative"))
+    P56(("5.6 Record demonstrated competency"))
+    P57(("5.7 Suggest next eligible node"))
+
+    L -->|"Practice, explanation, collaboration evidence"| P51
+    T -->|"Observation and constructive feedback"| P51
+    P51 -->|"Observed behaviours and artifacts"| P52
+    D4 -->|"Rubric with observable criteria"| P52
+    P52 -->|"Evidence-backed judgement"| P53
+    P53 -->|"No / needs more practice"| P54
+    D3 -->|"Attempts and prior mastery"| P54
+    D2 -->|"Recovery lesson options"| P54
+    P54 -->|"Selected recovery activity"| P55
+    T -->|"Supported demonstration"| P55
+    P55 -->|"Guided task + accessible practice"| L
+    L -->|"Reattempt with different example"| P51
+    P53 -->|"Yes, criterion demonstrated"| P56
+    P56 -->|"Evidence and skill result"| D3
+    P56 -->|"Decision and assessor note"| D4
+    P56 -->|"Verified completed skill"| P57
+    P57 -->|"Next lesson recommendation"| L
+~~~
+
