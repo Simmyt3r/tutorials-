@@ -3,7 +3,7 @@
 **Version:** 0.3 (human skills, hardware, CS and learner-support expansion)  
 **Updated:** 2026-10-16  
 **Audience:** Complete beginners, including learners with little or no prior computer experience  
-**Status:** Planning. Modules listed here are **not** published lessons until their individual tutorial files exist and pass review.
+**Status:** A living curriculum. Level 0 (Z01–Z06, ZG) and DFD01–DFD05 have authored Markdown files, but formal novice review remains pending. Most other modules are planned; a roadmap node alone does **not** mean a lesson exists.
 
 > **North star:** Take a learner from "I do not know how to use this" to "I understand the wider digital world, can choose a direction, and can independently build something useful in that field."
 
@@ -18,7 +18,7 @@ This is a **learning dependency graph**, not a fixed classroom timetable. **Soft
 - **Gate** = a practical demonstration of readiness, not just a quiz score.
 - **Bridge** = a short prerequisite module that lets someone change fields without restarting.
 - **Capstone** = a real-world project completed mostly independently.
-- **Status** = planned, drafting, review, published, or needs-update. All nodes in v0.3 are **planned**.
+- **Status** = planned, drafting, review, authored, published, or needs-update. Authored L0 and DFD lessons are linked in Sections 3 and 19; other curriculum nodes remain planned unless explicitly linked to a created lesson file.
 
 **Principle:** Never assume a learner already understands a term, a device, a button, a command, or a mathematical symbol. Teach the missing prerequisite without embarrassment.
 
@@ -96,7 +96,7 @@ For **every** tutorial:
 
 **Entry requirement:** None. A borrowed device or a supervised demonstration is enough to begin.
 
-**Authored L0 lessons:** [Z01: What is technology?](tutorials/Z01.md) → [Z02: Meet a phone and a computer](tutorials/Z02.md) → [Z03: Turn on, unlock and navigate](tutorials/Z03.md) → [Z04: Touch, type, click and scroll](tutorials/Z04.md) → [Z05: Apps, files and folders](tutorials/Z05.md). All are complete written Markdown lessons with text-described diagrams, hands-on activities, paper alternatives and assessments. **Beginner classroom verification remains pending.** Z06 and ZG are still planned.
+**All seven L0 modules authored as Markdown:** [Z01: What is technology?](tutorials/Z01.md) → [Z02: Device parts](tutorials/Z02.md) → [Z03: Navigation](tutorials/Z03.md) → [Z04: Touch, type, click and scroll](tutorials/Z04.md) → [Z05: Apps, files and folders](tutorials/Z05.md) → [Z06: Practice without fear](tutorials/Z06.md) → [ZG: Level 0 practical gate](tutorials/ZG.md). Each has explanations, diagrams, examples, accessible alternatives, independent exercises and assessments. **Written curriculum is complete; beginner classroom validation remains pending.** ZG's observed device mastery gate cannot be satisfied solely by a paper simulation.
 
 | ID | Mini-module | Learner can... |
 | --- | --- | --- |
