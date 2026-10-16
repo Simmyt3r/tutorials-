@@ -1,0 +1,899 @@
+# TODO: Complete Markdown Tutorial Production Plan
+
+**Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
+**Generated from curriculum inventory:** 2026-10-16  
+**Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
+**State:** The curriculum lists planned modules and software lessons. Only the checked publication item below has been written so far. **A checklist entry is not evidence of a published tutorial.**
+
+## Publishing order and immediate action list
+
+- [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
+- [ ] **DFD02** — Level 2 DFD: decompose learner assessment into observation, rubric comparison, feedback, recovery and mastery.
+- [ ] **DFD03** — DFD balancing, error patterns and data dictionaries: practice cases and marking scheme.
+- [ ] **DFD04** — Draw DFDs in diagrams.net from scratch (individual clicks, symbols, saved source, accessible export).
+- [ ] **DFD05** — Draw and revise DFDs in Mermaid Markdown and explain its notation limitations.
+- [ ] **Z01** — Write and beginner-test the first absolute-zero technology lesson (priority after the requested DFD lesson).
+- [ ] Create a consistent, comprehensive Markdown tutorial authoring template.
+- [ ] Establish a real inventory/manifest with module ID, path, prerequisites, reviewed status, tools and links; **do not** mark inventory-only nodes as published.
+- [ ] Add automated checks for duplicate IDs, missing published files, broken internal Markdown links and prerequisite cycles.
+- [ ] Organize novice-review sessions and record where instructions caused confusion.
+- [ ] Establish screenshot/test-data licensing and privacy policy.
+- [ ] Publish a first end-to-end Z → I → F → E → specialty pilot route before optimizing coverage.
+
+### Non-negotiable quality checklist for **every** .md tutorial
+
+- [ ] State stable module ID, track, level, learner prerequisites, plain-English goal and expected time.
+- [ ] Define unfamiliar terminology and introduce the problem with an everyday example.
+- [ ] Show the expected finished outcome before overwhelming readers with instructions.
+- [ ] Use at least one meaningful labelled diagram when the subject benefits from it; for systems topics include context/DFD/flowchart/architecture as appropriate.
+- [ ] Provide text descriptions of diagrams and a printable/offline-friendly alternative.
+- [ ] Teach one tool per software lesson: purpose → access → first task → repeat → mini-project → troubleshooting.
+- [ ] Give actual step-by-step exercises and safe sample data (not just topic headings).
+- [ ] Explain software version, platform, cost, account, licensing, accessibility and offline/phone constraints.
+- [ ] Include common errors and recovery links to prerequisite micro-lessons.
+- [ ] Include a different-data independent task, explicit expected result and a marking rubric or answer key.
+- [ ] Require mastery demonstration in an accessible mode, not passive video viewing.
+- [ ] Check examples for factual correctness, privacy, security, ethics and permissions.
+- [ ] Verify Markdown formatting, embedded diagrams, links and exercises after any revision.
+- [ ] Mark published only after content exists and has been technically reviewed; separately track novice testing.
+
+## Foundation lessons (absolute zero → general understanding → exploration)
+
+### L0: Device confidence
+
+- [ ] **Z01** — What is technology?
+- [ ] **Z02** — Meet a phone and computer
+- [ ] **Z03** — Turn on, unlock and navigate
+- [ ] **Z04** — Touch, type, click and scroll
+- [ ] **Z05** — What are apps and files?
+- [ ] **Z06** — Practice without fear
+- [ ] **ZG** — L0 practical gate
+
+### L1: Essential ICT
+
+- [ ] **I01** — Files, folders and storage
+- [ ] **I02** — Internet, Wi-Fi and mobile data
+- [ ] **I03** — Browsers and useful searches
+- [ ] **I04** — Accounts, passwords and verification
+- [ ] **I05** — Email, messaging and netiquette
+- [ ] **I06** — Documents and typing
+- [ ] **I07** — Spreadsheets in daily life
+- [ ] **I08** — Presentations, images and PDFs
+- [ ] **I09** — Forms, downloads and online services
+- [ ] **I10** — Scams, privacy and digital footprints
+- [ ] **I11** — Collaboration and digital organization
+- [ ] **IG** — L1 practical gate
+- [ ] **IOT01** — Electricity, components and safe handling at a basic level.
+- [ ] **IOT02** — Switches, inputs, outputs and block diagrams.
+- [ ] **IOT03** — Simple microcontroller or simulator programming.
+- [ ] **IOT04** — Sensors, readings, calibration and reliability.
+- [ ] **IOT05** — Basic automation logic, documentation and testing.
+
+### L2: Shared general technology foundation
+
+- [ ] **F01** — Problems and step-by-step thinking
+- [ ] **F02** — Patterns, logic and decisions
+- [ ] **F03** — Practical numeracy
+- [ ] **F04** — Data literacy
+- [ ] **F05** — How software works
+- [ ] **F06** — Internet, websites and APIs
+- [ ] **F07** — Beginner programming logic
+- [ ] **F08** — Visual communication and design
+- [ ] **F09** — Users, products and customer needs
+- [ ] **F10** — AI awareness and responsible use
+- [ ] **F11** — Money and business fundamentals
+- [ ] **F12** — Research, communication and teamwork
+- [ ] **FG** — L2 practical gate
+- [ ] **FIN01** — Payments, wallets, bank transfers, balances and ledgers.
+- [ ] **FIN02** — Payment initiation, asynchronous confirmations and webhooks.
+- [ ] **FIN03** — Idempotency, reconciliation, retries and dispute handling.
+- [ ] **FIN04** — Authentication, fraud prevention, data minimization and applicable compliance overview.
+- [ ] **FIN05** — Sandbox integration, failure testing and customer support flows.
+
+### L3: Field samplers
+
+- [ ] **E01** — Web development
+- [ ] **E02** — Software development
+- [ ] **E03** — Data analysis
+- [ ] **E04** — Graphic and visual design
+- [ ] **E05** — Artificial intelligence
+- [ ] **E06** — Business and entrepreneurship
+- [ ] **E07** — Cybersecurity
+- [ ] **E08** — Networks and cloud
+- [ ] **E09** — Mobile applications
+- [ ] **E10** — Maps and environmental data
+- [ ] **E11** — Media and content production
+- [ ] **E12** — Hardware and automation
+- [ ] **E13** — Office and digital operations
+- [ ] **EDU01** — Learner needs, learning objectives and prerequisite mapping.
+- [ ] **EDU02** — Lesson sequencing, demonstrations, practice and cognitive load.
+- [ ] **EDU03** — Quizzes, demonstrations of mastery and useful feedback.
+- [ ] **EDU04** — Learning platforms, accessibility, offline delivery and analytics ethics.
+- [ ] **EDU05** — Pilot with beginners, document confusion and revise.
+- [ ] **EG** — Exploration decision
+
+## Parallel learner-development strands
+
+Learning strategies, citizenship and soft skills accompany technical practice from the beginning. Human skill competence must be assessed on observable actions, with accessible alternatives.
+
+### Learning how to learn
+
+- [ ] **LRN-G** — L3 onward
+- [ ] **LRN01** — L0, after Z03
+- [ ] **LRN02** — L0, after Z04
+- [ ] **LRN03** — L1, after I01
+- [ ] **LRN04** — L1, after I11
+- [ ] **LRN05** — L2, after F01
+- [ ] **LRN06** — L2, after F12
+- [ ] **LRN07** — L3, after FG
+- [ ] **LRN08** — L4/L5
+
+### Digital citizenship and critical media literacy
+
+- [ ] **DCL-G** — L3 onward
+- [ ] **DCL01** — L1
+- [ ] **DCL02** — L1
+- [ ] **DCL03** — L2
+- [ ] **DCL04** — L2
+- [ ] **DCL05** — L2
+- [ ] **DCL06** — L2
+- [ ] **DCL07** — L3
+- [ ] **DCL08** — L4/L5
+
+### Soft skills, confidence, teamwork, leadership and capstone
+
+- [ ] **SFT-C** — Professional soft-skills capstone
+- [ ] **SFT-G1** — Foundation gate
+- [ ] **SFT-G2** — General foundation gate
+- [ ] **SFT-G3** — Exploration gate
+- [ ] **SFT01** — Self-expression and asking for help
+- [ ] **SFT02** — Active listening
+- [ ] **SFT03** — Respect, empathy and boundaries
+- [ ] **SFT04** — Basic confidence and self-efficacy
+- [ ] **SFT05** — Personal responsibility and honesty
+- [ ] **SFT06** — Time awareness and reliability
+- [ ] **SFT07** — Clear oral, written and visual communication
+- [ ] **SFT08** — Critical thinking and evidence
+- [ ] **SFT09** — Practical problem-solving
+- [ ] **SFT10** — Creative thinking
+- [ ] **SFT11** — Emotional awareness and self-regulation
+- [ ] **SFT12** — Collaboration and role clarity
+- [ ] **SFT13** — Constructive feedback
+- [ ] **SFT14** — Receiving correction and improving work
+- [ ] **SFT15** — Decision-making and prioritization
+- [ ] **SFT16** — Personal organization and initiative
+- [ ] **SFT17** — Professional writing and messaging
+- [ ] **SFT18** — Presentation and explanation
+- [ ] **SFT19** — Collaboration across differences
+- [ ] **SFT20** — Conflict resolution and difficult conversations
+- [ ] **SFT21** — Customer service and complaint handling
+- [ ] **SFT22** — Adaptability and learning from failure
+- [ ] **SFT23** — Leadership without intimidation
+- [ ] **SFT24** — Facilitation and effective meetings
+- [ ] **SFT25** — Negotiation and ethical persuasion
+- [ ] **SFT26** — Stakeholder management and expectation setting
+- [ ] **SFT27** — Ethical judgement and integrity
+- [ ] **SFT28** — Mentoring, coaching and teaching peers
+- [ ] **SFT29** — Resilience, constructive stress management and boundaries
+- [ ] **SFT30** — Cross-cultural collaboration and inclusive teamwork
+
+## All specialization concept lessons and capstones
+
+**Policy:** Each track receives a series of conceptual .md lessons, its app-specific practice .md lessons (next section) and an independently assessed capstone .md task. Core technical subjects should not be held hostage by optional vendor accounts.
+
+### ACC: Digital accessibility and assistive technology
+
+- [ ] **ACC-C** — Repair a deliberately inaccessible page or document; publish before/after evidence.
+- [ ] **ACC01** — Understand diverse access needs and disability-inclusive design without stereotypes.
+- [ ] **ACC02** — Readability, captions, alt text, contrast and content structure.
+- [ ] **ACC03** — Keyboard navigation, focus order, accessible forms and error messages.
+- [ ] **ACC04** — Screen readers, magnification, speech input and assistive-device demonstrations.
+- [ ] **ACC05** — Run manual checks, interpret automated reports and observe real-user feedback.
+
+### AGR: Agricultural technology and digital extension
+
+- [ ] **AGR-C** — Prototype a consent-aware farm record or advisory workflow with clearly identified expert review.
+- [ ] **AGR01** — Farmer needs, crop calendars, livestock and responsible advice boundaries.
+- [ ] **AGR02** — Digital farm records, local-language labels and offline data collection.
+- [ ] **AGR03** — GIS, weather and satellite-data awareness; uncertainty and local validation.
+- [ ] **AGR04** — Image collection, labelling, model limitations and extension-officer verification.
+- [ ] **AGR05** — Offline-first mobile delivery, accessibility and farmer feedback.
+
+### AIA: Applied AI and generative AI
+
+- [ ] **AIA-C** — Capstone: an AI-assisted tool with test cases, limitations and human fallback.
+- [ ] **AIA01** — What AI can and cannot do; rule systems vs trained models.
+- [ ] **AIA02** — Prompts, structured tasks, grounding and human review.
+- [ ] **AIA03** — Data privacy, hallucinations, bias, copyright and safe use.
+- [ ] **AIA04** — AI APIs/local models, retrieval and basic integration (requires SDE02).
+- [ ] **AIA05** — Evaluation, failure cases, cost, security and monitoring.
+
+### AIR: AI research, model development and MLOps
+
+- [ ] **AIR-C** — Reproduce a modest model comparison, publish evaluation and a model card.
+- [ ] **AIR01** — Read papers, define baselines and formulate measurable hypotheses.
+- [ ] **AIR02** — Curate lawful datasets, de-duplicate, split and document provenance.
+- [ ] **AIR03** — Frameworks, tensors, training loops and fine-tuning fundamentals.
+- [ ] **AIR04** — Evaluation, ablations, robustness, fairness and reproducibility.
+- [ ] **AIR05** — Experiment tracking, registries, deployment monitoring, rollback and resource budgeting.
+
+### BLC: Blockchain and distributed systems
+
+- [ ] **BLC-C** — Build a small, audited-for-learning local/testnet demonstration with no real funds.
+- [ ] **BLC01** — Ledgers, replication, consensus and trust assumptions.
+- [ ] **BLC02** — Hashing, signatures, wallets and key custody concepts.
+- [ ] **BLC03** — Smart contract logic and sandbox/test-network execution.
+- [ ] **BLC04** — Gas, transaction lifecycle, failure cases and security.
+- [ ] **BLC05** — Compare blockchain against an ordinary database; document when not to use it.
+
+### BUS: Business development and entrepreneurship
+
+- [ ] **BUS-C** — Capstone: run a small evidence-based business validation pilot.
+- [ ] **BUS01** — Discover and validate a real customer problem.
+- [ ] **BUS02** — Market, alternatives, customers and competitor research.
+- [ ] **BUS03** — Value proposition, business model and simple economics.
+- [ ] **BUS04** — Pricing, cash flow, records, risk and relevant compliance basics.
+- [ ] **BUS05** — Sales conversations, negotiation, service and ethical growth.
+- [ ] **BUS06** — Pilot, measure outcomes, learn and adapt.
+
+### CAR: Freelancing, professional communication and career readiness
+
+- [ ] **CAR-C** — Present a verifiable portfolio and complete a mock client brief.
+- [ ] **CAR01** — Interests, transferable skills, work ethics and realistic pathways.
+- [ ] **CAR02** — Portfolios, CVs, cover letters and job-search verification.
+- [ ] **CAR03** — Client discovery, scoping, estimates and professional proposals.
+- [ ] **CAR04** — Contracts basics, records, invoicing, negotiation and safer payments.
+- [ ] **CAR05** — Interviews, presentations, communication and continuing learning.
+
+### CSC: Computer science fundamentals
+
+- [ ] **CSC-C** — Capstone: small algorithmically interesting program
+- [ ] **CSC01** — Information representation, bits, encodings and computational models
+- [ ] **CSC02** — Algorithms, inputs, outputs, correctness and test cases
+- [ ] **CSC03** — Lists, stacks, queues, maps, graphs and data representations
+- [ ] **CSC04** — Time/space complexity and performance intuition
+- [ ] **CSC05** — Decomposition, recursion, abstraction and interfaces
+- [ ] **CSC06** — Operating systems, concurrency, networking and databases in context
+- [ ] **CSC07** — Security, reliability, testing and responsible computing
+
+### DAN: Data analysis and BI
+
+- [ ] **DAN-C** — Capstone: produce a documented analysis with actionable findings.
+- [ ] **DAN01** — Good questions, data collection, quality and ethics.
+- [ ] **DAN02** — Spreadsheet formulas, cleaning, filtering and pivots.
+- [ ] **DAN03** — Charts, storytelling and dashboards.
+- [ ] **DAN04** — Descriptive statistics, sampling and misleading comparisons.
+- [ ] **DAN05** — SQL basics and relational data.
+- [ ] **DAN06** — Reproducible reporting and business recommendations.
+
+### DBE: Database administration and data engineering
+
+- [ ] **DBE-C** — Move a small public or synthetic dataset through a validated, restartable pipeline.
+- [ ] **DBE01** — Entities, tables, primary keys, relationships and normalization.
+- [ ] **DBE02** — SQL create/read/update/delete and joins on invented practice data.
+- [ ] **DBE03** — Import, clean, transform and validate datasets.
+- [ ] **DBE04** — Database permissions, indexes, backups and migrations.
+- [ ] **DBE05** — Introductory ETL/ELT, pipelines, scheduling, observability and failure recovery.
+
+### DEV: DevOps, DevSecOps and reliability engineering
+
+- [ ] **DEV-C** — Deploy, monitor, break safely in a lab, and recover a small service.
+- [ ] **DEV01** — Environments, source control, release lifecycle and secrets.
+- [ ] **DEV02** — CI checks, dependency safety and artifact verification.
+- [ ] **DEV03** — Containers, infrastructure configuration and safe deployment.
+- [ ] **DEV04** — Logs, monitoring, error budgets, backups and incident response.
+- [ ] **DEV05** — Rollbacks, disaster recovery drills and change control.
+
+### DSC: Data science
+
+- [ ] **DSC-C** — Capstone: complete a reproducible investigation using an openly usable dataset.
+- [ ] **DSC01** — Python notebooks and reproducible environments.
+- [ ] **DSC02** — Data manipulation with tables/dataframes and missing values.
+- [ ] **DSC03** — Probability, distributions, sampling and statistical inference.
+- [ ] **DSC04** — Exploratory analysis, visualizations and hypotheses.
+- [ ] **DSC05** — Experiments, causality cautions, validation and reporting.
+
+### EDU: Education technology and instructional design
+
+- [ ] **EDU-C** — Publish a tested short course containing lessons, exercises and measurable outcomes.
+- [ ] **EDU01** — Learner needs, learning objectives and prerequisite mapping.
+- [ ] **EDU02** — Lesson sequencing, demonstrations, practice and cognitive load.
+- [ ] **EDU03** — Quizzes, demonstrations of mastery and useful feedback.
+- [ ] **EDU04** — Learning platforms, accessibility, offline delivery and analytics ethics.
+- [ ] **EDU05** — Pilot with beginners, document confusion and revise.
+
+### FIN: Financial technology and digital payments
+
+- [ ] **FIN-C** — Document and test a sandbox checkout with verified webhook handling and reconciliation.
+- [ ] **FIN01** — Payments, wallets, bank transfers, balances and ledgers.
+- [ ] **FIN02** — Payment initiation, asynchronous confirmations and webhooks.
+- [ ] **FIN03** — Idempotency, reconciliation, retries and dispute handling.
+- [ ] **FIN04** — Authentication, fraud prevention, data minimization and applicable compliance overview.
+- [ ] **FIN05** — Sandbox integration, failure testing and customer support flows.
+
+### GEO: GIS, remote sensing and mapping
+
+- [ ] **GEO-C** — Capstone: answer a local planning, environment or service question with a map and reproducible method.
+- [ ] **GEO01** — Maps, scale, coordinates, layers and projections.
+- [ ] **GEO02** — Collecting location data and assessing accuracy.
+- [ ] **GEO03** — GIS software, vector/raster data and map layouts.
+- [ ] **GEO04** — Spatial queries, buffers, area and distance calculations.
+- [ ] **GEO05** — Remote sensing basics, imagery dates, clouds and interpretation.
+- [ ] **GEO06** — Map storytelling, uncertainty, consent and spatial ethics.
+
+### GMD: 2D/3D graphics, animation and game development
+
+- [ ] **GMD-C** — Deliver a small interactive game or an animated educational asset.
+- [ ] **GMD01** — Assets, frames, timeline, layers, vector versus raster.
+- [ ] **GMD02** — Illustration, sprites, character sheets and basic animation.
+- [ ] **GMD03** — 3D meshes, scenes, transforms, camera and lighting.
+- [ ] **GMD04** — Game objects, interactions, scoring, feedback and sound.
+- [ ] **GMD05** — Playtesting, performance, accessibility and export.
+
+### GOV: Public-sector digital services and civic technology
+
+- [ ] **GOV-C** — Test an accessible citizen-service mock-up, including a low-tech alternative.
+- [ ] **GOV01** — Citizens, accessibility, public-service journeys and service maps.
+- [ ] **GOV02** — Forms, identity concepts, eligibility and inclusion.
+- [ ] **GOV03** — Workflow transparency, records, procurement and accountability basics.
+- [ ] **GOV04** — Privacy impact, security, grievance routes and public feedback.
+- [ ] **GOV05** — Service metrics, responsible open data and pilot evaluation.
+
+### GRA: Graphic design and visual communication
+
+- [ ] **GRA-C** — Capstone: produce a consistent identity pack and three real-use designs.
+- [ ] **GRA01** — Composition, hierarchy, contrast and spacing.
+- [ ] **GRA02** — Typography, colour and accessible legibility.
+- [ ] **GRA03** — Raster vs vector graphics, image size and file formats.
+- [ ] **GRA04** — Practical tools, editing, layouts and reusable templates.
+- [ ] **GRA05** — Identity systems, branding, feedback and export for print/screens.
+
+### HLT: Health informatics and healthcare systems
+
+- [ ] **HLT-C** — Demonstrate a synthetic medical-record workflow with role-based access and audit events.
+- [ ] **HLT01** — Patient journey, records, appointments and clinical versus administrative roles.
+- [ ] **HLT02** — Structured health data, coding concepts and interoperability fundamentals.
+- [ ] **HLT03** — Consent, access control, audit logs and retention.
+- [ ] **HLT04** — Patient-safety validation, human oversight and downtime workflows.
+- [ ] **HLT05** — Design and usability testing using only synthetic or properly authorized examples.
+
+### HWS: Computer hardware and technical support
+
+- [ ] **HWS-C** — Capstone: support a fictional office with several device faults
+- [ ] **HWS01** — Computers, components, ports, storage, RAM and peripherals
+- [ ] **HWS02** — Safe work, ergonomics, static electricity and fault recording
+- [ ] **HWS03** — Operating system setup, updates, drivers and storage management
+- [ ] **HWS04** — Printers, scanners, keyboards, connectivity and common device errors
+- [ ] **HWS05** — Malware awareness, backup, restoration and data privacy
+- [ ] **HWS06** — Troubleshooting method, logs, decision trees and customer communication
+- [ ] **HWS07** — Repair-or-replace decisions, service quality, e-waste and responsible disposal
+
+### IOT: Hardware, sensors and automation
+
+- [ ] **IOT-C** — Capstone: simulate or build a low-voltage, safely supervised sensor alert.
+- [ ] **IOT01** — Electricity, components and safe handling at a basic level.
+- [ ] **IOT02** — Switches, inputs, outputs and block diagrams.
+- [ ] **IOT03** — Simple microcontroller or simulator programming.
+- [ ] **IOT04** — Sensors, readings, calibration and reliability.
+- [ ] **IOT05** — Basic automation logic, documentation and testing.
+
+### MAT: Mathematics for data, simulation and machine learning
+
+- [ ] **MAT-C** — Explain and implement a numerical example with a hand calculation and notebook.
+- [ ] **MAT01** — Algebra refresher, functions, graphs, notation and units.
+- [ ] **MAT02** — Vectors, matrices and basic linear algebra visualizations.
+- [ ] **MAT03** — Probability, conditional probability and distributions.
+- [ ] **MAT04** — Rates of change, derivatives, gradients and optimization intuition.
+- [ ] **MAT05** — Sampling, uncertainty, numerical computing and error.
+
+### MED: Video, audio and digital media
+
+- [ ] **MED-C** — Capstone: publish a short tutorial with clear audio, captions and credits.
+- [ ] **MED01** — Audience, story and storyboard.
+- [ ] **MED02** — Basic shooting, audio, lighting and consent.
+- [ ] **MED03** — Editing clips, images, audio and transitions.
+- [ ] **MED04** — Captions, accessible exports and file optimization.
+- [ ] **MED05** — Publication, attribution and feedback.
+
+### MKT: Digital marketing and sales
+
+- [ ] **MKT-C** — Capstone: run or simulate a measurable marketing campaign.
+- [ ] **MKT01** — Audience, positioning and clear messages.
+- [ ] **MKT02** — Content planning, storytelling and visual assets.
+- [ ] **MKT03** — Website discovery, search basics and social distribution.
+- [ ] **MKT04** — Reach, conversion, attribution and respectful analytics.
+- [ ] **MKT05** — Campaign tests, budgeting, reporting and improvement.
+
+### MLE: Machine learning
+
+- [ ] **MLE-C** — Capstone: compare a baseline and model with a documented evaluation.
+- [ ] **MLE01** — Learning from examples, labels and basic algorithms.
+- [ ] **MLE02** — Train/validation/test splits, leakage, baselines and metrics.
+- [ ] **MLE03** — Features, preprocessing and pipelines.
+- [ ] **MLE04** — Supervised and unsupervised approaches and error analysis.
+- [ ] **MLE05** — Responsible deployment, monitoring and model drift.
+
+### MOB: Mobile app development
+
+- [ ] **MOB-C** — Capstone: build and test a practical phone-based workflow.
+- [ ] **MOB01** — Mobile users, touch patterns and platform options.
+- [ ] **MOB02** — Navigation, forms, responsive layout and accessibility.
+- [ ] **MOB03** — App state, local storage, APIs and errors.
+- [ ] **MOB04** — Offline behaviour, privacy, performance and device testing.
+- [ ] **MOB05** — Packaging, release requirements and maintenance (PWA/Android as appropriate).
+
+### NET: Networking, cloud and operations
+
+- [ ] **NET-C** — Capstone: deploy a safe sample service and document backup/recovery.
+- [ ] **NET01** — Devices, routers, IP addresses and DNS with visual models.
+- [ ] **NET02** — Operating systems, terminals and file permissions.
+- [ ] **NET03** — Servers, hosting, cloud services and basic costs.
+- [ ] **NET04** — Backups, deployments, monitoring and troubleshooting.
+- [ ] **NET05** — Version control, automation and introductory DevOps.
+
+### OPS: Office productivity and digital administration
+
+- [ ] **OPS-C** — Capstone: create and demonstrate a repeatable digital office process.
+- [ ] **OPS01** — Fast, accurate typing and digital correspondence.
+- [ ] **OPS02** — Documents, forms, PDFs, templates and file naming.
+- [ ] **OPS03** — Spreadsheets, reconciliations and simple reports.
+- [ ] **OPS04** — Schedules, meetings, collaboration and task tracking.
+- [ ] **OPS05** — Records, permissions, backups and confidentiality.
+
+### PM: Product and project management
+
+- [ ] **PM-C** — Capstone: plan and coordinate a small demonstrable product delivery.
+- [ ] **PM01** — Product goals, users and problem definition.
+- [ ] **PM02** — Scope, requirements, prioritization and trade-offs.
+- [ ] **PM03** — Milestones, roles, team communication and risk.
+- [ ] **PM04** — Feedback, quality, experiments and progress reporting.
+- [ ] **PM05** — Release planning, documentation and continuous improvement.
+
+### QAE: Software quality assurance and testing
+
+- [ ] **QAE-C** — Test a small app and deliver runnable tests plus a transparent QA report.
+- [ ] **QAE01** — User expectations, acceptance criteria and test cases.
+- [ ] **QAE02** — Manual functional, accessibility and exploratory testing.
+- [ ] **QAE03** — Debugging, defect reports, severity, reproduction and retesting.
+- [ ] **QAE04** — Automated unit and integration tests; mock external dependencies.
+- [ ] **QAE05** — Browser regression, CI checks, test data and coverage limits.
+
+### RES: Research methods and academic computing
+
+- [ ] **RES-C** — Write and present an ethical, reproducible mini-study.
+- [ ] **RES01** — Research questions, hypotheses, variables and study design.
+- [ ] **RES02** — Finding, judging, citing and organizing credible literature.
+- [ ] **RES03** — Data collection, consent, sampling, ethics and reproducible notebooks.
+- [ ] **RES04** — Descriptive analysis, uncertainty, interpretation and limitations.
+- [ ] **RES05** — Reports, figures, citations, presentation and avoiding plagiarism.
+
+### SDE: Software engineering
+
+- [ ] **SDE-C** — Capstone: build a useful, documented, tested application.
+- [ ] **SDE01** — Problem statements, flowcharts, pseudocode and testing ideas.
+- [ ] **SDE02** — First language: Python or JavaScript; variables, functions and debugging.
+- [ ] **SDE03** — Data structures, file handling, packages and code organization.
+- [ ] **SDE04** — Git, automated tests, documentation and code review.
+- [ ] **SDE05** — APIs, databases, errors and security basics.
+- [ ] **SDE06** — Requirements, simple architecture and maintainability.
+
+### SEC: Cybersecurity fundamentals
+
+- [ ] **SEC-C** — Capstone: document and improve security in a deliberately created authorized lab.
+- [ ] **SEC01** — Threats, assets, passwords, access and backups.
+- [ ] **SEC02** — Operating systems, networks and common attack surfaces.
+- [ ] **SEC03** — Safe configurations, patching and basic logs.
+- [ ] **SEC04** — Web application risk, secure coding principles and testing concepts.
+- [ ] **SEC05** — Incident reporting, recovery, ethics and authorization.
+
+### SFT: Soft skills, communication and leadership
+
+- [ ] **SFT-C** — Professional soft-skills capstone
+- [ ] **SFT01** — Self-expression and asking for help
+- [ ] **SFT02** — Active listening
+- [ ] **SFT03** — Respect, empathy and boundaries
+- [ ] **SFT04** — Basic confidence and self-efficacy
+- [ ] **SFT05** — Personal responsibility and honesty
+- [ ] **SFT06** — Time awareness and reliability
+- [ ] **SFT07** — Clear oral, written and visual communication
+- [ ] **SFT08** — Critical thinking and evidence
+- [ ] **SFT09** — Practical problem-solving
+- [ ] **SFT10** — Creative thinking
+- [ ] **SFT11** — Emotional awareness and self-regulation
+- [ ] **SFT12** — Collaboration and role clarity
+- [ ] **SFT13** — Constructive feedback
+- [ ] **SFT14** — Receiving correction and improving work
+- [ ] **SFT15** — Decision-making and prioritization
+- [ ] **SFT16** — Personal organization and initiative
+- [ ] **SFT17** — Professional writing and messaging
+- [ ] **SFT18** — Presentation and explanation
+- [ ] **SFT19** — Collaboration across differences
+- [ ] **SFT20** — Conflict resolution and difficult conversations
+- [ ] **SFT21** — Customer service and complaint handling
+- [ ] **SFT22** — Adaptability and learning from failure
+- [ ] **SFT23** — Leadership without intimidation
+- [ ] **SFT24** — Facilitation and effective meetings
+- [ ] **SFT25** — Negotiation and ethical persuasion
+- [ ] **SFT26** — Stakeholder management and expectation setting
+- [ ] **SFT27** — Ethical judgement and integrity
+- [ ] **SFT28** — Mentoring, coaching and teaching peers
+- [ ] **SFT29** — Resilience, constructive stress management and boundaries
+- [ ] **SFT30** — Cross-cultural collaboration and inclusive teamwork
+
+### TWR: Technical writing, documentation and instruction
+
+- [ ] **TWR-C** — Publish and revise one beginner-tested tutorial with an exercise.
+- [ ] **TWR01** — Explain unfamiliar terms, audiences and task outcomes.
+- [ ] **TWR02** — Write step-by-step procedures, commands and expected screenshots.
+- [ ] **TWR03** — Markdown, diagrams, documentation navigation and revision.
+- [ ] **TWR04** — Usability-test instructions with a genuine novice.
+- [ ] **TWR05** — Version documentation, accessibility, licenses and maintenance.
+
+### UX: UI/UX and product design
+
+- [ ] **UX-C** — Capstone: redesign a problematic workflow and test a prototype.
+- [ ] **UX01** — User needs, interviews and observation.
+- [ ] **UX02** — User journeys, task flows and information architecture.
+- [ ] **UX03** — Wireframes, prototypes and design systems.
+- [ ] **UX04** — Accessibility, mobile usability and readable content.
+- [ ] **UX05** — Usability tests, findings and iteration.
+
+### WEB: Web development
+
+- [ ] **WEB-C** — Capstone: publish a responsive service site with one working, tested workflow.
+- [ ] **WEB01** — Web page anatomy, HTML and semantic structure.
+- [ ] **WEB02** — CSS, mobile-friendly layout and accessibility.
+- [ ] **WEB03** — JavaScript basics and interactive pages.
+- [ ] **WEB04** — Forms, validation and browser debugging.
+- [ ] **WEB05** — Backend concepts, HTTP APIs, databases and authentication basics.
+- [ ] **WEB06** — Git, version control, testing, deployment and maintenance.
+
+## Software-specific hands-on tutorials
+
+**Every ID below is a separate Markdown tutorial.** For each application teach basic navigation and file management before automation. One tool must not be assumed to be accessible, free or suitable for all learners. When an entry offers alternatives, document one primary tool and add separately trackable alternative lessons as needed.
+
+### ACC tool labs (4)
+
+- [ ] **ACC-T01** — NVDA on Windows (supported setup)
+- [ ] **ACC-T02** — Android TalkBack
+- [ ] **ACC-T03** — axe DevTools / browser accessibility checks
+- [ ] **ACC-T04** — Keyboard-only browser workflow
+
+### AGR tool labs (3)
+
+- [ ] **AGR-T01** — KoboToolbox / ODK Collect
+- [ ] **AGR-T02** — QGIS
+- [ ] **AGR-T03** — Teachable Machine / sample classification notebook
+
+### AIA tool labs (24)
+
+- [ ] **AIA-T01** — ChatGPT
+- [ ] **AIA-T02** — Google Gemini
+- [ ] **AIA-T03** — Microsoft Copilot
+- [ ] **AIA-T04** — Claude
+- [ ] **AIA-T05** — Perplexity
+- [ ] **AIA-T06** — NotebookLM
+- [ ] **AIA-T07** — Canva AI features (where available)
+- [ ] **AIA-T08** — Teachable Machine
+- [ ] **AIA-T09** — Hugging Face Spaces
+- [ ] **AIA-T10** — Google AI Studio (eligible access)
+- [ ] **AIA-T11** — Python + API client
+- [ ] **AIA-T12** — Ollama (capable local computer)
+- [ ] **AIA-T13** — LM Studio (capable computer)
+- [ ] **AIA-T14** — Open WebUI (supported local environment)
+- [ ] **AIA-T15** — n8n
+- [ ] **AIA-T16** — Flowise
+- [ ] **AIA-T17** — LangChain
+- [ ] **AIA-T18** — LangGraph
+- [ ] **AIA-T19** — Chroma / Qdrant
+- [ ] **AIA-T20** — Ragas / custom evaluation script
+- [ ] **AIA-T21** — Gradio
+- [ ] **AIA-T22** — Streamlit
+- [ ] **AIA-T23** — Label Studio
+- [ ] **AIA-T24** — Hugging Face Transformers
+
+### AIR tool labs (6)
+
+- [ ] **AIR-T01** — PyTorch
+- [ ] **AIR-T02** — TensorFlow / Keras
+- [ ] **AIR-T03** — Hugging Face Datasets
+- [ ] **AIR-T04** — Hugging Face Transformers
+- [ ] **AIR-T05** — MLflow
+- [ ] **AIR-T06** — Weights & Biases (optional external account)
+
+### BLC tool labs (2)
+
+- [ ] **BLC-T01** — Remix IDE
+- [ ] **BLC-T02** — Hardhat / local chain
+
+### BUS tool labs (4)
+
+- [ ] **BUS-T01** — Google Forms / Microsoft Forms
+- [ ] **BUS-T02** — Google Sheets / LibreOffice Calc
+- [ ] **BUS-T03** — diagrams.net / Business Model Canvas template
+- [ ] **BUS-T04** — Wave / another available accounting tool
+
+### CAR tool labs (3)
+
+- [ ] **CAR-T01** — LinkedIn (or offline portfolio)
+- [ ] **CAR-T02** — GitHub Pages / static website
+- [ ] **CAR-T03** — Document editor / PDF export
+
+### CSC tool labs (5)
+
+- [ ] **CSC-T01** — Scratch: visual algorithm
+- [ ] **CSC-T02** — Thonny/Python: inspect code execution
+- [ ] **CSC-T03** — VS Code debugger: breakpoints and variables
+- [ ] **CSC-T04** — Python timeit or benchmark script: measure search cost
+- [ ] **CSC-T05** — draw.io / diagrams.net: diagram data structures and architecture
+
+### DAN tool labs (6)
+
+- [ ] **DAN-T01** — Excel or LibreOffice Calc
+- [ ] **DAN-T02** — Google Sheets
+- [ ] **DAN-T03** — Power BI Desktop (supported Windows PC)
+- [ ] **DAN-T04** — Looker Studio
+- [ ] **DAN-T05** — SQLite and DB Browser for SQLite
+- [ ] **DAN-T06** — PostgreSQL / pgAdmin
+
+### DBE tool labs (4)
+
+- [ ] **DBE-T01** — DB Browser for SQLite
+- [ ] **DBE-T02** — PostgreSQL / pgAdmin
+- [ ] **DBE-T03** — Python pandas + SQL
+- [ ] **DBE-T04** — Apache Airflow (resource permitting)
+
+### DEV tool labs (5)
+
+- [ ] **DEV-T01** — GitHub Actions
+- [ ] **DEV-T02** — Docker
+- [ ] **DEV-T03** — Vercel / another supported platform
+- [ ] **DEV-T04** — Prometheus / basic hosted monitoring
+- [ ] **DEV-T05** — Sentry / basic error logging
+
+### DSC tool labs (5)
+
+- [ ] **DSC-T01** — JupyterLab / Jupyter Notebook
+- [ ] **DSC-T02** — Python pandas
+- [ ] **DSC-T03** — Matplotlib
+- [ ] **DSC-T04** — NumPy
+- [ ] **DSC-T05** — SciPy / statsmodels
+
+### EDU tool labs (4)
+
+- [ ] **EDU-T01** — Google Classroom / another accessible LMS
+- [ ] **EDU-T02** — Moodle (demo/local environment)
+- [ ] **EDU-T03** — H5P (where available)
+- [ ] **EDU-T04** — OBS Studio
+
+### FIN tool labs (3)
+
+- [ ] **FIN-T01** — Payment provider sandbox
+- [ ] **FIN-T02** — SQLite / PostgreSQL
+- [ ] **FIN-T03** — Postman / curl
+
+### GEO tool labs (8)
+
+- [ ] **GEO-T01** — Google Maps / OpenStreetMap
+- [ ] **GEO-T02** — Google Earth Pro
+- [ ] **GEO-T03** — QGIS
+- [ ] **GEO-T04** — QGIS processing tools
+- [ ] **GEO-T05** — Copernicus Browser
+- [ ] **GEO-T06** — QGIS raster calculator
+- [ ] **GEO-T07** — Google Earth Engine (eligible access required)
+- [ ] **GEO-T08** — PostgreSQL + PostGIS
+
+### GMD tool labs (5)
+
+- [ ] **GMD-T01** — Pencil2D
+- [ ] **GMD-T02** — Blender
+- [ ] **GMD-T03** — Godot Engine
+- [ ] **GMD-T04** — Scratch
+- [ ] **GMD-T05** — Unity (optional resource-heavy path)
+
+### GOV tool labs (2)
+
+- [ ] **GOV-T01** — Figma / Penpot
+- [ ] **GOV-T02** — Google Forms / local sample portal
+
+### GRA tool labs (6)
+
+- [ ] **GRA-T01** — Canva
+- [ ] **GRA-T02** — GIMP
+- [ ] **GRA-T03** — Inkscape
+- [ ] **GRA-T04** — Krita
+- [ ] **GRA-T05** — Adobe Photoshop (optional paid path)
+- [ ] **GRA-T06** — Adobe Illustrator (optional paid path)
+
+### HLT tool labs (2)
+
+- [ ] **HLT-T01** — Synthetic FHIR JSON / validation tools
+- [ ] **HLT-T02** — FHIR sandbox / local mock API
+
+### HWS tool labs (6)
+
+- [ ] **HWS-T01** — Windows Device Manager: inspect a practice driver
+- [ ] **HWS-T02** — Windows Settings / Update: safe update and restore
+- [ ] **HWS-T03** — Print queue: inspect, cancel and test a job
+- [ ] **HWS-T04** — disk/backup tools: practice recovery of non-sensitive files
+- [ ] **HWS-T05** — event/log viewer: record evidence without indiscriminately deleting system logs
+- [ ] **HWS-T06** — ticket tracker or spreadsheet: document support request and closeout
+
+### ICT tool labs (20)
+
+- [ ] **ICT-T01** — Android Home, Settings and quick controls
+- [ ] **ICT-T02** — Android Files / Files by Google
+- [ ] **ICT-T03** — Windows desktop and File Explorer
+- [ ] **ICT-T04** — Android keyboard / Windows Notepad
+- [ ] **ICT-T05** — Chrome / Firefox / Edge
+- [ ] **ICT-T06** — Gmail / another available email client
+- [ ] **ICT-T07** — Google Drive / OneDrive / local folders
+- [ ] **ICT-T08** — Google Docs
+- [ ] **ICT-T09** — LibreOffice Writer / Microsoft Word
+- [ ] **ICT-T10** — Google Sheets
+- [ ] **ICT-T11** — LibreOffice Calc / Microsoft Excel
+- [ ] **ICT-T12** — Google Slides
+- [ ] **ICT-T13** — LibreOffice Impress / PowerPoint
+- [ ] **ICT-T14** — Google Forms / Microsoft Forms
+- [ ] **ICT-T15** — PDF viewer / built-in print-to-PDF
+- [ ] **ICT-T16** — Video conferencing tool (Meet / Teams / Zoom)
+- [ ] **ICT-T17** — Calendar / reminders / task app
+- [ ] **ICT-T18** — Password manager and multifactor authentication
+- [ ] **ICT-T19** — Device backup / storage settings
+- [ ] **ICT-T20** — Camera, gallery and basic photo editor
+
+### IOT tool labs (3)
+
+- [ ] **IOT-T01** — Tinkercad Circuits / Wokwi simulator
+- [ ] **IOT-T02** — Arduino IDE (optional kit)
+- [ ] **IOT-T03** — ESP32-compatible simulator / development tools
+
+### MAT tool labs (3)
+
+- [ ] **MAT-T01** — GeoGebra
+- [ ] **MAT-T02** — Desmos
+- [ ] **MAT-T03** — NumPy / Jupyter
+
+### MED tool labs (5)
+
+- [ ] **MED-T01** — Phone camera app
+- [ ] **MED-T02** — Audacity
+- [ ] **MED-T03** — Kdenlive / Shotcut
+- [ ] **MED-T04** — OBS Studio
+- [ ] **MED-T05** — DaVinci Resolve (suitable PC required)
+
+### MKT tool labs (4)
+
+- [ ] **MKT-T01** — Canva
+- [ ] **MKT-T02** — Meta Business Suite (where available)
+- [ ] **MKT-T03** — Google Search Console (owned demo site)
+- [ ] **MKT-T04** — Google Analytics (consent-aware demo)
+
+### MLE tool labs (3)
+
+- [ ] **MLE-T01** — scikit-learn
+- [ ] **MLE-T02** — Orange Data Mining
+- [ ] **MLE-T03** — KNIME Analytics Platform
+
+### MOB tool labs (3)
+
+- [ ] **MOB-T01** — Browser PWA developer tools
+- [ ] **MOB-T02** — Capacitor
+- [ ] **MOB-T03** — Android Studio / emulator
+
+### NET tool labs (5)
+
+- [ ] **NET-T01** — Windows network settings / Linux network tools
+- [ ] **NET-T02** — Wireshark (own lab)
+- [ ] **NET-T03** — Linux terminal
+- [ ] **NET-T04** — Docker
+- [ ] **NET-T05** — Uptime check / log viewer
+
+### OPS tool labs (3)
+
+- [ ] **OPS-T01** — Gmail / Outlook
+- [ ] **OPS-T02** — Google Workspace / LibreOffice
+- [ ] **OPS-T03** — Google Calendar
+
+### PM tool labs (3)
+
+- [ ] **PM-T01** — Trello
+- [ ] **PM-T02** — GitHub Projects
+- [ ] **PM-T03** — Notion / plain shared documents
+
+### QAE tool labs (4)
+
+- [ ] **QAE-T01** — Browser test case spreadsheet
+- [ ] **QAE-T02** — Playwright
+- [ ] **QAE-T03** — pytest
+- [ ] **QAE-T04** — GitHub Issues / Projects
+
+### RES tool labs (2)
+
+- [ ] **RES-T01** — Zotero
+- [ ] **RES-T02** — JupyterLab / spreadsheet
+
+### SDE tool labs (5)
+
+- [ ] **SDE-T01** — Python interpreter and IDLE / Thonny
+- [ ] **SDE-T02** — Terminal / command prompt
+- [ ] **SDE-T03** — Python venv and pip
+- [ ] **SDE-T04** — pytest
+- [ ] **SDE-T05** — GitHub Actions
+
+### SEC tool labs (4)
+
+- [ ] **SEC-T01** — Browser security settings
+- [ ] **SEC-T02** — Password manager / MFA setup
+- [ ] **SEC-T03** — OWASP Juice Shop in local authorized lab
+- [ ] **SEC-T04** — OWASP ZAP on local authorized app
+
+### SFT tool labs (12)
+
+- [ ] **SFT-T01** — Notes / document editor
+- [ ] **SFT-T02** — Email client (Gmail or alternative)
+- [ ] **SFT-T03** — Google Docs comments / offline peer review
+- [ ] **SFT-T04** — Google Meet / Teams / face-to-face simulation
+- [ ] **SFT-T05** — Trello / paper task board
+- [ ] **SFT-T06** — Slides / accessible presentation method
+- [ ] **SFT-T07** — Spreadsheet
+- [ ] **SFT-T08** — Canva / diagramming tool
+- [ ] **SFT-T09** — Sample support inbox / offline role-play
+- [ ] **SFT-T10** — Shared decision log / plain text
+- [ ] **SFT-T11** — Calendar / planner / paper timetable
+- [ ] **SFT-T12** — Simple teaching screen recording / in-person demo
+
+### TWR tool labs (3)
+
+- [ ] **TWR-T01** — Markdown editor / VS Code
+- [ ] **TWR-T02** — diagrams.net
+- [ ] **TWR-T03** — GitHub
+
+### UX tool labs (4)
+
+- [ ] **UX-T01** — Figma
+- [ ] **UX-T02** — Penpot
+- [ ] **UX-T03** — FigJam / diagrams.net
+- [ ] **UX-T04** — Browser accessibility inspector
+
+### WEB tool labs (13)
+
+- [ ] **WEB-T01** — Visual Studio Code
+- [ ] **WEB-T02** — Browser developer tools
+- [ ] **WEB-T03** — Git (local)
+- [ ] **WEB-T04** — GitHub
+- [ ] **WEB-T05** — Node.js and npm
+- [ ] **WEB-T06** — Vite
+- [ ] **WEB-T07** — React
+- [ ] **WEB-T08** — Tailwind CSS
+- [ ] **WEB-T09** — Flask
+- [ ] **WEB-T10** — PHP
+- [ ] **WEB-T11** — PostgreSQL or MySQL
+- [ ] **WEB-T12** — Postman / Insomnia / curl
+- [ ] **WEB-T13** — Vercel / another supported host
+
+## Pilot release and ongoing maintenance gates
+
+- [ ] Build and review at least one **complete** specialty chain with all prerequisites linked to actual published lessons.
+- [ ] Ensure beginners with Android-only access have a feasible alternative route where possible.
+- [ ] Check all relevant diagrams render and remain understandable as text.
+- [ ] Check worked examples on the stated tool version; record last-tested date.
+- [ ] Review with at least one novice and revise ambiguous steps.
+- [ ] Validate all hands-on answers, grading rubrics and expected screenshots/artifacts.
+- [ ] Conduct final sensitivity, privacy, copyright and accessibility review before release.
+- [ ] Distinguish learner attempts, demonstrated mastery and verified completion in records.
+- [ ] Keep the main [README](README.md) and [curriculum graph](tutorial%20graph.md) updated.
+- [ ] Repeat content and software-tool checks whenever a platform/version changes.
+
+## Inventory summary (planned work, not completed content)
+
+| Workstream | Checklist entries | Published now |
+| --- | ---: | ---: |
+| Absolute-zero ICT, technology foundation and exploration | 61 | 0 |
+| Cross-cutting learning, literacy and soft-skills modules | 52 | 0 |
+| Specialty conceptual modules and capstones | 256 | 0 |
+| Named hands-on software tool tutorials | 206 | 0 |
+| DFD series | 5 | 1 |
+| **Total specialties represented** | **37 tracks** | Not equivalent to published lessons |
+
+**Important:** These are named curriculum items and counts of planned deliverables, not a substitute for reviewing each .md file. Sublesson expansions, missing intermediary prerequisites and additional vendor alternatives will increase the total. Some modules appear in multiple educational contexts but should have just one canonical ID and one authored lesson.
