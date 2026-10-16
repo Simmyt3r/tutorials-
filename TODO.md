@@ -3,7 +3,7 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. Only the checked publication item below has been written so far. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. Only the checked DFD01 lesson below has been written so far; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
@@ -12,7 +12,7 @@
 - [ ] **DFD03** — DFD balancing, error patterns and data dictionaries: practice cases and marking scheme.
 - [ ] **DFD04** — Draw DFDs in diagrams.net from scratch (individual clicks, symbols, saved source, accessible export).
 - [ ] **DFD05** — Draw and revise DFDs in Mermaid Markdown and explain its notation limitations.
-- [ ] **Z01** — Write and beginner-test the first absolute-zero technology lesson (priority after the requested DFD lesson).
+- [ ] Conduct an initial learner pilot of Z01 once its Markdown tutorial is authored; record misconceptions and revise the lesson.
 - [x] Create a consistent, comprehensive [Markdown tutorial authoring template](TUTORIAL_TEMPLATE.md).
 - [ ] Establish a real inventory/manifest with module ID, path, prerequisites, reviewed status, tools and links; **do not** mark inventory-only nodes as published.
 - [ ] Add automated checks for duplicate IDs, missing published files, broken internal Markdown links and prerequisite cycles.
