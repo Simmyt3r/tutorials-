@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05) and three absolute-beginner lessons (Z01–Z03) are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05) and five absolute-beginner lessons (Z01–Z05) are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -29,6 +29,8 @@ The journey is **device confidence → everyday ICT → general technology under
 - **[Z01: What Is Technology?](tutorials/Z01.md):** familiar objects, technology versus digital technology, hardware/software and a discovery-card project.
 - **[Z02: Meet a Phone and a Computer](tutorials/Z02.md):** identify and handle phone, laptop and desktop parts; input, output, storage and safe device use.
 - **[Z03: Turn On, Unlock and Navigate](tutorials/Z03.md):** authorized Android and Windows practice, open/return from safe apps, recover from mistakes and lock devices.
+- **[Z04: Touch, Type, Click and Scroll](tutorials/Z04.md):** learn touch, pointer and typing controls, fix mistakes, scroll safely and finish independent tasks.
+- **[Z05: What Are Apps, Files and Folders?](tutorials/Z05.md):** distinguish files from apps, organize folders, and safely save, rename, copy and find practice work.
 
 Each lesson offers a paper or low-connectivity pathway. These are complete **written** lessons; novice classroom validation remains pending.
 - **[TODO.md](TODO.md):** full production checklist for foundational lessons, all 37 specialties, software tools and remaining lesson production.
@@ -47,7 +49,7 @@ cd tutorials-
 
 There is no application to install, build, or run. To work through an available Markdown tutorial:
 
-1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md) and [Z03](tutorials/Z03.md). To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
+1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md), [Z03](tutorials/Z03.md), [Z04](tutorials/Z04.md) and [Z05](tutorials/Z05.md). To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
 2. Read the objectives, prerequisites and practical demonstration.
 3. Follow diagrams, complete the guided exercise and attempt the independent task.
 4. Compare your results with the answer key and assessment rubric.
@@ -71,7 +73,10 @@ tutorials-/
 │   ├── Z01.md                   # Present: what technology means
 │   ├── Z02.md                   # Present: identify device parts
 │   ├── Z03.md                   # Present: startup and navigation
-│   └── Z04.md                   # Planned: touch, type, click and scroll
+│   ├── Z04.md                   # Present: touch, type, click and scroll
+│   ├── Z05.md                   # Present: apps, files and folders
+│   ├── Z06.md                   # Planned: recover from mistakes
+│   └── ZG.md                    # Planned: L0 practical gate
 └── assets/                      # Planned: optional supporting visuals/sample files
     └── diagrams/                # Planned: reusable images if necessary
 ~~~
@@ -122,7 +127,7 @@ A formal contribution guide may be introduced as the project develops.
 - [x] Map 206 named software-specific practice lessons and three learning-flow DFDs.
 - [x] Add parallel soft-skills, learning strategies, media literacy, computer hardware and computer science pathways.
 - [x] Author the five comprehensive Markdown DFD tutorials (DFD01–DFD05).
-- [ ] Run novice-teaching pilots of DFD01–DFD05 and Z01–Z03, then refine confusing steps.
+- [ ] Run novice-teaching pilots of DFD01–DFD05 and Z01–Z05, then refine confusing steps.
 - [x] Establish practical exercises, worked diagrams and assessments in DFD01–DFD05.
 - [ ] Add and verify real screenshots and other assets where helpful.
 - [ ] Add automated validation where executable examples require it.
