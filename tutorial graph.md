@@ -1478,7 +1478,7 @@ Other required fields: objective, location of the actual lesson, concept referen
 
 ## 19. Data flow diagrams (DFD): curriculum, learning and assessment
 
-**First authored tutorial:** [DFD01: Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md) includes the underlying concepts, diagrams, guided software drawing exercises, data dictionary, common errors, independent assignment and rubric. [DFD02 (Level 2 DFD) remains on the production TODO](TODO.md).
+**Authored DFD tutorial sequence:** [DFD01: Level 1 fundamentals](tutorials/DFD01.md) → [DFD02: Level 2 learner assessment and recovery](tutorials/DFD02.md) → [DFD03: balancing, errors and data dictionaries](tutorials/DFD03.md). All are standalone Markdown lessons containing diagrams, worked tasks, practice and assessment. DFD04–DFD05 remain planned; classroom/novice validation is outstanding.
 
 **Production tracker:** [TODO.md](TODO.md) · **Lesson standard:** [TUTORIAL_TEMPLATE.md](TUTORIAL_TEMPLATE.md).
 
