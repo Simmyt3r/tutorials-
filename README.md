@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Repository setup. There are currently no published lessons or runnable applications. This README describes how the tutorials will be organized as content is added.
+> **Status:** Curriculum design in progress. The first complete written tutorial (DFD01) is available; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -16,6 +16,14 @@ Start with **[Tutorial Graph v0.3](tutorial%20graph.md)**, our **zero-to-special
 
 The journey is **device confidence → everyday ICT → general technology understanding → field exploration → specialization → a practical portfolio**. **Soft skills, critical thinking, study habits and digital citizenship run alongside every stage**, instead of waiting until the end. Every software module follows **meet the tool → safe access → guided task → independent repetition → mini-project → troubleshooting and sharing**. The graph is a plan: nodes are available only when their lessons have been written and tested.
 
+## Published tutorials and authoring roadmap
+
+- **[DFD01: Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md):** worked diagrams, data dictionary, editable drawing instructions, exercises, answer key and assessment rubric.
+- **[TODO.md](TODO.md):** full production checklist for foundational lessons, all 37 specialties, software tools and upcoming DFD lessons.
+- **[TUTORIAL_TEMPLATE.md](TUTORIAL_TEMPLATE.md):** mandatory beginner-friendly structure for every future tutorial file.
+
+**Format decision:** Every actual tutorial is a standalone **.md** file under tutorials/. Mermaid diagrams can render directly in supported Markdown viewers, and each important diagram also needs a written text alternative. Supporting assets are allowed, but cannot replace the actual Markdown tutorial.
+
 ## Getting started
 
 Clone the repository:
@@ -25,12 +33,12 @@ git clone https://github.com/Simmyt3r/tutorials-.git
 cd tutorials-
 ```
 
-At present, there is nothing to install, build, or run. Once tutorials are available:
+There is no application to install, build, or run. To work through an available Markdown tutorial:
 
-1. Browse the `tutorials/` directory for a topic.
-2. Open the topic's `README.md` for objectives and prerequisites.
-3. Follow the lesson, then complete its exercise.
-4. Compare your results with the lesson's verification steps.
+1. Open [the published DFD Level 1 tutorial](tutorials/DFD01.md) or browse the tutorials/ directory.
+2. Read the objectives, prerequisites and practical demonstration.
+3. Follow diagrams, complete the guided exercise and attempt the independent task.
+4. Compare your results with the answer key and assessment rubric.
 
 ## Planned repository structure
 
@@ -40,7 +48,10 @@ This is a **proposed layout**, not a list of existing files:
 tutorials-/
 ├── README.md                      # Present
 ├── tutorial graph.md              # Present, living curriculum
+├── TODO.md                        # Present, production checklist
+├── TUTORIAL_TEMPLATE.md           # Present, lesson standard
 ├── tutorials/
+│   └── DFD01.md                   # Present, published Level 1 DFD tutorial
 │   └── topic-name/
 │       ├── README.md       # Lesson and setup instructions
 │       ├── examples/       # Working sample code
@@ -94,8 +105,10 @@ A formal contribution guide may be introduced as the project develops.
 - [x] Define beginner-first learning stages and 37 specialization tracks.
 - [x] Map 206 named software-specific practice lessons and three learning-flow DFDs.
 - [x] Add parallel soft-skills, learning strategies, media literacy, computer hardware and computer science pathways.
-- [ ] Publish the first complete tutorial.
-- [ ] Add sample projects, screenshots, and practical exercises.
+- [x] Publish the first comprehensive Markdown tutorial (DFD01).
+- [ ] Run a novice-teaching pilot of DFD01 and refine confusing steps.
+- [x] Establish practical exercises, worked diagrams and assessments in DFD01.
+- [ ] Add and verify real screenshots and other assets where helpful.
 - [ ] Add automated validation where executable examples require it.
 - [x] Organize planned paths into foundations, exploration and specializations.
 
