@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05 and all seven L0 modules (Z01–Z06 plus ZG) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), and I01–I02 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next writing priority:** I01, Files, Folders and Storage, followed by I02. The seven Level 0 Markdown modules are authored, but formal learner pilots and evidence-based release reviews are not yet complete.
+**New next writing priority:** I03, Browsers and Useful Searches, followed by I04, Accounts, Passwords and Verification. Level 0 and I01–I02 are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -53,8 +53,8 @@
 
 ### L1: Essential ICT
 
-- [ ] **I01** — Files, folders and storage
-- [ ] **I02** — Internet, Wi-Fi and mobile data
+- [x] **I01** — [File organization and verified backups](tutorials/I01.md) — complete written lesson with diagrams, Android/Windows tasks, offline alternative, independent assessment and remediation; beginner classroom validation pending.
+- [x] **I02** — [Wi-Fi, mobile data, troubleshooting and safety](tutorials/I02.md) — complete written lesson with diagrams, Android/Windows tasks, offline alternative, independent assessment and remediation; beginner classroom validation pending.
 - [ ] **I03** — Browsers and useful searches
 - [ ] **I04** — Accounts, passwords and verification
 - [ ] **I05** — Email, messaging and netiquette
@@ -847,7 +847,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 | Workstream | Checklist entries | Published now |
 | --- | ---: | ---: |
-| Absolute-zero ICT, technology foundation and exploration | 46 | 7 |
+| Absolute-zero ICT, technology foundation and exploration | 46 | 9 |
 | Cross-cutting learning, literacy and soft-skills modules | 52 | 0 |
 | Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 0 |
 | Named hands-on software tool tutorials | 206 | 0 |
