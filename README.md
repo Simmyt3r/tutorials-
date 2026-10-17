@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), and I01–I09 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), and I01–I10 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -47,8 +47,9 @@ Each lesson offers a paper or low-connectivity pathway. These are complete **wri
 - **[I07: Spreadsheets in Daily Life](tutorials/I07.md):** learn rows, columns and cells; build formulas and a simple budget; format money; copy formulas; sort safely; and verify totals.
 - **[I08: Presentations, Images and PDFs](tutorials/I08.md):** create a concise presentation, use images responsibly, add accessibility text, present slides and export/verify a PDF.
 - **[I09: Forms, Downloads and Online Services](tutorials/I09.md):** prepare and review online forms, upload the correct file, respect browser download warnings, verify confirmations and handle service/payment evidence safely.
+- **[I10: Scams, Privacy and Digital Footprints](tutorials/I10.md):** recognize manipulation patterns, verify suspicious requests independently, protect sensitive data, review privacy controls and recover after mistakes.
 
-The authored Level 1 sequence now covers I01–I09, each with practical activities, diagrams, exercises, marking rubrics and offline/low-access alternatives. Live novice testing remains outstanding.
+The authored Level 1 sequence now covers I01–I10, each with practical activities, diagrams, exercises, marking rubrics and offline/low-access alternatives. Live novice testing remains outstanding.
 - **[TODO.md](TODO.md):** full production checklist for foundational lessons, all 37 specialties, software tools and remaining lesson production.
 - **[TUTORIAL_TEMPLATE.md](TUTORIAL_TEMPLATE.md):** mandatory beginner-friendly structure for every future tutorial file.
 
@@ -65,7 +66,7 @@ cd tutorials-
 
 There is no application to install, build, or run. To work through an available Markdown tutorial:
 
-1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md), [Z03](tutorials/Z03.md), [Z04](tutorials/Z04.md), [Z05](tutorials/Z05.md), [Z06](tutorials/Z06.md) and [ZG](tutorials/ZG.md), then take [I01](tutorials/I01.md), [I02](tutorials/I02.md), [I03](tutorials/I03.md), [I04](tutorials/I04.md), [I05](tutorials/I05.md), [I06](tutorials/I06.md), [I07](tutorials/I07.md), [I08](tutorials/I08.md) and [I09](tutorials/I09.md). To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
+1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md), [Z03](tutorials/Z03.md), [Z04](tutorials/Z04.md), [Z05](tutorials/Z05.md), [Z06](tutorials/Z06.md) and [ZG](tutorials/ZG.md), then take [I01](tutorials/I01.md), [I02](tutorials/I02.md), [I03](tutorials/I03.md), [I04](tutorials/I04.md), [I05](tutorials/I05.md), [I06](tutorials/I06.md), [I07](tutorials/I07.md), [I08](tutorials/I08.md), [I09](tutorials/I09.md) and [I10](tutorials/I10.md). To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
 2. Read the objectives, prerequisites and practical demonstration.
 3. Follow diagrams, complete the guided exercise and attempt the independent task.
 4. Compare your results with the answer key and assessment rubric.
@@ -148,7 +149,7 @@ A formal contribution guide may be introduced as the project develops.
 - [x] Map 206 named software-specific practice lessons and three learning-flow DFDs.
 - [x] Add parallel soft-skills, learning strategies, media literacy, computer hardware and computer science pathways.
 - [x] Author the five comprehensive Markdown DFD tutorials (DFD01–DFD05).
-- [ ] Run novice-teaching pilots of DFD01–DFD05, Z01–ZG and I01–I09, then refine confusing steps.
+- [ ] Run novice-teaching pilots of DFD01–DFD05, Z01–ZG and I01–I10, then refine confusing steps.
 - [x] Establish practical exercises, worked diagrams and assessments in DFD01–DFD05.
 - [ ] Add and verify real screenshots and other assets where helpful.
 - [ ] Add automated validation where executable examples require it.
