@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), and I01–I10 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), and the complete Level 1 sequence (I01–I11 plus IG) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next writing priority:** I11, Collaboration and Digital Organization, followed by IG, the Level 1 Practical Gate. Level 0 and I01–I10 are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
+**New next writing priority:** F01, Problems and Step-by-Step Thinking, followed by F02, Patterns, Logic and Decisions. Level 0 and the full written Level 1 sequence are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -63,8 +63,8 @@
 - [x] **I08** — [Presentations, images and PDFs](tutorials/I08.md) — complete written lesson with LibreOffice Impress/Google Slides routes, image attribution/accessibility, slideshow practice, PDF export, independent project and mastery rubric; classroom/projector validation pending.
 - [x] **I09** — [Forms, downloads and online services](tutorials/I09.md) — complete written lesson with form review, safe file uploads/downloads, confirmation evidence, online-service/payment cautions, independent assessment and remediation; classroom/service validation pending.
 - [x] **I10** — [Scams, privacy and digital footprints](tutorials/I10.md) — complete written lesson with current scam patterns, independent verification, privacy controls, digital-footprint awareness, incident recovery, independent assessment and remediation; classroom/account validation pending.
-- [ ] **I11** — Collaboration and digital organization
-- [ ] **IG** — L1 practical gate
+- [x] **I11** — [Collaboration and digital organization](tutorials/I11.md) — complete written lesson with file/folder conventions, least-privilege sharing, current Google Drive/OneDrive permissions, access audits, version discipline, independent assessment and remediation; classroom/provider validation pending.
+- [x] **IG** — [Level 1 practical gate](tutorials/IG.md) — complete observed assessment specification covering organization, documents, spreadsheets, PDF export, email/sharing, forms, scam judgment and retrieval; classroom piloting and inter-rater validation pending.
 
 ### L2: Shared general technology foundation
 
@@ -847,7 +847,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 | Workstream | Checklist entries | Published now |
 | --- | ---: | ---: |
-| Absolute-zero ICT, technology foundation and exploration | 46 | 17 |
+| Absolute-zero ICT, technology foundation and exploration | 46 | 19 |
 | Cross-cutting learning, literacy and soft-skills modules | 52 | 0 |
 | Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 0 |
 | Named hands-on software tool tutorials | 206 | 0 |
