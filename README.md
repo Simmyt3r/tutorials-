@@ -63,7 +63,7 @@ cd tutorials-
 
 There is no application to install, build, or run. To work through an available Markdown tutorial:
 
-1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md), [Z03](tutorials/Z03.md), [Z04](tutorials/Z04.md), [Z05](tutorials/Z05.md), [Z06](tutorials/Z06.md) and [ZG](tutorials/ZG.md), then take [I01](tutorials/I01.md), [I02](tutorials/I02.md), [I03](tutorials/I03.md), [I04](tutorials/I04.md) [I05](tutorials/I05.md), [I06](tutorials/I06.md) and [I07](tutorials/I07.md). To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
+1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md), [Z03](tutorials/Z03.md), [Z04](tutorials/Z04.md), [Z05](tutorials/Z05.md), [Z06](tutorials/Z06.md) and [ZG](tutorials/ZG.md), then take [I01](tutorials/I01.md), [I02](tutorials/I02.md), [I03](tutorials/I03.md), [I04](tutorials/I04.md), [I05](tutorials/I05.md), [I06](tutorials/I06.md) and [I07](tutorials/I07.md). To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
 2. Read the objectives, prerequisites and practical demonstration.
 3. Follow diagrams, complete the guided exercise and attempt the independent task.
 4. Compare your results with the answer key and assessment rubric.
