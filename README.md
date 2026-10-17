@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), and F01–F04 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), and E01 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -59,8 +59,23 @@ The authored Level 1 sequence is now complete: I01–I11 plus IG, each with prac
 - **[F02: Patterns, Logic and Decisions](tutorials/F02.md):** recognize sequence and repetition, use IF/ELSE and AND/OR/NOT logic, build decision tables/flowcharts, test boundaries and trace pseudocode.
 - **[F03: Practical Numeracy](tutorials/F03.md):** work with fractions, percentages, discounts, ratios, rates, units, averages and reasonableness checks using everyday examples.
 - **[F04: Data Literacy](tutorials/F04.md):** structure and clean small datasets, detect missing/duplicate/outlier problems, calculate summaries and choose honest charts.
+- **[F05: How Software Works](tutorials/F05.md):** trace input, processing, output, state, storage, operating-system services and failures.
+- **[F06: Internet, Websites and APIs](tutorials/F06.md):** trace browser requests through URLs, DNS, HTTP/HTTPS, servers, APIs and JSON.
+- **[F07: Beginner Programming Logic](tutorials/F07.md):** use variables, conditions, loops, functions, trace tables and test cases.
+- **[F08: Visual Communication and Design](tutorials/F08.md):** apply hierarchy, alignment, spacing, contrast and accessibility to a practical notice.
+- **[F09: Users, Products and Customer Needs](tutorials/F09.md):** interview responsibly, separate evidence from assumptions and define a user problem before building.
+- **[F10: AI Awareness and Responsible Use](tutorials/F10.md):** distinguish rules from models, verify AI output, protect data and document limitations.
+- **[F11: Money and Business Fundamentals](tutorials/F11.md):** calculate costs, revenue, profit and break-even while reasoning about value, cash timing and risk.
+- **[F12: Research, Communication and Teamwork](tutorials/F12.md):** build focused research questions, evaluate sources, synthesize evidence and improve work through feedback.
+- **[FG: Level 2 Practical Gate](tutorials/FG.md):** integrate F01–F12 into a synthetic community-service proposal with a 100-point observed rubric.
 
-F01–F04 are complete written lessons. Classroom validation remains pending.
+The complete Level 2 sequence, F01–F12 plus FG, is now authored. Classroom and practical-gate validation remain pending.
+
+### Level 3: Field Samplers
+
+- **[E01: Web Development Sampler](tutorials/E01.md):** build a small offline HTML/CSS personal page and reflect on whether web development is a good specialization fit.
+
+E01 is authored; E02–EG remain planned.
 - **[TODO.md](TODO.md):** full production checklist for foundational lessons, all 37 specialties, software tools and remaining lesson production.
 - **[TUTORIAL_TEMPLATE.md](TUTORIAL_TEMPLATE.md):** mandatory beginner-friendly structure for every future tutorial file.
 
@@ -77,7 +92,7 @@ cd tutorials-
 
 There is no application to install, build, or run. To work through an available Markdown tutorial:
 
-1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md), [Z03](tutorials/Z03.md), [Z04](tutorials/Z04.md), [Z05](tutorials/Z05.md), [Z06](tutorials/Z06.md) and [ZG](tutorials/ZG.md), then take [I01](tutorials/I01.md), [I02](tutorials/I02.md), [I03](tutorials/I03.md), [I04](tutorials/I04.md), [I05](tutorials/I05.md), [I06](tutorials/I06.md), [I07](tutorials/I07.md), [I08](tutorials/I08.md), [I09](tutorials/I09.md), [I10](tutorials/I10.md), [I11](tutorials/I11.md), [IG](tutorials/IG.md), then [F01](tutorials/F01.md), [F02](tutorials/F02.md), [F03](tutorials/F03.md) and [F04](tutorials/F04.md). To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
+1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md), [Z03](tutorials/Z03.md), [Z04](tutorials/Z04.md), [Z05](tutorials/Z05.md), [Z06](tutorials/Z06.md) and [ZG](tutorials/ZG.md), then take [I01](tutorials/I01.md), [I02](tutorials/I02.md), [I03](tutorials/I03.md), [I04](tutorials/I04.md), [I05](tutorials/I05.md), [I06](tutorials/I06.md), [I07](tutorials/I07.md), [I08](tutorials/I08.md), [I09](tutorials/I09.md), [I10](tutorials/I10.md), [I11](tutorials/I11.md), [IG](tutorials/IG.md), then continue through [F01](tutorials/F01.md)–[F12](tutorials/F12.md), take [FG](tutorials/FG.md), and sample [E01](tutorials/E01.md). To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
 2. Read the objectives, prerequisites and practical demonstration.
 3. Follow diagrams, complete the guided exercise and attempt the independent task.
 4. Compare your results with the answer key and assessment rubric.
