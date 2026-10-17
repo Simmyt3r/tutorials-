@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), and F01–F02 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), and F01–F04 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -57,8 +57,10 @@ The authored Level 1 sequence is now complete: I01–I11 plus IG, each with prac
 
 - **[F01: Problems and Step-by-Step Thinking](tutorials/F01.md):** define problems, separate symptoms from causes, decompose tasks, identify constraints and dependencies, test procedures and troubleshoot systematically.
 - **[F02: Patterns, Logic and Decisions](tutorials/F02.md):** recognize sequence and repetition, use IF/ELSE and AND/OR/NOT logic, build decision tables/flowcharts, test boundaries and trace pseudocode.
+- **[F03: Practical Numeracy](tutorials/F03.md):** work with fractions, percentages, discounts, ratios, rates, units, averages and reasonableness checks using everyday examples.
+- **[F04: Data Literacy](tutorials/F04.md):** structure and clean small datasets, detect missing/duplicate/outlier problems, calculate summaries and choose honest charts.
 
-F01–F02 are complete written lessons. Classroom validation remains pending.
+F01–F04 are complete written lessons. Classroom validation remains pending.
 - **[TODO.md](TODO.md):** full production checklist for foundational lessons, all 37 specialties, software tools and remaining lesson production.
 - **[TUTORIAL_TEMPLATE.md](TUTORIAL_TEMPLATE.md):** mandatory beginner-friendly structure for every future tutorial file.
 
@@ -75,7 +77,7 @@ cd tutorials-
 
 There is no application to install, build, or run. To work through an available Markdown tutorial:
 
-1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md), [Z03](tutorials/Z03.md), [Z04](tutorials/Z04.md), [Z05](tutorials/Z05.md), [Z06](tutorials/Z06.md) and [ZG](tutorials/ZG.md), then take [I01](tutorials/I01.md), [I02](tutorials/I02.md), [I03](tutorials/I03.md), [I04](tutorials/I04.md), [I05](tutorials/I05.md), [I06](tutorials/I06.md), [I07](tutorials/I07.md), [I08](tutorials/I08.md), [I09](tutorials/I09.md), [I10](tutorials/I10.md), [I11](tutorials/I11.md), [IG](tutorials/IG.md), then [F01](tutorials/F01.md) and [F02](tutorials/F02.md). To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
+1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md), [Z03](tutorials/Z03.md), [Z04](tutorials/Z04.md), [Z05](tutorials/Z05.md), [Z06](tutorials/Z06.md) and [ZG](tutorials/ZG.md), then take [I01](tutorials/I01.md), [I02](tutorials/I02.md), [I03](tutorials/I03.md), [I04](tutorials/I04.md), [I05](tutorials/I05.md), [I06](tutorials/I06.md), [I07](tutorials/I07.md), [I08](tutorials/I08.md), [I09](tutorials/I09.md), [I10](tutorials/I10.md), [I11](tutorials/I11.md), [IG](tutorials/IG.md), then [F01](tutorials/F01.md), [F02](tutorials/F02.md), [F03](tutorials/F03.md) and [F04](tutorials/F04.md). To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
 2. Read the objectives, prerequisites and practical demonstration.
 3. Follow diagrams, complete the guided exercise and attempt the independent task.
 4. Compare your results with the answer key and assessment rubric.
