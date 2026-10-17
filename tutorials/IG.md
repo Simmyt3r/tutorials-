@@ -839,7 +839,7 @@ To pass IG, a learner should be able to say and demonstrate:
 That is the practical meaning of completing Level 1.
 
 **Previous:** [I11: Collaboration and Digital Organization](I11.md)  
-**Next planned:** **F01: Problems and Step-by-Step Thinking**  
+**Next authored:** [F01: Problems and Step-by-Step Thinking](F01.md)  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
