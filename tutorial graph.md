@@ -140,7 +140,7 @@ Do not require paid office software. Use whichever free or already-available too
 
 Everyone should understand these ideas before specializing; they are taught **conceptually and practically**, not as advanced university courses.
 
-**Authored Level 2 lessons:** [F01: Problems and Step-by-Step Thinking](tutorials/F01.md) → [F02: Patterns, Logic and Decisions](tutorials/F02.md) → [F03: Practical Numeracy](tutorials/F03.md) → [F04: Data Literacy](tutorials/F04.md). **Beginner classroom validation remains outstanding.** F05–FG remain planned curriculum nodes.
+**Authored Level 2 lessons:** [F01: Problems and Step-by-Step Thinking](tutorials/F01.md) → [F02: Patterns, Logic and Decisions](tutorials/F02.md) → [F03: Practical Numeracy](tutorials/F03.md) → [F04: Data Literacy](tutorials/F04.md) → [F05: How Software Works](tutorials/F05.md) → [F06: Internet, Websites and APIs](tutorials/F06.md) → [F07: Beginner Programming Logic](tutorials/F07.md) → [F08: Visual Communication and Design](tutorials/F08.md) → [F09: Users, Products and Customer Needs](tutorials/F09.md) → [F10: AI Awareness and Responsible Use](tutorials/F10.md) → [F11: Money and Business Fundamentals](tutorials/F11.md) → [F12: Research, Communication and Teamwork](tutorials/F12.md) → [FG: Level 2 Practical Gate](tutorials/FG.md). The full written Level 2 pathway is authored. **Beginner classroom and practical-gate validation remain outstanding.**
 
 | ID | Mini-module | Core idea | Tiny practical task |
 | --- | --- | --- | --- |
@@ -171,6 +171,8 @@ A learner may study independent modules side by side; the **gate** verifies the 
 ## 6. L3: Explore before selecting a career or specialty
 
 **Prerequisite:** FG. This is the field-sampling stage: short, practical experiences, **not** full professional training.
+
+**Authored Level 3 samplers:** [E01: Web Development](tutorials/E01.md). **Classroom validation remains outstanding.** E02–EG remain planned.
 
 | ID | Field sampler | First thing to build or do | Connects to |
 | --- | --- | --- | --- |
