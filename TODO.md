@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), and F01–F04 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), and E01 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next writing priority:** F05, How Software Works, followed by F06, Internet, Websites and APIs. Level 0, the full written Level 1 sequence, and F01–F04 are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
+**New next batch:** E02–E11 (ten tutorials), followed by E12–E13, EG and the next canonical curriculum items. Level 0, Level 1, the full written Level 2 sequence, and E01 are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -72,19 +72,19 @@
 - [x] **F02** — [Patterns, logic and decisions](tutorials/F02.md) — complete written lesson with IF/ELSE, AND/OR/NOT, decision tables, repetition, pseudocode, boundary testing and an independent assessment; classroom validation pending.
 - [x] **F03** — [Practical numeracy](tutorials/F03.md) — complete written lesson with percentages, discounts, ratios, rates, units, estimation, independent shop exercise and mastery rubric; classroom validation pending.
 - [x] **F04** — [Data literacy](tutorials/F04.md) — complete written lesson with data types, missing/duplicate/outlier checks, cleaning, summaries, charts, independent messy-dataset exercise and mastery rubric; classroom/spreadsheet validation pending.
-- [ ] **F05** — How software works
-- [ ] **F06** — Internet, websites and APIs
-- [ ] **F07** — Beginner programming logic
-- [ ] **F08** — Visual communication and design
-- [ ] **F09** — Users, products and customer needs
-- [ ] **F10** — AI awareness and responsible use
-- [ ] **F11** — Money and business fundamentals
-- [ ] **F12** — Research, communication and teamwork
-- [ ] **FG** — L2 practical gate
+- [x] **F05** — [How software works](tutorials/F05.md) — complete written lesson on software layers, input/process/output, state, storage and failure analysis; classroom validation pending.
+- [x] **F06** — [Internet, websites and APIs](tutorials/F06.md) — complete written lesson on client/server, URLs, DNS, HTTP/HTTPS, APIs, JSON and failure tracing; live network validation pending.
+- [x] **F07** — [Beginner programming logic](tutorials/F07.md) — complete written lesson on variables, conditions, loops, functions, tracing and test cases; classroom validation pending.
+- [x] **F08** — [Visual communication and design](tutorials/F08.md) — complete written lesson on hierarchy, alignment, spacing, contrast, accessibility and flyer redesign; classroom validation pending.
+- [x] **F09** — [Users, products and customer needs](tutorials/F09.md) — complete written lesson on interviews, evidence vs assumptions, problem statements and small experiments; classroom validation pending.
+- [x] **F10** — [AI awareness and responsible use](tutorials/F10.md) — complete written lesson on rules vs models, hallucination, bias, privacy, verification and human review; classroom/live AI validation pending.
+- [x] **F11** — [Money and business fundamentals](tutorials/F11.md) — complete written lesson on costs, revenue, profit, break-even, value, cash timing and risk; classroom validation pending.
+- [x] **F12** — [Research, communication and teamwork](tutorials/F12.md) — complete written lesson on research questions, source evaluation, synthesis, citations and peer feedback; classroom validation pending.
+- [x] **FG** — [Level 2 practical gate](tutorials/FG.md) — complete integrated gate with ten evidence stations, 100-point rubric, critical conditions and remediation mapping; classroom piloting pending.
 
 ### L3: Field samplers
 
-- [ ] **E01** — Web development
+- [x] **E01** — [Web development sampler](tutorials/E01.md) — complete HTML/CSS personal-page sampler with accessibility, local browser testing and independent build; classroom validation pending.
 - [ ] **E02** — Software development
 - [ ] **E03** — Data analysis
 - [ ] **E04** — Graphic and visual design
@@ -847,7 +847,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 | Workstream | Checklist entries | Published now |
 | --- | ---: | ---: |
-| Absolute-zero ICT, technology foundation and exploration | 46 | 23 |
+| Absolute-zero ICT, technology foundation and exploration | 46 | 33 |
 | Cross-cutting learning, literacy and soft-skills modules | 52 | 0 |
 | Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 0 |
 | Named hands-on software tool tutorials | 206 | 0 |
