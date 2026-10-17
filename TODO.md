@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), and the complete Level 1 sequence (I01–I11 plus IG) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), and F01–F02 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next writing priority:** F01, Problems and Step-by-Step Thinking, followed by F02, Patterns, Logic and Decisions. Level 0 and the full written Level 1 sequence are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
+**New next writing priority:** F03, Practical Numeracy, followed by F04, Data Literacy. Level 0, the full written Level 1 sequence, and F01–F02 are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -68,8 +68,8 @@
 
 ### L2: Shared general technology foundation
 
-- [ ] **F01** — Problems and step-by-step thinking
-- [ ] **F02** — Patterns, logic and decisions
+- [x] **F01** — [Problems and step-by-step thinking](tutorials/F01.md) — complete written lesson with problem statements, decomposition, constraints, dependencies, troubleshooting, independent assessment and remediation; classroom validation pending.
+- [x] **F02** — [Patterns, logic and decisions](tutorials/F02.md) — complete written lesson with IF/ELSE, AND/OR/NOT, decision tables, repetition, pseudocode, boundary testing and an independent assessment; classroom validation pending.
 - [ ] **F03** — Practical numeracy
 - [ ] **F04** — Data literacy
 - [ ] **F05** — How software works
@@ -847,7 +847,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 | Workstream | Checklist entries | Published now |
 | --- | ---: | ---: |
-| Absolute-zero ICT, technology foundation and exploration | 46 | 19 |
+| Absolute-zero ICT, technology foundation and exploration | 46 | 21 |
 | Cross-cutting learning, literacy and soft-skills modules | 52 | 0 |
 | Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 0 |
 | Named hands-on software tool tutorials | 206 | 0 |
