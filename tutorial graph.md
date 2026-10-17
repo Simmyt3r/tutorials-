@@ -140,7 +140,7 @@ Do not require paid office software. Use whichever free or already-available too
 
 Everyone should understand these ideas before specializing; they are taught **conceptually and practically**, not as advanced university courses.
 
-**Authored Level 2 lessons:** [F01: Problems and Step-by-Step Thinking](tutorials/F01.md) → [F02: Patterns, Logic and Decisions](tutorials/F02.md). **Beginner classroom validation remains outstanding.** F03–FG remain planned curriculum nodes.
+**Authored Level 2 lessons:** [F01: Problems and Step-by-Step Thinking](tutorials/F01.md) → [F02: Patterns, Logic and Decisions](tutorials/F02.md) → [F03: Practical Numeracy](tutorials/F03.md) → [F04: Data Literacy](tutorials/F04.md). **Beginner classroom validation remains outstanding.** F05–FG remain planned curriculum nodes.
 
 | ID | Mini-module | Core idea | Tiny practical task |
 | --- | --- | --- | --- |
