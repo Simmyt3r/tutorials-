@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), and I01–I06 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), and I01–I07 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next writing priority:** I07, Spreadsheets in Daily Life, followed by I08, Presentations, Images and PDFs. Level 0 and I01–I06 are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
+**New next writing priority:** I08, Presentations, Images and PDFs, followed by I09, Forms, Downloads and Online Services. Level 0 and I01–I07 are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -59,7 +59,7 @@
 - [x] **I04** — [Accounts, passwords, MFA, passkeys and recovery](tutorials/I04.md) — complete written lesson with current official references, diagrams, guided/independent practice and a mastery rubric; classroom validation pending.
 - [x] **I05** — [Email, messaging and netiquette](tutorials/I05.md) — complete written lesson with current Gmail/Outlook references, draft/attachment practice, phishing safety, model answers and a mastery rubric; classroom validation pending.
 - [x] **I06** — [Documents and typing](tutorials/I06.md) — complete written lesson with LibreOffice/Google Docs routes, formatting, proofreading, PDF export, accessibility and a mastery rubric; classroom validation pending.
-- [ ] **I07** — Spreadsheets in daily life
+- [x] **I07** — [Spreadsheets in daily life](tutorials/I07.md) — complete written lesson with Calc/Google Sheets routes, rows/columns/cells, SUM and arithmetic formulas, budget exercises, formula verification, sorting and a mastery rubric; classroom validation pending.
 - [ ] **I08** — Presentations, images and PDFs
 - [ ] **I09** — Forms, downloads and online services
 - [ ] **I10** — Scams, privacy and digital footprints
@@ -847,7 +847,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 | Workstream | Checklist entries | Published now |
 | --- | ---: | ---: |
-| Absolute-zero ICT, technology foundation and exploration | 46 | 13 |
+| Absolute-zero ICT, technology foundation and exploration | 46 | 14 |
 | Cross-cutting learning, literacy and soft-skills modules | 52 | 0 |
 | Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 0 |
 | Named hands-on software tool tutorials | 206 | 0 |
