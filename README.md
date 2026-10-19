@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR and BLC specializations, and BUS01–BUS04 plus BUS-C are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS and CAR specializations, and CSC01 plus CSC-C are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -197,7 +197,25 @@ The full written BLC specialization is authored. Only local/test-network practic
 - **[BUS04: Pricing, Cash Flow, Records, Risk and Relevant Compliance Basics](tutorials/BUS04.md):** model cash timing, maintain basic records and verify current Nigerian CAC/NRS obligations from official sources.
 - **[BUS-C: Business Validation Capstone](tutorials/BUS-C.md):** capstone specification for a small measured and ethical business-validation pilot.
 
-BUS05–BUS06 remain planned and are required before learners attempt BUS-C.
+The full written BUS specialization is authored: BUS01–BUS06 plus BUS-C. Live customer/pilot validation remains pending.
+
+### CAR: Careers, freelancing and professional effectiveness
+
+- **[CAR01: Interests, Transferable Skills, Work Ethics and Realistic Pathways](tutorials/CAR01.md):** map real evidence to plausible pathways and identify gaps without personality determinism.
+- **[CAR02: Portfolios, CVs, Cover Letters and Job-Search Verification](tutorials/CAR02.md):** build truthful application evidence, protect sensitive data and verify opportunities.
+- **[CAR03: Client Discovery, Scoping, Estimates and Professional Proposals](tutorials/CAR03.md):** turn vague requests into explicit scope, assumptions, estimates and change handling.
+- **[CAR04: Contracts Basics, Records, Invoicing, Negotiation and Safer Payments](tutorials/CAR04.md):** record terms, milestones, invoices and safer-payment evidence while respecting legal-advice boundaries.
+- **[CAR05: Interviews, Presentations, Communication and Continuing Learning](tutorials/CAR05.md):** explain verifiable work, handle unknowns honestly and build a 90-day learning plan.
+- **[CAR-C: Career and Freelancing Capstone](tutorials/CAR-C.md):** present a verifiable portfolio, verify an opportunity and complete a mock client engagement.
+
+The full written CAR specialization is authored. Live recruiter/client validation remains pending.
+
+### CSC: Computer science and algorithmic foundations
+
+- **[CSC01: Information Representation — Bits, Encodings and Computational Models](tutorials/CSC01.md):** explain how numbers, text and simple images are represented and interpreted.
+- **[CSC-C: Computer Science Capstone](tutorials/CSC-C.md):** capstone specification for an algorithmically interesting program with correctness tests and performance notes.
+
+CSC02–CSC07 remain planned and are required before learners attempt CSC-C.
 
 Additional authored workplace/leadership lessons:
 
