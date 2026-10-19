@@ -120,10 +120,10 @@ Do not pass if the learner:
 
 ## 9. Completion
 
-**Previous required modules:** BLC01–BLC05 (planned at the time this capstone specification was authored)  
-**Next:** Complete BLC01–BLC05 before attempting this capstone  
+**Previous required modules:** [BLC01](BLC01.md) → [BLC02](BLC02.md) → [BLC03](BLC03.md) → [BLC04](BLC04.md) → [BLC05](BLC05.md)  
+**Next:** Related distributed-systems, security or fintech practice  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
 
-**Editorial status:** Complete written blockchain capstone specification using only local/test-network resources, with explicit no-real-funds rules, security/failure evidence and a mandatory ordinary-database comparison. BLC01–BLC05 remain pending prerequisites.
+**Editorial status:** Complete written blockchain capstone specification using only local/test-network resources, with explicit no-real-funds rules, security/failure evidence and a mandatory ordinary-database comparison. Live learner/security validation remains pending.
