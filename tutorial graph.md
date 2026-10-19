@@ -172,7 +172,7 @@ A learner may study independent modules side by side; the **gate** verifies the 
 
 **Prerequisite:** FG. This is the field-sampling stage: short, practical experiences, **not** full professional training.
 
-**Authored Level 3 samplers:** [E01: Web Development](tutorials/E01.md) → [E02: Software Development](tutorials/E02.md) → [E03: Data Analysis](tutorials/E03.md) → [E04: Graphic and Visual Design](tutorials/E04.md) → [E05: Artificial Intelligence](tutorials/E05.md) → [E06: Business and Entrepreneurship](tutorials/E06.md) → [E07: Cybersecurity](tutorials/E07.md) → [E08: Networks and Cloud](tutorials/E08.md) → [E09: Mobile Applications](tutorials/E09.md) → [E10: Maps and Environmental Data](tutorials/E10.md) → [E11: Media and Content Production](tutorials/E11.md). **Classroom validation remains outstanding.** E12, E13 and EG remain planned.
+**Authored Level 3 samplers:** [E01: Web Development](tutorials/E01.md) → [E02: Software Development](tutorials/E02.md) → [E03: Data Analysis](tutorials/E03.md) → [E04: Graphic and Visual Design](tutorials/E04.md) → [E05: Artificial Intelligence](tutorials/E05.md) → [E06: Business and Entrepreneurship](tutorials/E06.md) → [E07: Cybersecurity](tutorials/E07.md) → [E08: Networks and Cloud](tutorials/E08.md) → [E09: Mobile Applications](tutorials/E09.md) → [E10: Maps and Environmental Data](tutorials/E10.md) → [E11: Media and Content Production](tutorials/E11.md) → [E12: Hardware and Automation](tutorials/E12.md) → [E13: Office and Digital Operations](tutorials/E13.md) → [EG: Exploration Decision](tutorials/EG.md). The full written Level 3 exploration sequence is authored. **Classroom and guided-career validation remain outstanding.**
 
 | ID | Field sampler | First thing to build or do | Connects to |
 | --- | --- | --- | --- |
@@ -1160,6 +1160,8 @@ These are **cross-cutting foundations**, not a new specialization. They are deli
 | **LRN-G** | L3 onward | Study independence | Demonstrate a previously taught skill after a delay without step-by-step hints |
 
 **Dependencies:** Z03 → LRN01; Z04 → LRN02; I01 → LRN03; I11 → LRN04; F01 → LRN05; F12 → LRN06; FG → LRN07 → LRN08. LRN-G uses evidence from the learner's primary path. Recovery is not punishment; learners may repeat and re-enter at a comfortable pace.
+
+**Authored learner-support modules:** [LRN-G: Study Independence Gate](tutorials/LRN-G.md), [LRN01](tutorials/LRN01.md), [LRN02](tutorials/LRN02.md), [LRN03](tutorials/LRN03.md), [LRN04](tutorials/LRN04.md), [LRN05](tutorials/LRN05.md) and [LRN06](tutorials/LRN06.md). LRN07–LRN08 remain planned; live learner validation remains outstanding.
 
 ### Digital citizenship and media reasoning: DCL
 
