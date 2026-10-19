@@ -172,7 +172,7 @@ Do not mark mastery if the learner stereotypes assistive-technology users or tre
 ## 16. Next step
 
 **Previous / related:** [ACC03: Keyboard Navigation, Focus and Accessible Forms](ACC03.md)  
-**Next:** **ACC05: Manual and Automated Accessibility Checks**  
+**Next:** [ACC05: Manual and Automated Accessibility Checks](ACC05.md)  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
