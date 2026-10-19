@@ -166,7 +166,7 @@ Do not mark mastery if the learner fabricates evidence or treats confidence/popu
 ## 15. Next step
 
 **Previous / related:** [SFT07: Clear Oral, Written and Visual Communication](SFT07.md)  
-**Next:** **SFT09: Practical Problem-Solving**  
+**Next:** [SFT09: Practical Problem-Solving](SFT09.md)  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
