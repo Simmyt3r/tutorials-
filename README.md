@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), and E01–E11 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), and LRN-G with LRN01–LRN06 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -85,7 +85,19 @@ The complete Level 2 sequence, F01–F12 plus FG, is now authored. Classroom and
 - **[E10: Maps and Environmental Data Sampler](tutorials/E10.md):** map locations, use layers/legends, interpret a simple thematic pattern and communicate accuracy/privacy.
 - **[E11: Media and Content Production Sampler](tutorials/E11.md):** storyboard, edit, caption and verify a short educational clip using lawful media.
 
-E01–E11 are authored; E12, E13 and EG remain planned.
+The complete Level 3 sampler sequence, E01–E13 plus EG, is now authored. Classroom and guided-career validation remain pending.
+
+### Learning how to learn
+
+- **[LRN-G: Study Independence Gate](tutorials/LRN-G.md):** demonstrate a previously taught skill after a delay with reduced scaffolding and honest remediation.
+- **[LRN01: Ask for Help and Retry](tutorials/LRN01.md):** describe task, expected result and actual result, ask a useful question and retry safely.
+- **[LRN02: Follow and Explain Short Instructions](tutorials/LRN02.md):** follow a short sequence, clarify uncertainty and explain the steps back.
+- **[LRN03: Keep a Learning Notebook](tutorials/LRN03.md):** store concise notes, evidence and corrected examples without turning notes into a credential vault.
+- **[LRN04: Plan Short Learning Sessions and Breaks](tutorials/LRN04.md):** build realistic weekly practice around wellbeing, access constraints and review.
+- **[LRN05: Recall, Spacing and Interleaving](tutorials/LRN05.md):** revisit skills later, use different data and reduce dependence on the original steps.
+- **[LRN06: Read Unfamiliar Explanations](tutorials/LRN06.md):** annotate unfamiliar technical material, identify prerequisite gaps and ask precise questions.
+
+LRN-G and LRN01–LRN06 are authored; LRN07–LRN08 remain planned.
 - **[TODO.md](TODO.md):** full production checklist for foundational lessons, all 37 specialties, software tools and remaining lesson production.
 - **[TUTORIAL_TEMPLATE.md](TUTORIAL_TEMPLATE.md):** mandatory beginner-friendly structure for every future tutorial file.
 
@@ -102,7 +114,7 @@ cd tutorials-
 
 There is no application to install, build, or run. To work through an available Markdown tutorial:
 
-1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md), [Z03](tutorials/Z03.md), [Z04](tutorials/Z04.md), [Z05](tutorials/Z05.md), [Z06](tutorials/Z06.md) and [ZG](tutorials/ZG.md), then take [I01](tutorials/I01.md), [I02](tutorials/I02.md), [I03](tutorials/I03.md), [I04](tutorials/I04.md), [I05](tutorials/I05.md), [I06](tutorials/I06.md), [I07](tutorials/I07.md), [I08](tutorials/I08.md), [I09](tutorials/I09.md), [I10](tutorials/I10.md), [I11](tutorials/I11.md), [IG](tutorials/IG.md), then continue through [F01](tutorials/F01.md)–[F12](tutorials/F12.md), take [FG](tutorials/FG.md), and sample [E01](tutorials/E01.md) through [E11](tutorials/E11.md). To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
+1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md), [Z03](tutorials/Z03.md), [Z04](tutorials/Z04.md), [Z05](tutorials/Z05.md), [Z06](tutorials/Z06.md) and [ZG](tutorials/ZG.md), then take [I01](tutorials/I01.md), [I02](tutorials/I02.md), [I03](tutorials/I03.md), [I04](tutorials/I04.md), [I05](tutorials/I05.md), [I06](tutorials/I06.md), [I07](tutorials/I07.md), [I08](tutorials/I08.md), [I09](tutorials/I09.md), [I10](tutorials/I10.md), [I11](tutorials/I11.md), [IG](tutorials/IG.md), then continue through [F01](tutorials/F01.md)–[F12](tutorials/F12.md), take [FG](tutorials/FG.md), and complete/sample [E01](tutorials/E01.md) through [E13](tutorials/E13.md) before [EG](tutorials/EG.md), with the LRN modules used at their mapped stages. To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
 2. Read the objectives, prerequisites and practical demonstration.
 3. Follow diagrams, complete the guided exercise and attempt the independent task.
 4. Compare your results with the answer key and assessment rubric.
