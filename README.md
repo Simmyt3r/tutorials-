@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands are authored, and ACC01–ACC04 plus ACC-C are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC and AGR specializations, and AIA01–AIA02 plus AIA-C are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -142,7 +142,26 @@ Final Stage D and capstone lessons:
 - **[ACC04: Screen Readers, Magnification, Speech Input and Assistive Technologies](tutorials/ACC04.md):** observe how structure and semantics affect assistive-technology interaction.
 - **[ACC-C: Accessibility Repair Capstone](tutorials/ACC-C.md):** capstone specification for auditing and repairing an inaccessible resource with before/after evidence.
 
-ACC05 remains planned and is a required prerequisite before learners attempt ACC-C.
+ACC01–ACC05 plus ACC-C are fully authored in writing. Live disabled-user validation remains pending.
+
+### AGR: Agricultural technology and digital extension
+
+- **[AGR01: Farmer Needs, Crop Calendars, Livestock and Responsible Advice Boundaries](tutorials/AGR01.md):** capture farmer context and escalate uncertain/high-impact advice.
+- **[AGR02: Digital Farm Records, Local-Language Labels and Offline Data Collection](tutorials/AGR02.md):** design minimal, offline-first records with safe synchronization.
+- **[AGR03: GIS, Weather and Satellite Data Awareness](tutorials/AGR03.md):** interpret location, forecasts and vegetation indices with uncertainty and field validation.
+- **[AGR04: Image Collection, Labelling, Model Limitations and Expert Verification](tutorials/AGR04.md):** build higher-quality labelled image workflows with uncertainty and expert correction.
+- **[AGR05: Offline-First Mobile Delivery, Accessibility and Farmer Feedback](tutorials/AGR05.md):** deliver advisory content offline with freshness, feedback and escalation.
+- **[AGR-C: Agricultural Technology Capstone](tutorials/AGR-C.md):** integrate consent-aware records, offline delivery, uncertainty, expert review and feedback.
+
+The full written AGR specialization is authored. Field, farmer and extension-officer validation remain pending.
+
+### AIA: Applied AI and generative AI
+
+- **[AIA01: What AI Can and Cannot Do](tutorials/AIA01.md):** compare deterministic rules, conventional software and trained models by task fit and failure risk.
+- **[AIA02: Prompts, Structured Tasks, Grounding and Human Review](tutorials/AIA02.md):** structure AI tasks, ground them in evidence, test outputs and define human fallback.
+- **[AIA-C: Applied AI Capstone](tutorials/AIA-C.md):** capstone specification for an evaluated AI-assisted workflow with tests, limitations and fallback.
+
+AIA03–AIA05 remain planned and are required before learners attempt AIA-C.
 
 Additional authored workplace/leadership lessons:
 
