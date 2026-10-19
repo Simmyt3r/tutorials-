@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and DEV-C are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV and DSC specializations (DEV01–DEV05/DEV-C and DSC01–DSC05/DSC-C) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next batch:** DEV01–DEV05, DSC-C and DSC01–DSC04 (ten tutorials). Levels 0–3, LRN, DCL, SFT, ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE are fully authored in writing; DEV-C is authored while DEV01–DEV05 remain pending; formal learner, stakeholder, system and evidence-based validation remain outstanding.
+**Next planned batch:** EDU01–EDU05 and EDU-C (education technology and instructional design). All DEV and DSC modules, including their written capstone specifications, have been authored. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -265,20 +265,20 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 ### DEV: DevOps, DevSecOps and reliability engineering
 
 - [x] **DEV-C** — [DevOps and reliability capstone](tutorials/DEV-C.md) — complete isolated deployment, monitoring, controlled-failure, rollback/restore and incident-review capstone specification; DEV01–DEV05 remain prerequisites.
-- [ ] **DEV01** — Environments, source control, release lifecycle and secrets.
-- [ ] **DEV02** — CI checks, dependency safety and artifact verification.
-- [ ] **DEV03** — Containers, infrastructure configuration and safe deployment.
-- [ ] **DEV04** — Logs, monitoring, error budgets, backups and incident response.
-- [ ] **DEV05** — Rollbacks, disaster recovery drills and change control.
+- [x] **DEV01** — [Environments, Git Releases and Secret Handling](tutorials/DEV01.md) — authored full Markdown lesson with diagrams, worked activities, independent practice, assessments and safety limits; independent novice and software-lab validation pending.
+- [x] **DEV02** — [CI Checks, Dependency Safety and Build Artifact Evidence](tutorials/DEV02.md) — authored full Markdown lesson with diagrams, worked activities, independent practice, assessments and safety limits; independent novice and software-lab validation pending.
+- [x] **DEV03** — [Containers, Configuration and Safe Lab Deployment](tutorials/DEV03.md) — authored full Markdown lesson with diagrams, worked activities, independent practice, assessments and safety limits; independent novice and software-lab validation pending.
+- [x] **DEV04** — [Observability, Service Targets, Backups and Incident Triage](tutorials/DEV04.md) — authored full Markdown lesson with diagrams, worked activities, independent practice, assessments and safety limits; independent novice and software-lab validation pending.
+- [x] **DEV05** — [Rollback Decisions, Disaster Recovery and Change Control](tutorials/DEV05.md) — authored full Markdown lesson with diagrams, worked activities, independent practice, assessments and safety limits; independent novice and software-lab validation pending.
 
 ### DSC: Data science
 
-- [ ] **DSC-C** — Capstone: complete a reproducible investigation using an openly usable dataset.
-- [ ] **DSC01** — Python notebooks and reproducible environments.
-- [ ] **DSC02** — Data manipulation with tables/dataframes and missing values.
-- [ ] **DSC03** — Probability, distributions, sampling and statistical inference.
-- [ ] **DSC04** — Exploratory analysis, visualizations and hypotheses.
-- [ ] **DSC05** — Experiments, causality cautions, validation and reporting.
+- [x] **DSC-C** — [Data Science Capstone: A Reproducible Investigation](tutorials/DSC-C.md) — authored full Markdown lesson with diagrams, worked activities, independent practice, assessments and safety limits; independent novice and software-lab validation pending.
+- [x] **DSC01** — [Python Notebooks and Reproducible Environments](tutorials/DSC01.md) — authored full Markdown lesson with diagrams, worked activities, independent practice, assessments and safety limits; independent novice and software-lab validation pending.
+- [x] **DSC02** — [Cleaning Tables with pandas and Missing-Value Decisions](tutorials/DSC02.md) — authored full Markdown lesson with diagrams, worked activities, independent practice, assessments and safety limits; independent novice and software-lab validation pending.
+- [x] **DSC03** — [Sampling, Probability, Distributions and Statistical Uncertainty](tutorials/DSC03.md) — authored full Markdown lesson with diagrams, worked activities, independent practice, assessments and safety limits; independent novice and software-lab validation pending.
+- [x] **DSC04** — [Exploratory Analysis, Honest Charts and Hypothesis Building](tutorials/DSC04.md) — authored full Markdown lesson with diagrams, worked activities, independent practice, assessments and safety limits; independent novice and software-lab validation pending.
+- [x] **DSC05** — [Experiments, Causal Cautions, Validation and Reporting](tutorials/DSC05.md) — authored full Markdown lesson with diagrams, worked activities, independent practice, assessments and safety limits; independent novice and software-lab validation pending.
 
 ### EDU: Education technology and instructional design
 

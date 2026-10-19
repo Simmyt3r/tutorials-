@@ -1,9 +1,9 @@
 # Tutorial Graph: From Zero to Specialization
 
 **Version:** 0.3 (human skills, hardware, CS and learner-support expansion)  
-**Updated:** 2026-10-16  
+**Updated:** 2026-10-19  
 **Audience:** Complete beginners, including learners with little or no prior computer experience  
-**Status:** A living curriculum. Level 0 (Z01–Z06, ZG) and DFD01–DFD05 have authored Markdown files, but formal novice review remains pending. Most other modules are planned; a roadmap node alone does **not** mean a lesson exists.
+**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV and DSC strands (including capstone specifications). Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
 
 > **North star:** Take a learner from "I do not know how to use this" to "I understand the wider digital world, can choose a direction, and can independently build something useful in that field."
 
@@ -280,14 +280,16 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 ### DSC: Data science
 
-- **DSC01:** Python notebooks and reproducible environments.
-- **DSC02:** Data manipulation with tables/dataframes and missing values.
-- **DSC03:** Probability, distributions, sampling and statistical inference.
-- **DSC04:** Exploratory analysis, visualizations and hypotheses.
-- **DSC05:** Experiments, causality cautions, validation and reporting.
-- **DSC-C:** Capstone: complete a reproducible investigation using an openly usable dataset.
+- **[DSC01](tutorials/DSC01.md):** Python notebooks and reproducible environments.
+- **[DSC02](tutorials/DSC02.md):** Data manipulation with tables/dataframes and missing values.
+- **[DSC03](tutorials/DSC03.md):** Probability, distributions, sampling and statistical inference.
+- **[DSC04](tutorials/DSC04.md):** Exploratory analysis, visualizations and hypotheses.
+- **[DSC05](tutorials/DSC05.md):** Experiments, causality cautions, validation and reporting.
+- **[DSC-C](tutorials/DSC-C.md):** Capstone: complete a reproducible investigation using an openly usable dataset.
 
 **Chain:** DAN02 + DAN04 + SDE02 → DSC01 → DSC02 → DSC03 → DSC04 → DSC05 → DSC-C.
+
+**Authored DSC sequence:** The six linked Markdown lessons and capstone specification are authored. Field data collection, environment execution and independent novice-review evidence remain pending; prerequisites that are still roadmap-only must be taught or demonstrated before DSC entry.
 
 ### MLE: Machine learning
 
@@ -714,15 +716,15 @@ Track progress by **published and tested lessons**, not by the number of planned
 **Authored AIR sequence:** [AIR01](tutorials/AIR01.md) → [AIR02](tutorials/AIR02.md) → [AIR03](tutorials/AIR03.md) → [AIR04](tutorials/AIR04.md) → [AIR05](tutorials/AIR05.md) → [AIR-C](tutorials/AIR-C.md). The full written AIR specialization is authored; live replication/deployment validation remains outstanding.
 
 ### DEV: DevOps, DevSecOps and service reliability
-- **DEV01:** Environments, source control, release lifecycle and secrets.
-- **DEV02:** CI checks, dependency safety and artifact verification.
-- **DEV03:** Containers, infrastructure configuration and safe deployment.
-- **DEV04:** Logs, monitoring, error budgets, backups and incident response.
-- **DEV05:** Rollbacks, disaster recovery drills and change control.
-- **DEV-C:** Deploy, monitor, break safely in a lab, and recover a small service.
+- **[DEV01](tutorials/DEV01.md):** Environments, source control, release lifecycle and secrets.
+- **[DEV02](tutorials/DEV02.md):** CI checks, dependency safety and artifact verification.
+- **[DEV03](tutorials/DEV03.md):** Containers, infrastructure configuration and safe deployment.
+- **[DEV04](tutorials/DEV04.md):** Logs, monitoring, error budgets, backups and incident response.
+- **[DEV05](tutorials/DEV05.md):** Rollbacks, disaster recovery drills and change control.
+- **[DEV-C](tutorials/DEV-C.md):** Deploy, monitor, break safely in a lab, and recover a small service.
 - **Sequence:** NET04 + SEC03 + SDE04 → DEV01 → DEV02 → DEV03 → DEV04 → DEV05 → DEV-C.
 
-**Authored DEV item:** [DEV-C](tutorials/DEV-C.md) capstone specification. DEV01–DEV05 remain planned and required before the capstone; live lab validation remains outstanding.
+**Authored DEV sequence:** All five linked lessons and the capstone specification are written. Lab execution, software-version review and novice evaluation remain outstanding; roadmap-only NET04/SEC03/SDE04 prerequisites still require instruction or demonstrated equivalence.
 
 ### CAR: Careers, freelancing and professional effectiveness
 - **CAR01:** Interests, transferable skills, work ethics and realistic pathways.

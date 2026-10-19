@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and DEV-C is authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV and DSC specializations (DEV01–DEV05/DEV-C and DSC01–DSC05/DSC-C) are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -239,9 +239,25 @@ The full written DBE specialization is authored. Live learner/system validation 
 
 ### DEV: DevOps, DevSecOps and service reliability
 
-- **[DEV-C: DevOps and Reliability Capstone](tutorials/DEV-C.md):** capstone specification for an isolated test deployment with monitoring, controlled failures, rollback/restore and incident review.
+- **[DEV01: Environments, Git Releases and Secret Handling](tutorials/DEV01.md):** practice isolated environments, reviewed releases and safe configuration.
+- **[DEV02: CI Checks, Dependency Safety and Build Artifacts](tutorials/DEV02.md):** run unit tests, study secure CI and document dependency/artifact evidence.
+- **[DEV03: Containers, Configuration and Safe Lab Deployment](tutorials/DEV03.md):** package and smoke-test a local-only, non-production web service.
+- **[DEV04: Observability, Service Targets, Backups and Incident Triage](tutorials/DEV04.md):** calculate measured indicators, error budgets and safe response plans.
+- **[DEV05: Rollback Decisions, Disaster Recovery and Change Control](tutorials/DEV05.md):** simulate release recovery and distinguish code rollback from state recovery.
+- **[DEV-C: DevOps and Reliability Capstone](tutorials/DEV-C.md):** isolate, release, monitor, simulate controlled failures, recover and document evidence.
 
-DEV01–DEV05 remain planned and are required before learners attempt DEV-C.
+The DEV written specialization is now authored. Tool-version checks, practical lab runs and supervised learner assessment remain pending.
+
+### DSC: Data science
+
+- **[DSC01: Python Notebooks and Reproducible Environments](tutorials/DSC01.md):** create an isolated Python environment, run Jupyter and verify notebook state.
+- **[DSC02: Cleaning Tables with pandas and Missing-Value Decisions](tutorials/DSC02.md):** deduplicate, inspect missingness and verify grouped summaries.
+- **[DSC03: Sampling, Probability, Distributions and Statistical Uncertainty](tutorials/DSC03.md):** calculate proportions and uncertainty while recognizing sampling bias.
+- **[DSC04: Exploratory Analysis, Honest Charts and Hypothesis Building](tutorials/DSC04.md):** explore synthetic data, label plots and distinguish evidence from hypotheses.
+- **[DSC05: Experiments, Causal Cautions, Validation and Reporting](tutorials/DSC05.md):** design responsible comparisons and avoid causal overstatement.
+- **[DSC-C: Data Science Capstone](tutorials/DSC-C.md):** complete a provenance-aware reproducible investigation with a 100-point rubric.
+
+The DSC written specialization is now authored. Independent environment execution, novice review and capstone evaluation remain pending.
 
 Additional authored workplace/leadership lessons:
 
@@ -367,6 +383,8 @@ A formal contribution guide may be introduced as the project develops.
 - [x] Map 206 named software-specific practice lessons and three learning-flow DFDs.
 - [x] Add parallel soft-skills, learning strategies, media literacy, computer hardware and computer science pathways.
 - [x] Author the five comprehensive Markdown DFD tutorials (DFD01–DFD05).
+- [x] Author the DEV01–DEV05 reliability pathway and DSC01–DSC05 data science pathway with capstones.
+- [ ] Validate the DEV/DSC labs on real learner setups and add trustworthy execution records.
 - [ ] Run novice-teaching pilots of DFD01–DFD05, Z01–ZG and I01–IG, then refine confusing steps.
 - [x] Establish practical exercises, worked diagrams and assessments in DFD01–DFD05.
 - [ ] Add and verify real screenshots and other assets where helpful.
