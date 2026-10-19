@@ -166,7 +166,7 @@ Do not mark mastery if the learner follows unfamiliar high-risk commands without
 ## 15. Next step
 
 **Previous / related:** [F12: Research, Communication and Teamwork](F12.md)  
-**Next:** **LRN07: Set Goals, Monitor Progress and Choose Recovery Lessons**  
+**Next:** [LRN07: Set Goals, Monitor Progress and Choose Recovery Lessons](LRN07.md)  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
