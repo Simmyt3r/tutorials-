@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC specialization (ACC01–ACC05 plus ACC-C), the complete AGR specialization (AGR01–AGR05 plus AGR-C), and AIA01–AIA02 plus AIA-C are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, and BLC-C are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next batch:** AIA03–AIA05, AIR-C and AIR01–AIR05 plus BLC-C (ten tutorials). Levels 0–3, LRN, DCL, SFT, ACC and AGR are fully authored in writing; AIA01–AIA02 plus AIA-C are authored; formal learner, field, device-specific and evidence-based release validation remain outstanding.
+**New next batch:** BLC01–BLC05, BUS-C and BUS01–BUS04 (ten tutorials). Levels 0–3, LRN, DCL, SFT, ACC, AGR, AIA and AIR are fully authored in writing; BLC-C is authored while BLC01–BLC05 remain pending; formal learner, system and evidence-based release validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -188,25 +188,25 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### AIA: Applied AI and generative AI
 
-- [x] **AIA-C** — [Applied AI capstone](tutorials/AIA-C.md) — complete capstone specification with grounded workflow, expected-behavior-first tests, human fallback, risk/monitoring and a 100-point rubric; AIA03–AIA05 and live system validation remain prerequisites.
+- [x] **AIA-C** — [Applied AI capstone](tutorials/AIA-C.md) — complete capstone specification with grounded workflow, expected-behavior-first tests, human fallback, risk/monitoring and a 100-point rubric; live system validation remains pending.
 - [x] **AIA01** — [What AI can and cannot do](tutorials/AIA01.md) — complete rule-system versus trained-model task-fit, uncertainty, failure and human-review lesson; learner validation pending.
 - [x] **AIA02** — [Prompts, structured tasks, grounding and human review](tutorials/AIA02.md) — complete structured prompting, evidence grounding, output schema, test design and fallback lesson; learner validation pending.
-- [ ] **AIA03** — Data privacy, hallucinations, bias, copyright and safe use.
-- [ ] **AIA04** — AI APIs/local models, retrieval and basic integration (requires SDE02).
-- [ ] **AIA05** — Evaluation, failure cases, cost, security and monitoring.
+- [x] **AIA03** — [Data privacy, hallucinations, bias, copyright and safe use](tutorials/AIA03.md) — complete privacy, factuality, fairness, source/copyright, prompt-injection and human-review lesson; learner validation pending.
+- [x] **AIA04** — [AI APIs, local models, retrieval and basic integration](tutorials/AIA04.md) — complete hosted/local trade-offs, secret handling, retrieval, error/cost controls and fallback lesson; learner/system validation pending.
+- [x] **AIA05** — [Evaluation, failure cases, cost, security and monitoring](tutorials/AIA05.md) — complete expected-behavior-first evaluation, failure taxonomy, security tests, budgets, monitoring and rollback lesson; learner/system validation pending.
 
 ### AIR: AI research, model development and MLOps
 
-- [ ] **AIR-C** — Reproduce a modest model comparison, publish evaluation and a model card.
-- [ ] **AIR01** — Read papers, define baselines and formulate measurable hypotheses.
-- [ ] **AIR02** — Curate lawful datasets, de-duplicate, split and document provenance.
-- [ ] **AIR03** — Frameworks, tensors, training loops and fine-tuning fundamentals.
-- [ ] **AIR04** — Evaluation, ablations, robustness, fairness and reproducibility.
-- [ ] **AIR05** — Experiment tracking, registries, deployment monitoring, rollback and resource budgeting.
+- [x] **AIR-C** — [AI research and MLOps capstone](tutorials/AIR-C.md) — complete reproducible baseline/model comparison capstone with lawful data, tracked experiments, model card, monitoring and rollback; live replication validation pending.
+- [x] **AIR01** — [Read papers, define baselines and formulate measurable hypotheses](tutorials/AIR01.md) — complete paper-reading, baseline, falsifiable-hypothesis and replication-plan lesson; learner validation pending.
+- [x] **AIR02** — [Curate lawful datasets, de-duplicate, split and document provenance](tutorials/AIR02.md) — complete provenance, deduplication, leakage-aware splitting and dataset-card lesson; learner validation pending.
+- [x] **AIR03** — [Frameworks, tensors, training loops and fine-tuning fundamentals](tutorials/AIR03.md) — complete CPU-friendly training-loop, validation, overfitting, checkpoint and fine-tuning lesson; learner validation pending.
+- [x] **AIR04** — [Evaluation, ablations, robustness, fairness and reproducibility](tutorials/AIR04.md) — complete multi-metric, baseline, ablation, robustness, subgroup and reproducibility lesson; learner validation pending.
+- [x] **AIR05** — [Experiment tracking, registries, deployment monitoring, rollback and resource budgets](tutorials/AIR05.md) — complete run tracking, lineage, registry, monitoring, rollback and resource-budget lesson; learner validation pending.
 
 ### BLC: Blockchain and distributed systems
 
-- [ ] **BLC-C** — Build a small, audited-for-learning local/testnet demonstration with no real funds.
+- [x] **BLC-C** — [Blockchain local/testnet capstone](tutorials/BLC-C.md) — complete no-real-funds capstone specification with trust assumptions, transaction lifecycle, security failures and mandatory database comparison; BLC01–BLC05 remain prerequisites.
 - [ ] **BLC01** — Ledgers, replication, consensus and trust assumptions.
 - [ ] **BLC02** — Hashing, signatures, wallets and key custody concepts.
 - [ ] **BLC03** — Smart contract logic and sandbox/test-network execution.
@@ -849,7 +849,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 | --- | ---: | ---: |
 | Absolute-zero ICT, technology foundation and exploration | 46 | 46 |
 | Cross-cutting learning, literacy and soft-skills modules | 52 | 52 |
-| Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 15 |
+| Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 25 |
 | Named hands-on software tool tutorials | 206 | 0 |
 | DFD series | 5 | 5 |
 | **Total specialties represented** | **37 tracks** | Not equivalent to published lessons |
