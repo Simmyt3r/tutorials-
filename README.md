@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN strand (LRN-G and LRN01–LRN08), and DCL01–DCL08 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN and DCL strands, and SFT01–SFT08 plus SFT-G1 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -110,7 +110,21 @@ The complete LRN strand, LRN-G and LRN01–LRN08, is authored. Live learner vali
 - **[DCL07: Verify AI-Generated and Synthetic Media](tutorials/DCL07.md):** use provenance, context and corroboration instead of brittle visual guesses.
 - **[DCL08: Technology Consequences and Ethical Impact](tutorials/DCL08.md):** examine stakeholder, privacy, accessibility, safety, abuse and environmental impacts.
 
-DCL01–DCL08 are authored. DCL-G, the evidence-based digital judgement gate, remains planned.
+The complete DCL strand, DCL01–DCL08 plus [DCL-G: Evidence-Based Digital Judgement Gate](tutorials/DCL-G.md), is authored. Live learner validation remains pending.
+
+### Soft skills: Stage A and early Stage B
+
+- **[SFT01: Self-Expression and Asking for Help](tutorials/SFT01.md):** describe goals, observations and requests clearly without exposing secrets.
+- **[SFT02: Active Listening](tutorials/SFT02.md):** paraphrase requirements, identify assumptions and clarify missing details.
+- **[SFT03: Respect, Empathy and Boundaries](tutorials/SFT03.md):** support peers respectfully while preserving consent, privacy and agency.
+- **[SFT04: Basic Confidence and Self-Efficacy](tutorials/SFT04.md):** attempt, check, request support and retry without personality-based scoring.
+- **[SFT05: Personal Responsibility and Honesty](tutorials/SFT05.md):** report and correct mistakes without hiding evidence.
+- **[SFT06: Time Awareness and Reliability](tutorials/SFT06.md):** make realistic commitments, report blockers and renegotiate early.
+- **[SFT-G1: Foundation Soft-Skills Gate](tutorials/SFT-G1.md):** demonstrate the Stage A behaviors in an observed shared-file task.
+- **[SFT07: Clear Oral, Written and Visual Communication](tutorials/SFT07.md):** explain a process for a real audience and test understanding.
+- **[SFT08: Critical Thinking and Evidence](tutorials/SFT08.md):** separate claims, evidence, assumptions, alternatives and uncertainty.
+
+SFT01–SFT08 plus SFT-G1 are authored. SFT09 onward and later gates remain planned.
 - **[TODO.md](TODO.md):** full production checklist for foundational lessons, all 37 specialties, software tools and remaining lesson production.
 - **[TUTORIAL_TEMPLATE.md](TUTORIAL_TEMPLATE.md):** mandatory beginner-friendly structure for every future tutorial file.
 
