@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), and LRN-G with LRN01–LRN06 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the complete LRN strand (LRN-G and LRN01–LRN08), and DCL01–DCL08 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next batch:** LRN07, LRN08 and DCL01–DCL08 (ten tutorials). Levels 0–3 are fully authored at the curriculum-core level, and LRN-G plus LRN01–LRN06 are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
+**New next batch:** DCL-G, SFT01–SFT06, SFT-G1, SFT07 and SFT08 (ten tutorials). Levels 0–3 and the full LRN strand are authored; DCL01–DCL08 are authored with DCL-G still pending; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -112,20 +112,20 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 - [x] **LRN04** — [Plan short learning sessions and breaks](tutorials/LRN04.md) — complete realistic weekly practice, wellbeing, fallback and review lesson; learner validation pending.
 - [x] **LRN05** — [Recall, spacing and interleaving](tutorials/LRN05.md) — complete retrieval-practice, spaced repetition, different-data and interleaving lesson; learner validation pending.
 - [x] **LRN06** — [Read unfamiliar explanations](tutorials/LRN06.md) — complete annotation, prerequisite detection, question formulation and plain-language summary lesson; learner validation pending.
-- [ ] **LRN07** — L3, after FG
-- [ ] **LRN08** — L4/L5
+- [x] **LRN07** — [Set goals, monitor progress and choose recovery lessons](tutorials/LRN07.md) — complete goal-setting, evidence tracking, stall detection and targeted recovery lesson; learner validation pending.
+- [x] **LRN08** — [Independently learn, assess and document a new tool](tutorials/LRN08.md) — complete primary-documentation, safe mini-project, testing, version-awareness and teach-back lesson; learner validation pending.
 
 ### Digital citizenship and critical media literacy
 
 - [ ] **DCL-G** — L3 onward
-- [ ] **DCL01** — L1
-- [ ] **DCL02** — L1
-- [ ] **DCL03** — L2
-- [ ] **DCL04** — L2
-- [ ] **DCL05** — L2
-- [ ] **DCL06** — L2
-- [ ] **DCL07** — L3
-- [ ] **DCL08** — L4/L5
+- [x] **DCL01** — [Claim, opinion, advertisement or fact?](tutorials/DCL01.md) — complete statement classification, evidence matching and uncertainty lesson; learner validation pending.
+- [x] **DCL02** — [Evaluate website purpose, source and date](tutorials/DCL02.md) — complete publisher, purpose, currency, evidence-trail and source-comparison lesson; learner validation pending.
+- [x] **DCL03** — [Manipulation, false urgency and misleading media](tutorials/DCL03.md) — complete clickbait, emotional manipulation, lateral verification and image-context lesson; learner validation pending.
+- [x] **DCL04** — [Copyright, citation, licensing and attribution](tutorials/DCL04.md) — complete rights, licensing, plagiarism, paraphrase and source-credit lesson; learner validation pending.
+- [x] **DCL05** — [Respectful online conduct, consent and boundaries](tutorials/DCL05.md) — complete consent, privacy, respectful disagreement, harassment and escalation lesson; learner validation pending.
+- [x] **DCL06** — [Association, correlation, causation and uncertainty](tutorials/DCL06.md) — complete misleading-graph, confounder, causation and uncertainty lesson; learner validation pending.
+- [x] **DCL07** — [Verify AI-generated and synthetic media](tutorials/DCL07.md) — complete provenance, corroboration, deepfake-risk and cautious-verification lesson; learner validation pending.
+- [x] **DCL08** — [Technology consequences and ethical impact](tutorials/DCL08.md) — complete stakeholder, privacy, accessibility, abuse, environmental and mitigation-impact lesson; learner validation pending.
 
 ### Soft skills, confidence, teamwork, leadership and capstone
 
@@ -848,7 +848,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 | Workstream | Checklist entries | Published now |
 | --- | ---: | ---: |
 | Absolute-zero ICT, technology foundation and exploration | 46 | 46 |
-| Cross-cutting learning, literacy and soft-skills modules | 52 | 7 |
+| Cross-cutting learning, literacy and soft-skills modules | 52 | 17 |
 | Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 0 |
 | Named hands-on software tool tutorials | 206 | 0 |
 | DFD series | 5 | 5 |
