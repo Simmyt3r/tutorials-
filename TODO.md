@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), and BUS01–BUS04 plus BUS-C are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), and CSC01 plus CSC-C are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next batch:** BUS05, BUS06, CAR-C, CAR01–CAR05, CSC-C and CSC01 (ten tutorials). Levels 0–3, LRN, DCL, SFT, ACC, AGR, AIA, AIR and BLC are fully authored in writing; BUS01–BUS04 plus BUS-C are authored while BUS05–BUS06 remain pending; formal learner, customer, system and evidence-based validation remain outstanding.
+**New next batch:** CSC02–CSC07, DAN-C and DAN01–DAN03 (ten tutorials). Levels 0–3, LRN, DCL, SFT, ACC, AGR, AIA, AIR, BLC, BUS and CAR are fully authored in writing; CSC01 plus CSC-C are authored while CSC02–CSC07 remain pending; formal learner, customer, system and evidence-based validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -215,27 +215,27 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### BUS: Business development and entrepreneurship
 
-- [x] **BUS-C** — [Business validation capstone](tutorials/BUS-C.md) — complete evidence-based pilot specification with customer evidence, unit economics, ethical sales, records, measurement and a 100-point rubric; BUS05–BUS06 and live pilot validation remain prerequisites.
+- [x] **BUS-C** — [Business validation capstone](tutorials/BUS-C.md) — complete evidence-based pilot with customer evidence, unit economics, ethical sales, records, measurement and a 100-point rubric; live pilot validation remains pending.
 - [x] **BUS01** — [Discover and validate a real customer problem](tutorials/BUS01.md) — complete customer-segment, problem-hypothesis, interview-evidence and continue/change/stop lesson; learner validation pending.
 - [x] **BUS02** — [Market, alternatives, customers and competitor research](tutorials/BUS02.md) — complete reachable-market, alternatives, competitor, bottom-up estimation and positioning lesson; learner validation pending.
 - [x] **BUS03** — [Value proposition, business model and simple economics](tutorials/BUS03.md) — complete value proposition, revenue/cost, contribution, break-even and sensitivity lesson; learner validation pending.
 - [x] **BUS04** — [Pricing, cash flow, records, risk and relevant compliance basics](tutorials/BUS04.md) — complete pricing, cash-flow, recordkeeping, risk and current Nigeria CAC/NRS compliance-verification lesson; learner validation pending.
-- [ ] **BUS05** — Sales conversations, negotiation, service and ethical growth.
-- [ ] **BUS06** — Pilot, measure outcomes, learn and adapt.
+- [x] **BUS05** — [Sales conversations, negotiation, service and ethical growth](tutorials/BUS05.md) — complete discovery, fit, truthful offer, objection, negotiation and ethical-growth lesson; learner validation pending.
+- [x] **BUS06** — [Pilot, measure outcomes, learn and adapt](tutorials/BUS06.md) — complete predeclared-threshold, behavior/economics tracking and continue/change/stop lesson; learner validation pending.
 
 ### CAR: Freelancing, professional communication and career readiness
 
-- [ ] **CAR-C** — Present a verifiable portfolio and complete a mock client brief.
-- [ ] **CAR01** — Interests, transferable skills, work ethics and realistic pathways.
-- [ ] **CAR02** — Portfolios, CVs, cover letters and job-search verification.
-- [ ] **CAR03** — Client discovery, scoping, estimates and professional proposals.
-- [ ] **CAR04** — Contracts basics, records, invoicing, negotiation and safer payments.
-- [ ] **CAR05** — Interviews, presentations, communication and continuing learning.
+- [x] **CAR-C** — [Career and freelancing capstone](tutorials/CAR-C.md) — complete verifiable portfolio, opportunity-check, client-scope, paperwork and mock-interview capstone with a 100-point rubric; live recruiter/client validation pending.
+- [x] **CAR01** — [Interests, transferable skills, work ethics and realistic pathways](tutorials/CAR01.md) — complete evidence-based skills, pathway, constraints and 30-day next-step lesson; learner validation pending.
+- [x] **CAR02** — [Portfolios, CVs, cover letters and job-search verification](tutorials/CAR02.md) — complete truthful application evidence, privacy and job-scam verification lesson; learner validation pending.
+- [x] **CAR03** — [Client discovery, scoping, estimates and professional proposals](tutorials/CAR03.md) — complete discovery, scope, exclusions, estimate, dependencies and change-process lesson; learner validation pending.
+- [x] **CAR04** — [Contracts basics, records, invoicing, negotiation and safer payments](tutorials/CAR04.md) — complete written-terms, milestone, invoice, records, safer-payment and legal-advice-boundary lesson; learner validation pending.
+- [x] **CAR05** — [Interviews, presentations, communication and continuing learning](tutorials/CAR05.md) — complete evidence-answer, project-walkthrough, uncertainty, follow-up and 90-day learning-plan lesson; learner validation pending.
 
 ### CSC: Computer science fundamentals
 
-- [ ] **CSC-C** — Capstone: small algorithmically interesting program
-- [ ] **CSC01** — Information representation, bits, encodings and computational models
+- [x] **CSC-C** — [Computer science capstone](tutorials/CSC-C.md) — complete algorithm/data-representation capstone specification with correctness, tests, performance and a 100-point rubric; CSC02–CSC07 remain prerequisites.
+- [x] **CSC01** — [Information representation, bits, encodings and computational models](tutorials/CSC01.md) — complete bits/bytes, binary, Unicode/UTF-8, image representation and toy computational-model lesson; learner validation pending.
 - [ ] **CSC02** — Algorithms, inputs, outputs, correctness and test cases
 - [ ] **CSC03** — Lists, stacks, queues, maps, graphs and data representations
 - [ ] **CSC04** — Time/space complexity and performance intuition
@@ -849,7 +849,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 | --- | ---: | ---: |
 | Absolute-zero ICT, technology foundation and exploration | 46 | 46 |
 | Cross-cutting learning, literacy and soft-skills modules | 52 | 52 |
-| Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 35 |
+| Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 45 |
 | Named hands-on software tool tutorials | 206 | 0 |
 | DFD series | 5 | 5 |
 | **Total specialties represented** | **37 tracks** | Not equivalent to published lessons |
