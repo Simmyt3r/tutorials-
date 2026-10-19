@@ -146,10 +146,10 @@ Do not pass if the learner:
 
 ## 11. Completion
 
-**Previous required modules:** DAN01–DAN06  
+**Previous required modules:** [DAN01](DAN01.md) → [DAN02](DAN02.md) → [DAN03](DAN03.md) → [DAN04](DAN04.md) → [DAN05](DAN05.md) → [DAN06](DAN06.md)  
 **Next:** Data science, business intelligence, domain analytics or advanced reporting practice  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
 
-**Editorial status:** Complete written DAN capstone specification with question-first analysis, reproducible cleaning, verification, honest visualization, decision recommendations and a 100-point rubric. DAN04–DAN06 and live learner/stakeholder validation remain pending prerequisites.
+**Editorial status:** Complete written DAN capstone specification with question-first analysis, reproducible cleaning, verification, honest visualization, decision recommendations and a 100-point rubric. Live learner/stakeholder validation remains pending.
