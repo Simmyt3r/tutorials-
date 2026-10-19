@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR and CSC specializations, and DAN01–DAN03 plus DAN-C are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and DEV-C is authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -224,7 +224,24 @@ The full written CSC specialization is authored: CSC01–CSC07 plus CSC-C. Live 
 - **[DAN03: Charts, Storytelling and Dashboards](tutorials/DAN03.md):** select honest visualizations, use meaningful denominators and communicate findings with limitations.
 - **[DAN-C: Data Analysis and BI Capstone](tutorials/DAN-C.md):** capstone specification for a documented, reproducible analysis with actionable findings.
 
-DAN04–DAN06 remain planned and are required before learners attempt DAN-C.
+The full written DAN specialization is authored: DAN01–DAN06 plus DAN-C. Live learner/stakeholder validation remains pending.
+
+### DBE: Databases, administration and data engineering
+
+- **[DBE01: Entities, Tables, Primary Keys, Relationships and Normalization](tutorials/DBE01.md):** design relational schemas from messy flat data and explain anomalies.
+- **[DBE02: SQL CRUD and Joins on Invented Practice Data](tutorials/DBE02.md):** create disposable schemas and modify/query them safely using constraints and transactions.
+- **[DBE03: Import, Clean, Transform and Validate Datasets](tutorials/DBE03.md):** stage, profile, transform, quarantine and validate imported data without silent loss.
+- **[DBE04: Database Permissions, Indexes, Backups and Migrations](tutorials/DBE04.md):** apply least privilege, justify indexes, verify restores and plan reversible schema changes.
+- **[DBE05: ETL/ELT Pipelines, Scheduling, Observability and Failure Recovery](tutorials/DBE05.md):** build restartable data flows with run state, idempotency and visible failure handling.
+- **[DBE-C: Database and Data Engineering Capstone](tutorials/DBE-C.md):** move a synthetic/public dataset through a validated, restartable pipeline with failure drills.
+
+The full written DBE specialization is authored. Live learner/system validation remains pending.
+
+### DEV: DevOps, DevSecOps and service reliability
+
+- **[DEV-C: DevOps and Reliability Capstone](tutorials/DEV-C.md):** capstone specification for an isolated test deployment with monitoring, controlled failures, rollback/restore and incident review.
+
+DEV01–DEV05 remain planned and are required before learners attempt DEV-C.
 
 Additional authored workplace/leadership lessons:
 
