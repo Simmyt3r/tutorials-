@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), and E01–E11 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), and LRN-G with LRN01–LRN06 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next batch:** E12, E13, EG, LRN-G and LRN01–LRN06 (ten tutorials). Level 0, Level 1, the full written Level 2 sequence, and E01–E11 are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
+**New next batch:** LRN07, LRN08 and DCL01–DCL08 (ten tutorials). Levels 0–3 are fully authored at the curriculum-core level, and LRN-G plus LRN01–LRN06 are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -95,9 +95,9 @@
 - [x] **E09** — [Mobile applications sampler](tutorials/E09.md) — complete paper/clickable prototype sampler with navigation, states, permissions and usability testing; classroom validation pending.
 - [x] **E10** — [Maps and environmental data sampler](tutorials/E10.md) — complete mapping sampler covering layers, coordinates, legends, accuracy, privacy and thematic interpretation; classroom validation pending.
 - [x] **E11** — [Media and content production sampler](tutorials/E11.md) — complete storyboard, editing, captions, rights/consent and micro-tutorial sampler; classroom/editor validation pending.
-- [ ] **E12** — Hardware and automation
-- [ ] **E13** — Office and digital operations
-- [ ] **EG** — Exploration decision
+- [x] **E12** — [Hardware and automation sampler](tutorials/E12.md) — complete safe input-controller-output automation sampler using simulation/low-voltage concepts; classroom validation pending.
+- [x] **E13** — [Office and digital operations sampler](tutorials/E13.md) — complete workflow, records, status/ownership, handoff and audit sampler using fictional data; classroom validation pending.
+- [x] **EG** — [Exploration decision](tutorials/EG.md) — complete evidence-based specialization decision gate with sampler matrix, access constraints, 30-day plan and switch criteria; guided-career validation pending.
 
 ## Parallel learner-development strands
 
@@ -105,13 +105,13 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### Learning how to learn
 
-- [ ] **LRN-G** — L3 onward
-- [ ] **LRN01** — L0, after Z03
-- [ ] **LRN02** — L0, after Z04
-- [ ] **LRN03** — L1, after I01
-- [ ] **LRN04** — L1, after I11
-- [ ] **LRN05** — L2, after F01
-- [ ] **LRN06** — L2, after F12
+- [x] **LRN-G** — [Study independence gate](tutorials/LRN-G.md) — complete delayed-retrieval and transfer gate with scaffold reduction, recovery mapping and accessible evidence routes; learner validation pending.
+- [x] **LRN01** — [Ask for help and retry](tutorials/LRN01.md) — complete help-seeking and safe retry lesson using task/expected/actual/question structure; learner validation pending.
+- [x] **LRN02** — [Follow and explain short instructions](tutorials/LRN02.md) — complete three-step sequence, clarification and explain-back lesson; learner validation pending.
+- [x] **LRN03** — [Keep a learning notebook](tutorials/LRN03.md) — complete learning-log, evidence, correction, privacy and retrieval lesson; learner validation pending.
+- [x] **LRN04** — [Plan short learning sessions and breaks](tutorials/LRN04.md) — complete realistic weekly practice, wellbeing, fallback and review lesson; learner validation pending.
+- [x] **LRN05** — [Recall, spacing and interleaving](tutorials/LRN05.md) — complete retrieval-practice, spaced repetition, different-data and interleaving lesson; learner validation pending.
+- [x] **LRN06** — [Read unfamiliar explanations](tutorials/LRN06.md) — complete annotation, prerequisite detection, question formulation and plain-language summary lesson; learner validation pending.
 - [ ] **LRN07** — L3, after FG
 - [ ] **LRN08** — L4/L5
 
@@ -847,8 +847,8 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 | Workstream | Checklist entries | Published now |
 | --- | ---: | ---: |
-| Absolute-zero ICT, technology foundation and exploration | 46 | 43 |
-| Cross-cutting learning, literacy and soft-skills modules | 52 | 0 |
+| Absolute-zero ICT, technology foundation and exploration | 46 | 46 |
+| Cross-cutting learning, literacy and soft-skills modules | 52 | 7 |
 | Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 0 |
 | Named hands-on software tool tutorials | 206 | 0 |
 | DFD series | 5 | 5 |
