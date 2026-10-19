@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN and DCL strands, and SFT01–SFT08 plus SFT-G1 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN and DCL strands, and SFT01–SFT17 plus SFT-G1 and SFT-G2 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -124,7 +124,20 @@ The complete DCL strand, DCL01–DCL08 plus [DCL-G: Evidence-Based Digital Judge
 - **[SFT07: Clear Oral, Written and Visual Communication](tutorials/SFT07.md):** explain a process for a real audience and test understanding.
 - **[SFT08: Critical Thinking and Evidence](tutorials/SFT08.md):** separate claims, evidence, assumptions, alternatives and uncertainty.
 
-SFT01–SFT08 plus SFT-G1 are authored. SFT09 onward and later gates remain planned.
+SFT01–SFT17 plus SFT-G1 and SFT-G2 are authored. Stage B is complete in writing; Stage C is underway.
+
+Additional authored lessons:
+
+- **[SFT09: Practical Problem-Solving](tutorials/SFT09.md):** compare feasible approaches and trade-offs against explicit constraints.
+- **[SFT10: Creative Thinking](tutorials/SFT10.md):** generate, reframe, prototype and test alternatives.
+- **[SFT11: Emotional Awareness and Self-Regulation](tutorials/SFT11.md):** recognize frustration, use safe coping/break strategies and return to the task.
+- **[SFT12: Collaboration and Role Clarity](tutorials/SFT12.md):** define roles, dependencies, handoffs and individual contributions.
+- **[SFT13: Constructive Feedback](tutorials/SFT13.md):** give evidence-based, respectful, actionable feedback.
+- **[SFT14: Receiving Correction and Improving Work](tutorials/SFT14.md):** evaluate feedback, clarify, revise and document changes.
+- **[SFT15: Decision-Making and Prioritization](tutorials/SFT15.md):** prioritize with explicit criteria, dependencies and trade-offs.
+- **[SFT16: Personal Organization and Initiative](tutorials/SFT16.md):** plan, track and finish independent work within scope.
+- **[SFT-G2: General Foundation Soft-Skills Gate](tutorials/SFT-G2.md):** solve and present a community problem in a pair with individual evidence.
+- **[SFT17: Professional Writing and Messaging](tutorials/SFT17.md):** write actionable status updates and follow-ups with clear owners and dates.
 - **[TODO.md](TODO.md):** full production checklist for foundational lessons, all 37 specialties, software tools and remaining lesson production.
 - **[TUTORIAL_TEMPLATE.md](TUTORIAL_TEMPLATE.md):** mandatory beginner-friendly structure for every future tutorial file.
 
