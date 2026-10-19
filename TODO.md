@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, and SFT01–SFT26 plus SFT-G1, SFT-G2 and SFT-G3 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), and ACC01–ACC04 plus ACC-C are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next batch:** SFT27–SFT30, SFT-C and the next five canonical specialization/tutorial IDs in TODO.md. Levels 0–3, LRN and DCL are fully authored; SFT01–SFT26 plus SFT-G1, SFT-G2 and SFT-G3 are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
+**New next batch:** ACC05, AGR-C, AGR01–AGR05, AIA-C, AIA01 and AIA02 (ten tutorials). Levels 0–3, LRN, DCL and SFT are fully authored; ACC01–ACC04 plus ACC-C are authored while ACC05 remains pending; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -129,7 +129,7 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### Soft skills, confidence, teamwork, leadership and capstone
 
-- [ ] **SFT-C** — Professional soft-skills capstone
+- [x] **SFT-C** — [Professional soft-skills capstone](tutorials/SFT-C.md) — complete end-to-end team/client delivery capstone with individual evidence, ethics, inclusion, recovery and a 100-point rubric; live capstone validation pending.
 - [x] **SFT-G1** — [Foundation soft-skills gate](tutorials/SFT-G1.md) — complete observed shared-file gate covering roles, listening, help-seeking, respect, responsibility and reliability; classroom validation pending.
 - [x] **SFT-G2** — [General foundation soft-skills gate](tutorials/SFT-G2.md) — complete observed paired community-problem gate covering evidence, options, role-sharing, feedback and revision; classroom validation pending.
 - [x] **SFT-G3** — [Exploration soft-skills gate](tutorials/SFT-G3.md) — complete observed team-demo, discussion, feedback and revision gate with individual contribution evidence; classroom validation pending.
@@ -159,10 +159,10 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 - [x] **SFT24** — [Facilitation and effective meetings](tutorials/SFT24.md) — complete purpose, agenda, inclusive participation, decision capture, actions and follow-up lesson; learner validation pending.
 - [x] **SFT25** — [Negotiation and ethical persuasion](tutorials/SFT25.md) — complete interests, alternatives, transparent options, trade-offs, voluntary agreement and no-deal lesson; learner validation pending.
 - [x] **SFT26** — [Stakeholder management and expectation setting](tutorials/SFT26.md) — complete stakeholder mapping, risk updates, truthful options, tailored communication and commitment-record lesson; learner validation pending.
-- [ ] **SFT27** — Ethical judgement and integrity
-- [ ] **SFT28** — Mentoring, coaching and teaching peers
-- [ ] **SFT29** — Resilience, constructive stress management and boundaries
-- [ ] **SFT30** — Cross-cultural collaboration and inclusive teamwork
+- [x] **SFT27** — [Ethical judgement and integrity](tutorials/SFT27.md) — complete falsification-pressure, evidence-preservation, refusal, alternative and escalation lesson; learner validation pending.
+- [x] **SFT28** — [Mentoring, coaching and teaching peers](tutorials/SFT28.md) — complete starting-point diagnosis, hint ladder, scaffold reduction, learner control and transfer lesson; learner validation pending.
+- [x] **SFT29** — [Resilience, constructive stress management and boundaries](tutorials/SFT29.md) — complete sustainable recovery, support, boundaries, priorities and review lesson; learner validation pending.
+- [x] **SFT30** — [Cross-cultural collaboration and inclusive teamwork](tutorials/SFT30.md) — complete stereotype avoidance, language/access, team norms, decision inclusion and participation-review lesson; learner validation pending.
 
 ## All specialization concept lessons and capstones
 
@@ -170,11 +170,11 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### ACC: Digital accessibility and assistive technology
 
-- [ ] **ACC-C** — Repair a deliberately inaccessible page or document; publish before/after evidence.
-- [ ] **ACC01** — Understand diverse access needs and disability-inclusive design without stereotypes.
-- [ ] **ACC02** — Readability, captions, alt text, contrast and content structure.
-- [ ] **ACC03** — Keyboard navigation, focus order, accessible forms and error messages.
-- [ ] **ACC04** — Screen readers, magnification, speech input and assistive-device demonstrations.
+- [x] **ACC-C** — [Accessibility repair capstone](tutorials/ACC-C.md) — complete before/after audit-repair capstone specification with manual/automated/AT evidence and explicit validation limits; ACC05 and live user validation remain prerequisites.
+- [x] **ACC01** — [Diverse access needs and disability-inclusive design](tutorials/ACC01.md) — complete barrier-focused inclusive-design lesson with non-stereotyping and user-feedback planning; learner validation pending.
+- [x] **ACC02** — [Readability, captions, alt text, contrast and content structure](tutorials/ACC02.md) — complete accessible-content transformation lesson aligned to current WCAG 2.2 guidance; learner validation pending.
+- [x] **ACC03** — [Keyboard navigation, focus order, accessible forms and error messages](tutorials/ACC03.md) — complete keyboard/focus/form audit lesson with recovery-oriented error messaging; learner validation pending.
+- [x] **ACC04** — [Screen readers, magnification, speech input and assistive technologies](tutorials/ACC04.md) — complete assistive-technology observation lesson with explicit limits on one-tool demonstrations; learner validation pending.
 - [ ] **ACC05** — Run manual checks, interpret automated reports and observe real-user feedback.
 
 ### AGR: Agricultural technology and digital extension
@@ -848,8 +848,8 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 | Workstream | Checklist entries | Published now |
 | --- | ---: | ---: |
 | Absolute-zero ICT, technology foundation and exploration | 46 | 46 |
-| Cross-cutting learning, literacy and soft-skills modules | 52 | 47 |
-| Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 0 |
+| Cross-cutting learning, literacy and soft-skills modules | 52 | 52 |
+| Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 5 |
 | Named hands-on software tool tutorials | 206 | 0 |
 | DFD series | 5 | 5 |
 | **Total specialties represented** | **37 tracks** | Not equivalent to published lessons |
