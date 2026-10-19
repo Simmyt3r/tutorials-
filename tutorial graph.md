@@ -345,6 +345,8 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 **Chain:** E06 + F11 → BUS01 → BUS02 → BUS03 → BUS04 → BUS05 → BUS06 → BUS-C.
 
+**Authored BUS items:** [BUS01](tutorials/BUS01.md) → [BUS02](tutorials/BUS02.md) → [BUS03](tutorials/BUS03.md) → [BUS04](tutorials/BUS04.md), plus the authored [BUS-C](tutorials/BUS-C.md) capstone specification. BUS05–BUS06 remain planned and required before the capstone; live customer/pilot validation remains outstanding.
+
 ### MKT: Digital marketing and sales
 
 - **MKT01:** Audience, positioning and clear messages.
@@ -647,7 +649,7 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **BLC-C:** Build a small, audited-for-learning local/testnet demonstration with no real funds.
 - **Sequence:** SDE05 + NET01 → BLC01 → BLC02 → BLC03 → BLC04 → BLC05 → BLC-C.
 
-**Authored BLC item:** [BLC-C](tutorials/BLC-C.md) capstone specification. BLC01–BLC05 remain planned prerequisites; only local/test-network practice with no real funds is permitted in the capstone.
+**Authored BLC sequence:** [BLC01](tutorials/BLC01.md) → [BLC02](tutorials/BLC02.md) → [BLC03](tutorials/BLC03.md) → [BLC04](tutorials/BLC04.md) → [BLC05](tutorials/BLC05.md) → [BLC-C](tutorials/BLC-C.md). The full written BLC specialization is authored; only local/test-network practice with no real funds is permitted and live validation remains outstanding.
 
 ### FIN: Financial technology and digital payments
 - **FIN01:** Payments, wallets, bank transfers, balances and ledgers.
