@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN and DCL strands, and SFT01–SFT26 plus SFT-G1, SFT-G2 and SFT-G3 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands are authored, and ACC01–ACC04 plus ACC-C are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -112,7 +112,7 @@ The complete LRN strand, LRN-G and LRN01–LRN08, is authored. Live learner vali
 
 The complete DCL strand, DCL01–DCL08 plus [DCL-G: Evidence-Based Digital Judgement Gate](tutorials/DCL-G.md), is authored. Live learner validation remains pending.
 
-### Soft skills: Stage A and early Stage B
+### Soft skills: complete written strand
 
 - **[SFT01: Self-Expression and Asking for Help](tutorials/SFT01.md):** describe goals, observations and requests clearly without exposing secrets.
 - **[SFT02: Active Listening](tutorials/SFT02.md):** paraphrase requirements, identify assumptions and clarify missing details.
@@ -124,7 +124,25 @@ The complete DCL strand, DCL01–DCL08 plus [DCL-G: Evidence-Based Digital Judge
 - **[SFT07: Clear Oral, Written and Visual Communication](tutorials/SFT07.md):** explain a process for a real audience and test understanding.
 - **[SFT08: Critical Thinking and Evidence](tutorials/SFT08.md):** separate claims, evidence, assumptions, alternatives and uncertainty.
 
-SFT01–SFT26 plus SFT-G1, SFT-G2 and SFT-G3 are authored. Stages A–C are complete in writing; Stage D is authored through SFT26.
+The complete written soft-skills strand is now authored: SFT01–SFT30, SFT-G1, SFT-G2, SFT-G3 and SFT-C. Live learner, gate and capstone validation remain pending.
+
+Final Stage D and capstone lessons:
+
+- **[SFT27: Ethical Judgement and Integrity](tutorials/SFT27.md):** refuse falsification, preserve evidence and escalate responsibly.
+- **[SFT28: Mentoring, Coaching and Teaching Peers](tutorials/SFT28.md):** support a beginner with diagnosis, hints, scaffold reduction and transfer.
+- **[SFT29: Resilience, Constructive Stress Management and Boundaries](tutorials/SFT29.md):** create sustainable recovery plans without glorifying exhaustion.
+- **[SFT30: Cross-Cultural Collaboration and Inclusive Teamwork](tutorials/SFT30.md):** collaborate across language, access and scheduling differences without stereotypes.
+- **[SFT-C: Professional Soft-Skills Capstone](tutorials/SFT-C.md):** deliver a realistic team/client project end-to-end with individual evidence, ethics and accessibility.
+
+### ACC: Digital accessibility and assistive technology
+
+- **[ACC01: Diverse Access Needs and Disability-Inclusive Design](tutorials/ACC01.md):** identify design barriers without stereotyping disabled people.
+- **[ACC02: Readability, Captions, Alt Text, Contrast and Content Structure](tutorials/ACC02.md):** repair accessible content using current WCAG-oriented practices.
+- **[ACC03: Keyboard Navigation, Focus Order, Accessible Forms and Error Messages](tutorials/ACC03.md):** audit keyboard use, focus, labels and error recovery.
+- **[ACC04: Screen Readers, Magnification, Speech Input and Assistive Technologies](tutorials/ACC04.md):** observe how structure and semantics affect assistive-technology interaction.
+- **[ACC-C: Accessibility Repair Capstone](tutorials/ACC-C.md):** capstone specification for auditing and repairing an inaccessible resource with before/after evidence.
+
+ACC05 remains planned and is a required prerequisite before learners attempt ACC-C.
 
 Additional authored workplace/leadership lessons:
 
