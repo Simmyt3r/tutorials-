@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN and DCL strands, and SFT01–SFT17 plus SFT-G1 and SFT-G2 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN and DCL strands, and SFT01–SFT26 plus SFT-G1, SFT-G2 and SFT-G3 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -124,7 +124,20 @@ The complete DCL strand, DCL01–DCL08 plus [DCL-G: Evidence-Based Digital Judge
 - **[SFT07: Clear Oral, Written and Visual Communication](tutorials/SFT07.md):** explain a process for a real audience and test understanding.
 - **[SFT08: Critical Thinking and Evidence](tutorials/SFT08.md):** separate claims, evidence, assumptions, alternatives and uncertainty.
 
-SFT01–SFT17 plus SFT-G1 and SFT-G2 are authored. Stage B is complete in writing; Stage C is underway.
+SFT01–SFT26 plus SFT-G1, SFT-G2 and SFT-G3 are authored. Stages A–C are complete in writing; Stage D is authored through SFT26.
+
+Additional authored workplace/leadership lessons:
+
+- **[SFT18: Presentation and Explanation](tutorials/SFT18.md):** explain a problem, evidence, solution and next step to a defined audience.
+- **[SFT19: Collaboration Across Differences](tutorials/SFT19.md):** restate perspectives, clarify assumptions and agree on responsibilities inclusively.
+- **[SFT20: Conflict Resolution and Difficult Conversations](tutorials/SFT20.md):** separate facts, impact, interests, repair and escalation.
+- **[SFT21: Customer Service and Complaint Handling](tutorials/SFT21.md):** acknowledge, verify, act truthfully and follow through.
+- **[SFT22: Adaptability and Learning from Failure](tutorials/SFT22.md):** revise methods based on observed failure and retest.
+- **[SFT-G3: Exploration Soft-Skills Gate](tutorials/SFT-G3.md):** run a team demo, discussion, feedback cycle and documented revision.
+- **[SFT23: Leadership Without Intimidation](tutorials/SFT23.md):** coordinate purpose, participation, delegation and respectful accountability.
+- **[SFT24: Facilitation and Effective Meetings](tutorials/SFT24.md):** run purposeful inclusive meetings with decision/action records.
+- **[SFT25: Negotiation and Ethical Persuasion](tutorials/SFT25.md):** negotiate scope/price transparently with voluntary agreement or respectful no-deal.
+- **[SFT26: Stakeholder Management and Expectation Setting](tutorials/SFT26.md):** communicate project risks, options and commitments accurately.
 
 Additional authored lessons:
 
