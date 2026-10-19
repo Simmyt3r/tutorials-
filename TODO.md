@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), and ACC01–ACC04 plus ACC-C are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC specialization (ACC01–ACC05 plus ACC-C), the complete AGR specialization (AGR01–AGR05 plus AGR-C), and AIA01–AIA02 plus AIA-C are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next batch:** ACC05, AGR-C, AGR01–AGR05, AIA-C, AIA01 and AIA02 (ten tutorials). Levels 0–3, LRN, DCL and SFT are fully authored; ACC01–ACC04 plus ACC-C are authored while ACC05 remains pending; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
+**New next batch:** AIA03–AIA05, AIR-C and AIR01–AIR05 plus BLC-C (ten tutorials). Levels 0–3, LRN, DCL, SFT, ACC and AGR are fully authored in writing; AIA01–AIA02 plus AIA-C are authored; formal learner, field, device-specific and evidence-based release validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -170,27 +170,27 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### ACC: Digital accessibility and assistive technology
 
-- [x] **ACC-C** — [Accessibility repair capstone](tutorials/ACC-C.md) — complete before/after audit-repair capstone specification with manual/automated/AT evidence and explicit validation limits; ACC05 and live user validation remain prerequisites.
+- [x] **ACC-C** — [Accessibility repair capstone](tutorials/ACC-C.md) — complete before/after audit-repair capstone specification with manual/automated/AT evidence and explicit validation limits; live user validation remains pending.
 - [x] **ACC01** — [Diverse access needs and disability-inclusive design](tutorials/ACC01.md) — complete barrier-focused inclusive-design lesson with non-stereotyping and user-feedback planning; learner validation pending.
 - [x] **ACC02** — [Readability, captions, alt text, contrast and content structure](tutorials/ACC02.md) — complete accessible-content transformation lesson aligned to current WCAG 2.2 guidance; learner validation pending.
 - [x] **ACC03** — [Keyboard navigation, focus order, accessible forms and error messages](tutorials/ACC03.md) — complete keyboard/focus/form audit lesson with recovery-oriented error messaging; learner validation pending.
 - [x] **ACC04** — [Screen readers, magnification, speech input and assistive technologies](tutorials/ACC04.md) — complete assistive-technology observation lesson with explicit limits on one-tool demonstrations; learner validation pending.
-- [ ] **ACC05** — Run manual checks, interpret automated reports and observe real-user feedback.
+- [x] **ACC05** — [Manual checks, automated reports and real-user feedback](tutorials/ACC05.md) — complete mixed-method accessibility evaluation lesson covering tool limits, manual checks, AT/user observation, prioritization and evidence language; live validation pending.
 
 ### AGR: Agricultural technology and digital extension
 
-- [ ] **AGR-C** — Prototype a consent-aware farm record or advisory workflow with clearly identified expert review.
-- [ ] **AGR01** — Farmer needs, crop calendars, livestock and responsible advice boundaries.
-- [ ] **AGR02** — Digital farm records, local-language labels and offline data collection.
-- [ ] **AGR03** — GIS, weather and satellite-data awareness; uncertainty and local validation.
-- [ ] **AGR04** — Image collection, labelling, model limitations and extension-officer verification.
-- [ ] **AGR05** — Offline-first mobile delivery, accessibility and farmer feedback.
+- [x] **AGR-C** — [Agricultural technology capstone](tutorials/AGR-C.md) — complete consent-aware offline farm-record/advisory capstone with expert review, uncertainty, feedback and a 100-point rubric; field validation pending.
+- [x] **AGR01** — [Farmer needs, crop calendars, livestock and responsible advice boundaries](tutorials/AGR01.md) — complete farmer-context, observation-vs-diagnosis, calendar/stage and expert-escalation lesson; learner validation pending.
+- [x] **AGR02** — [Digital farm records, local-language labels and offline data collection](tutorials/AGR02.md) — complete minimal-data, identifiers, offline-first, synchronization/conflict and local-language lesson; learner validation pending.
+- [x] **AGR03** — [GIS, weather and satellite data awareness](tutorials/AGR03.md) — complete map, forecast, NDVI, cloud-quality and ground-validation lesson; learner validation pending.
+- [x] **AGR04** — [Image collection, labelling, model limitations and expert verification](tutorials/AGR04.md) — complete image quality, metadata, uncertain labels, bias and expert-review lesson; learner validation pending.
+- [x] **AGR05** — [Offline-first mobile delivery, accessibility and farmer feedback](tutorials/AGR05.md) — complete offline content, freshness, local-language/audio, feedback, sync and escalation lesson; learner validation pending.
 
 ### AIA: Applied AI and generative AI
 
-- [ ] **AIA-C** — Capstone: an AI-assisted tool with test cases, limitations and human fallback.
-- [ ] **AIA01** — What AI can and cannot do; rule systems vs trained models.
-- [ ] **AIA02** — Prompts, structured tasks, grounding and human review.
+- [x] **AIA-C** — [Applied AI capstone](tutorials/AIA-C.md) — complete capstone specification with grounded workflow, expected-behavior-first tests, human fallback, risk/monitoring and a 100-point rubric; AIA03–AIA05 and live system validation remain prerequisites.
+- [x] **AIA01** — [What AI can and cannot do](tutorials/AIA01.md) — complete rule-system versus trained-model task-fit, uncertainty, failure and human-review lesson; learner validation pending.
+- [x] **AIA02** — [Prompts, structured tasks, grounding and human review](tutorials/AIA02.md) — complete structured prompting, evidence grounding, output schema, test design and fallback lesson; learner validation pending.
 - [ ] **AIA03** — Data privacy, hallucinations, bias, copyright and safe use.
 - [ ] **AIA04** — AI APIs/local models, retrieval and basic integration (requires SDE02).
 - [ ] **AIA05** — Evaluation, failure cases, cost, security and monitoring.
@@ -849,7 +849,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 | --- | ---: | ---: |
 | Absolute-zero ICT, technology foundation and exploration | 46 | 46 |
 | Cross-cutting learning, literacy and soft-skills modules | 52 | 52 |
-| Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 5 |
+| Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 15 |
 | Named hands-on software tool tutorials | 206 | 0 |
 | DFD series | 5 | 5 |
 | **Total specialties represented** | **37 tracks** | Not equivalent to published lessons |
