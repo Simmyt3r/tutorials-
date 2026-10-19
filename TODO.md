@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), and E01 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), and E01–E11 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next batch:** E02–E11 (ten tutorials), followed by E12–E13, EG and the next canonical curriculum items. Level 0, Level 1, the full written Level 2 sequence, and E01 are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
+**New next batch:** E12, E13, EG, LRN-G and LRN01–LRN06 (ten tutorials). Level 0, Level 1, the full written Level 2 sequence, and E01–E11 are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -85,16 +85,16 @@
 ### L3: Field samplers
 
 - [x] **E01** — [Web development sampler](tutorials/E01.md) — complete HTML/CSS personal-page sampler with accessibility, local browser testing and independent build; classroom validation pending.
-- [ ] **E02** — Software development
-- [ ] **E03** — Data analysis
-- [ ] **E04** — Graphic and visual design
-- [ ] **E05** — Artificial intelligence
-- [ ] **E06** — Business and entrepreneurship
-- [ ] **E07** — Cybersecurity
-- [ ] **E08** — Networks and cloud
-- [ ] **E09** — Mobile applications
-- [ ] **E10** — Maps and environmental data
-- [ ] **E11** — Media and content production
+- [x] **E02** — [Software development sampler](tutorials/E02.md) — complete pseudocode/testing sampler with a small budget program, debugging and career reflection; classroom validation pending.
+- [x] **E03** — [Data analysis sampler](tutorials/E03.md) — complete cleaning, summary, chart and limitation sampler using synthetic data; classroom/spreadsheet validation pending.
+- [x] **E04** — [Graphic and visual design sampler](tutorials/E04.md) — complete flyer/logo concept sampler with hierarchy, lawful media, accessibility and iteration; classroom validation pending.
+- [x] **E05** — [Artificial intelligence sampler](tutorials/E05.md) — complete prompt, evaluation, fact-checking, privacy, fallback and career-reflection sampler; live model/classroom validation pending.
+- [x] **E06** — [Business and entrepreneurship sampler](tutorials/E06.md) — complete customer-problem, value proposition, unit economics and validation-pilot sampler; classroom validation pending.
+- [x] **E07** — [Cybersecurity sampler](tutorials/E07.md) — complete authorized risk-review sampler covering assets, threats, vulnerabilities, controls and incident response; classroom validation pending.
+- [x] **E08** — [Networks and cloud sampler](tutorials/E08.md) — complete topology, DNS/routing/cloud, reliability and safe troubleshooting sampler; classroom validation pending.
+- [x] **E09** — [Mobile applications sampler](tutorials/E09.md) — complete paper/clickable prototype sampler with navigation, states, permissions and usability testing; classroom validation pending.
+- [x] **E10** — [Maps and environmental data sampler](tutorials/E10.md) — complete mapping sampler covering layers, coordinates, legends, accuracy, privacy and thematic interpretation; classroom validation pending.
+- [x] **E11** — [Media and content production sampler](tutorials/E11.md) — complete storyboard, editing, captions, rights/consent and micro-tutorial sampler; classroom/editor validation pending.
 - [ ] **E12** — Hardware and automation
 - [ ] **E13** — Office and digital operations
 - [ ] **EG** — Exploration decision
@@ -847,7 +847,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 | Workstream | Checklist entries | Published now |
 | --- | ---: | ---: |
-| Absolute-zero ICT, technology foundation and exploration | 46 | 33 |
+| Absolute-zero ICT, technology foundation and exploration | 46 | 43 |
 | Cross-cutting learning, literacy and soft-skills modules | 52 | 0 |
 | Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 0 |
 | Named hands-on software tool tutorials | 206 | 0 |
