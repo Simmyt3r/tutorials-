@@ -589,6 +589,8 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **ACC-C:** Repair a deliberately inaccessible page or document; publish before/after evidence.
 - **Sequence:** F08 → ACC01 → ACC02 → ACC03 → ACC04 → ACC05 → ACC-C. UX04 supports deeper work but is not a barrier to entry.
 
+**Authored ACC items:** [ACC01](tutorials/ACC01.md) → [ACC02](tutorials/ACC02.md) → [ACC03](tutorials/ACC03.md) → [ACC04](tutorials/ACC04.md), plus the authored [ACC-C](tutorials/ACC-C.md) capstone specification. ACC05 remains planned and is still a required prerequisite before taking ACC-C; live disabled-user validation remains outstanding.
+
 ### DBE: Databases, administration and data engineering
 - **DBE01:** Entities, tables, primary keys, relationships and normalization.
 - **DBE02:** SQL create/read/update/delete and joins on invented practice data.
@@ -1263,7 +1265,7 @@ Teaching people to search the internet is not enough; they must learn what deser
 
 **Preconditions:** SFT-G3 + at least one domain sampler → SFT23–SFT30 → SFT-C. **SFT-C is optional as a stand-alone specialization** but all domain capstones must include the smaller cross-cutting soft-skills evidence described below.
 
-**Authored Stage D so far:** [SFT23](tutorials/SFT23.md) → [SFT24](tutorials/SFT24.md) → [SFT25](tutorials/SFT25.md) → [SFT26](tutorials/SFT26.md). SFT27–SFT30 and SFT-C remain planned; live validation remains outstanding.
+**Authored Stage D and capstone:** [SFT23](tutorials/SFT23.md) → [SFT24](tutorials/SFT24.md) → [SFT25](tutorials/SFT25.md) → [SFT26](tutorials/SFT26.md) → [SFT27](tutorials/SFT27.md) → [SFT28](tutorials/SFT28.md) → [SFT29](tutorials/SFT29.md) → [SFT30](tutorials/SFT30.md) → [SFT-C](tutorials/SFT-C.md). The full written SFT strand is authored; live learner/gate/capstone validation remains outstanding.
 
 ### SFT learning graph: parallel, not postponed
 
