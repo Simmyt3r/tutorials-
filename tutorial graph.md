@@ -345,7 +345,7 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 **Chain:** E06 + F11 → BUS01 → BUS02 → BUS03 → BUS04 → BUS05 → BUS06 → BUS-C.
 
-**Authored BUS items:** [BUS01](tutorials/BUS01.md) → [BUS02](tutorials/BUS02.md) → [BUS03](tutorials/BUS03.md) → [BUS04](tutorials/BUS04.md), plus the authored [BUS-C](tutorials/BUS-C.md) capstone specification. BUS05–BUS06 remain planned and required before the capstone; live customer/pilot validation remains outstanding.
+**Authored BUS sequence:** [BUS01](tutorials/BUS01.md) → [BUS02](tutorials/BUS02.md) → [BUS03](tutorials/BUS03.md) → [BUS04](tutorials/BUS04.md) → [BUS05](tutorials/BUS05.md) → [BUS06](tutorials/BUS06.md) → [BUS-C](tutorials/BUS-C.md). The full written BUS specialization is authored; live customer/pilot validation remains outstanding.
 
 ### MKT: Digital marketing and sales
 
@@ -726,6 +726,8 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **CAR05:** Interviews, presentations, communication and continuing learning.
 - **CAR-C:** Present a verifiable portfolio and complete a mock client brief.
 - **Sequence:** F12 + BUS01 → CAR01 → CAR02 → CAR03 → CAR04 → CAR05 → CAR-C.
+
+**Authored CAR sequence:** [CAR01](tutorials/CAR01.md) → [CAR02](tutorials/CAR02.md) → [CAR03](tutorials/CAR03.md) → [CAR04](tutorials/CAR04.md) → [CAR05](tutorials/CAR05.md) → [CAR-C](tutorials/CAR-C.md). The full written CAR specialization is authored; live recruiter/client validation remains outstanding.
 
 ### EDU: Education technology and instructional design
 - **EDU01:** Learner needs, learning objectives and prerequisite mapping.
@@ -1387,6 +1389,8 @@ These correct substantive gaps while keeping the existing 34 tracks intact.
 | **CSC-C** | **Capstone:** small algorithmically interesting program | Show correctness tests, performance notes and written explanation |
 
 **Chain:** F02 + F03 + SDE02 → CSC01 → CSC02 → CSC03 → CSC04 → CSC05 → CSC06 → CSC07 → CSC-C. CSC04 benefits from MAT01, but no advanced mathematics is forced on beginners at entry.
+
+**Authored CSC items:** [CSC01](tutorials/CSC01.md), plus the authored [CSC-C](tutorials/CSC-C.md) capstone specification. CSC02–CSC07 remain planned and required before the capstone; live learner validation remains outstanding.
 
 **Software tool labs:** CSC-T01 (Scratch: visual algorithm); CSC-T02 (Thonny/Python: inspect code execution); CSC-T03 (VS Code debugger: breakpoints and variables); CSC-T04 (Python timeit or benchmark script: measure search cost); CSC-T05 (draw.io / diagrams.net: diagram data structures and architecture).
 
