@@ -25,12 +25,7 @@ flowchart TD
     Report --> Decide[Decision or next study]
 ~~~
 
-**Text alternative:** flowchart TD
-    Question[Define claim and outcomes]  leads to  Design[Choose comparison and safeguards]
-    Design  leads to  Collect[Collect or simulate evidence]
-    Collect  leads to  Validate[Check balance missingness and assumptions]
-    Validate  leads to  Report[Report effect uncertainty and limits]
-    Report  leads to  Decide[Decision or next study].
+**Text alternative:** Define an outcome, design a fair and ethical comparison, observe or simulate data, validate assumptions, report uncertainty, and decide on next study steps.
 
 ## 3. Key terms
 

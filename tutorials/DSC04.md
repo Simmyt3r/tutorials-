@@ -24,11 +24,7 @@ flowchart LR
     Pattern --> Hypothesis[Testable follow-up hypothesis]
 ~~~
 
-**Text alternative:** flowchart LR
-    Question[Practical question]  leads to  Check[Check units missingness groups]
-    Check  leads to  Plot[Make labelled visualization]
-    Plot  leads to  Pattern[Describe pattern and alternative reasons]
-    Pattern  leads to  Hypothesis[Testable follow-up hypothesis].
+**Text alternative:** Start with a research question, inspect data quality and groups, create a labelled chart, describe patterns, and propose an unconfirmed hypothesis.
 
 ## 3. Key terms
 

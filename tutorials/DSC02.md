@@ -25,12 +25,7 @@ flowchart LR
     Validate --> Report[Report including missingness]
 ~~~
 
-**Text alternative:** flowchart LR
-    Raw[Raw CSV]  leads to  Profile[Inspect types keys and gaps]
-    Profile  leads to  Plan[Choose documented cleaning rules]
-    Plan  leads to  Clean[Clean working copy]
-    Clean  leads to  Validate[Validate counts and totals]
-    Validate  leads to  Report[Report including missingness].
+**Text alternative:** Load original CSV records, inspect duplicates and missingness, justify cleaning decisions, verify counts and numeric summaries, and explain limitations.
 
 ## 3. Key terms
 

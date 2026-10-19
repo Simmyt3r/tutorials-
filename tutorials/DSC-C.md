@@ -26,13 +26,7 @@ flowchart LR
     Reproduce --> Report[Accessible report with limitations]
 ~~~
 
-**Text alternative:** flowchart LR
-    Question[Focused research question]  leads to  Source[Licensed public or synthetic data]
-    Source  leads to  Clean[Versioned cleaning decisions]
-    Clean  leads to  Explore[Explore and summarize]
-    Explore  leads to  Infer[Justified inference and caveats]
-    Infer  leads to  Reproduce[Clean run and quality review]
-    Reproduce  leads to  Report[Accessible report with limitations].
+**Text alternative:** Use permitted synthetic or licensed data to answer a focused question through cleaning, exploration, cautious inference, rerunnable analysis and an accessible report.
 
 ## 3. Key terms
 

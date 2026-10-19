@@ -24,11 +24,7 @@ flowchart LR
     Clean --> Evidence[Verified output and dependency record]
 ~~~
 
-**Text alternative:** flowchart LR
-    Folder[Project folder]  leads to  Venv[Isolated Python environment]
-    Venv  leads to  Notebook[Notebook with annotated cells]
-    Notebook  leads to  Clean[Restart kernel and Run All]
-    Clean  leads to  Evidence[Verified output and dependency record].
+**Text alternative:** Create a project folder and isolated Python environment, author annotated notebook cells, restart and run them in order, and record reproducibility evidence.
 
 ## 3. Key terms
 

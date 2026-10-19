@@ -26,13 +26,7 @@ flowchart TD
     Check -->|No| Report[Report estimate cautiously]
 ~~~
 
-**Text alternative:** flowchart TD
-    Question[Population question]  leads to  Sample[Sampling plan and coverage]
-    Sample  leads to  Obs[Observed sample]
-    Obs  leads to  Estimate[Estimate plus uncertainty]
-    Estimate  leads to  Check{Selection bias or assumptions?}
-    Check  leads to |Yes| Limit[State limits or redesign]
-    Check  leads to |No| Report[Report estimate cautiously].
+**Text alternative:** Define a population question, design sampling, observe a sample, calculate an estimate with uncertainty, and account for possible selection bias.
 
 ## 3. Key terms
 
