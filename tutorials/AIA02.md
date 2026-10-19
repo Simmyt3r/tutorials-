@@ -173,7 +173,7 @@ Do not mark mastery if the workflow forces invented answers, exposes sensitive d
 ## 16. Next step
 
 **Previous / related:** [AIA01: What AI Can and Cannot Do](AIA01.md)  
-**Next:** **AIA03: Data Privacy, Hallucinations, Bias, Copyright and Safe Use**  
+**Next:** [AIA03: Data Privacy, Hallucinations, Bias, Copyright and Safe Use](AIA03.md)  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
