@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA and AIR specializations, and BLC-C are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR and BLC specializations, and BUS01–BUS04 plus BUS-C are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -180,9 +180,24 @@ The full written AIR specialization is authored. Live replication and deployment
 
 ### BLC: Blockchain and distributed systems
 
-- **[BLC-C: Blockchain Local/Testnet Capstone](tutorials/BLC-C.md):** capstone specification using no real funds, explicit trust assumptions, failure testing and a mandatory ordinary-database comparison.
+- **[BLC01: Ledgers, Replication, Consensus and Trust Assumptions](tutorials/BLC01.md):** explain shared state, consensus and when the trust model justifies distributed-ledger complexity.
+- **[BLC02: Hashing, Signatures, Wallets and Key Custody](tutorials/BLC02.md):** distinguish hashes, signatures, addresses, wallets and critical key material using test-only examples.
+- **[BLC03: Smart Contract Logic and Sandbox/Test-Network Execution](tutorials/BLC03.md):** test small stateful contracts and authorization paths locally/testnet only.
+- **[BLC04: Gas, Transaction Lifecycle, Failure Cases and Security](tutorials/BLC04.md):** trace transactions and reason about resource, authorization and contract-failure risks.
+- **[BLC05: Blockchain Versus an Ordinary Database](tutorials/BLC05.md):** compare trust, governance, privacy, cost and performance, including explicit reasons not to use blockchain.
+- **[BLC-C: Blockchain Local/Testnet Capstone](tutorials/BLC-C.md):** complete a no-real-funds learning demonstration with security evidence and a mandatory database comparison.
 
-BLC01–BLC05 remain planned and are required before learners attempt BLC-C.
+The full written BLC specialization is authored. Only local/test-network practice with no real funds is permitted; live learner/security validation remains pending.
+
+### BUS: Business development and entrepreneurship
+
+- **[BUS01: Discover and Validate a Real Customer Problem](tutorials/BUS01.md):** gather evidence about a specific customer problem before pitching a solution.
+- **[BUS02: Market, Alternatives, Customers and Competitor Research](tutorials/BUS02.md):** build a reachable-market and alternatives map using transparent evidence and assumptions.
+- **[BUS03: Value Proposition, Business Model and Simple Economics](tutorials/BUS03.md):** connect customer value to revenue, costs, contribution and break-even assumptions.
+- **[BUS04: Pricing, Cash Flow, Records, Risk and Relevant Compliance Basics](tutorials/BUS04.md):** model cash timing, maintain basic records and verify current Nigerian CAC/NRS obligations from official sources.
+- **[BUS-C: Business Validation Capstone](tutorials/BUS-C.md):** capstone specification for a small measured and ethical business-validation pilot.
+
+BUS05–BUS06 remain planned and are required before learners attempt BUS-C.
 
 Additional authored workplace/leadership lessons:
 
