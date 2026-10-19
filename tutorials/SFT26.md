@@ -168,7 +168,7 @@ Do not mark mastery if the learner knowingly hides material risk, gives conflict
 ## 15. Next step
 
 **Previous / related:** [SFT25: Negotiation and Ethical Persuasion](SFT25.md)  
-**Next:** **SFT27: Ethical Judgement and Integrity**  
+**Next:** [SFT27: Ethical Judgement and Integrity](SFT27.md)  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
