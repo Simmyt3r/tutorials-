@@ -309,7 +309,7 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 **Chain:** E05 + F10 → AIA01 → AIA02 → AIA03; SDE02 + AIA03 → AIA04 → AIA05 → AIA-C. Learners may finish a **non-coding AI literacy route** at AIA03 without needing SDE02.
 
-**Authored AIA items:** [AIA01](tutorials/AIA01.md) → [AIA02](tutorials/AIA02.md), plus the authored [AIA-C](tutorials/AIA-C.md) capstone specification. AIA03–AIA05 remain planned and required before the capstone; live model/system validation remains outstanding.
+**Authored AIA sequence:** [AIA01](tutorials/AIA01.md) → [AIA02](tutorials/AIA02.md) → [AIA03](tutorials/AIA03.md) → [AIA04](tutorials/AIA04.md) → [AIA05](tutorials/AIA05.md) → [AIA-C](tutorials/AIA-C.md). The full written AIA specialization is authored; live model/system validation remains outstanding.
 
 ### GRA: Graphic design and visual communication
 
@@ -647,6 +647,8 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **BLC-C:** Build a small, audited-for-learning local/testnet demonstration with no real funds.
 - **Sequence:** SDE05 + NET01 → BLC01 → BLC02 → BLC03 → BLC04 → BLC05 → BLC-C.
 
+**Authored BLC item:** [BLC-C](tutorials/BLC-C.md) capstone specification. BLC01–BLC05 remain planned prerequisites; only local/test-network practice with no real funds is permitted in the capstone.
+
 ### FIN: Financial technology and digital payments
 - **FIN01:** Payments, wallets, bank transfers, balances and ledgers.
 - **FIN02:** Payment initiation, asynchronous confirmations and webhooks.
@@ -702,6 +704,8 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **AIR05:** Experiment tracking, registries, deployment monitoring, rollback and resource budgeting.
 - **AIR-C:** Reproduce a modest model comparison, publish evaluation and a model card.
 - **Sequence:** MLE05 + AIA05 + MAT04 → AIR01 → AIR02 → AIR03 → AIR04 → AIR05 → AIR-C. CPU-friendly alternatives first.
+
+**Authored AIR sequence:** [AIR01](tutorials/AIR01.md) → [AIR02](tutorials/AIR02.md) → [AIR03](tutorials/AIR03.md) → [AIR04](tutorials/AIR04.md) → [AIR05](tutorials/AIR05.md) → [AIR-C](tutorials/AIR-C.md). The full written AIR specialization is authored; live replication/deployment validation remains outstanding.
 
 ### DEV: DevOps, DevSecOps and service reliability
 - **DEV01:** Environments, source control, release lifecycle and secrets.
