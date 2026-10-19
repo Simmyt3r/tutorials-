@@ -276,6 +276,8 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 **Chain:** E03 + F04 → DAN01 → DAN02 → DAN03 → DAN04 → DAN05 → DAN06 → DAN-C.
 
+**Authored DAN items:** [DAN01](tutorials/DAN01.md) → [DAN02](tutorials/DAN02.md) → [DAN03](tutorials/DAN03.md), plus the authored [DAN-C](tutorials/DAN-C.md) capstone specification. DAN04–DAN06 remain planned and required before the capstone; live learner/stakeholder validation remains outstanding.
+
 ### DSC: Data science
 
 - **DSC01:** Python notebooks and reproducible environments.
@@ -1390,7 +1392,7 @@ These correct substantive gaps while keeping the existing 34 tracks intact.
 
 **Chain:** F02 + F03 + SDE02 → CSC01 → CSC02 → CSC03 → CSC04 → CSC05 → CSC06 → CSC07 → CSC-C. CSC04 benefits from MAT01, but no advanced mathematics is forced on beginners at entry.
 
-**Authored CSC items:** [CSC01](tutorials/CSC01.md), plus the authored [CSC-C](tutorials/CSC-C.md) capstone specification. CSC02–CSC07 remain planned and required before the capstone; live learner validation remains outstanding.
+**Authored CSC sequence:** [CSC01](tutorials/CSC01.md) → [CSC02](tutorials/CSC02.md) → [CSC03](tutorials/CSC03.md) → [CSC04](tutorials/CSC04.md) → [CSC05](tutorials/CSC05.md) → [CSC06](tutorials/CSC06.md) → [CSC07](tutorials/CSC07.md) → [CSC-C](tutorials/CSC-C.md). The full written CSC specialization is authored; live learner validation remains outstanding.
 
 **Software tool labs:** CSC-T01 (Scratch: visual algorithm); CSC-T02 (Thonny/Python: inspect code execution); CSC-T03 (VS Code debugger: breakpoints and variables); CSC-T04 (Python timeit or benchmark script: measure search cost); CSC-T05 (draw.io / diagrams.net: diagram data structures and architecture).
 
