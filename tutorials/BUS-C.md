@@ -156,10 +156,10 @@ Customer research and pilots should support accessible communication, local lang
 
 ## 11. Completion
 
-**Previous required modules:** BUS01–BUS06  
+**Previous required modules:** [BUS01](BUS01.md) → [BUS02](BUS02.md) → [BUS03](BUS03.md) → [BUS04](BUS04.md) → [BUS05](BUS05.md) → [BUS06](BUS06.md)  
 **Next:** Related MKT, PM, CAR, FIN or chosen product/domain specialization  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
 
-**Editorial status:** Complete written business-validation capstone specification with customer evidence, economics, ethical sales, recordkeeping, measurement, compliance awareness and a 100-point rubric. BUS05–BUS06 and live pilot validation remain pending prerequisites.
+**Editorial status:** Complete written business-validation capstone specification with customer evidence, economics, ethical sales, recordkeeping, measurement, compliance awareness and a 100-point rubric. Live pilot validation remains pending.
