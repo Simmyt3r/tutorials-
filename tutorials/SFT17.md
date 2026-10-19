@@ -168,7 +168,7 @@ Do not mark mastery if the message deliberately hides material risk, invents fac
 ## 15. Next step
 
 **Previous / related:** [SFT-G2: General Foundation Soft-Skills Gate](SFT-G2.md)  
-**Next:** **SFT18: Presentation and Explanation**  
+**Next:** [SFT18: Presentation and Explanation](SFT18.md)  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
