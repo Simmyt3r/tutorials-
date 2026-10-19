@@ -191,10 +191,10 @@ Do not pass if the learner:
 
 ## 15. Completion
 
-**Previous required module:** **ACC05: Manual Checks, Automated Reports and Real-User Feedback** (planned at the time this capstone specification was authored)  
+**Previous required module:** [ACC05: Manual Checks, Automated Reports and Real-User Feedback](ACC05.md)  
 **Next:** Track completion / related UX, web, testing or assistive-technology practice  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
 
-**Editorial status:** Complete written accessibility capstone specification with before/after audit evidence, manual and automated checks, assistive-technology observation, a 100-point rubric and explicit limits on conformance claims. ACC05 and live user-validation evidence remain pending prerequisites.
+**Editorial status:** Complete written accessibility capstone specification with before/after audit evidence, manual and automated checks, assistive-technology observation, a 100-point rubric and explicit limits on conformance claims. Live user-validation evidence remains pending.
