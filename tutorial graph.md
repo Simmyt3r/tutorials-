@@ -3,7 +3,7 @@
 **Version:** 0.3 (human skills, hardware, CS and learner-support expansion)  
 **Updated:** 2026-10-19  
 **Audience:** Complete beginners, including learners with little or no prior computer experience  
-**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV and DSC strands (including capstone specifications). Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
+**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC and EDU strands (including capstone specifications and EDU tool labs). Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
 
 > **North star:** Take a learner from "I do not know how to use this" to "I understand the wider digital world, can choose a direction, and can independently build something useful in that field."
 
@@ -745,6 +745,10 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **EDU05:** Pilot with beginners, document confusion and revise.
 - **EDU-C:** Publish a tested short course containing lessons, exercises and measurable outcomes.
 - **Sequence:** F12 + UX01 → EDU01 → EDU02 → EDU03 → EDU04 → EDU05 → EDU-C.
+
+**Authored EDU sequence:** [EDU01](tutorials/EDU01.md) → [EDU02](tutorials/EDU02.md) → [EDU03](tutorials/EDU03.md) → [EDU04](tutorials/EDU04.md) → [EDU05](tutorials/EDU05.md) → [EDU-C](tutorials/EDU-C.md).
+
+**Authored tool labs:** [EDU-T01](tutorials/EDU-T01.md) (Google Classroom), [EDU-T02](tutorials/EDU-T02.md) (Moodle), [EDU-T03](tutorials/EDU-T03.md) (H5P), [EDU-T04](tutorials/EDU-T04.md) (OBS Studio). **Dependency caveat:** UX01 is not authored; use existing F08 and ACC02 as a temporary bridge. Authored files do not establish novice usability or successful external-tool tests.
 
 ### Expanded pathway graph
 

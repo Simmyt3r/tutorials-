@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV and DSC specializations (DEV01–DEV05/DEV-C and DSC01–DSC05/DSC-C) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV, DSC and EDU core specializations (plus EDU-T01–EDU-T04 labs) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**Next planned batch:** EDU01–EDU05 and EDU-C (education technology and instructional design). All DEV and DSC modules, including their written capstone specifications, have been authored. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
+**Next planned batch:** FIN01–FIN05 and FIN-C (financial technology and digital payments). The DEV, DSC and EDU core modules, including capstone specifications and the four EDU tool labs, are authored. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -282,12 +282,14 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### EDU: Education technology and instructional design
 
-- [ ] **EDU-C** — Publish a tested short course containing lessons, exercises and measurable outcomes.
-- [ ] **EDU01** — Learner needs, learning objectives and prerequisite mapping.
-- [ ] **EDU02** — Lesson sequencing, demonstrations, practice and cognitive load.
-- [ ] **EDU03** — Quizzes, demonstrations of mastery and useful feedback.
-- [ ] **EDU04** — Learning platforms, accessibility, offline delivery and analytics ethics.
-- [ ] **EDU05** — Pilot with beginners, document confusion and revise.
+- [x] **EDU-C** — [Education Micro-Course Capstone](tutorials/EDU-C.md) — written lesson authored; live beginner and practical testing still pending.
+- [x] **EDU01** — [Learner Needs, Objectives and Prerequisite Maps](tutorials/EDU01.md) — written lesson authored; live beginner and practical testing still pending.
+- [x] **EDU02** — [Sequencing Lessons and Reducing Cognitive Load](tutorials/EDU02.md) — written lesson authored; live beginner and practical testing still pending.
+- [x] **EDU03** — [Quizzes, Performance Tasks and Useful Feedback](tutorials/EDU03.md) — written lesson authored; live beginner and practical testing still pending.
+- [x] **EDU04** — [Accessible Learning Delivery and Ethical Analytics](tutorials/EDU04.md) — written lesson authored; live beginner and practical testing still pending.
+- [x] **EDU05** — [Beginner Pilots, Observations and Revision Logs](tutorials/EDU05.md) — written lesson authored; live beginner and practical testing still pending.
+
+**Prerequisite note:** UX01 is planned but not authored; F08 and ACC02 form an interim bridge. Never treat a curriculum-only node as a published lesson.
 
 ### FIN: Financial technology and digital payments
 
@@ -619,10 +621,10 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### EDU tool labs (4)
 
-- [ ] **EDU-T01** — Google Classroom / another accessible LMS
-- [ ] **EDU-T02** — Moodle (demo/local environment)
-- [ ] **EDU-T03** — H5P (where available)
-- [ ] **EDU-T04** — OBS Studio
+- [x] **EDU-T01** — [Google Classroom guided lab](tutorials/EDU-T01.md) — authored; actual sandbox execution and novice-accessibility testing pending.
+- [x] **EDU-T02** — [Moodle guided lab](tutorials/EDU-T02.md) — authored; actual sandbox execution and novice-accessibility testing pending.
+- [x] **EDU-T03** — [H5P guided lab](tutorials/EDU-T03.md) — authored; actual sandbox execution and novice-accessibility testing pending.
+- [x] **EDU-T04** — [OBS Studio guided lab](tutorials/EDU-T04.md) — authored; actual sandbox execution and novice-accessibility testing pending.
 
 ### FIN tool labs (3)
 

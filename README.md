@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV and DSC specializations (DEV01–DEV05/DEV-C and DSC01–DSC05/DSC-C) are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC and EDU core specializations (including EDU01–EDU05 and EDU-C) are authored, alongside four EDU practical software labs; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -398,3 +398,21 @@ A formal contribution guide may be introduced as the project develops.
 ---
 
 Maintained at [Simmyt3r/tutorials-](https://github.com/Simmyt3r/tutorials-).
+
+
+### Education technology and instructional design (EDU)
+
+The following 10 EDU files have been authored as Markdown lessons and practical labs. The written curriculum is **not yet validated with novice learners**; hosted software and accessibility tests remain pending. Note that UX01 remains a planned prerequisite; EDU01 points to existing F08 and ACC02 as an interim bridge.
+
+- [EDU01: Learner needs and prerequisites](tutorials/EDU01.md)
+- [EDU02: Lesson sequencing and cognitive load](tutorials/EDU02.md)
+- [EDU03: Quizzes, performance tasks and feedback](tutorials/EDU03.md)
+- [EDU04: Accessible delivery and learning analytics](tutorials/EDU04.md)
+- [EDU05: Beginner pilots and revisions](tutorials/EDU05.md)
+- [EDU-C: Education micro-course capstone](tutorials/EDU-C.md)
+- [EDU-T01: Google Classroom](tutorials/EDU-T01.md)
+- [EDU-T02: Moodle](tutorials/EDU-T02.md)
+- [EDU-T03: H5P](tutorials/EDU-T03.md)
+- [EDU-T04: OBS Studio](tutorials/EDU-T04.md)
+
+**Next planned written sequence:** FIN01–FIN05 plus FIN-C for financial technology and digital payments.
