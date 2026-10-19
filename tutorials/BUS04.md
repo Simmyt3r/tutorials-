@@ -175,7 +175,7 @@ Do not mark mastery if the learner fabricates official compliance rules, hides l
 ## 16. Next step
 
 **Previous / related:** [BUS03: Value Proposition, Business Model and Simple Economics](BUS03.md)  
-**Next:** **BUS05: Sales Conversations, Negotiation, Service and Ethical Growth**  
+**Next:** [BUS05: Sales Conversations, Negotiation, Service and Ethical Growth](BUS05.md)  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
