@@ -309,6 +309,8 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 **Chain:** E05 + F10 → AIA01 → AIA02 → AIA03; SDE02 + AIA03 → AIA04 → AIA05 → AIA-C. Learners may finish a **non-coding AI literacy route** at AIA03 without needing SDE02.
 
+**Authored AIA items:** [AIA01](tutorials/AIA01.md) → [AIA02](tutorials/AIA02.md), plus the authored [AIA-C](tutorials/AIA-C.md) capstone specification. AIA03–AIA05 remain planned and required before the capstone; live model/system validation remains outstanding.
+
 ### GRA: Graphic design and visual communication
 
 - **GRA01:** Composition, hierarchy, contrast and spacing.
@@ -589,7 +591,7 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **ACC-C:** Repair a deliberately inaccessible page or document; publish before/after evidence.
 - **Sequence:** F08 → ACC01 → ACC02 → ACC03 → ACC04 → ACC05 → ACC-C. UX04 supports deeper work but is not a barrier to entry.
 
-**Authored ACC items:** [ACC01](tutorials/ACC01.md) → [ACC02](tutorials/ACC02.md) → [ACC03](tutorials/ACC03.md) → [ACC04](tutorials/ACC04.md), plus the authored [ACC-C](tutorials/ACC-C.md) capstone specification. ACC05 remains planned and is still a required prerequisite before taking ACC-C; live disabled-user validation remains outstanding.
+**Authored ACC sequence:** [ACC01](tutorials/ACC01.md) → [ACC02](tutorials/ACC02.md) → [ACC03](tutorials/ACC03.md) → [ACC04](tutorials/ACC04.md) → [ACC05](tutorials/ACC05.md) → [ACC-C](tutorials/ACC-C.md). The full written ACC specialization is authored; live disabled-user validation remains outstanding.
 
 ### DBE: Databases, administration and data engineering
 - **DBE01:** Entities, tables, primary keys, relationships and normalization.
@@ -662,6 +664,8 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **AGR05:** Offline-first mobile delivery, accessibility and farmer feedback.
 - **AGR-C:** Prototype a consent-aware farm record or advisory workflow with clearly identified expert review.
 - **Sequence:** F09 + DAN02 → AGR01 → AGR02 → AGR03 → AGR04 → AGR05 → AGR-C; GEO03 recommended before advanced AGR03.
+
+**Authored AGR sequence:** [AGR01](tutorials/AGR01.md) → [AGR02](tutorials/AGR02.md) → [AGR03](tutorials/AGR03.md) → [AGR04](tutorials/AGR04.md) → [AGR05](tutorials/AGR05.md) → [AGR-C](tutorials/AGR-C.md). The full written AGR specialization is authored; farmer, field and extension-officer validation remain outstanding.
 
 ### HLT: Health informatics and digital health
 - **HLT01:** Patient journey, records, appointments and clinical versus administrative roles.
