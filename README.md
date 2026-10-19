@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC and AGR specializations, and AIA01–AIA02 plus AIA-C are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA and AIR specializations, and BLC-C are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -161,7 +161,28 @@ The full written AGR specialization is authored. Field, farmer and extension-off
 - **[AIA02: Prompts, Structured Tasks, Grounding and Human Review](tutorials/AIA02.md):** structure AI tasks, ground them in evidence, test outputs and define human fallback.
 - **[AIA-C: Applied AI Capstone](tutorials/AIA-C.md):** capstone specification for an evaluated AI-assisted workflow with tests, limitations and fallback.
 
-AIA03–AIA05 remain planned and are required before learners attempt AIA-C.
+The full written AIA specialization, AIA01–AIA05 plus AIA-C, is authored. Live system validation remains pending.
+
+- **[AIA03: Data Privacy, Hallucinations, Bias, Copyright and Safe Use](tutorials/AIA03.md):** convert privacy, factuality, fairness and source/security concerns into testable controls.
+- **[AIA04: AI APIs, Local Models, Retrieval and Basic Integration](tutorials/AIA04.md):** integrate a model behind safe server-side boundaries with retrieval, validation and fallback.
+- **[AIA05: Evaluation, Failure Cases, Cost, Security and Monitoring](tutorials/AIA05.md):** create repeatable release evaluations, failure categories, monitoring and rollback rules.
+
+### AIR: AI research, model development and MLOps
+
+- **[AIR01: Papers, Baselines and Measurable Hypotheses](tutorials/AIR01.md):** turn literature into a falsifiable experiment plan.
+- **[AIR02: Lawful Dataset Curation, Deduplication and Provenance](tutorials/AIR02.md):** prepare leakage-aware data splits and a dataset card.
+- **[AIR03: Frameworks, Tensors, Training Loops and Fine-Tuning](tutorials/AIR03.md):** understand and run CPU-friendly training loops with validation/checkpoints.
+- **[AIR04: Evaluation, Ablations, Robustness, Fairness and Reproducibility](tutorials/AIR04.md):** compare models beyond a single metric.
+- **[AIR05: Experiment Tracking, Registries, Monitoring and Rollback](tutorials/AIR05.md):** make model experiments traceable and releases reversible.
+- **[AIR-C: AI Research and MLOps Capstone](tutorials/AIR-C.md):** reproduce a modest model comparison and publish evaluation, lineage and model-card evidence.
+
+The full written AIR specialization is authored. Live replication and deployment validation remain pending.
+
+### BLC: Blockchain and distributed systems
+
+- **[BLC-C: Blockchain Local/Testnet Capstone](tutorials/BLC-C.md):** capstone specification using no real funds, explicit trust assumptions, failure testing and a mandatory ordinary-database comparison.
+
+BLC01–BLC05 remain planned and are required before learners attempt BLC-C.
 
 Additional authored workplace/leadership lessons:
 
