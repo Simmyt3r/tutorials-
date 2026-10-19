@@ -1245,6 +1245,8 @@ Teaching people to search the internet is not enough; they must learn what deser
 
 **Preconditions:** SFT-G2 + at least one E-level sampler → SFT17–SFT22 → SFT-G3. The full EG exploration decision can be completed alongside SFT-G3, rather than requiring two separate high-pressure assessments.
 
+**Authored Stage C:** [SFT17](tutorials/SFT17.md) → [SFT18](tutorials/SFT18.md) → [SFT19](tutorials/SFT19.md) → [SFT20](tutorials/SFT20.md) → [SFT21](tutorials/SFT21.md) → [SFT22](tutorials/SFT22.md) → [SFT-G3](tutorials/SFT-G3.md). Stage C is complete in writing; live validation remains outstanding.
+
 ### SFT Stage D: Leadership, negotiation and professional growth (L4/L5)
 
 | ID | Skill | First practice | Demonstration of mastery |
@@ -1260,6 +1262,8 @@ Teaching people to search the internet is not enough; they must learn what deser
 | **SFT-C** | **Professional soft-skills capstone** | Facilitate a realistic team/client project end-to-end | Demonstrates communication, ethics, feedback, conflict handling and documented delivery |
 
 **Preconditions:** SFT-G3 + at least one domain sampler → SFT23–SFT30 → SFT-C. **SFT-C is optional as a stand-alone specialization** but all domain capstones must include the smaller cross-cutting soft-skills evidence described below.
+
+**Authored Stage D so far:** [SFT23](tutorials/SFT23.md) → [SFT24](tutorials/SFT24.md) → [SFT25](tutorials/SFT25.md) → [SFT26](tutorials/SFT26.md). SFT27–SFT30 and SFT-C remain planned; live validation remains outstanding.
 
 ### SFT learning graph: parallel, not postponed
 
