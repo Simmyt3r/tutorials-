@@ -1181,7 +1181,7 @@ Teaching people to search the internet is not enough; they must learn what deser
 
 **Dependencies:** I03 + I10 → DCL01 → DCL02; F04 + F10 → DCL03 → DCL04 → DCL05 → DCL06 → DCL07 → DCL08. Gate DCL-G requires DCL01–DCL07. DCL08 is then reinforced in advanced projects.
 
-**Authored DCL lessons:** [DCL01](tutorials/DCL01.md) → [DCL02](tutorials/DCL02.md) → [DCL03](tutorials/DCL03.md) → [DCL04](tutorials/DCL04.md) → [DCL05](tutorials/DCL05.md) → [DCL06](tutorials/DCL06.md) → [DCL07](tutorials/DCL07.md) → [DCL08](tutorials/DCL08.md). DCL-G remains planned; live learner validation remains outstanding.
+**Authored DCL lessons:** [DCL01](tutorials/DCL01.md) → [DCL02](tutorials/DCL02.md) → [DCL03](tutorials/DCL03.md) → [DCL04](tutorials/DCL04.md) → [DCL05](tutorials/DCL05.md) → [DCL06](tutorials/DCL06.md) → [DCL07](tutorials/DCL07.md) → [DCL08](tutorials/DCL08.md), with [DCL-G: Evidence-Based Digital Judgement Gate](tutorials/DCL-G.md). The full written DCL strand is authored; live learner validation remains outstanding.
 
 ## 16. Soft skills are a mandatory parallel learning strand
 
@@ -1228,6 +1228,8 @@ Teaching people to search the internet is not enough; they must learn what deser
 | **SFT-G2** | **General foundation gate** | Solve and present a small community problem in a pair | Evidence of thinking, role-sharing and responsive revision |
 
 **Preconditions:** F01 + F12 → SFT07, SFT09, SFT12, SFT13, SFT14, SFT16; F04 + DCL02 → SFT08; F08 + F09 → SFT10; SFT01–SFT06 → SFT11; F11 → SFT15. SFT-G2 uses SFT07–SFT16. Behavioural accommodations must preserve the task's outcome rather than a single performance style.
+
+**Authored SFT modules:** [SFT01](tutorials/SFT01.md) → [SFT02](tutorials/SFT02.md) → [SFT03](tutorials/SFT03.md) → [SFT04](tutorials/SFT04.md) → [SFT05](tutorials/SFT05.md) → [SFT06](tutorials/SFT06.md) → [SFT-G1](tutorials/SFT-G1.md) → [SFT07](tutorials/SFT07.md) → [SFT08](tutorials/SFT08.md). SFT09 onward and later gates remain planned; live learner validation remains outstanding.
 
 ### SFT Stage C: Workplace readiness and community interaction (L3)
 
