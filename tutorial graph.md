@@ -3,7 +3,7 @@
 **Version:** 0.3 (human skills, hardware, CS and learner-support expansion)  
 **Updated:** 2026-10-19  
 **Audience:** Complete beginners, including learners with little or no prior computer experience  
-**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC and EDU strands (including capstone specifications and EDU tool labs). Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
+**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU and FIN strands (including capstone specifications and EDU/FIN tool labs). Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
 
 > **North star:** Take a learner from "I do not know how to use this" to "I understand the wider digital world, can choose a direction, and can independently build something useful in that field."
 
@@ -666,6 +666,13 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **FIN-C:** Document and test a sandbox checkout with verified webhook handling and reconciliation.
 - **Sequence:** BUS04 + SDE05 + SEC01 → FIN01 → FIN02 → FIN03 → FIN04 → FIN05 → FIN-C. Never use actual customers' money in tutorials.
 
+
+**Authored FIN sequence:** [FIN01](tutorials/FIN01.md) → [FIN02](tutorials/FIN02.md) → [FIN03](tutorials/FIN03.md) → [FIN04](tutorials/FIN04.md) → [FIN05](tutorials/FIN05.md) → [FIN-C](tutorials/FIN-C.md). Financial correctness requires actual secure, authorized system testing in addition to reading these lessons.
+
+**Authored FIN tool labs:** [FIN-T01](tutorials/FIN-T01.md) (provider test mode), [FIN-T02](tutorials/FIN-T02.md) (SQLite journal), [FIN-T03](tutorials/FIN-T03.md) (local mock API), [FIN-T04](tutorials/FIN-T04.md) (Calc reconciliation). No real funds or live API secrets allowed in the teaching repo.
+
+**Roadmap dependency note:** SDE05 and SEC01 are not yet written lessons; learners can study existing BUS04, DBE01, I04 and F06 but must not be marked as having completed those absent specialist security prerequisites. Classroom, provider execution and independent audit validation remain pending.
+
 ### AGR: Agricultural technology and extension services
 - **AGR01:** Farmer needs, crop calendars, livestock and responsible advice boundaries.
 - **AGR02:** Digital farm records, local-language labels and offline data collection.
@@ -1022,6 +1029,7 @@ The learner should encounter these in this order, using what they already have. 
 | **FIN-T01** | Payment provider sandbox | Create a fake checkout and inspect callback/webhook events | FIN02 |
 | **FIN-T02** | SQLite / PostgreSQL | Record double-entry-style practice ledger movements | FIN01 |
 | **FIN-T03** | Postman / curl | Replay safe mock webhooks and test duplicate handling | FIN03 |
+| **FIN-T04** | LibreOffice Calc | Match fictional provider statement to internal credits and resolve exceptions | FIN03 |
 | **AGR-T01** | KoboToolbox / ODK Collect | Design and use offline-compatible farm observation forms | AGR02 |
 | **AGR-T02** | QGIS | Plot synthetic or consented agricultural observations | AGR03 |
 | **AGR-T03** | Teachable Machine / sample classification notebook | Demonstrate crop-image classification errors | AGR04 |

@@ -7,7 +7,7 @@
 
 ## Publishing order and immediate action list
 
-**Next planned batch:** FIN01–FIN05 and FIN-C (financial technology and digital payments). The DEV, DSC and EDU core modules, including capstone specifications and the four EDU tool labs, are authored. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
+**Next planned batch:** GEO01–GEO06, GEO-C and selected GEO tool labs (GIS and remote sensing). The DEV, DSC, EDU and FIN core modules, capstones and EDU/FIN tool labs have been authored. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -293,12 +293,14 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### FIN: Financial technology and digital payments
 
-- [ ] **FIN-C** — Document and test a sandbox checkout with verified webhook handling and reconciliation.
-- [ ] **FIN01** — Payments, wallets, bank transfers, balances and ledgers.
-- [ ] **FIN02** — Payment initiation, asynchronous confirmations and webhooks.
-- [ ] **FIN03** — Idempotency, reconciliation, retries and dispute handling.
-- [ ] **FIN04** — Authentication, fraud prevention, data minimization and applicable compliance overview.
-- [ ] **FIN05** — Sandbox integration, failure testing and customer support flows.
+- [x] **FIN-C** — [Capstone: Audit a Sandbox Checkout and Ledger](tutorials/FIN-C.md) — authored with guided/independent financial examples; provider, classroom and operational verification outstanding.
+- [x] **FIN01** — [Payments, Wallets, Transfers and Ledger Fundamentals](tutorials/FIN01.md) — authored with guided/independent financial examples; provider, classroom and operational verification outstanding.
+- [x] **FIN02** — [Payment Initiation, Redirects, Webhooks and Server Verification](tutorials/FIN02.md) — authored with guided/independent financial examples; provider, classroom and operational verification outstanding.
+- [x] **FIN03** — [Idempotency, Reconciliation, Disputes and Refunds](tutorials/FIN03.md) — authored with guided/independent financial examples; provider, classroom and operational verification outstanding.
+- [x] **FIN04** — [Payment Authentication, Fraud Prevention, Privacy and Compliance Boundaries](tutorials/FIN04.md) — authored with guided/independent financial examples; provider, classroom and operational verification outstanding.
+- [x] **FIN05** — [Sandbox Integration, Failure Injection and Customer Support](tutorials/FIN05.md) — authored with guided/independent financial examples; provider, classroom and operational verification outstanding.
+
+**Prerequisite bridge:** SDE05 and SEC01 are roadmap-only as of this update. Use written BUS04, DBE01, I04 and F06 to orient novices while explicitly noting that a complete secure-software prerequisite has not been independently assessed.
 
 ### GEO: GIS, remote sensing and mapping
 
@@ -626,11 +628,12 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 - [x] **EDU-T03** — [H5P guided lab](tutorials/EDU-T03.md) — authored; actual sandbox execution and novice-accessibility testing pending.
 - [x] **EDU-T04** — [OBS Studio guided lab](tutorials/EDU-T04.md) — authored; actual sandbox execution and novice-accessibility testing pending.
 
-### FIN tool labs (3)
+### FIN tool labs (4)
 
-- [ ] **FIN-T01** — Payment provider sandbox
-- [ ] **FIN-T02** — SQLite / PostgreSQL
-- [ ] **FIN-T03** — Postman / curl
+- [x] **FIN-T01** — [Payment Provider Test Mode](tutorials/FIN-T01.md) — documented tool lab; live test environment and learner validation still pending.
+- [x] **FIN-T02** — [SQLite Balanced Ledger](tutorials/FIN-T02.md) — documented tool lab; live test environment and learner validation still pending.
+- [x] **FIN-T03** — [Postman/curl Local Verification API](tutorials/FIN-T03.md) — documented tool lab; live test environment and learner validation still pending.
+- [x] **FIN-T04** — [LibreOffice Calc Payment Reconciliation](tutorials/FIN-T04.md) — documented tool lab; live test environment and learner validation still pending.
 
 ### GEO tool labs (8)
 

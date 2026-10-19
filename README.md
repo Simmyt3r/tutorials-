@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC and EDU core specializations (including EDU01–EDU05 and EDU-C) are authored, alongside four EDU practical software labs; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU and FIN core specializations are authored, alongside EDU and FIN practical software labs; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -416,3 +416,21 @@ The following 10 EDU files have been authored as Markdown lessons and practical 
 - [EDU-T04: OBS Studio](tutorials/EDU-T04.md)
 
 **Next planned written sequence:** FIN01–FIN05 plus FIN-C for financial technology and digital payments.
+
+
+### Financial technology and digital payments (FIN)
+
+**Ten authored Markdown tutorials**, built for safe, fictional transactions and test-mode tools. These are learning exercises, not bank or payments-provider services. Production deployment would require independent reconciliation, security, privacy, regulatory and operational reviews. **SDE05 and SEC01** from the roadmap remain unwritten; foundational BUS04, DBE01, I04 and F06 may be used as interim bridges while those modules are developed.
+
+- [FIN01: Payments, wallets and balanced ledgers](tutorials/FIN01.md)
+- [FIN02: Payment initiation, webhooks and verification](tutorials/FIN02.md)
+- [FIN03: Idempotency, reconciliation, refunds and disputes](tutorials/FIN03.md)
+- [FIN04: Fraud, authorization and compliance limits](tutorials/FIN04.md)
+- [FIN05: Sandbox and support failure testing](tutorials/FIN05.md)
+- [FIN-C: Sandbox checkout and ledger capstone](tutorials/FIN-C.md)
+- [FIN-T01: Provider test-mode practice](tutorials/FIN-T01.md)
+- [FIN-T02: Executable SQLite double-entry ledger](tutorials/FIN-T02.md)
+- [FIN-T03: Local mock verification API with curl/Postman](tutorials/FIN-T03.md)
+- [FIN-T04: LibreOffice Calc statement reconciliation](tutorials/FIN-T04.md)
+
+**Current status:** Authored and linked. The examples have not been independently classroom-tested or provider-certified. The next publishing batch targets the **GEO (GIS and remote sensing)** pathway.
