@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS and CAR specializations, and CSC01 plus CSC-C are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR and CSC specializations, and DAN01–DAN03 plus DAN-C are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -215,7 +215,16 @@ The full written CAR specialization is authored. Live recruiter/client validatio
 - **[CSC01: Information Representation — Bits, Encodings and Computational Models](tutorials/CSC01.md):** explain how numbers, text and simple images are represented and interpreted.
 - **[CSC-C: Computer Science Capstone](tutorials/CSC-C.md):** capstone specification for an algorithmically interesting program with correctness tests and performance notes.
 
-CSC02–CSC07 remain planned and are required before learners attempt CSC-C.
+The full written CSC specialization is authored: CSC01–CSC07 plus CSC-C. Live learner validation remains pending.
+
+### DAN: Data analysis and business intelligence
+
+- **[DAN01: Good Questions, Data Collection, Quality and Ethics](tutorials/DAN01.md):** define measurable questions, units of observation, quality rules and ethical data boundaries.
+- **[DAN02: Spreadsheet Formulas, Cleaning, Filtering and Pivots](tutorials/DAN02.md):** preserve raw data, document cleaning, audit formulas and verify grouped summaries.
+- **[DAN03: Charts, Storytelling and Dashboards](tutorials/DAN03.md):** select honest visualizations, use meaningful denominators and communicate findings with limitations.
+- **[DAN-C: Data Analysis and BI Capstone](tutorials/DAN-C.md):** capstone specification for a documented, reproducible analysis with actionable findings.
+
+DAN04–DAN06 remain planned and are required before learners attempt DAN-C.
 
 Additional authored workplace/leadership lessons:
 
