@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), and CSC01 plus CSC-C are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), and DAN01–DAN03 plus DAN-C are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next batch:** CSC02–CSC07, DAN-C and DAN01–DAN03 (ten tutorials). Levels 0–3, LRN, DCL, SFT, ACC, AGR, AIA, AIR, BLC, BUS and CAR are fully authored in writing; CSC01 plus CSC-C are authored while CSC02–CSC07 remain pending; formal learner, customer, system and evidence-based validation remain outstanding.
+**New next batch:** DAN04–DAN06, DBE-C and DBE01–DBE06 (ten tutorials). Levels 0–3, LRN, DCL, SFT, ACC, AGR, AIA, AIR, BLC, BUS, CAR and CSC are fully authored in writing; DAN01–DAN03 plus DAN-C are authored while DAN04–DAN06 remain pending; formal learner, stakeholder, system and evidence-based validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -234,21 +234,21 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### CSC: Computer science fundamentals
 
-- [x] **CSC-C** — [Computer science capstone](tutorials/CSC-C.md) — complete algorithm/data-representation capstone specification with correctness, tests, performance and a 100-point rubric; CSC02–CSC07 remain prerequisites.
+- [x] **CSC-C** — [Computer science capstone](tutorials/CSC-C.md) — complete algorithm/data-representation capstone with correctness, tests, performance and a 100-point rubric; live validation remains pending.
 - [x] **CSC01** — [Information representation, bits, encodings and computational models](tutorials/CSC01.md) — complete bits/bytes, binary, Unicode/UTF-8, image representation and toy computational-model lesson; learner validation pending.
-- [ ] **CSC02** — Algorithms, inputs, outputs, correctness and test cases
-- [ ] **CSC03** — Lists, stacks, queues, maps, graphs and data representations
-- [ ] **CSC04** — Time/space complexity and performance intuition
-- [ ] **CSC05** — Decomposition, recursion, abstraction and interfaces
-- [ ] **CSC06** — Operating systems, concurrency, networking and databases in context
-- [ ] **CSC07** — Security, reliability, testing and responsible computing
+- [x] **CSC02** — [Algorithms, inputs, outputs, correctness and test cases](tutorials/CSC02.md) — complete specification, tracing, expected-results-first testing and algorithm-comparison lesson; learner validation pending.
+- [x] **CSC03** — [Lists, stacks, queues, maps, graphs and data representations](tutorials/CSC03.md) — complete operation-driven data-structure choice, trace, invariant and graph-representation lesson; learner validation pending.
+- [x] **CSC04** — [Time/space complexity and performance intuition](tutorials/CSC04.md) — complete input-size, operation-count, growth, benchmark and time/space trade-off lesson; learner validation pending.
+- [x] **CSC05** — [Decomposition, recursion, abstraction and interfaces](tutorials/CSC05.md) — complete responsibility, function-interface, abstraction, base-case and recursion/iteration lesson; learner validation pending.
+- [x] **CSC06** — [Operating systems, concurrency, networking and databases in context](tutorials/CSC06.md) — complete request-path, persistence, race-condition, transaction and failure-layer lesson; learner validation pending.
+- [x] **CSC07** — [Security, reliability, testing and responsible computing](tutorials/CSC07.md) — complete assets, trust-boundaries, failure tests, least-privilege, recovery and responsible-computing lesson; learner validation pending.
 
 ### DAN: Data analysis and BI
 
-- [ ] **DAN-C** — Capstone: produce a documented analysis with actionable findings.
-- [ ] **DAN01** — Good questions, data collection, quality and ethics.
-- [ ] **DAN02** — Spreadsheet formulas, cleaning, filtering and pivots.
-- [ ] **DAN03** — Charts, storytelling and dashboards.
+- [x] **DAN-C** — [Data analysis and BI capstone](tutorials/DAN-C.md) — complete reproducible analysis capstone specification with data quality, verification, honest visualization, recommendations and a 100-point rubric; DAN04–DAN06 remain prerequisites.
+- [x] **DAN01** — [Good questions, data collection, quality and ethics](tutorials/DAN01.md) — complete question-first, unit-of-observation, quality, missingness, privacy and bias lesson; learner validation pending.
+- [x] **DAN02** — [Spreadsheet formulas, cleaning, filtering and pivots](tutorials/DAN02.md) — complete raw-preservation, cleaning, formula, filtering, pivot and change-log lesson; learner validation pending.
+- [x] **DAN03** — [Charts, storytelling and dashboards](tutorials/DAN03.md) — complete chart selection, scales, denominators, accessibility, dashboard hierarchy and cautious storytelling lesson; learner validation pending.
 - [ ] **DAN04** — Descriptive statistics, sampling and misleading comparisons.
 - [ ] **DAN05** — SQL basics and relational data.
 - [ ] **DAN06** — Reproducible reporting and business recommendations.
@@ -849,7 +849,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 | --- | ---: | ---: |
 | Absolute-zero ICT, technology foundation and exploration | 46 | 46 |
 | Cross-cutting learning, literacy and soft-skills modules | 52 | 52 |
-| Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 45 |
+| Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 55 |
 | Named hands-on software tool tutorials | 206 | 0 |
 | DFD series | 5 | 5 |
 | **Total specialties represented** | **37 tracks** | Not equivalent to published lessons |
