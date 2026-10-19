@@ -166,7 +166,7 @@ Do not mark mastery if the learner knowingly ignores a serious avoidable harm, f
 ## 15. Next step
 
 **Previous / related:** [DCL07: Verify AI-Generated and Synthetic Media](DCL07.md)  
-**Next:** **DCL-G: Evidence-Based Digital Judgement Gate**  
+**Next:** [DCL-G: Evidence-Based Digital Judgement Gate](DCL-G.md)  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
