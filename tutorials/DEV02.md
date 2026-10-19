@@ -26,13 +26,7 @@ flowchart LR
   Build --> Review[Human approval before release]
 ~~~
 
-**Text alternative:** flowchart LR
-  Change[Proposed change]  leads to  CI[Automated tests and reviews]
-  CI  leads to  Gate{All required checks pass?}
-  Gate  leads to |No| Fix[Correct code or dependency]
-  Fix  leads to  CI
-  Gate  leads to |Yes| Build[Build and identify artifact]
-  Build  leads to  Review[Human approval before release].
+**Text alternative:** Run checks after a proposed change. Failed checks return for correction, while passing checks lead to a versioned artifact and a human release decision.
 
 ## 3. Key vocabulary
 

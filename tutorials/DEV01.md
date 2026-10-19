@@ -25,12 +25,7 @@ flowchart LR
   Decision -->|No| Work
 ~~~
 
-**Text alternative:** flowchart LR
-  Work[Development: make a change]  leads to  PR[Review and CI]
-  PR  leads to  Stage[Test environment: verify]
-  Stage  leads to  Decision{Release approved?}
-  Decision  leads to |Yes| Prod[Production: controlled release]
-  Decision  leads to |No| Work.
+**Text alternative:** Make a development change, review it and run checks, verify it in a separate test environment, then approve a controlled release or return the change for correction.
 
 ## 3. Key vocabulary
 
@@ -85,7 +80,7 @@ __pycache__/
 .venv/
 ~~~
 
-6. Create `.env.example` containing `DEMO_API_TOKEN=replace-me`. **Do not create, print, or commit a real key**. Run `git status --short` to confirm only intended files are staged.
+6. Create `.env.example` containing `DEMO_API_TOKEN=replace-me`. **Do not create, print, or commit a real key**. Run `git add .gitignore .env.example`, check `git status --short` to ensure only intended files are staged, then run `git commit -m "docs: document safe local configuration"`.
 
 **Checkpoint:** The commit history records both demo versions; the release record identifies the actual commit; configuration is represented only by placeholders.
 

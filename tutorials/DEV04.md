@@ -26,13 +26,7 @@ flowchart TD
   Verify --> Learn[Timeline and improvement]
 ~~~
 
-**Text alternative:** flowchart TD
-  Signal[Logs and metrics]  leads to  Detect{Threshold breached?}
-  Detect  leads to |No| Review[Review trends]
-  Detect  leads to |Yes| Triage[Confirm impact and affected users]
-  Triage  leads to  Mitigate[Contain and restore service]
-  Mitigate  leads to  Verify[Check health and data]
-  Verify  leads to  Learn[Timeline and improvement].
+**Text alternative:** Use logs and metrics to decide whether an alert is justified, identify affected users, mitigate the incident, verify recovery and record improvements.
 
 ## 3. Key vocabulary
 

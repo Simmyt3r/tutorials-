@@ -27,14 +27,7 @@ flowchart LR
   Decision -->|Yes| Record[Record build and test evidence]
 ~~~
 
-**Text alternative:** flowchart LR
-  Source[Reviewed source]  leads to  Image[Build image]
-  Image  leads to  Container[Local container]
-  Port[127.0.0.1 host port]  leads to  Container
-  Container  leads to  Check[HTTP smoke check]
-  Check  leads to  Decision{Correct version?}
-  Decision  leads to |No| Stop[Stop and inspect image/config]
-  Decision  leads to |Yes| Record[Record build and test evidence].
+**Text alternative:** Build an image from reviewed source, run it in a local container, test through a loopback-only port, and record success or investigate failures.
 
 ## 3. Key vocabulary
 

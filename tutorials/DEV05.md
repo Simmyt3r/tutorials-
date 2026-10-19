@@ -27,14 +27,7 @@ flowchart TD
   Test --> Review[Document incident and approved next change]
 ~~~
 
-**Text alternative:** flowchart TD
-  Detect[Failed release or recovery trigger]  leads to  Stop[Stop rollout and preserve evidence]
-  Stop  leads to  Decide{Is rollback safe for data?}
-  Decide  leads to |Yes| Revert[Restore approved known-good version]
-  Decide  leads to |No| Forward[Review compatible fix-forward plan]
-  Revert  leads to  Test[Verify smoke checks and data integrity]
-  Forward  leads to  Test
-  Test  leads to  Review[Document incident and approved next change].
+**Text alternative:** After a failed release, stop rollout and preserve evidence, choose a data-compatible rollback or reviewed fix-forward, verify the result and record the incident.
 
 ## 3. Key vocabulary
 
