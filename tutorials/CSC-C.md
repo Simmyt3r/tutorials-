@@ -140,10 +140,10 @@ Do not pass if:
 
 ## 11. Completion
 
-**Previous required modules:** CSC01–CSC07  
+**Previous required modules:** [CSC01](CSC01.md) → [CSC02](CSC02.md) → [CSC03](CSC03.md) → [CSC04](CSC04.md) → [CSC05](CSC05.md) → [CSC06](CSC06.md) → [CSC07](CSC07.md)  
 **Next:** Advanced software, data, algorithms or systems specialization  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
 
-**Editorial status:** Complete written CSC capstone specification with correctness, data representation, testing, performance and explanation requirements plus a 100-point rubric. CSC02–CSC07 and live learner validation remain pending prerequisites.
+**Editorial status:** Complete written CSC capstone specification with correctness, data representation, testing, performance and explanation requirements plus a 100-point rubric. Live learner validation remains pending.
