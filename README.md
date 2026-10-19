@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), and LRN-G with LRN01–LRN06 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN strand (LRN-G and LRN01–LRN08), and DCL01–DCL08 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -97,7 +97,20 @@ The complete Level 3 sampler sequence, E01–E13 plus EG, is now authored. Class
 - **[LRN05: Recall, Spacing and Interleaving](tutorials/LRN05.md):** revisit skills later, use different data and reduce dependence on the original steps.
 - **[LRN06: Read Unfamiliar Explanations](tutorials/LRN06.md):** annotate unfamiliar technical material, identify prerequisite gaps and ask precise questions.
 
-LRN-G and LRN01–LRN06 are authored; LRN07–LRN08 remain planned.
+The complete LRN strand, LRN-G and LRN01–LRN08, is authored. Live learner validation remains pending.
+
+### Digital citizenship and critical media literacy
+
+- **[DCL01: Claim, Opinion, Advertisement or Fact?](tutorials/DCL01.md):** classify statements and identify the evidence needed before treating a claim as fact.
+- **[DCL02: Evaluate Website Purpose, Source and Date](tutorials/DCL02.md):** compare publishers, purpose, currency and evidence trails.
+- **[DCL03: Manipulation, False Urgency and Misleading Media](tutorials/DCL03.md):** detect clickbait/manipulation and verify context before sharing.
+- **[DCL04: Copyright, Citation, Licensing and Attribution](tutorials/DCL04.md):** distinguish citation from permission and credit reusable media responsibly.
+- **[DCL05: Respectful Online Conduct, Consent and Boundaries](tutorials/DCL05.md):** handle sharing, disagreement, privacy and escalation respectfully.
+- **[DCL06: Association, Correlation, Causation and Uncertainty](tutorials/DCL06.md):** critique misleading graphs and causal claims.
+- **[DCL07: Verify AI-Generated and Synthetic Media](tutorials/DCL07.md):** use provenance, context and corroboration instead of brittle visual guesses.
+- **[DCL08: Technology Consequences and Ethical Impact](tutorials/DCL08.md):** examine stakeholder, privacy, accessibility, safety, abuse and environmental impacts.
+
+DCL01–DCL08 are authored. DCL-G, the evidence-based digital judgement gate, remains planned.
 - **[TODO.md](TODO.md):** full production checklist for foundational lessons, all 37 specialties, software tools and remaining lesson production.
 - **[TUTORIAL_TEMPLATE.md](TUTORIAL_TEMPLATE.md):** mandatory beginner-friendly structure for every future tutorial file.
 
