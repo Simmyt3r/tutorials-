@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), and DAN01–DAN03 plus DAN-C are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and DEV-C are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next batch:** DAN04–DAN06, DBE-C and DBE01–DBE06 (ten tutorials). Levels 0–3, LRN, DCL, SFT, ACC, AGR, AIA, AIR, BLC, BUS, CAR and CSC are fully authored in writing; DAN01–DAN03 plus DAN-C are authored while DAN04–DAN06 remain pending; formal learner, stakeholder, system and evidence-based validation remain outstanding.
+**New next batch:** DEV01–DEV05, DSC-C and DSC01–DSC04 (ten tutorials). Levels 0–3, LRN, DCL, SFT, ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE are fully authored in writing; DEV-C is authored while DEV01–DEV05 remain pending; formal learner, stakeholder, system and evidence-based validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -245,26 +245,26 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### DAN: Data analysis and BI
 
-- [x] **DAN-C** — [Data analysis and BI capstone](tutorials/DAN-C.md) — complete reproducible analysis capstone specification with data quality, verification, honest visualization, recommendations and a 100-point rubric; DAN04–DAN06 remain prerequisites.
+- [x] **DAN-C** — [Data analysis and BI capstone](tutorials/DAN-C.md) — complete reproducible analysis capstone with data quality, verification, honest visualization, recommendations and a 100-point rubric; live learner/stakeholder validation remains pending.
 - [x] **DAN01** — [Good questions, data collection, quality and ethics](tutorials/DAN01.md) — complete question-first, unit-of-observation, quality, missingness, privacy and bias lesson; learner validation pending.
 - [x] **DAN02** — [Spreadsheet formulas, cleaning, filtering and pivots](tutorials/DAN02.md) — complete raw-preservation, cleaning, formula, filtering, pivot and change-log lesson; learner validation pending.
 - [x] **DAN03** — [Charts, storytelling and dashboards](tutorials/DAN03.md) — complete chart selection, scales, denominators, accessibility, dashboard hierarchy and cautious storytelling lesson; learner validation pending.
-- [ ] **DAN04** — Descriptive statistics, sampling and misleading comparisons.
-- [ ] **DAN05** — SQL basics and relational data.
-- [ ] **DAN06** — Reproducible reporting and business recommendations.
+- [x] **DAN04** — [Descriptive statistics, sampling and misleading comparisons](tutorials/DAN04.md) — complete mean/median/rates, sampling, bias, comparability and misleading-summary lesson; learner validation pending.
+- [x] **DAN05** — [SQL basics and relational data](tutorials/DAN05.md) — complete keys, SELECT/WHERE, aggregates, GROUP BY, joins, cardinality and verification lesson; learner validation pending.
+- [x] **DAN06** — [Reproducible reporting and business recommendations](tutorials/DAN06.md) — complete lineage, parameters, reproducibility, recommendations, uncertainty and next-measurement lesson; learner validation pending.
 
 ### DBE: Database administration and data engineering
 
-- [ ] **DBE-C** — Move a small public or synthetic dataset through a validated, restartable pipeline.
-- [ ] **DBE01** — Entities, tables, primary keys, relationships and normalization.
-- [ ] **DBE02** — SQL create/read/update/delete and joins on invented practice data.
-- [ ] **DBE03** — Import, clean, transform and validate datasets.
-- [ ] **DBE04** — Database permissions, indexes, backups and migrations.
-- [ ] **DBE05** — Introductory ETL/ELT, pipelines, scheduling, observability and failure recovery.
+- [x] **DBE-C** — [Validated restartable data pipeline capstone](tutorials/DBE-C.md) — complete schema, staging, validation, permissions, restore, observability and failure-recovery capstone with a 100-point rubric; live system validation pending.
+- [x] **DBE01** — [Entities, tables, primary keys, relationships and normalization](tutorials/DBE01.md) — complete entity/key/relationship, junction-table, anomaly and practical-normalization lesson; learner validation pending.
+- [x] **DBE02** — [SQL create/read/update/delete and joins on invented practice data](tutorials/DBE02.md) — complete constraints, CRUD, safe UPDATE/DELETE, joins, transactions and rollback lesson; learner validation pending.
+- [x] **DBE03** — [Import, clean, transform and validate datasets](tutorials/DBE03.md) — complete staging, profiling, transformation, quarantine, validation and idempotent-import lesson; learner validation pending.
+- [x] **DBE04** — [Database permissions, indexes, backups and migrations](tutorials/DBE04.md) — complete least-privilege, index reasoning, backup/restore and reversible-migration lesson; learner validation pending.
+- [x] **DBE05** — [ETL/ELT, pipelines, scheduling, observability and failure recovery](tutorials/DBE05.md) — complete staged pipeline, checkpoint, idempotency, logging, retry and recovery lesson; learner validation pending.
 
 ### DEV: DevOps, DevSecOps and reliability engineering
 
-- [ ] **DEV-C** — Deploy, monitor, break safely in a lab, and recover a small service.
+- [x] **DEV-C** — [DevOps and reliability capstone](tutorials/DEV-C.md) — complete isolated deployment, monitoring, controlled-failure, rollback/restore and incident-review capstone specification; DEV01–DEV05 remain prerequisites.
 - [ ] **DEV01** — Environments, source control, release lifecycle and secrets.
 - [ ] **DEV02** — CI checks, dependency safety and artifact verification.
 - [ ] **DEV03** — Containers, infrastructure configuration and safe deployment.
@@ -849,7 +849,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 | --- | ---: | ---: |
 | Absolute-zero ICT, technology foundation and exploration | 46 | 46 |
 | Cross-cutting learning, literacy and soft-skills modules | 52 | 52 |
-| Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 55 |
+| Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 65 |
 | Named hands-on software tool tutorials | 206 | 0 |
 | DFD series | 5 | 5 |
 | **Total specialties represented** | **37 tracks** | Not equivalent to published lessons |
