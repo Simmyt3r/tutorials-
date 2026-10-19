@@ -1161,7 +1161,7 @@ These are **cross-cutting foundations**, not a new specialization. They are deli
 
 **Dependencies:** Z03 → LRN01; Z04 → LRN02; I01 → LRN03; I11 → LRN04; F01 → LRN05; F12 → LRN06; FG → LRN07 → LRN08. LRN-G uses evidence from the learner's primary path. Recovery is not punishment; learners may repeat and re-enter at a comfortable pace.
 
-**Authored learner-support modules:** [LRN-G: Study Independence Gate](tutorials/LRN-G.md), [LRN01](tutorials/LRN01.md), [LRN02](tutorials/LRN02.md), [LRN03](tutorials/LRN03.md), [LRN04](tutorials/LRN04.md), [LRN05](tutorials/LRN05.md) and [LRN06](tutorials/LRN06.md). LRN07–LRN08 remain planned; live learner validation remains outstanding.
+**Authored learner-support modules:** [LRN-G: Study Independence Gate](tutorials/LRN-G.md), [LRN01](tutorials/LRN01.md), [LRN02](tutorials/LRN02.md), [LRN03](tutorials/LRN03.md), [LRN04](tutorials/LRN04.md), [LRN05](tutorials/LRN05.md), [LRN06](tutorials/LRN06.md), [LRN07](tutorials/LRN07.md) and [LRN08](tutorials/LRN08.md). The full written LRN strand is authored; live learner validation remains outstanding.
 
 ### Digital citizenship and media reasoning: DCL
 
@@ -1180,6 +1180,8 @@ Teaching people to search the internet is not enough; they must learn what deser
 | **DCL-G** | L3 onward | Evidence-based digital judgement | Investigate a fictional claim, cite sources and communicate an appropriately uncertain conclusion |
 
 **Dependencies:** I03 + I10 → DCL01 → DCL02; F04 + F10 → DCL03 → DCL04 → DCL05 → DCL06 → DCL07 → DCL08. Gate DCL-G requires DCL01–DCL07. DCL08 is then reinforced in advanced projects.
+
+**Authored DCL lessons:** [DCL01](tutorials/DCL01.md) → [DCL02](tutorials/DCL02.md) → [DCL03](tutorials/DCL03.md) → [DCL04](tutorials/DCL04.md) → [DCL05](tutorials/DCL05.md) → [DCL06](tutorials/DCL06.md) → [DCL07](tutorials/DCL07.md) → [DCL08](tutorials/DCL08.md). DCL-G remains planned; live learner validation remains outstanding.
 
 ## 16. Soft skills are a mandatory parallel learning strand
 
