@@ -3,11 +3,11 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the complete LRN strand, the complete DCL strand (DCL01–DCL08 plus DCL-G), and SFT01–SFT08 plus SFT-G1 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, and SFT01–SFT17 plus SFT-G1 and SFT-G2 are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
 ## Publishing order and immediate action list
 
-**New next batch:** SFT09–SFT16, SFT-G2 and SFT17 (ten tutorials). Levels 0–3, LRN and DCL are fully authored; SFT01–SFT08 plus SFT-G1 are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
+**New next batch:** SFT18–SFT22, SFT-G3 and SFT23–SFT26 (ten tutorials). Levels 0–3, LRN and DCL are fully authored; SFT01–SFT17 plus SFT-G1 and SFT-G2 are authored; formal novice pilots, device-specific tests and evidence-based release reviews are outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -131,7 +131,7 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 - [ ] **SFT-C** — Professional soft-skills capstone
 - [x] **SFT-G1** — [Foundation soft-skills gate](tutorials/SFT-G1.md) — complete observed shared-file gate covering roles, listening, help-seeking, respect, responsibility and reliability; classroom validation pending.
-- [ ] **SFT-G2** — General foundation gate
+- [x] **SFT-G2** — [General foundation soft-skills gate](tutorials/SFT-G2.md) — complete observed paired community-problem gate covering evidence, options, role-sharing, feedback and revision; classroom validation pending.
 - [ ] **SFT-G3** — Exploration gate
 - [x] **SFT01** — [Self-expression and asking for help](tutorials/SFT01.md) — complete goal/observation/request/retry communication lesson with accessible response modes; learner validation pending.
 - [x] **SFT02** — [Active listening](tutorials/SFT02.md) — complete paraphrase, clarification and confirmation lesson without personality or eye-contact scoring; learner validation pending.
@@ -141,15 +141,15 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 - [x] **SFT06** — [Time awareness and reliability](tutorials/SFT06.md) — complete realistic commitment, blocker update, renegotiation and closeout lesson; learner validation pending.
 - [x] **SFT07** — [Clear oral, written and visual communication](tutorials/SFT07.md) — complete audience, structure, plain-language, visual and teach-back lesson; learner validation pending.
 - [x] **SFT08** — [Critical thinking and evidence](tutorials/SFT08.md) — complete claim, evidence, assumptions, alternatives, counterevidence and uncertainty lesson; learner validation pending.
-- [ ] **SFT09** — Practical problem-solving
-- [ ] **SFT10** — Creative thinking
-- [ ] **SFT11** — Emotional awareness and self-regulation
-- [ ] **SFT12** — Collaboration and role clarity
-- [ ] **SFT13** — Constructive feedback
-- [ ] **SFT14** — Receiving correction and improving work
-- [ ] **SFT15** — Decision-making and prioritization
-- [ ] **SFT16** — Personal organization and initiative
-- [ ] **SFT17** — Professional writing and messaging
+- [x] **SFT09** — [Practical problem-solving](tutorials/SFT09.md) — complete problem, constraints, options, trade-offs and decision-evidence lesson; learner validation pending.
+- [x] **SFT10** — [Creative thinking](tutorials/SFT10.md) — complete divergent/convergent thinking, reframing, prototype and experiment lesson; learner validation pending.
+- [x] **SFT11** — [Emotional awareness and self-regulation](tutorials/SFT11.md) — complete frustration-awareness, safe coping, break/support and return-to-task lesson; learner validation pending.
+- [x] **SFT12** — [Collaboration and role clarity](tutorials/SFT12.md) — complete shared-goal, role, dependency, contribution and handoff lesson; learner validation pending.
+- [x] **SFT13** — [Constructive feedback](tutorials/SFT13.md) — complete criterion, evidence, impact, action and prioritization lesson; learner validation pending.
+- [x] **SFT14** — [Receiving correction and improving work](tutorials/SFT14.md) — complete feedback evaluation, clarification, revision and change-note lesson; learner validation pending.
+- [x] **SFT15** — [Decision-making and prioritization](tutorials/SFT15.md) — complete urgency, importance, impact, dependencies, trade-offs and reprioritization lesson; learner validation pending.
+- [x] **SFT16** — [Personal organization and initiative](tutorials/SFT16.md) — complete deliverable, task breakdown, progress, scope, blocker and closeout lesson; learner validation pending.
+- [x] **SFT17** — [Professional writing and messaging](tutorials/SFT17.md) — complete status, action, owner, deadline, tone and follow-up lesson; learner validation pending.
 - [ ] **SFT18** — Presentation and explanation
 - [ ] **SFT19** — Collaboration across differences
 - [ ] **SFT20** — Conflict resolution and difficult conversations
@@ -848,7 +848,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 | Workstream | Checklist entries | Published now |
 | --- | ---: | ---: |
 | Absolute-zero ICT, technology foundation and exploration | 46 | 46 |
-| Cross-cutting learning, literacy and soft-skills modules | 52 | 27 |
+| Cross-cutting learning, literacy and soft-skills modules | 52 | 37 |
 | Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 0 |
 | Named hands-on software tool tutorials | 206 | 0 |
 | DFD series | 5 | 5 |
