@@ -1229,7 +1229,7 @@ Teaching people to search the internet is not enough; they must learn what deser
 
 **Preconditions:** F01 + F12 → SFT07, SFT09, SFT12, SFT13, SFT14, SFT16; F04 + DCL02 → SFT08; F08 + F09 → SFT10; SFT01–SFT06 → SFT11; F11 → SFT15. SFT-G2 uses SFT07–SFT16. Behavioural accommodations must preserve the task's outcome rather than a single performance style.
 
-**Authored SFT modules:** [SFT01](tutorials/SFT01.md) → [SFT02](tutorials/SFT02.md) → [SFT03](tutorials/SFT03.md) → [SFT04](tutorials/SFT04.md) → [SFT05](tutorials/SFT05.md) → [SFT06](tutorials/SFT06.md) → [SFT-G1](tutorials/SFT-G1.md) → [SFT07](tutorials/SFT07.md) → [SFT08](tutorials/SFT08.md). SFT09 onward and later gates remain planned; live learner validation remains outstanding.
+**Authored SFT modules:** [SFT01](tutorials/SFT01.md) → [SFT02](tutorials/SFT02.md) → [SFT03](tutorials/SFT03.md) → [SFT04](tutorials/SFT04.md) → [SFT05](tutorials/SFT05.md) → [SFT06](tutorials/SFT06.md) → [SFT-G1](tutorials/SFT-G1.md) → [SFT07](tutorials/SFT07.md) → [SFT08](tutorials/SFT08.md) → [SFT09](tutorials/SFT09.md) → [SFT10](tutorials/SFT10.md) → [SFT11](tutorials/SFT11.md) → [SFT12](tutorials/SFT12.md) → [SFT13](tutorials/SFT13.md) → [SFT14](tutorials/SFT14.md) → [SFT15](tutorials/SFT15.md) → [SFT16](tutorials/SFT16.md) → [SFT-G2](tutorials/SFT-G2.md) → [SFT17](tutorials/SFT17.md). Stage B is complete in writing and Stage C has begun; live learner validation remains outstanding.
 
 ### SFT Stage C: Workplace readiness and community interaction (L3)
 
