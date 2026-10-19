@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), and E01 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), and E01–E11 are authored; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -74,8 +74,18 @@ The complete Level 2 sequence, F01–F12 plus FG, is now authored. Classroom and
 ### Level 3: Field Samplers
 
 - **[E01: Web Development Sampler](tutorials/E01.md):** build a small offline HTML/CSS personal page and reflect on whether web development is a good specialization fit.
+- **[E02: Software Development Sampler](tutorials/E02.md):** translate a requirement into pseudocode/code, test boundaries and debug a tiny program.
+- **[E03: Data Analysis Sampler](tutorials/E03.md):** clean synthetic data, calculate summaries, build an honest chart and state limitations.
+- **[E04: Graphic and Visual Design Sampler](tutorials/E04.md):** work from a brief to sketches, a logo concept and an accessible flyer.
+- **[E05: Artificial Intelligence Sampler](tutorials/E05.md):** design a narrow AI task, test expected answers, fact-check output and document privacy/fallback.
+- **[E06: Business and Entrepreneurship Sampler](tutorials/E06.md):** turn customer evidence into a value proposition, simple economics and a tiny validation pilot.
+- **[E07: Cybersecurity Sampler](tutorials/E07.md):** identify assets, threats, vulnerabilities and controls in an authorized fictional environment.
+- **[E08: Networks and Cloud Sampler](tutorials/E08.md):** draw a device-to-service topology and reason about DNS, routing, cloud dependencies and failures.
+- **[E09: Mobile Applications Sampler](tutorials/E09.md):** sketch a phone-app workflow, model states and permissions, then test the prototype with another user.
+- **[E10: Maps and Environmental Data Sampler](tutorials/E10.md):** map locations, use layers/legends, interpret a simple thematic pattern and communicate accuracy/privacy.
+- **[E11: Media and Content Production Sampler](tutorials/E11.md):** storyboard, edit, caption and verify a short educational clip using lawful media.
 
-E01 is authored; E02–EG remain planned.
+E01–E11 are authored; E12, E13 and EG remain planned.
 - **[TODO.md](TODO.md):** full production checklist for foundational lessons, all 37 specialties, software tools and remaining lesson production.
 - **[TUTORIAL_TEMPLATE.md](TUTORIAL_TEMPLATE.md):** mandatory beginner-friendly structure for every future tutorial file.
 
@@ -92,7 +102,7 @@ cd tutorials-
 
 There is no application to install, build, or run. To work through an available Markdown tutorial:
 
-1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md), [Z03](tutorials/Z03.md), [Z04](tutorials/Z04.md), [Z05](tutorials/Z05.md), [Z06](tutorials/Z06.md) and [ZG](tutorials/ZG.md), then take [I01](tutorials/I01.md), [I02](tutorials/I02.md), [I03](tutorials/I03.md), [I04](tutorials/I04.md), [I05](tutorials/I05.md), [I06](tutorials/I06.md), [I07](tutorials/I07.md), [I08](tutorials/I08.md), [I09](tutorials/I09.md), [I10](tutorials/I10.md), [I11](tutorials/I11.md), [IG](tutorials/IG.md), then continue through [F01](tutorials/F01.md)–[F12](tutorials/F12.md), take [FG](tutorials/FG.md), and sample [E01](tutorials/E01.md). To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
+1. If you are a complete beginner, start with [Z01](tutorials/Z01.md), then [Z02](tutorials/Z02.md), [Z03](tutorials/Z03.md), [Z04](tutorials/Z04.md), [Z05](tutorials/Z05.md), [Z06](tutorials/Z06.md) and [ZG](tutorials/ZG.md), then take [I01](tutorials/I01.md), [I02](tutorials/I02.md), [I03](tutorials/I03.md), [I04](tutorials/I04.md), [I05](tutorials/I05.md), [I06](tutorials/I06.md), [I07](tutorials/I07.md), [I08](tutorials/I08.md), [I09](tutorials/I09.md), [I10](tutorials/I10.md), [I11](tutorials/I11.md), [IG](tutorials/IG.md), then continue through [F01](tutorials/F01.md)–[F12](tutorials/F12.md), take [FG](tutorials/FG.md), and sample [E01](tutorials/E01.md) through [E11](tutorials/E11.md). To study systems analysis, start with [DFD01](tutorials/DFD01.md) and continue through [DFD05](tutorials/DFD05.md).
 2. Read the objectives, prerequisites and practical demonstration.
 3. Follow diagrams, complete the guided exercise and attempt the independent task.
 4. Compare your results with the answer key and assessment rubric.
