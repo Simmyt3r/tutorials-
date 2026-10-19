@@ -156,10 +156,10 @@ Do not pass if the learner:
 
 ## 12. Completion
 
-**Previous required modules:** AIA01–AIA05  
+**Previous required modules:** [AIA01](AIA01.md) → [AIA02](AIA02.md) → [AIA03](AIA03.md) → [AIA04](AIA04.md) → [AIA05](AIA05.md)  
 **Next:** Advanced AI integration/evaluation or AIR track after prerequisites  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
 
-**Editorial status:** Complete written Applied AI capstone specification with grounded workflow, expected-behavior-first testing, safety/governance review, human fallback and a 100-point rubric. AIA03–AIA05 and live system validation remain pending prerequisites.
+**Editorial status:** Complete written Applied AI capstone specification with grounded workflow, expected-behavior-first testing, safety/governance review, human fallback and a 100-point rubric. Live system validation remains pending.
