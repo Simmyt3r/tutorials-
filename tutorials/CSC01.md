@@ -165,7 +165,7 @@ Do not mark mastery if the learner consistently treats encoded representation as
 ## 15. Next step
 
 **Previous / related:** CSC entry bridge: F02 + F03 + SDE02  
-**Next:** **CSC02: Algorithms, Inputs, Outputs, Correctness and Test Cases**  
+**Next:** [CSC02: Algorithms, Inputs, Outputs, Correctness and Test Cases](CSC02.md)  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
