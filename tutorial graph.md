@@ -172,7 +172,7 @@ A learner may study independent modules side by side; the **gate** verifies the 
 
 **Prerequisite:** FG. This is the field-sampling stage: short, practical experiences, **not** full professional training.
 
-**Authored Level 3 samplers:** [E01: Web Development](tutorials/E01.md). **Classroom validation remains outstanding.** E02–EG remain planned.
+**Authored Level 3 samplers:** [E01: Web Development](tutorials/E01.md) → [E02: Software Development](tutorials/E02.md) → [E03: Data Analysis](tutorials/E03.md) → [E04: Graphic and Visual Design](tutorials/E04.md) → [E05: Artificial Intelligence](tutorials/E05.md) → [E06: Business and Entrepreneurship](tutorials/E06.md) → [E07: Cybersecurity](tutorials/E07.md) → [E08: Networks and Cloud](tutorials/E08.md) → [E09: Mobile Applications](tutorials/E09.md) → [E10: Maps and Environmental Data](tutorials/E10.md) → [E11: Media and Content Production](tutorials/E11.md). **Classroom validation remains outstanding.** E12, E13 and EG remain planned.
 
 | ID | Field sampler | First thing to build or do | Connects to |
 | --- | --- | --- | --- |
