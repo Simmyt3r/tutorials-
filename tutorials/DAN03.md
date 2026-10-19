@@ -169,7 +169,7 @@ Do not mark mastery if the learner knowingly manipulates a chart to mislead, hid
 ## 15. Next step
 
 **Previous / related:** [DAN02: Spreadsheet Formulas, Cleaning, Filtering and Pivots](DAN02.md)  
-**Next:** **DAN04: Descriptive Statistics, Sampling and Misleading Comparisons**  
+**Next:** [DAN04: Descriptive Statistics, Sampling and Misleading Comparisons](DAN04.md)  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)
 
 ---
