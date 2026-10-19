@@ -276,7 +276,7 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 **Chain:** E03 + F04 → DAN01 → DAN02 → DAN03 → DAN04 → DAN05 → DAN06 → DAN-C.
 
-**Authored DAN items:** [DAN01](tutorials/DAN01.md) → [DAN02](tutorials/DAN02.md) → [DAN03](tutorials/DAN03.md), plus the authored [DAN-C](tutorials/DAN-C.md) capstone specification. DAN04–DAN06 remain planned and required before the capstone; live learner/stakeholder validation remains outstanding.
+**Authored DAN sequence:** [DAN01](tutorials/DAN01.md) → [DAN02](tutorials/DAN02.md) → [DAN03](tutorials/DAN03.md) → [DAN04](tutorials/DAN04.md) → [DAN05](tutorials/DAN05.md) → [DAN06](tutorials/DAN06.md) → [DAN-C](tutorials/DAN-C.md). The full written DAN specialization is authored; live learner/stakeholder validation remains outstanding.
 
 ### DSC: Data science
 
@@ -606,6 +606,8 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **DBE-C:** Move a small public or synthetic dataset through a validated, restartable pipeline.
 - **Sequence:** DAN05 + SDE03 → DBE01 → DBE02 → DBE03 → DBE04 → DBE05 → DBE-C.
 
+**Authored DBE sequence:** [DBE01](tutorials/DBE01.md) → [DBE02](tutorials/DBE02.md) → [DBE03](tutorials/DBE03.md) → [DBE04](tutorials/DBE04.md) → [DBE05](tutorials/DBE05.md) → [DBE-C](tutorials/DBE-C.md). The full written DBE specialization is authored; live learner/system validation remains outstanding.
+
 ### RES: Research methods and academic computing
 - **RES01:** Research questions, hypotheses, variables and study design.
 - **RES02:** Finding, judging, citing and organizing credible literature.
@@ -719,6 +721,8 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **DEV05:** Rollbacks, disaster recovery drills and change control.
 - **DEV-C:** Deploy, monitor, break safely in a lab, and recover a small service.
 - **Sequence:** NET04 + SEC03 + SDE04 → DEV01 → DEV02 → DEV03 → DEV04 → DEV05 → DEV-C.
+
+**Authored DEV item:** [DEV-C](tutorials/DEV-C.md) capstone specification. DEV01–DEV05 remain planned and required before the capstone; live lab validation remains outstanding.
 
 ### CAR: Careers, freelancing and professional effectiveness
 - **CAR01:** Interests, transferable skills, work ethics and realistic pathways.
