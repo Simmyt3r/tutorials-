@@ -420,7 +420,7 @@ The following 10 EDU files have been authored as Markdown lessons and practical 
 
 ### Financial technology and digital payments (FIN)
 
-**Ten authored Markdown tutorials**, built for safe, fictional transactions and test-mode tools. These are learning exercises, not bank or payments-provider services. Production deployment would require independent reconciliation, security, privacy, regulatory and operational reviews. **SDE05 and SEC01** from the roadmap remain unwritten; foundational BUS04, DBE01, I04 and F06 may be used as interim bridges while those modules are developed.
+**Ten authored Markdown tutorials**, built for safe, fictional transactions and test-mode tools. These are learning exercises, not bank or payments-provider services. Production deployment would require independent reconciliation, security, privacy, regulatory and operational reviews. **SDE05 and SEC01** have since been authored (not classroom-certified); foundational BUS04, DBE01, I04 and F06 may be used as interim bridges while those modules are developed.
 
 - [FIN01: Payments, wallets and balanced ledgers](tutorials/FIN01.md)
 - [FIN02: Payment initiation, webhooks and verification](tutorials/FIN02.md)
@@ -466,7 +466,7 @@ Fifteen authored Markdown lessons, including all seven GEO core/capstone files a
 
 **Graphic design foundation:** [GRA01: Graphic Composition and Hierarchy](tutorials/GRA01.md). GRA02–GRA05/GRA-C and graphics tool labs remain planned.
 
-**Repository inventory:** 334 Markdown tutorial files under tutorials/ as of October 20, 2026, after 25 additional office, product-management, QA and research lessons. Authored content is **not equivalent to novice-tested or production-ready software**. Prerequisite bridges must be checked against the current repository: GRA03 and OPS03 are now authored, while SDE02 and WEB02 remain planned. Use the authored introductory modules as appropriate; do not claim missing prerequisite mastery.
+**Repository inventory (historical batch):** 334 Markdown tutorial files under tutorials/ before the new RES/SDE/SEC batch, as of October 20, 2026, after 25 additional office, product-management, QA and research lessons. Authored content is **not equivalent to novice-tested or production-ready software**. Prerequisite bridges must be checked against the current repository: GRA03 and OPS03 are now authored, while WEB02 remains planned; SDE02 is now authored. Use the authored introductory modules as appropriate; do not claim missing prerequisite mastery.
 
 
 ### Graphic design, UX/UI and digital media (25 new Markdown lessons)
@@ -496,7 +496,7 @@ All 25 have a Mermaid process diagram with a text alternative, a sequenced pract
 
 **Current published Markdown inventory:** 284 files under tutorials/. The new tutorials include diagrams, accessible text alternatives, guided steps, independent tasks, model solutions, safety limits and rubrics. Markdown authorship is separate from classroom validation, third-party UI version checks, legal compliance and deployment readiness.
 
-**Next batch:** RES02–RES05, RES-C and RES-T01–RES-T02; SDE01–SDE06, SDE-C and SDE-T01–SDE-T05; SEC01–SEC05 and SEC-C. See [TODO.md](TODO.md).
+**This batch is now authored:** RES02–RES05, RES-C, RES-T01–RES-T02; SDE01–SDE06, SDE-C, SDE-T01–SDE-T05; SEC01–SEC05 and SEC-C. See [TODO.md](TODO.md).
 
 
 ### New KNIME, mobile, networking and office administration lessons (25 files)
@@ -526,7 +526,7 @@ All 25 have a Mermaid process diagram with a text alternative, a sequenced pract
 
 **Research Methods begun (1):** [RES01](tutorials/RES01.md). Later research lessons and labs remain planned.
 
-**Current inventory:** 334 authored Markdown tutorials under tutorials/. All 25 new lesson files passed internal Markdown link checks, Mermaid diagram presence and balanced code fences. Classroom execution, independent accessibility testing and external account/tool versions remain pending.
+**Inventory after office/QA batch:** 334 authored Markdown tutorials under tutorials/. That prior batch passed internal Markdown link checks, Mermaid diagram presence and balanced code fences. Classroom execution, independent accessibility testing and external account/tool versions remain pending.
 
 
 ### Reverse-order web development practicals: 10 new tutorials (October 20, 2026)
@@ -536,3 +536,14 @@ Following the last uncompleted checklist entries **from bottom to top**, newly a
 These are complete **written** lessons with diagrams, text alternatives, step-by-step exercises, independently changed datasets, self-checks, troubleshooting, model answers, 30-point rubrics and no fabricated test results. For actual learners, the **learning order remains WEB01 → WEB06 → relevant tool labs**; reversing the writing queue must not reverse beginner prerequisites. Written tutorial count after this batch: **344** under `tutorials/`. Tool execution on individual computers, vendor UI/version verification and real novice review remain pending.
 
 **Next reverse-order authoring:** WEB-T03, WEB-T02 and WEB-T01, followed by WEB-C, WEB06–WEB01. Full checklist in [TODO](TODO.md).
+
+
+### New research, engineering and cybersecurity tutorials (2026-10-20)
+
+**Research (7):** [RES02](tutorials/RES02.md) · [RES03](tutorials/RES03.md) · [RES04](tutorials/RES04.md) · [RES05](tutorials/RES05.md) · [RES-C](tutorials/RES-C.md) · [RES-T01](tutorials/RES-T01.md) · [RES-T02](tutorials/RES-T02.md).
+
+**Software Engineering (12):** [SDE01](tutorials/SDE01.md) · [SDE02](tutorials/SDE02.md) · [SDE03](tutorials/SDE03.md) · [SDE04](tutorials/SDE04.md) · [SDE05](tutorials/SDE05.md) · [SDE06](tutorials/SDE06.md) · [SDE-C](tutorials/SDE-C.md) · [SDE-T01](tutorials/SDE-T01.md) · [SDE-T02](tutorials/SDE-T02.md) · [SDE-T03](tutorials/SDE-T03.md) · [SDE-T04](tutorials/SDE-T04.md) · [SDE-T05](tutorials/SDE-T05.md).
+
+**Cybersecurity foundations (6):** [SEC01](tutorials/SEC01.md) · [SEC02](tutorials/SEC02.md) · [SEC03](tutorials/SEC03.md) · [SEC04](tutorials/SEC04.md) · [SEC05](tutorials/SEC05.md) · [SEC-C](tutorials/SEC-C.md).
+
+**Current repository count: 359 Markdown tutorials.** Each new file includes a labelled Mermaid diagram, a text alternative, 9+ guided actions, a checked example, changed-data independent assignment, solution notes, troubleshooting and a 30-point rubric. Security work is limited to authorized defensive exercises. These tutorials have **not** been verified by a novice pilot or actual named-tool tests; neither a written CI workflow nor a synthetic study is a live result. Upcoming: SEC-T01–SEC-T04, then Technical Writing.

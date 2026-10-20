@@ -302,7 +302,7 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 - [x] **FIN04** — [Payment Authentication, Fraud Prevention, Privacy and Compliance Boundaries](tutorials/FIN04.md) — authored with guided/independent financial examples; provider, classroom and operational verification outstanding.
 - [x] **FIN05** — [Sandbox Integration, Failure Injection and Customer Support](tutorials/FIN05.md) — authored with guided/independent financial examples; provider, classroom and operational verification outstanding.
 
-**Prerequisite bridge:** SDE05 and SEC01 are roadmap-only as of this update. Use written BUS04, DBE01, I04 and F06 to orient novices while explicitly noting that a complete secure-software prerequisite has not been independently assessed.
+**Prerequisite bridge:** [SDE05](tutorials/SDE05.md) and [SEC01](tutorials/SEC01.md) are now authored, alongside BUS04, DBE01, I04 and F06. Classroom competency and secure-software validation have not yet been independently assessed.
 
 ### GEO: GIS, remote sensing and mapping
 
@@ -455,31 +455,31 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### RES: Research methods and academic computing
 
-- [ ] **RES-C** — Write and present an ethical, reproducible mini-study.
+- [x] **RES-C** — [Capstone: Plan and Present a Reproducible Ethical Mini-Study](tutorials/RES-C.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
 - [x] **RES01** — [RES01](tutorials/RES01.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
-- [ ] **RES02** — Finding, judging, citing and organizing credible literature.
-- [ ] **RES03** — Data collection, consent, sampling, ethics and reproducible notebooks.
-- [ ] **RES04** — Descriptive analysis, uncertainty, interpretation and limitations.
-- [ ] **RES05** — Reports, figures, citations, presentation and avoiding plagiarism.
+- [x] **RES02** — [Find, Appraise, Cite and Organize Credible Literature](tutorials/RES02.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **RES03** — [Ethical Data Collection, Sampling, Consent and Reproducibility](tutorials/RES03.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **RES04** — [Describe Data, Express Uncertainty and Interpret Limits](tutorials/RES04.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **RES05** — [Write a Research Report, Figures, Citations and Presentation](tutorials/RES05.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
 
 ### SDE: Software engineering
 
-- [ ] **SDE-C** — Capstone: build a useful, documented, tested application.
-- [ ] **SDE01** — Problem statements, flowcharts, pseudocode and testing ideas.
-- [ ] **SDE02** — First language: Python or JavaScript; variables, functions and debugging.
-- [ ] **SDE03** — Data structures, file handling, packages and code organization.
-- [ ] **SDE04** — Git, automated tests, documentation and code review.
-- [ ] **SDE05** — APIs, databases, errors and security basics.
-- [ ] **SDE06** — Requirements, simple architecture and maintainability.
+- [x] **SDE-C** — [Capstone: Build and Document a Tested Fictional Application](tutorials/SDE-C.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **SDE01** — [Plan Software with Requirements, Flowcharts and Test Cases](tutorials/SDE01.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **SDE02** — [First Python Program: Variables, Functions and Debugging](tutorials/SDE02.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **SDE03** — [Organize Data, Files, Modules and Dependencies](tutorials/SDE03.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **SDE04** — [Git, Automated Tests, Documentation and Code Review](tutorials/SDE04.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **SDE05** — [Build Safe APIs and Databases with Explicit Error Handling](tutorials/SDE05.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **SDE06** — [Requirements, Architecture, Maintainability and Technical Decisions](tutorials/SDE06.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
 
 ### SEC: Cybersecurity fundamentals
 
-- [ ] **SEC-C** — Capstone: document and improve security in a deliberately created authorized lab.
-- [ ] **SEC01** — Threats, assets, passwords, access and backups.
-- [ ] **SEC02** — Operating systems, networks and common attack surfaces.
-- [ ] **SEC03** — Safe configurations, patching and basic logs.
-- [ ] **SEC04** — Web application risk, secure coding principles and testing concepts.
-- [ ] **SEC05** — Incident reporting, recovery, ethics and authorization.
+- [x] **SEC-C** — [Cybersecurity Capstone: Defend an Authorized Fictional System](tutorials/SEC-C.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **SEC01** — [Know Assets, Threats, Access and Recovery](tutorials/SEC01.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **SEC02** — [Understand Operating Systems, Networks and Attack Surfaces](tutorials/SEC02.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **SEC03** — [Harden Configurations, Apply Patches and Review Logs](tutorials/SEC03.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **SEC04** — [Web Risks, Secure Coding and Safe Testing Concepts](tutorials/SEC04.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **SEC05** — [Incident Reporting, Recovery, Authorization and Ethics](tutorials/SEC05.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
 
 ### SFT: Soft skills, communication and leadership
 
@@ -777,16 +777,16 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### RES tool labs (2)
 
-- [ ] **RES-T01** — Zotero
-- [ ] **RES-T02** — JupyterLab / spreadsheet
+- [x] **RES-T01** — [Zotero: Collect, Organize and Cite Research Sources](tutorials/RES-T01.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **RES-T02** — [JupyterLab: A Reproducible Synthetic Research Notebook](tutorials/RES-T02.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
 
 ### SDE tool labs (5)
 
-- [ ] **SDE-T01** — Python interpreter and IDLE / Thonny
-- [ ] **SDE-T02** — Terminal / command prompt
-- [ ] **SDE-T03** — Python venv and pip
-- [ ] **SDE-T04** — pytest
-- [ ] **SDE-T05** — GitHub Actions
+- [x] **SDE-T01** — [Python Interpreter and Thonny: First Debugging Session](tutorials/SDE-T01.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **SDE-T02** — [Terminal: Navigate Safely and Run a Python Project](tutorials/SDE-T02.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **SDE-T03** — [Python venv and pip: Isolated Reproducible Dependencies](tutorials/SDE-T03.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **SDE-T04** — [pytest: Write Tests that Detect a Pricing Bug](tutorials/SDE-T04.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
+- [x] **SDE-T05** — [GitHub Actions: Automate an Authorized Python Test](tutorials/SDE-T05.md) — authored with guided practical, diagram, independent work, marking key and rubric; learner/tool testing still pending.
 
 ### SEC tool labs (4)
 
@@ -864,3 +864,14 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 | **Total specialties represented** | **37 tracks** | Not equivalent to published lessons |
 
 **Important:** These are named curriculum items and counts of planned deliverables, not a substitute for reviewing each .md file. Sublesson expansions, missing intermediary prerequisites and additional vendor alternatives will increase the total. Some modules appear in multiple educational contexts but should have just one canonical ID and one authored lesson.
+
+
+### Research, software engineering and cybersecurity: 25 authored lessons (2026-10-20)
+
+**Research methods (7):** [RES02](tutorials/RES02.md) · [RES03](tutorials/RES03.md) · [RES04](tutorials/RES04.md) · [RES05](tutorials/RES05.md) · [RES-C](tutorials/RES-C.md) · [RES-T01](tutorials/RES-T01.md) · [RES-T02](tutorials/RES-T02.md).
+
+**Software engineering (12):** [SDE01](tutorials/SDE01.md) · [SDE02](tutorials/SDE02.md) · [SDE03](tutorials/SDE03.md) · [SDE04](tutorials/SDE04.md) · [SDE05](tutorials/SDE05.md) · [SDE06](tutorials/SDE06.md) · [SDE-C](tutorials/SDE-C.md) · [SDE-T01](tutorials/SDE-T01.md) · [SDE-T02](tutorials/SDE-T02.md) · [SDE-T03](tutorials/SDE-T03.md) · [SDE-T04](tutorials/SDE-T04.md) · [SDE-T05](tutorials/SDE-T05.md).
+
+**Cybersecurity fundamentals (6):** [SEC01](tutorials/SEC01.md) · [SEC02](tutorials/SEC02.md) · [SEC03](tutorials/SEC03.md) · [SEC04](tutorials/SEC04.md) · [SEC05](tutorials/SEC05.md) · [SEC-C](tutorials/SEC-C.md).
+
+These files contain real exercises, numeric/code examples, accessible Mermaid diagrams, independent assessment and worked checking guides. They are **written tutorials**, not evidence of successful tool operation, ethical approval or novice mastery. Next: SEC-T01–SEC-T04; then Technical Writing (TWR).

@@ -1,9 +1,9 @@
 # Tutorial Graph: From Zero to Specialization
 
 **Version:** 0.3 (human skills, hardware, CS and learner-support expansion)  
-**Updated:** 2026-10-19  
+**Updated:** 2026-10-20  
 **Audience:** Complete beginners, including learners with little or no prior computer experience  
-**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT, MLE, MOB, NET, OPS, PM and QAE strands (with capstones and tool labs); RES01 authored. Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
+**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT, MLE, MOB, NET, OPS, PM and QAE strands (with capstones and tool labs); RES and SDE core/capstone/tool labs plus SEC core/capstone authored. Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
 
 > **North star:** Take a learner from "I do not know how to use this" to "I understand the wider digital world, can choose a direction, and can independently build something useful in that field."
 
@@ -243,6 +243,9 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 ### SDE: Software development and engineering
 
+**Authored Markdown lessons:** [SDE01](tutorials/SDE01.md) → [SDE02](tutorials/SDE02.md) → [SDE03](tutorials/SDE03.md) → [SDE04](tutorials/SDE04.md) → [SDE05](tutorials/SDE05.md) → [SDE06](tutorials/SDE06.md) → [SDE-C](tutorials/SDE-C.md) → [SDE-T01](tutorials/SDE-T01.md) → [SDE-T02](tutorials/SDE-T02.md) → [SDE-T03](tutorials/SDE-T03.md) → [SDE-T04](tutorials/SDE-T04.md) → [SDE-T05](tutorials/SDE-T05.md). Each is a written teaching resource pending real learner and named-tool validation; graph nodes below show the intended scope.
+
+
 - **SDE01:** Problem statements, flowcharts, pseudocode and testing ideas.
 - **SDE02:** First language: Python or JavaScript; variables, functions and debugging.
 - **SDE03:** Data structures, file handling, packages and code organization.
@@ -407,6 +410,9 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 **Software labs:** [PM-T01](tutorials/PM-T01.md) · [PM-T02](tutorials/PM-T02.md) · [PM-T03](tutorials/PM-T03.md). Real board/account access and real user validations remain separate gates.
 
 ### SEC: Cybersecurity and digital defence
+
+**Authored Markdown lessons:** [SEC01](tutorials/SEC01.md) → [SEC02](tutorials/SEC02.md) → [SEC03](tutorials/SEC03.md) → [SEC04](tutorials/SEC04.md) → [SEC05](tutorials/SEC05.md) → [SEC-C](tutorials/SEC-C.md). Each is a written teaching resource pending real learner and named-tool validation; graph nodes below show the intended scope.
+
 
 - **SEC01:** Threats, assets, passwords, access and backups.
 - **SEC02:** Operating systems, networks and common attack surfaces.
@@ -664,6 +670,9 @@ Track progress by **published and tested lessons**, not by the number of planned
 **Authored DBE sequence:** [DBE01](tutorials/DBE01.md) → [DBE02](tutorials/DBE02.md) → [DBE03](tutorials/DBE03.md) → [DBE04](tutorials/DBE04.md) → [DBE05](tutorials/DBE05.md) → [DBE-C](tutorials/DBE-C.md). The full written DBE specialization is authored; live learner/system validation remains outstanding.
 
 ### RES: Research methods and academic computing
+
+**Authored Markdown lessons:** [RES02](tutorials/RES02.md) → [RES03](tutorials/RES03.md) → [RES04](tutorials/RES04.md) → [RES05](tutorials/RES05.md) → [RES-C](tutorials/RES-C.md) → [RES-T01](tutorials/RES-T01.md) → [RES-T02](tutorials/RES-T02.md). Each is a written teaching resource pending real learner and named-tool validation; graph nodes below show the intended scope.
+
 - **RES01:** Research questions, hypotheses, variables and study design.
 - **RES02:** Finding, judging, citing and organizing credible literature.
 - **RES03:** Data collection, consent, sampling, ethics and reproducible notebooks.
@@ -1734,3 +1743,21 @@ The **authoring queue** is being processed from the bottom of [TODO.md](TODO.md)
 - [WEB-T04: Create a GitHub Repository, Branch and Pull Request](tutorials/WEB-T04.md)
 
 **Next writing targets:** WEB-T03 → WEB-T02 → WEB-T01 → WEB-C → WEB06 → WEB01, then the next outstanding track upward. The learner's prerequisite sequence is **not reversed**: [Z01](tutorials/Z01.md) and other foundation modules precede beginner web concepts; tool labs are scheduled only after their prerequisites are demonstrated. Tool version and novice classroom review remain open.
+
+
+## 20. Authored research, software engineering and security batch (2026-10-20)
+
+
+
+### Research, software engineering and cybersecurity: 25 authored lessons (2026-10-20)
+
+**Research methods (7):** [RES02](tutorials/RES02.md) · [RES03](tutorials/RES03.md) · [RES04](tutorials/RES04.md) · [RES05](tutorials/RES05.md) · [RES-C](tutorials/RES-C.md) · [RES-T01](tutorials/RES-T01.md) · [RES-T02](tutorials/RES-T02.md).
+
+**Software engineering (12):** [SDE01](tutorials/SDE01.md) · [SDE02](tutorials/SDE02.md) · [SDE03](tutorials/SDE03.md) · [SDE04](tutorials/SDE04.md) · [SDE05](tutorials/SDE05.md) · [SDE06](tutorials/SDE06.md) · [SDE-C](tutorials/SDE-C.md) · [SDE-T01](tutorials/SDE-T01.md) · [SDE-T02](tutorials/SDE-T02.md) · [SDE-T03](tutorials/SDE-T03.md) · [SDE-T04](tutorials/SDE-T04.md) · [SDE-T05](tutorials/SDE-T05.md).
+
+**Cybersecurity fundamentals (6):** [SEC01](tutorials/SEC01.md) · [SEC02](tutorials/SEC02.md) · [SEC03](tutorials/SEC03.md) · [SEC04](tutorials/SEC04.md) · [SEC05](tutorials/SEC05.md) · [SEC-C](tutorials/SEC-C.md).
+
+These files contain real exercises, numeric/code examples, accessible Mermaid diagrams, independent assessment and worked checking guides. They are **written tutorials**, not evidence of successful tool operation, ethical approval or novice mastery. Next: SEC-T01–SEC-T04; then Technical Writing (TWR).
+
+
+**Inventory:** 359 tutorial Markdown files after this authored batch. Earlier historical inventory counts in older release notes refer to those earlier batches. Planned lab nodes SEC-T01–SEC-T04 remain planned. Independent learner, tool-version, security and accessibility review remain release gates.
