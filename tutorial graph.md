@@ -1729,7 +1729,7 @@ flowchart LR
 
 ## 20. Reverse-order WEB tool lab authoring update (2026-10-20)
 
-The **authoring queue** is being processed from the bottom of [TODO.md](TODO.md) upward. The following are written Markdown lessons, **not externally validated runtime exercises**:
+An earlier **reverse-order authoring batch** processed the bottom of [TODO.md](TODO.md) upward. The current requested work continues **top-to-bottom** from Research Methods. The following are written Markdown lessons, **not externally validated runtime exercises**:
 
 - [WEB-T13: Deploy a Static Website to Vercel Safely](tutorials/WEB-T13.md)
 - [WEB-T12: Test an HTTP API with curl](tutorials/WEB-T12.md)
@@ -1760,4 +1760,4 @@ The **authoring queue** is being processed from the bottom of [TODO.md](TODO.md)
 These files contain real exercises, numeric/code examples, accessible Mermaid diagrams, independent assessment and worked checking guides. They are **written tutorials**, not evidence of successful tool operation, ethical approval or novice mastery. Next: SEC-T01–SEC-T04; then Technical Writing (TWR).
 
 
-**Inventory:** 359 tutorial Markdown files after this authored batch. Earlier historical inventory counts in older release notes refer to those earlier batches. Planned lab nodes SEC-T01–SEC-T04 remain planned. Independent learner, tool-version, security and accessibility review remain release gates.
+**Inventory:** 369 tutorial Markdown files including the concurrent WEB-T04–WEB-T13 authoring batch. Earlier historical inventory counts in older release notes refer to those earlier batches. Planned lab nodes SEC-T01–SEC-T04 remain planned; reverse-order WEB-T03–WEB-T01 and WEB core lessons also remain planned. Independent learner, tool-version, security and accessibility review remain release gates.
