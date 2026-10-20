@@ -635,3 +635,10 @@ All five are standalone written tutorials with worked examples and model answers
 - [IOT-T01: Wokwi: Simulate an Arduino LED and Resistor Circuit](tutorials/IOT-T01.md)
 
 Actual written tutorial-file inventory: 467. Code and safety instructions are **not** proof of operation on physical electronics or a real simulator. Next reverse-order nodes: ICT-T20, ICT-T19, and further ICT tool labs.
+
+
+### Camera, gallery, storage and recovery lessons (20 October 2026)
+- [ICT-T20: Android Camera and Gallery: Capture, Crop and Protect a Practice Photo](tutorials/ICT-T20.md)
+- [ICT-T19: Device Storage and Backup: Copy, Restore and Verify Practice Files](tutorials/ICT-T19.md)
+
+The current authored tutorial count is **476** Markdown lessons under tutorials/. These two ICT labs emphasize private-file handling, non-destructive restoration tests and device-specific uncertainty. Real learner/device execution remains outstanding. Next reverse-order module: ICT-T18.

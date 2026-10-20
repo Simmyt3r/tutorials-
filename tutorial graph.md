@@ -1862,3 +1862,10 @@ These are authored learning assets with actual trial/learner validation pending;
 - [IOT-T01: Wokwi: Simulate an Arduino LED and Resistor Circuit](tutorials/IOT-T01.md)
 
 Virtual/low-voltage teaching only; no mains wiring. Actual simulator/tool and novice testing remain pending. Writing queue continues at ICT-T20.
+
+
+## Reverse-order ICT writing update (2026-10-20)
+- [ICT-T20: Android Camera and Gallery: Capture, Crop and Protect a Practice Photo](tutorials/ICT-T20.md)
+- [ICT-T19: Device Storage and Backup: Copy, Restore and Verify Practice Files](tutorials/ICT-T19.md)
+
+Written lessons, not real Android/Windows device test evidence. Next writing target: ICT-T18; students still follow prerequisites in normal order.
