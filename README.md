@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU and FIN core specializations are authored, alongside EDU and FIN practical software labs; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU, FIN and GEO core specializations are authored, alongside selected EDU, FIN and GEO practical software labs; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -433,4 +433,22 @@ The following 10 EDU files have been authored as Markdown lessons and practical 
 - [FIN-T03: Local mock verification API with curl/Postman](tutorials/FIN-T03.md)
 - [FIN-T04: LibreOffice Calc statement reconciliation](tutorials/FIN-T04.md)
 
-**Current status:** Authored and linked. The examples have not been independently classroom-tested or provider-certified. The next publishing batch targets the **GEO (GIS and remote sensing)** pathway.
+**Current status:** Authored and linked. The examples have not been independently classroom-tested or provider-certified. The GEO foundational pathway is now authored, with further tool labs planned.
+
+
+### GIS, remote sensing and mapping (GEO)
+
+Ten authored Markdown lessons, including all seven GEO core/capstone files and the first three practical software labs. Lessons use synthetic locations and worked examples, teach careful coordinate handling, explain CRS/area pitfalls, and require evidence/uncertainty notes. They have **not** been independently piloted with novice learners or executed in every named software environment.
+
+- [GEO01: Map Basics, Coordinates and Scale](tutorials/GEO01.md)
+- [GEO02: Responsible GPS and Accuracy](tutorials/GEO02.md)
+- [GEO03: GIS Layers and QGIS Layouts](tutorials/GEO03.md)
+- [GEO04: Buffers and Spatial Area](tutorials/GEO04.md)
+- [GEO05: Sentinel-2 and NDVI Quality](tutorials/GEO05.md)
+- [GEO06: Map Storytelling and Ethics](tutorials/GEO06.md)
+- [GEO-C: Reproducible GIS Capstone](tutorials/GEO-C.md)
+- [GEO-T01: OpenStreetMap Practice](tutorials/GEO-T01.md)
+- [GEO-T02: Google Earth Pro Placemarks](tutorials/GEO-T02.md)
+- [GEO-T03: QGIS CSV-to-Map Practical](tutorials/GEO-T03.md)
+
+**Next GEO labs:** GEO-T04 (QGIS processing), GEO-T05 (Copernicus Browser), GEO-T06 (QGIS raster calculator), GEO-T07 (Earth Engine, access dependent) and GEO-T08 (PostGIS). These are **planned**, not yet authored. Live spatial dataset validation, source licensing, accessibility and field verification remain distinct release gates.

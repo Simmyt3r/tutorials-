@@ -3,7 +3,7 @@
 **Version:** 0.3 (human skills, hardware, CS and learner-support expansion)  
 **Updated:** 2026-10-19  
 **Audience:** Complete beginners, including learners with little or no prior computer experience  
-**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU and FIN strands (including capstone specifications and EDU/FIN tool labs). Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
+**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU, FIN and GEO core strands (with selected tool labs and capstone specifications). Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
 
 > **North star:** Take a learner from "I do not know how to use this" to "I understand the wider digital world, can choose a direction, and can independently build something useful in that field."
 
@@ -406,6 +406,11 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 - **GEO-C:** Capstone: answer a local planning, environment or service question with a map and reproducible method.
 
 **Chain:** E10 + F04 → GEO01 → GEO02 → GEO03 → GEO04 → GEO05 → GEO06 → GEO-C.
+
+
+**Authored GEO sequence:** [GEO01](tutorials/GEO01.md) → [GEO02](tutorials/GEO02.md) → [GEO03](tutorials/GEO03.md) → [GEO04](tutorials/GEO04.md) → [GEO05](tutorials/GEO05.md) → [GEO06](tutorials/GEO06.md) → [GEO-C](tutorials/GEO-C.md).
+
+**Practical tool labs authored:** [GEO-T01](tutorials/GEO-T01.md) (OpenStreetMap), [GEO-T02](tutorials/GEO-T02.md) (Google Earth Pro), [GEO-T03](tutorials/GEO-T03.md) (QGIS CSV and layout). GEO-T04–GEO-T08 remain planned. Classroom, live software and independent coordinate/imagery verification are not yet complete.
 
 ### MED: Digital media, video and audio production
 

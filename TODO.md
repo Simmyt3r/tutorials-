@@ -7,7 +7,7 @@
 
 ## Publishing order and immediate action list
 
-**Next planned batch:** GEO01–GEO06, GEO-C and selected GEO tool labs (GIS and remote sensing). The DEV, DSC, EDU and FIN core modules, capstones and EDU/FIN tool labs have been authored. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
+**Next planned batch:** GEO-T04–GEO-T08 (remaining GIS tool labs), then GMD01–GMD05 (game/media design pathway). The GEO core and capstone plus the first three GEO tool labs are authored. Other planned files are not published. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -304,13 +304,15 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### GEO: GIS, remote sensing and mapping
 
-- [ ] **GEO-C** — Capstone: answer a local planning, environment or service question with a map and reproducible method.
-- [ ] **GEO01** — Maps, scale, coordinates, layers and projections.
-- [ ] **GEO02** — Collecting location data and assessing accuracy.
-- [ ] **GEO03** — GIS software, vector/raster data and map layouts.
-- [ ] **GEO04** — Spatial queries, buffers, area and distance calculations.
-- [ ] **GEO05** — Remote sensing basics, imagery dates, clouds and interpretation.
-- [ ] **GEO06** — Map storytelling, uncertainty, consent and spatial ethics.
+- [x] **GEO01** — [Map Basics, Coordinates and Scale](tutorials/GEO01.md) — written tutorial authored with guided/independent work; novice/software/real-data QA pending.
+- [x] **GEO02** — [Responsible GPS and Accuracy](tutorials/GEO02.md) — written tutorial authored with guided/independent work; novice/software/real-data QA pending.
+- [x] **GEO03** — [GIS Layers and QGIS Layouts](tutorials/GEO03.md) — written tutorial authored with guided/independent work; novice/software/real-data QA pending.
+- [x] **GEO04** — [Buffers and Spatial Area](tutorials/GEO04.md) — written tutorial authored with guided/independent work; novice/software/real-data QA pending.
+- [x] **GEO05** — [Sentinel-2 and NDVI Quality](tutorials/GEO05.md) — written tutorial authored with guided/independent work; novice/software/real-data QA pending.
+- [x] **GEO06** — [Map Storytelling and Ethics](tutorials/GEO06.md) — written tutorial authored with guided/independent work; novice/software/real-data QA pending.
+- [x] **GEO-C** — [Reproducible GIS Capstone](tutorials/GEO-C.md) — written tutorial authored with guided/independent work; novice/software/real-data QA pending.
+
+**Safety gate:** fictional points, no real-site assertions; projection, cloud masking, source rights and exact location privacy all require verification before operational use.
 
 ### GMD: 2D/3D graphics, animation and game development
 
@@ -637,9 +639,9 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### GEO tool labs (8)
 
-- [ ] **GEO-T01** — Google Maps / OpenStreetMap
-- [ ] **GEO-T02** — Google Earth Pro
-- [ ] **GEO-T03** — QGIS
+- [x] **GEO-T01** — [OpenStreetMap Practice](tutorials/GEO-T01.md) — authored hands-on guide; independent actual application testing pending.
+- [x] **GEO-T02** — [Google Earth Pro Placemarks](tutorials/GEO-T02.md) — authored hands-on guide; independent actual application testing pending.
+- [x] **GEO-T03** — [QGIS CSV-to-Map Practical](tutorials/GEO-T03.md) — authored hands-on guide; independent actual application testing pending.
 - [ ] **GEO-T04** — QGIS processing tools
 - [ ] **GEO-T05** — Copernicus Browser
 - [ ] **GEO-T06** — QGIS raster calculator
