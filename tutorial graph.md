@@ -1843,3 +1843,14 @@ This release completes written **IoT** and **Applied Mathematics** core/capstone
 
 
 **Prerequisite reminder:** IoT low-voltage instruction must never be used to justify mains wiring. AI output and automated accessibility results need human checking. Mathematical examples use synthetic figures; learner assessment and real-world deployment require separate evidence.
+
+
+## Reverse-order writing update: soft skills and mathematics tools (20 October 2026)
+
+- [SFT-T02: Gmail: Write, Review and Safely Save a Professional Email Draft](tutorials/SFT-T02.md)
+- [SFT-T01: Notes and Text Editors: Capture Decisions and Action Items](tutorials/SFT-T01.md)
+- [MAT-T03: Jupyter and NumPy: Calculate and Verify a Numerical Model](tutorials/MAT-T03.md)
+- [MAT-T02: Desmos: Explore Linear Functions and Graph Interpretation](tutorials/MAT-T02.md)
+- [MAT-T01: GeoGebra: Construct and Check Geometry with a Dynamic Diagram](tutorials/MAT-T01.md)
+
+These are authored learning assets with actual trial/learner validation pending; learner prerequisites remain forward-directed even as the authoring queue proceeds backwards. Next targets: IOT-T03 through IOT-T01, then ICT-T20 down.

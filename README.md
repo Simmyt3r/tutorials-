@@ -1,6 +1,6 @@
 # Tutorials
 
-**Verified repository inventory on main (2026-10-20):** 416 authored Markdown lessons in `tutorials/`. This counts files, not classroom-tested competencies. The Web Development series (WEB01–WEB06, WEB-C, WEB-T01–WEB-T13) is authored in full.
+**Verified repository inventory on main (2026-10-20):** 446 authored Markdown lessons in `tutorials/`. This counts files, not classroom-tested competencies. The Web Development series (WEB01–WEB06, WEB-C, WEB-T01–WEB-T13) is authored in full.
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
@@ -616,3 +616,14 @@ This release completes written **IoT** and **Applied Mathematics** core/capstone
 **Content-review status:** Authored Markdown with guided exercises, diagrams and text alternatives, answer keys, independent changed-data problems, troubleshooting and marking rubrics. **Not independently novice tested, certified for hardware/health use, or execution-verified in all named products.**
 
 **Next top-down content gap:** AIA-T07 through AIA-T24 (each one tool per lesson), followed by remaining specialty practical labs; separately, complete beginner-pilot and link/dependency validation.
+
+
+### Reverse-order continuation: Soft Skills and Applied Mathematics (20 October 2026)
+
+- [SFT-T02: Gmail: Write, Review and Safely Save a Professional Email Draft](tutorials/SFT-T02.md)
+- [SFT-T01: Notes and Text Editors: Capture Decisions and Action Items](tutorials/SFT-T01.md)
+- [MAT-T03: Jupyter and NumPy: Calculate and Verify a Numerical Model](tutorials/MAT-T03.md)
+- [MAT-T02: Desmos: Explore Linear Functions and Graph Interpretation](tutorials/MAT-T02.md)
+- [MAT-T01: GeoGebra: Construct and Check Geometry with a Dynamic Diagram](tutorials/MAT-T01.md)
+
+All five are standalone written tutorials with worked examples and model answers. They do not assert actual operation of third-party software or novice classroom completion. **Actual Markdown file count: 446**. Next bottom-to-top modules: IOT-T03, IOT-T02, IOT-T01, ICT-T20 and ICT-T19.

@@ -1,6 +1,8 @@
 # TODO: Complete Markdown Tutorial Production Plan
 
-**Inventory update (2026-10-20):** 416 authored `.md` lessons currently present under `tutorials/`, verified against the repository tree. Track completion for each tutorial separately from classroom validation. The next bottom-to-top block is TWR-T03 → TWR-T02 → TWR-T01 → TWR-C → TWR05…TWR01.
+**Latest reverse-order batch (20 October 2026):** SFT-T02, SFT-T01, MAT-T03, MAT-T02, MAT-T01 authored. Verified file count after this commit: 446. Next writing targets: IOT-T03 → IOT-T01, then ICT-T20 downwards. Real tool and novice validation not implied.
+
+**Inventory update (2026-10-20):** 446 authored `.md` lessons currently present under `tutorials/`, verified against the repository tree. Track completion for each tutorial separately from classroom validation. The next bottom-to-top block is TWR-T03 → TWR-T02 → TWR-T01 → TWR-C → TWR05…TWR01.
 
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
@@ -719,9 +721,9 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### MAT tool labs (3)
 
-- [ ] **MAT-T01** — GeoGebra
-- [ ] **MAT-T02** — Desmos
-- [ ] **MAT-T03** — NumPy / Jupyter
+- [x] **MAT-T01** — [GeoGebra: Construct and Check Geometry with a Dynamic Diagram](tutorials/MAT-T01.md) — authored with specific guided example, diagram, independent task, answer key and rubric; real novice/tool testing pending.
+- [x] **MAT-T02** — [Desmos: Explore Linear Functions and Graph Interpretation](tutorials/MAT-T02.md) — authored with specific guided example, diagram, independent task, answer key and rubric; real novice/tool testing pending.
+- [x] **MAT-T03** — [Jupyter and NumPy: Calculate and Verify a Numerical Model](tutorials/MAT-T03.md) — authored with specific guided example, diagram, independent task, answer key and rubric; real novice/tool testing pending.
 
 ### MED tool labs (5)
 
@@ -799,8 +801,8 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### SFT tool labs (12)
 
-- [ ] **SFT-T01** — Notes / document editor
-- [ ] **SFT-T02** — Email client (Gmail or alternative)
+- [x] **SFT-T01** — [Notes and Text Editors: Capture Decisions and Action Items](tutorials/SFT-T01.md) — authored with specific guided example, diagram, independent task, answer key and rubric; real novice/tool testing pending.
+- [x] **SFT-T02** — [Gmail: Write, Review and Safely Save a Professional Email Draft](tutorials/SFT-T02.md) — authored with specific guided example, diagram, independent task, answer key and rubric; real novice/tool testing pending.
 - [x] **SFT-T03** — [Google Docs: Give and Respond to Constructive Comments](tutorials/SFT-T03.md) — authored with reproducible guided task, changed example, diagram, answers and rubric; novice/software verification pending.
 - [x] **SFT-T04** — [Google Meet: Organize a Respectful Online Team Meeting](tutorials/SFT-T04.md) — authored with reproducible guided task, changed example, diagram, answers and rubric; novice/software verification pending.
 - [x] **SFT-T05** — [Trello: Run a Small Team Task Board](tutorials/SFT-T05.md) — authored with reproducible guided task, changed example, diagram, answers and rubric; novice/software verification pending.
