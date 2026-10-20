@@ -994,7 +994,8 @@ This release completes written **IoT** and **Applied Mathematics** core/capstone
 - [x] Write a standalone [structural repository auditor](scripts/check_tutorial_integrity.py) and synthetic [unit tests](tests/test_tutorial_integrity.py).
 - [x] Add the [report-only CI workflow](.github/workflows/tutorial-integrity.yml) to collect Markdown structure findings without pretending to run third-party tools.
 - [x] Write an [ICT-T01–ICT-T20 beginner pilot protocol](docs/ICT_BEGINNER_PILOT.md) with safe observed-versus-expected records.
-- [ ] Inspect the first full audit report, triage missing links, and only then enable strict CI checking.
+- [x] Inspected the initial structural report, corrected illustrative link parsing, and enabled strict checks for missing lesson files, broken relative links and unclosed fences.
+- [ ] Review the remaining nine preliminary editorial warnings (capstone answer/solution visibility) and resolve or document each decision.
 - [ ] Verify key code/simulator examples in actual supported environments and record versions and outputs.
 - [ ] Recruit genuine consenting novice learners, run pilot exercises and revise confusing steps.
 - [ ] Perform specialist accessibility, privacy and safety review before competency certification.

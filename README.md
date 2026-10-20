@@ -756,3 +756,8 @@ All **ICT-T01 through ICT-T20** have standalone Markdown lessons. 0 other alread
 [ICT-T01.1](tutorials/ICT-T01.1.md) → [ICT-T01.2](tutorials/ICT-T01.2.md) → [ICT-T01.3](tutorials/ICT-T01.3.md) → [ICT-T01.4](tutorials/ICT-T01.4.md) → [ICT-T01.5](tutorials/ICT-T01.5.md) → [ICT-T01.6](tutorials/ICT-T01.6.md).
 
 These are six existing Markdown lessons that have now been linked in the TODO source of truth; they were not newly written here. Learners can practice Home, navigation, Quick Settings, safe brightness, privacy-aware notifications and independent recovery before progressing. No learner/device pilot has been run.
+
+
+### First structural QA baseline (20 October 2026)
+
+The automated pilot integrity workflow found three apparent broken links that were Markdown syntax exercises rather than real file dependencies. Source examples are now labelled as literal code, and the structural checker ignores code spans. Its checklist parser now supports six additional ICT-T01.1–ICT-T01.6 micro-lessons. Structural errors are a **blocking CI failure**; editorial answer/assessment warnings are reported for human review. A green structural job does not establish that 541 lessons are pedagogically or operationally validated.

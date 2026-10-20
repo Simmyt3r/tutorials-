@@ -54,6 +54,26 @@ class AuditorTests(unittest.TestCase):
         source = "Example " + tick + "[Fake](missing.md)" + tick + " and [Real](exists.md)\\n"
         self.assertEqual(list(extract_links(source)), [(1, "exists.md")])
 
+    def test_decimal_micro_module_id_is_indexed(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            self.make_repo(root)
+            (root / "tutorials" / "ICT-T01.1.md").write_text(
+                "# ICT-T01.1: First micro lesson\\n"
+                "~~~mermaid\\nflowchart LR\\n A[Start]-->B[End]\\n~~~\\n"
+                "## Answer\\nAnswer yes.\\n## Assessment\\nRubric 30.\\n",
+                encoding="utf-8",
+            )
+            tracker = root / "TODO.md"
+            tracker.write_text(
+                tracker.read_text(encoding="utf-8") + "- [x] **ICT-T01.1** — micro lesson\\n",
+                encoding="utf-8",
+            )
+            result = audit_repository(root)
+            self.assertEqual(result["checklist_module_count"], 2)
+            self.assertFalse(any(i["kind"] == "unlisted-module" and "ICT-T01.1" in i["path"]
+                                 for i in result["issues"]))
+
     def test_code_fences_do_not_produce_links(self):
         source = "~~~md\n[Fake](absent.md)\n~~~\n[Real](present.md)\n"
         self.assertEqual(list(extract_links(source)), [(4, "present.md")])

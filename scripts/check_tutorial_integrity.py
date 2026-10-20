@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote
 
-CHECKLIST = re.compile(r"^\s*-\s+\[([ xX])\]\s+\*\*([A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*(?:\\.\\d+)?)\*\*", re.M)
+CHECKLIST = re.compile(r"^\s*-\s+\[([ xX])\]\s+\*\*([A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*(?:\.\d+)?)\*\*", re.M)
 LINK = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
 FENCE_MARKERS = ("~~~", chr(96) * 3)
 
