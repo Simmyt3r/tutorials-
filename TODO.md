@@ -1,5 +1,7 @@
 # TODO: Complete Markdown Tutorial Production Plan
 
+**Verified index snapshot (2026-10-20): 511 authored tutorial files.** The 25 new BLC/BUS/CAR/CSC/DAN/DBE/DEV software labs are linked and checked. Classroom, vendor UI and actual tool-operation validation remain outstanding.
+
 **Latest bottom-to-top ICT batch (2026-10-20):** ICT-T13, ICT-T12, ICT-T11, ICT-T10 and ICT-T09 now authored. The live repository has **499** standalone Markdown tutorials. Next reverse authoring ICT-T08 through ICT-T04; no named-tool or novice execution claimed.
 
 **Reverse-order ICT writing update, 2026-10-20:** ICT-T18 through ICT-T14 now have detailed authored Markdown tutorials. Exact repository tutorial file count at this commit: **494**. Continue ICT-T13 through ICT-T09. No real account, device or first-time learner tests are claimed.
@@ -10,18 +12,18 @@
 
 **Latest reverse-order batch (20 October 2026):** SFT-T02, SFT-T01, MAT-T03, MAT-T02, MAT-T01 authored. Verified file count after this commit: 446. Next writing targets: IOT-T03 → IOT-T01, then ICT-T20 downwards. Real tool and novice validation not implied.
 
-**Inventory update (2026-10-20):** 499 authored `.md` lessons currently in `tutorials/`. Earlier release notes below contain historical counts.
+**Inventory update (2026-10-20):** 511 standalone Markdown lessons currently in `tutorials/`. Earlier figures appearing within historical release notes are snapshots.
 
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
 **State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV, DSC and EDU core specializations (plus EDU-T01–EDU-T04 labs) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
-**Authored Markdown tutorial files on main (current batch):** 476. This release adds 18 AIA tools, 6 AIR tools and BLC-T01. Learner and tool validation remain pending.
+**Authored Markdown tutorial files on main (current batch):** 511. Latest 25 new labs: BLC, BUS, CAR, CSC, DAN, DBE and DEV. Parallel reverse-order ICT tutorials have been preserved. Live named-tool and novice review pending.
 
 ## Publishing order and immediate action list
 
-**Current top-to-bottom authoring:** AIA-T01–AIA-T24 tool route complete in written Markdown, AIR-T01–AIR-T06 authored and BLC-T01 authored. Next BLC-T02, BUS and CAR labs; other parallel work preserved.
+**Current top-to-bottom authoring:** through DEV-T02 in the software-lab checklist, with 25 new written labs indexed. Next DEV-T03–DEV-T05 and subsequent specialization tools. Any concurrent bottom-up ICT work is preserved, not replaced.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -582,49 +584,49 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 ### BLC tool labs (2)
 
 - [x] **BLC-T01** — [BLC-T01 authored practical](tutorials/BLC-T01.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
-- [ ] **BLC-T02** — Hardhat / local chain
+- [x] **BLC-T02** — [BLC-T02 authored hands-on tutorial](tutorials/BLC-T02.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
 
 ### BUS tool labs (4)
 
-- [ ] **BUS-T01** — Google Forms / Microsoft Forms
-- [ ] **BUS-T02** — Google Sheets / LibreOffice Calc
-- [ ] **BUS-T03** — diagrams.net / Business Model Canvas template
-- [ ] **BUS-T04** — Wave / another available accounting tool
+- [x] **BUS-T01** — [BUS-T01 authored hands-on tutorial](tutorials/BUS-T01.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **BUS-T02** — [BUS-T02 authored hands-on tutorial](tutorials/BUS-T02.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **BUS-T03** — [BUS-T03 authored hands-on tutorial](tutorials/BUS-T03.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **BUS-T04** — [BUS-T04 authored hands-on tutorial](tutorials/BUS-T04.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
 
 ### CAR tool labs (3)
 
-- [ ] **CAR-T01** — LinkedIn (or offline portfolio)
-- [ ] **CAR-T02** — GitHub Pages / static website
-- [ ] **CAR-T03** — Document editor / PDF export
+- [x] **CAR-T01** — [CAR-T01 authored hands-on tutorial](tutorials/CAR-T01.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **CAR-T02** — [CAR-T02 authored hands-on tutorial](tutorials/CAR-T02.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **CAR-T03** — [CAR-T03 authored hands-on tutorial](tutorials/CAR-T03.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
 
 ### CSC tool labs (5)
 
-- [ ] **CSC-T01** — Scratch: visual algorithm
-- [ ] **CSC-T02** — Thonny/Python: inspect code execution
-- [ ] **CSC-T03** — VS Code debugger: breakpoints and variables
-- [ ] **CSC-T04** — Python timeit or benchmark script: measure search cost
-- [ ] **CSC-T05** — draw.io / diagrams.net: diagram data structures and architecture
+- [x] **CSC-T01** — [CSC-T01 authored hands-on tutorial](tutorials/CSC-T01.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **CSC-T02** — [CSC-T02 authored hands-on tutorial](tutorials/CSC-T02.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **CSC-T03** — [CSC-T03 authored hands-on tutorial](tutorials/CSC-T03.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **CSC-T04** — [CSC-T04 authored hands-on tutorial](tutorials/CSC-T04.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **CSC-T05** — [CSC-T05 authored hands-on tutorial](tutorials/CSC-T05.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
 
 ### DAN tool labs (6)
 
-- [ ] **DAN-T01** — Excel or LibreOffice Calc
-- [ ] **DAN-T02** — Google Sheets
-- [ ] **DAN-T03** — Power BI Desktop (supported Windows PC)
-- [ ] **DAN-T04** — Looker Studio
-- [ ] **DAN-T05** — SQLite and DB Browser for SQLite
-- [ ] **DAN-T06** — PostgreSQL / pgAdmin
+- [x] **DAN-T01** — [DAN-T01 authored hands-on tutorial](tutorials/DAN-T01.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **DAN-T02** — [DAN-T02 authored hands-on tutorial](tutorials/DAN-T02.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **DAN-T03** — [DAN-T03 authored hands-on tutorial](tutorials/DAN-T03.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **DAN-T04** — [DAN-T04 authored hands-on tutorial](tutorials/DAN-T04.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **DAN-T05** — [DAN-T05 authored hands-on tutorial](tutorials/DAN-T05.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **DAN-T06** — [DAN-T06 authored hands-on tutorial](tutorials/DAN-T06.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
 
 ### DBE tool labs (4)
 
-- [ ] **DBE-T01** — DB Browser for SQLite
-- [ ] **DBE-T02** — PostgreSQL / pgAdmin
-- [ ] **DBE-T03** — Python pandas + SQL
-- [ ] **DBE-T04** — Apache Airflow (resource permitting)
+- [x] **DBE-T01** — [DBE-T01 authored hands-on tutorial](tutorials/DBE-T01.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **DBE-T02** — [DBE-T02 authored hands-on tutorial](tutorials/DBE-T02.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **DBE-T03** — [DBE-T03 authored hands-on tutorial](tutorials/DBE-T03.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **DBE-T04** — [DBE-T04 authored hands-on tutorial](tutorials/DBE-T04.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
 
 ### DEV tool labs (5)
 
-- [ ] **DEV-T01** — GitHub Actions
-- [ ] **DEV-T02** — Docker
+- [x] **DEV-T01** — [DEV-T01 authored hands-on tutorial](tutorials/DEV-T01.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
+- [x] **DEV-T02** — [DEV-T02 authored hands-on tutorial](tutorials/DEV-T02.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
 - [ ] **DEV-T03** — Vercel / another supported platform
 - [ ] **DEV-T04** — Prometheus / basic hosted monitoring
 - [ ] **DEV-T05** — Sentry / basic error logging
@@ -926,4 +928,27 @@ This release completes written **IoT** and **Applied Mathematics** core/capstone
 
 **Verified current written inventory: 476 standalone Markdown tutorial files** in `tutorials/`. All 25 named lessons exist and are marked authored in TODO. Software operation, current vendor-version compatibility, classroom novice review, accessibility pilots, model training and security assessment remain separate, incomplete quality gates.
 
-**Next top-to-bottom batch:** BLC-T02, BUS-T01–T04, CAR-T01–T03 and CSC practice labs, after checking the repository for other parallel commits.
+**Next top-to-bottom batch:** DEV-T03–DEV-T05, DSC-T01 onwards, then field-specific tool labs. Recheck current tree and TODO before authoring.
+
+
+### Top-to-bottom applied software curriculum batch · 25 tutorials · 20 October 2026
+
+**Blockchain practice (1):** [BLC-T02](tutorials/BLC-T02.md).
+
+**Business tools (4):** [BUS-T01](tutorials/BUS-T01.md) · [BUS-T02](tutorials/BUS-T02.md) · [BUS-T03](tutorials/BUS-T03.md) · [BUS-T04](tutorials/BUS-T04.md).
+
+**Career tools (3):** [CAR-T01](tutorials/CAR-T01.md) · [CAR-T02](tutorials/CAR-T02.md) · [CAR-T03](tutorials/CAR-T03.md).
+
+**Computer science tools (5):** [CSC-T01](tutorials/CSC-T01.md) · [CSC-T02](tutorials/CSC-T02.md) · [CSC-T03](tutorials/CSC-T03.md) · [CSC-T04](tutorials/CSC-T04.md) · [CSC-T05](tutorials/CSC-T05.md).
+
+**Data analysis tools (6):** [DAN-T01](tutorials/DAN-T01.md) · [DAN-T02](tutorials/DAN-T02.md) · [DAN-T03](tutorials/DAN-T03.md) · [DAN-T04](tutorials/DAN-T04.md) · [DAN-T05](tutorials/DAN-T05.md) · [DAN-T06](tutorials/DAN-T06.md).
+
+**Database engineering tools (4):** [DBE-T01](tutorials/DBE-T01.md) · [DBE-T02](tutorials/DBE-T02.md) · [DBE-T03](tutorials/DBE-T03.md) · [DBE-T04](tutorials/DBE-T04.md).
+
+**DevOps tools (2):** [DEV-T01](tutorials/DEV-T01.md) · [DEV-T02](tutorials/DEV-T02.md).
+
+**Actual Markdown tutorial inventory: 511 files in `tutorials/`** at this index update, including the concurrently authored ICT-T09–ICT-T18 material retained from the existing branch. All 25 new paths exist and all 25 corresponding TODO boxes are now checked.
+
+**Authored does not mean tested.** These are standalone teaching manuscripts, with expected outputs, guided and independent practicals, troubleshooting, text-accessible Mermaid diagrams and scoring rubrics. The authoring pass did not run Hardhat, Docker, CI, spreadsheet cloud accounts, Power BI, Looker Studio, external databases, Apache Airflow, or live classroom pilot; vendor-version checks remain pending.
+
+**Next top-down checklist gap:** DEV-T03 (Vercel/other supported deployment) through DEV-T05 (monitoring and error logging), followed by the remaining data science and specialty software labs. Update actual status only after reviewing current repository state.
