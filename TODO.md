@@ -9,7 +9,7 @@
 
 ## Publishing order and immediate action list
 
-**Reverse-order course authoring (latest):** WEB-T13 down through WEB-T04 have been drafted; continue with WEB-T03, WEB-T02, WEB-T01, then WEB-C, WEB06 through WEB01, and move upward through the remaining checklist. RES/SDE/SEC remain outstanding. The Office/Product/QA/Research batch is now authored. Named software and independent novice validation remain outstanding. Other roadmap nodes remain planned. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
+**Reverse-order course authoring (latest):** WEB-T13 through WEB-T01 and WEB-C, WEB06 through WEB01 are now written. **Next reverse-order queue:** TWR-T03 → TWR-T02 → TWR-T01, then TWR-C → TWR05 through TWR01. Do not reverse the learning prerequisite order. RES/SDE/SEC remain outstanding. The Office/Product/QA/Research batch is now authored. Named software and independent novice validation remain outstanding. Other roadmap nodes remain planned. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -506,13 +506,13 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### WEB: Web development
 
-- [ ] **WEB-C** — Capstone: publish a responsive service site with one working, tested workflow.
-- [ ] **WEB01** — Web page anatomy, HTML and semantic structure.
-- [ ] **WEB02** — CSS, mobile-friendly layout and accessibility.
-- [ ] **WEB03** — JavaScript basics and interactive pages.
-- [ ] **WEB04** — Forms, validation and browser debugging.
-- [ ] **WEB05** — Backend concepts, HTTP APIs, databases and authentication basics.
-- [ ] **WEB06** — Git, version control, testing, deployment and maintenance.
+- [x] **WEB-C** — [Web Capstone: Accessible Training-Enquiry Demo](tutorials/WEB-C.md) — complete authored Markdown with practical, independent assignment, diagram and assessment; real software/learner checks outstanding.
+- [x] **WEB01** — [HTML: Build Your First Meaningful Web Page](tutorials/WEB01.md) — complete authored Markdown with practical, independent assignment, diagram and assessment; real software/learner checks outstanding.
+- [x] **WEB02** — [CSS: Create a Responsive and Accessible Layout](tutorials/WEB02.md) — complete authored Markdown with practical, independent assignment, diagram and assessment; real software/learner checks outstanding.
+- [x] **WEB03** — [JavaScript Basics: Variables, Events and a Counter](tutorials/WEB03.md) — complete authored Markdown with practical, independent assignment, diagram and assessment; real software/learner checks outstanding.
+- [x] **WEB04** — [Forms and Browser Validation with JavaScript](tutorials/WEB04.md) — complete authored Markdown with practical, independent assignment, diagram and assessment; real software/learner checks outstanding.
+- [x] **WEB05** — [Understand Web Backends, HTTP, Databases and Access](tutorials/WEB05.md) — complete authored Markdown with practical, independent assignment, diagram and assessment; real software/learner checks outstanding.
+- [x] **WEB06** — [Git, Tests, Release Decisions and Web Maintenance](tutorials/WEB06.md) — complete authored Markdown with practical, independent assignment, diagram and assessment; real software/learner checks outstanding.
 
 ## Software-specific hands-on tutorials
 
@@ -825,9 +825,9 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### WEB tool labs (13)
 
-- [ ] **WEB-T01** — Visual Studio Code
-- [ ] **WEB-T02** — Browser developer tools
-- [ ] **WEB-T03** — Git (local)
+- [x] **WEB-T01** — [Visual Studio Code: Create, Save and Open Your First Page](tutorials/WEB-T01.md) — complete authored Markdown with practical, independent assignment, diagram and assessment; real software/learner checks outstanding.
+- [x] **WEB-T02** — [Browser Developer Tools: Inspect, Test and Debug](tutorials/WEB-T02.md) — complete authored Markdown with practical, independent assignment, diagram and assessment; real software/learner checks outstanding.
+- [x] **WEB-T03** — [Git Locally: Save, Compare and Recover File Versions](tutorials/WEB-T03.md) — complete authored Markdown with practical, independent assignment, diagram and assessment; real software/learner checks outstanding.
 - [x] **WEB-T04** — [Create a GitHub Repository, Branch and Pull Request](tutorials/WEB-T04.md) — authored with practical, independent variation, diagram, answer key and rubric; live software/novice checks pending.
 - [x] **WEB-T05** — [Use Node.js and npm for a Reproducible Mini-project](tutorials/WEB-T05.md) — authored with practical, independent variation, diagram, answer key and rubric; live software/novice checks pending.
 - [x] **WEB-T06** — [Run and Build a Vanilla JavaScript Site with Vite](tutorials/WEB-T06.md) — authored with practical, independent variation, diagram, answer key and rubric; live software/novice checks pending.

@@ -535,7 +535,7 @@ Following the last uncompleted checklist entries **from bottom to top**, newly a
 
 These are complete **written** lessons with diagrams, text alternatives, step-by-step exercises, independently changed datasets, self-checks, troubleshooting, model answers, 30-point rubrics and no fabricated test results. For actual learners, the **learning order remains WEB01 → WEB06 → relevant tool labs**; reversing the writing queue must not reverse beginner prerequisites. Written tutorial count after this batch: **344** under `tutorials/`. Tool execution on individual computers, vendor UI/version verification and real novice review remain pending.
 
-**Next reverse-order authoring:** WEB-T03, WEB-T02 and WEB-T01, followed by WEB-C, WEB06–WEB01. Full checklist in [TODO](TODO.md).
+**Next reverse-order authoring (updated):** TWR-T03, TWR-T02, TWR-T01, TWR-C, TWR05–TWR01. Full checklist in [TODO](TODO.md).
 
 
 ### New research, engineering and cybersecurity tutorials (2026-10-20)
@@ -547,3 +547,21 @@ These are complete **written** lessons with diagrams, text alternatives, step-by
 **Cybersecurity foundations (6):** [SEC01](tutorials/SEC01.md) · [SEC02](tutorials/SEC02.md) · [SEC03](tutorials/SEC03.md) · [SEC04](tutorials/SEC04.md) · [SEC05](tutorials/SEC05.md) · [SEC-C](tutorials/SEC-C.md).
 
 **Current repository count: 369 Markdown tutorials.** Each new file includes a labelled Mermaid diagram, a text alternative, 9+ guided actions, a checked example, changed-data independent assignment, solution notes, troubleshooting and a 30-point rubric. Security work is limited to authorized defensive exercises. These tutorials have **not** been verified by a novice pilot or actual named-tool tests; neither a written CI workflow nor a synthetic study is a live result. Upcoming top-to-bottom: SEC-T01–SEC-T04, then Technical Writing. The separate reverse-order WEB writing queue is retained below.
+
+
+### Reverse-order Web Development completion (2026-10-20)
+
+The ten remaining web lessons have now been authored as separate Markdown files:
+
+- [WEB-T03: Git Locally: Save, Compare and Recover File Versions](tutorials/WEB-T03.md)
+- [WEB-T02: Browser Developer Tools: Inspect, Test and Debug](tutorials/WEB-T02.md)
+- [WEB-T01: Visual Studio Code: Create, Save and Open Your First Page](tutorials/WEB-T01.md)
+- [WEB-C: Web Capstone: Accessible Training-Enquiry Demo](tutorials/WEB-C.md)
+- [WEB06: Git, Tests, Release Decisions and Web Maintenance](tutorials/WEB06.md)
+- [WEB05: Understand Web Backends, HTTP, Databases and Access](tutorials/WEB05.md)
+- [WEB04: Forms and Browser Validation with JavaScript](tutorials/WEB04.md)
+- [WEB03: JavaScript Basics: Variables, Events and a Counter](tutorials/WEB03.md)
+- [WEB02: CSS: Create a Responsive and Accessible Layout](tutorials/WEB02.md)
+- [WEB01: HTML: Build Your First Meaningful Web Page](tutorials/WEB01.md)
+
+**Written inventory:** 354 tutorial Markdown files. Web core modules, capstone and all 13 Web tool labs now have authored files. The learner route is still **[WEB01](tutorials/WEB01.md) → [WEB02](tutorials/WEB02.md) → [WEB03](tutorials/WEB03.md) → [WEB04](tutorials/WEB04.md) → [WEB05](tutorials/WEB05.md) → [WEB06](tutorials/WEB06.md) → [WEB-C](tutorials/WEB-C.md)**, with hands-on tools introduced at appropriate competency levels. Authorship is not evidence of full live software verification or beginner classroom readiness. Next authoring queue: TWR-T03 onward.

@@ -1761,3 +1761,20 @@ These files contain real exercises, numeric/code examples, accessible Mermaid di
 
 
 **Inventory:** 369 tutorial Markdown files including the concurrent WEB-T04–WEB-T13 authoring batch. Earlier historical inventory counts in older release notes refer to those earlier batches. Planned lab nodes SEC-T01–SEC-T04 remain planned; reverse-order WEB-T03–WEB-T01 and WEB core lessons also remain planned. Independent learner, tool-version, security and accessibility review remain release gates.
+
+
+## 21. Web Development lesson authorship completed in reverse queue (2026-10-20)
+
+The next ten written modules have been added:
+- [WEB-T03: Git Locally: Save, Compare and Recover File Versions](tutorials/WEB-T03.md)
+- [WEB-T02: Browser Developer Tools: Inspect, Test and Debug](tutorials/WEB-T02.md)
+- [WEB-T01: Visual Studio Code: Create, Save and Open Your First Page](tutorials/WEB-T01.md)
+- [WEB-C: Web Capstone: Accessible Training-Enquiry Demo](tutorials/WEB-C.md)
+- [WEB06: Git, Tests, Release Decisions and Web Maintenance](tutorials/WEB06.md)
+- [WEB05: Understand Web Backends, HTTP, Databases and Access](tutorials/WEB05.md)
+- [WEB04: Forms and Browser Validation with JavaScript](tutorials/WEB04.md)
+- [WEB03: JavaScript Basics: Variables, Events and a Counter](tutorials/WEB03.md)
+- [WEB02: CSS: Create a Responsive and Accessible Layout](tutorials/WEB02.md)
+- [WEB01: HTML: Build Your First Meaningful Web Page](tutorials/WEB01.md)
+
+**Authoring order** (bottom-to-top checklist): WEB-T03 → WEB-T02 → WEB-T01 → WEB-C → WEB06 → WEB05 → WEB04 → WEB03 → WEB02 → WEB01. **Learner order remains forward**, following the [WEB01](tutorials/WEB01.md) to [WEB-C](tutorials/WEB-C.md) prerequisites. Every newly authored lesson contains one Mermaid diagram with text alternative, guided and independent tasks, answer key, safety caveats, and a 30-point rubric. The next authoring queue is TWR-T03 through TWR01. Live tool versions and novice classroom tests remain unverified.
