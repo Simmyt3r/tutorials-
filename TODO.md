@@ -1,5 +1,7 @@
 # TODO: Complete Markdown Tutorial Production Plan
 
+**Current authoring reconciliation (2026-10-20):** 541 standalone authored Markdown lessons, 0 new first-time ICT files plus 0 existing tool lesson files previously unchecked in this tracker. Missing lesson IDs still unchecked: none. This inventory does NOT mean the courses were live-tested or approved in classrooms.
+
 **Current verified inventory (20 October 2026): 541 authored Markdown tutorials.** This continuation authored 25 new lessons in DevOps, Data Science, Health Informatics, Hardware Support and foundational ICT (including 6 Android micro-lessons). Checkmarks record manuscript existence only; named-tool execution and beginner proficiency are separate reviews. Parallel ICT lessons already present were retained.
 
 **Latest reverse-order ICT software lab batch, 20 October 2026:** ICT-T08, ICT-T07, ICT-T06, ICT-T05, ICT-T04 authored and linked; **516** standalone Markdown tutorials at this commit. Next content batch: ICT-T03→ICT-T01 then HWS-T06→HWS-T05, subject to current repository state. Real device, account and novice verification NOT RUN.

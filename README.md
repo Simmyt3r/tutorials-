@@ -734,3 +734,10 @@ The current actual authored lesson-file count is **494**. Detailed practicals in
 **Distinguish manuscript from validation:** Each lesson includes learner-facing steps, safe fictional examples, expected and changed-input results, text-accessible diagrams, 30-point assessment and an explicit NOT RUN status for live tool and first-time learner testing. Tool tests, platform deployments, Windows operations and FHIR compliance are *not* certified here.
 
 **Next quality gate:** Link-check all tutorial references; test key code snippets and source documentation against actual software versions; pilot the zero-to-ICT sequence with a true novice and track corrections in separate QA records.
+
+
+### Complete beginner ICT tool-manual collection (2026-10-20)
+
+
+
+All **ICT-T01 through ICT-T20** have standalone Markdown lessons. 0 other already-existing one-tool documents on main were linked into the authoring checklist rather than rewritten. Actual tutorial-file count: **541**. Remaining un-authored checklist items: none identified. Independent software operation, beginner pilots and specialist verification remain outstanding.

@@ -1987,3 +1987,10 @@ Reverse order is **content creation order**, not the learner route. Each lesson 
 | [ICT-T01.6](tutorials/ICT-T01.6.md) | Complete the independent navigation gate | Four core actions independently observed |
 
 **Practical test rule:** A printed/simulated exercise earns concept-credit only. Real device-proficiency requires an observed consented demonstration that preserves user settings and private information.
+
+
+### Complete ICT practical set and tool index reconciliation (20 October 2026)
+
+
+
+ICT-T01–ICT-T20 now exist in the written curriculum. 0 pre-existing tool modules were recognized in the authoring checklist. Learner order still follows foundation prerequisites, not the reverse writing queue. Real hands-on results and first-time learner validation remain NOT RUN.
