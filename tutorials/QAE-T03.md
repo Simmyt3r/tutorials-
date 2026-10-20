@@ -113,3 +113,7 @@ Use manual expected/output tables with accessible labels and diagrams described 
 **Official reference:** https://docs.pytest.org/en/stable/
 
 **Author QA:** Tutorial directions are authored; any application-specific success must be observed by the learner or a supervised tester.
+
+## Author-executed toy example verification (2026-10-20)
+
+The sample function and parametrized tests were recreated in a disposable local directory with **pytest 9.0.2**. Observed: **4 passed** (three parameter rows plus one ValueError assertion). The QAE04 toy tests also ran (3 passed), so both examples yielded seven passing cases in this local run. This is not a live integration, security or novice classroom audit.

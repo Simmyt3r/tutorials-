@@ -3,7 +3,7 @@
 **Version:** 0.3 (human skills, hardware, CS and learner-support expansion)  
 **Updated:** 2026-10-19  
 **Audience:** Complete beginners, including learners with little or no prior computer experience  
-**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT, MLE, MOB and NET core strands (with capstones and tool labs); OPS01–OPS04 written. Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
+**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT, MLE, MOB, NET, OPS, PM and QAE strands (with capstones and tool labs); RES01 authored. Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
 
 > **North star:** Take a learner from "I do not know how to use this" to "I understand the wider digital world, can choose a direction, and can independently build something useful in that field."
 
@@ -401,6 +401,11 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 **Chain:** E06 + F09 → PM01 → PM02 → PM03 → PM04 → PM05 → PM-C.
 
+
+**Authored pathway:** [PM01](tutorials/PM01.md) → [PM02](tutorials/PM02.md) → [PM03](tutorials/PM03.md) → [PM04](tutorials/PM04.md) → [PM05](tutorials/PM05.md) → [PM-C](tutorials/PM-C.md).
+
+**Software labs:** [PM-T01](tutorials/PM-T01.md) · [PM-T02](tutorials/PM-T02.md) · [PM-T03](tutorials/PM-T03.md). Real board/account access and real user validations remain separate gates.
+
 ### SEC: Cybersecurity and digital defence
 
 - **SEC01:** Threats, assets, passwords, access and backups.
@@ -483,7 +488,9 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 **Chain:** E13 + IG → OPS01 → OPS02 → OPS03 → OPS04 → OPS05 → OPS-C.
 
 
-**Authored first four modules:** [OPS01](tutorials/OPS01.md) → [OPS02](tutorials/OPS02.md) → [OPS03](tutorials/OPS03.md) → [OPS04](tutorials/OPS04.md). **Planned:** OPS05, OPS-C and OPS-T01–OPS-T03. The simulated reconciliation in OPS03 is not actual business income, and calendar/email illustrations are not live actions.
+**Authored OPS sequence:** [OPS01](tutorials/OPS01.md) → [OPS02](tutorials/OPS02.md) → [OPS03](tutorials/OPS03.md) → [OPS04](tutorials/OPS04.md) → [OPS05](tutorials/OPS05.md) → [OPS-C](tutorials/OPS-C.md).
+
+**OPS tool labs:** [OPS-T01](tutorials/OPS-T01.md) · [OPS-T02](tutorials/OPS-T02.md) · [OPS-T03](tutorials/OPS-T03.md). Fictitious receipts, unsent mail drafts and uncreated calendar invitations must not be reported as live records.
 
 
 ## 8. Cross-track bridges and specialization pathways
@@ -665,6 +672,9 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **RES-C:** Write and present an ethical, reproducible mini-study.
 - **Sequence:** DAN01 + F12 → RES01 → RES02 → RES03 → RES04 → RES05 → RES-C.
 
+
+**Authored first module:** [RES01](tutorials/RES01.md). **Planned:** RES02–RES05, RES-C and RES-T01–RES-T02. Fictional study results are not empirical findings.
+
 ### TWR: Technical writing, documentation and teaching
 - **TWR01:** Explain unfamiliar terms, audiences and task outcomes.
 - **TWR02:** Write step-by-step procedures, commands and expected screenshots.
@@ -682,6 +692,11 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **QAE05:** Browser regression, CI checks, test data and coverage limits.
 - **QAE-C:** Test a small app and deliver runnable tests plus a transparent QA report.
 - **Sequence:** SDE02 → QAE01 → QAE02 → QAE03 → QAE04 → QAE05 → QAE-C.
+
+
+**Authored pathway:** [QAE01](tutorials/QAE01.md) → [QAE02](tutorials/QAE02.md) → [QAE03](tutorials/QAE03.md) → [QAE04](tutorials/QAE04.md) → [QAE05](tutorials/QAE05.md) → [QAE-C](tutorials/QAE-C.md).
+
+**Tool labs:** [QAE-T01](tutorials/QAE-T01.md) · [QAE-T02](tutorials/QAE-T02.md) · [QAE-T03](tutorials/QAE-T03.md) · [QAE-T04](tutorials/QAE-T04.md). The two toy pytest snippets were locally executed once using pytest 9.0.2 (7 passing checks combined); not a production or classroom QA pass. SDE02 is still a planned prerequisite node in the original conceptual chain.
 
 ### GMD: Digital illustration, 2D/3D design, animation and games
 - **GMD01:** Assets, frames, timeline, layers, vector versus raster.

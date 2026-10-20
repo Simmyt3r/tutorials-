@@ -5,11 +5,11 @@
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
 **State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV, DSC and EDU core specializations (plus EDU-T01–EDU-T04 labs) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
-**Authored Markdown tutorial files on main (current batch):** 309, including 25 new MLE/MOB/NET/OPS tutorials. All remain subject to classroom/tool-specific verification. Written content is not novice-validated or proof of tool execution.
+**Authored Markdown tutorial files on main (current batch):** 334, including 25 new OPS/PM/QAE/RES tutorials. All remain subject to classroom/tool-specific verification. Written content is not novice-validated or proof of tool execution.
 
 ## Publishing order and immediate action list
 
-**Next planned batch:** OPS05 and OPS-C, followed by OPS-T01–OPS-T03, PM01–PM05, PM-C and PM-T01–PM-T03, then other specialist modules. The 25-file KNIME/Mobile/Networking/Office batch is authored; hands-on software and independent novice validation remain outstanding. Other roadmap nodes remain planned. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
+**Next planned batch:** RES02–RES05, RES-C and RES-T01–RES-T02; SDE01–SDE06, SDE-C and SDE-T01–SDE-T05; SEC01–SEC05 and SEC-C. The Office/Product/QA/Research batch is now authored. Named software and independent novice validation remain outstanding. Other roadmap nodes remain planned. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -428,35 +428,35 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### OPS: Office productivity and digital administration
 
-- [ ] **OPS-C** — Capstone: create and demonstrate a repeatable digital office process.
+- [x] **OPS-C** — [OPS-C](tutorials/OPS-C.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
 - [x] **OPS01** — [OPS01: Typing and correspondence](tutorials/OPS01.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
 - [x] **OPS02** — [OPS02: Documents and PDFs](tutorials/OPS02.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
 - [x] **OPS03** — [OPS03: Spreadsheet reconciliation](tutorials/OPS03.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
 - [x] **OPS04** — [OPS04: Meetings and tasks](tutorials/OPS04.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
-- [ ] **OPS05** — Records, permissions, backups and confidentiality.
+- [x] **OPS05** — [OPS05](tutorials/OPS05.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
 
 ### PM: Product and project management
 
-- [ ] **PM-C** — Capstone: plan and coordinate a small demonstrable product delivery.
-- [ ] **PM01** — Product goals, users and problem definition.
-- [ ] **PM02** — Scope, requirements, prioritization and trade-offs.
-- [ ] **PM03** — Milestones, roles, team communication and risk.
-- [ ] **PM04** — Feedback, quality, experiments and progress reporting.
-- [ ] **PM05** — Release planning, documentation and continuous improvement.
+- [x] **PM-C** — [PM-C](tutorials/PM-C.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **PM01** — [PM01](tutorials/PM01.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **PM02** — [PM02](tutorials/PM02.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **PM03** — [PM03](tutorials/PM03.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **PM04** — [PM04](tutorials/PM04.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **PM05** — [PM05](tutorials/PM05.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
 
 ### QAE: Software quality assurance and testing
 
-- [ ] **QAE-C** — Test a small app and deliver runnable tests plus a transparent QA report.
-- [ ] **QAE01** — User expectations, acceptance criteria and test cases.
-- [ ] **QAE02** — Manual functional, accessibility and exploratory testing.
-- [ ] **QAE03** — Debugging, defect reports, severity, reproduction and retesting.
-- [ ] **QAE04** — Automated unit and integration tests; mock external dependencies.
-- [ ] **QAE05** — Browser regression, CI checks, test data and coverage limits.
+- [x] **QAE-C** — [QAE-C](tutorials/QAE-C.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **QAE01** — [QAE01](tutorials/QAE01.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **QAE02** — [QAE02](tutorials/QAE02.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **QAE03** — [QAE03](tutorials/QAE03.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **QAE04** — [QAE04](tutorials/QAE04.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **QAE05** — [QAE05](tutorials/QAE05.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
 
 ### RES: Research methods and academic computing
 
 - [ ] **RES-C** — Write and present an ethical, reproducible mini-study.
-- [ ] **RES01** — Research questions, hypotheses, variables and study design.
+- [x] **RES01** — [RES01](tutorials/RES01.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
 - [ ] **RES02** — Finding, judging, citing and organizing credible literature.
 - [ ] **RES03** — Data collection, consent, sampling, ethics and reproducible notebooks.
 - [ ] **RES04** — Descriptive analysis, uncertainty, interpretation and limitations.
@@ -758,22 +758,22 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### OPS tool labs (3)
 
-- [ ] **OPS-T01** — Gmail / Outlook
-- [ ] **OPS-T02** — Google Workspace / LibreOffice
-- [ ] **OPS-T03** — Google Calendar
+- [x] **OPS-T01** — [OPS-T01](tutorials/OPS-T01.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **OPS-T02** — [OPS-T02](tutorials/OPS-T02.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **OPS-T03** — [OPS-T03](tutorials/OPS-T03.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
 
 ### PM tool labs (3)
 
-- [ ] **PM-T01** — Trello
-- [ ] **PM-T02** — GitHub Projects
-- [ ] **PM-T03** — Notion / plain shared documents
+- [x] **PM-T01** — [PM-T01](tutorials/PM-T01.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **PM-T02** — [PM-T02](tutorials/PM-T02.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **PM-T03** — [PM-T03](tutorials/PM-T03.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
 
 ### QAE tool labs (4)
 
-- [ ] **QAE-T01** — Browser test case spreadsheet
-- [ ] **QAE-T02** — Playwright
-- [ ] **QAE-T03** — pytest
-- [ ] **QAE-T04** — GitHub Issues / Projects
+- [x] **QAE-T01** — [QAE-T01](tutorials/QAE-T01.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **QAE-T02** — [QAE-T02](tutorials/QAE-T02.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **QAE-T03** — [QAE-T03](tutorials/QAE-T03.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
+- [x] **QAE-T04** — [QAE-T04](tutorials/QAE-T04.md) — written with practical, independent assessment, diagram and answer key; real novice/tool validation pending.
 
 ### RES tool labs (2)
 

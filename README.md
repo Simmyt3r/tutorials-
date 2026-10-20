@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT, MLE, MOB and NET core specializations are authored with capstones and many software labs; OPS01–OPS04 now begin the Office Productivity specialization; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT, MLE, MOB, NET, OPS, PM and QAE core specializations are authored with capstones and practical software labs; RES01 now begins Research Methods; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -466,7 +466,7 @@ Fifteen authored Markdown lessons, including all seven GEO core/capstone files a
 
 **Graphic design foundation:** [GRA01: Graphic Composition and Hierarchy](tutorials/GRA01.md). GRA02–GRA05/GRA-C and graphics tool labs remain planned.
 
-**Repository inventory:** 309 Markdown tutorial files under tutorials/ as of October 20, 2026, after 25 additional KNIME, mobile, networking and office-productivity tutorials. Authored content is **not equivalent to novice-tested or production-ready software**. Prerequisite bridges must be checked against the current repository: GRA03 and OPS03 are now authored, while SDE02 and WEB02 remain planned. Use the authored introductory modules as appropriate; do not claim missing prerequisite mastery.
+**Repository inventory:** 334 Markdown tutorial files under tutorials/ as of October 20, 2026, after 25 additional office, product-management, QA and research lessons. Authored content is **not equivalent to novice-tested or production-ready software**. Prerequisite bridges must be checked against the current repository: GRA03 and OPS03 are now authored, while SDE02 and WEB02 remain planned. Use the authored introductory modules as appropriate; do not claim missing prerequisite mastery.
 
 
 ### Graphic design, UX/UI and digital media (25 new Markdown lessons)
@@ -496,7 +496,7 @@ All 25 have a Mermaid process diagram with a text alternative, a sequenced pract
 
 **Current published Markdown inventory:** 284 files under tutorials/. The new tutorials include diagrams, accessible text alternatives, guided steps, independent tasks, model solutions, safety limits and rubrics. Markdown authorship is separate from classroom validation, third-party UI version checks, legal compliance and deployment readiness.
 
-**Next batch:** OPS05, OPS-C and OPS-T01–OPS-T03, followed by PM01–PM05, PM-C and PM tool labs as scheduled in [TODO.md](TODO.md).
+**Next batch:** RES02–RES05, RES-C and RES-T01–RES-T02; SDE01–SDE06, SDE-C and SDE-T01–SDE-T05; SEC01–SEC05 and SEC-C. See [TODO.md](TODO.md).
 
 
 ### New KNIME, mobile, networking and office administration lessons (25 files)
@@ -514,3 +514,16 @@ All 25 have a Mermaid process diagram with a text alternative, a sequenced pract
 **Office operations begun (4):** [OPS01: Typing and correspondence](tutorials/OPS01.md) · [OPS02: Documents and PDFs](tutorials/OPS02.md) · [OPS03: Spreadsheet reconciliation](tutorials/OPS03.md) · [OPS04: Meetings and tasks](tutorials/OPS04.md). OPS05 and OPS-C, plus OPS software labs, remain planned.
 
 **Repository inventory:** 309 authored Markdown tutorials in tutorials/. Internal lesson links, diagram presence and Markdown code-fence balance were checked for these 25 new files. Actual user/device/software execution and novice classroom tests remain largely pending.
+
+
+### New office, product, quality assurance and research lessons (25 files)
+
+**Office track completed (5 new):** [OPS05](tutorials/OPS05.md) · [OPS-C](tutorials/OPS-C.md) · [OPS-T01](tutorials/OPS-T01.md) · [OPS-T02](tutorials/OPS-T02.md) · [OPS-T03](tutorials/OPS-T03.md). Together with OPS01–OPS04, the full written office strand is now authored, including security, backup, financial controls, office software and a capstone.
+
+**Product and project management (9 new):** [PM01](tutorials/PM01.md) · [PM02](tutorials/PM02.md) · [PM03](tutorials/PM03.md) · [PM04](tutorials/PM04.md) · [PM05](tutorials/PM05.md) · [PM-C](tutorials/PM-C.md) · [PM-T01](tutorials/PM-T01.md) · [PM-T02](tutorials/PM-T02.md) · [PM-T03](tutorials/PM-T03.md). Covers practical scope, measurable user outcomes, issue/risk logs, controlled release, Trello, GitHub Projects and Notion.
+
+**Software quality assurance (10 new):** [QAE01](tutorials/QAE01.md) · [QAE02](tutorials/QAE02.md) · [QAE03](tutorials/QAE03.md) · [QAE04](tutorials/QAE04.md) · [QAE05](tutorials/QAE05.md) · [QAE-C](tutorials/QAE-C.md) · [QAE-T01](tutorials/QAE-T01.md) · [QAE-T02](tutorials/QAE-T02.md) · [QAE-T03](tutorials/QAE-T03.md) · [QAE-T04](tutorials/QAE-T04.md). Covers manual checks, defects, pytest, Playwright, spreadsheets and GitHub Issues. Two self-contained sample pytest snippets were executed in an isolated local environment using pytest 9.0.2: 3 and 4 cases respectively, **7 total passed**. Playwright and production/browser scenarios have not been run.
+
+**Research Methods begun (1):** [RES01](tutorials/RES01.md). Later research lessons and labs remain planned.
+
+**Current inventory:** 334 authored Markdown tutorials under tutorials/. All 25 new lesson files passed internal Markdown link checks, Mermaid diagram presence and balanced code fences. Classroom execution, independent accessibility testing and external account/tool versions remain pending.

@@ -119,3 +119,7 @@ Use an invented state table and hand-check assertions. Draw focus order and stat
 **Documentation:** https://docs.pytest.org/en/stable/
 
 **Quality boundary:** Tutorial authorship is not proof that the test was executed or that any live product is defect-free.
+
+## Author-executed toy example verification (2026-10-20)
+
+The two Python snippets shown above were recreated in a disposable local directory and executed with **pytest 9.0.2**. Observed: **3 passed** (exclude cancelled, empty total and fake sender). The fake sender made no external request. This only verifies those three examples in that environment, not actual billing integrity, outside API behavior or classroom proficiency.
