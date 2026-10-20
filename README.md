@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT and MLE core specializations are authored, with their capstone specifications and many practical software labs; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT, MLE, MOB and NET core specializations are authored with capstones and many software labs; OPS01–OPS04 now begin the Office Productivity specialization; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -466,7 +466,7 @@ Fifteen authored Markdown lessons, including all seven GEO core/capstone files a
 
 **Graphic design foundation:** [GRA01: Graphic Composition and Hierarchy](tutorials/GRA01.md). GRA02–GRA05/GRA-C and graphics tool labs remain planned.
 
-**Repository inventory:** 284 Markdown tutorial files under tutorials/ as of October 20, 2026, including 25 newly authored media, marketing and machine-learning modules after the previous batch. Authored content is **not equivalent to novice-tested or production-ready software**. Many planned prerequisite bridges, especially GRA03 for the original GMD graph and OPS03 for the original GOV graph, are still not authored; use the cited existing foundations and do not claim missing prerequisites are complete.
+**Repository inventory:** 309 Markdown tutorial files under tutorials/ as of October 20, 2026, after 25 additional KNIME, mobile, networking and office-productivity tutorials. Authored content is **not equivalent to novice-tested or production-ready software**. Prerequisite bridges must be checked against the current repository: GRA03 and OPS03 are now authored, while SDE02 and WEB02 remain planned. Use the authored introductory modules as appropriate; do not claim missing prerequisite mastery.
 
 
 ### Graphic design, UX/UI and digital media (25 new Markdown lessons)
@@ -496,4 +496,21 @@ All 25 have a Mermaid process diagram with a text alternative, a sequenced pract
 
 **Current published Markdown inventory:** 284 files under tutorials/. The new tutorials include diagrams, accessible text alternatives, guided steps, independent tasks, model solutions, safety limits and rubrics. Markdown authorship is separate from classroom validation, third-party UI version checks, legal compliance and deployment readiness.
 
-**Next batch:** MLE-T03, MOB01–MOB05, MOB-C and practical mobile labs, then the next outstanding specializations in [TODO.md](TODO.md).
+**Next batch:** OPS05, OPS-C and OPS-T01–OPS-T03, followed by PM01–PM05, PM-C and PM tool labs as scheduled in [TODO.md](TODO.md).
+
+
+### New KNIME, mobile, networking and office administration lessons (25 files)
+
+**KNIME (1):** [MLE-T03: KNIME Analytics Platform](tutorials/MLE-T03.md). Visual learner, predictor, partition and scorer with a 12-row fictional exercise.
+
+**Mobile core and capstone (6):** [MOB01: Mobile users and platform choices](tutorials/MOB01.md) · [MOB02: Navigation and forms](tutorials/MOB02.md) · [MOB03: State, storage and APIs](tutorials/MOB03.md) · [MOB04: Offline and device testing](tutorials/MOB04.md) · [MOB05: Packaging and release](tutorials/MOB05.md) · [MOB-C: Mobile checklist capstone](tutorials/MOB-C.md). Focused on beginner device choices, accessible screens, local state, honest offline testing and release gating.
+
+**Mobile tools (3):** [MOB-T01: Chrome DevTools PWA](tutorials/MOB-T01.md) · [MOB-T02: Capacitor](tutorials/MOB-T02.md) · [MOB-T03: Android Studio](tutorials/MOB-T03.md). Browser PWA inspection, Capacitor wrapping and Android Studio test environments.
+
+**Networking core and capstone (6):** [NET01: IP, routers and DNS](tutorials/NET01.md) · [NET02: OS terminals and permissions](tutorials/NET02.md) · [NET03: Hosting and cloud costs](tutorials/NET03.md) · [NET04: Monitoring and backups](tutorials/NET04.md) · [NET05: Git and automation](tutorials/NET05.md) · [NET-C: Infrastructure capstone](tutorials/NET-C.md). Covers IP, DNS, server hosting, least privilege, backups, incident response and DevOps basics.
+
+**Networking software labs (5):** [NET-T01: Network diagnostics](tutorials/NET-T01.md) · [NET-T02: Wireshark](tutorials/NET-T02.md) · [NET-T03: Linux terminal](tutorials/NET-T03.md) · [NET-T04: Docker](tutorials/NET-T04.md) · [NET-T05: Health checks and logs](tutorials/NET-T05.md). Wireshark capture requires network authorization; Docker examples bind to loopback on a practice device.
+
+**Office operations begun (4):** [OPS01: Typing and correspondence](tutorials/OPS01.md) · [OPS02: Documents and PDFs](tutorials/OPS02.md) · [OPS03: Spreadsheet reconciliation](tutorials/OPS03.md) · [OPS04: Meetings and tasks](tutorials/OPS04.md). OPS05 and OPS-C, plus OPS software labs, remain planned.
+
+**Repository inventory:** 309 authored Markdown tutorials in tutorials/. Internal lesson links, diagram presence and Markdown code-fence balance were checked for these 25 new files. Actual user/device/software execution and novice classroom tests remain largely pending.

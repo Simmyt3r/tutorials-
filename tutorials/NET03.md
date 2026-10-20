@@ -54,7 +54,7 @@ Choose hosting for a fictional five-page tutorial portal; prepare three-option c
 
 ## 7. Model solution and verification
 
-Practice sum ₦1,000+₂₦2,000+₦500+₦500=₦4,000. Actual provider pricing is unknown until checked and cannot be asserted from toy model.
+Practice sum ₦1,000 + ₦2,000 + ₦500 + ₦500 = ₦4,000. Actual provider pricing is unknown until checked and cannot be asserted from toy model.
 
 ## 8. Faults and troubleshooting
 

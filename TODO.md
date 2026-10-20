@@ -5,11 +5,11 @@
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
 **State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV, DSC and EDU core specializations (plus EDU-T01–EDU-T04 labs) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
-**Authored Markdown tutorial files on main (current batch):** 284, including 25 new MED/MKT/MLE tutorials. All remain subject to classroom/tool-specific verification. Written content is not novice-validated or proof of tool execution.
+**Authored Markdown tutorial files on main (current batch):** 309, including 25 new MLE/MOB/NET/OPS tutorials. All remain subject to classroom/tool-specific verification. Written content is not novice-validated or proof of tool execution.
 
 ## Publishing order and immediate action list
 
-**Next planned batch:** MLE-T03 (KNIME) plus MOB01–MOB05, MOB-C and mobile tool labs, followed by another specialization. The 25-file MED/MKT/MLE batch is now authored; live tool and classroom QA remain separate release gates. Other roadmap nodes remain planned. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
+**Next planned batch:** OPS05 and OPS-C, followed by OPS-T01–OPS-T03, PM01–PM05, PM-C and PM-T01–PM-T03, then other specialist modules. The 25-file KNIME/Mobile/Networking/Office batch is authored; hands-on software and independent novice validation remain outstanding. Other roadmap nodes remain planned. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -410,29 +410,29 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### MOB: Mobile app development
 
-- [ ] **MOB-C** — Capstone: build and test a practical phone-based workflow.
-- [ ] **MOB01** — Mobile users, touch patterns and platform options.
-- [ ] **MOB02** — Navigation, forms, responsive layout and accessibility.
-- [ ] **MOB03** — App state, local storage, APIs and errors.
-- [ ] **MOB04** — Offline behaviour, privacy, performance and device testing.
-- [ ] **MOB05** — Packaging, release requirements and maintenance (PWA/Android as appropriate).
+- [x] **MOB-C** — [MOB-C: Mobile checklist capstone](tutorials/MOB-C.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **MOB01** — [MOB01: Mobile users and platform choices](tutorials/MOB01.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **MOB02** — [MOB02: Navigation and forms](tutorials/MOB02.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **MOB03** — [MOB03: State, storage and APIs](tutorials/MOB03.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **MOB04** — [MOB04: Offline and device testing](tutorials/MOB04.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **MOB05** — [MOB05: Packaging and release](tutorials/MOB05.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
 
 ### NET: Networking, cloud and operations
 
-- [ ] **NET-C** — Capstone: deploy a safe sample service and document backup/recovery.
-- [ ] **NET01** — Devices, routers, IP addresses and DNS with visual models.
-- [ ] **NET02** — Operating systems, terminals and file permissions.
-- [ ] **NET03** — Servers, hosting, cloud services and basic costs.
-- [ ] **NET04** — Backups, deployments, monitoring and troubleshooting.
-- [ ] **NET05** — Version control, automation and introductory DevOps.
+- [x] **NET-C** — [NET-C: Infrastructure capstone](tutorials/NET-C.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **NET01** — [NET01: IP, routers and DNS](tutorials/NET01.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **NET02** — [NET02: OS terminals and permissions](tutorials/NET02.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **NET03** — [NET03: Hosting and cloud costs](tutorials/NET03.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **NET04** — [NET04: Monitoring and backups](tutorials/NET04.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **NET05** — [NET05: Git and automation](tutorials/NET05.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
 
 ### OPS: Office productivity and digital administration
 
 - [ ] **OPS-C** — Capstone: create and demonstrate a repeatable digital office process.
-- [ ] **OPS01** — Fast, accurate typing and digital correspondence.
-- [ ] **OPS02** — Documents, forms, PDFs, templates and file naming.
-- [ ] **OPS03** — Spreadsheets, reconciliations and simple reports.
-- [ ] **OPS04** — Schedules, meetings, collaboration and task tracking.
+- [x] **OPS01** — [OPS01: Typing and correspondence](tutorials/OPS01.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **OPS02** — [OPS02: Documents and PDFs](tutorials/OPS02.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **OPS03** — [OPS03: Spreadsheet reconciliation](tutorials/OPS03.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **OPS04** — [OPS04: Meetings and tasks](tutorials/OPS04.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
 - [ ] **OPS05** — Records, permissions, backups and confidentiality.
 
 ### PM: Product and project management
@@ -740,21 +740,21 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 - [x] **MLE-T01** — [MLE-T01: scikit-learn](tutorials/MLE-T01.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
 - [x] **MLE-T02** — [MLE-T02: Orange Data Mining](tutorials/MLE-T02.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
-- [ ] **MLE-T03** — KNIME Analytics Platform
+- [x] **MLE-T03** — [MLE-T03: KNIME Analytics Platform](tutorials/MLE-T03.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
 
 ### MOB tool labs (3)
 
-- [ ] **MOB-T01** — Browser PWA developer tools
-- [ ] **MOB-T02** — Capacitor
-- [ ] **MOB-T03** — Android Studio / emulator
+- [x] **MOB-T01** — [MOB-T01: Chrome DevTools PWA](tutorials/MOB-T01.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **MOB-T02** — [MOB-T02: Capacitor](tutorials/MOB-T02.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **MOB-T03** — [MOB-T03: Android Studio](tutorials/MOB-T03.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
 
 ### NET tool labs (5)
 
-- [ ] **NET-T01** — Windows network settings / Linux network tools
-- [ ] **NET-T02** — Wireshark (own lab)
-- [ ] **NET-T03** — Linux terminal
-- [ ] **NET-T04** — Docker
-- [ ] **NET-T05** — Uptime check / log viewer
+- [x] **NET-T01** — [NET-T01: Network diagnostics](tutorials/NET-T01.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **NET-T02** — [NET-T02: Wireshark](tutorials/NET-T02.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **NET-T03** — [NET-T03: Linux terminal](tutorials/NET-T03.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **NET-T04** — [NET-T04: Docker](tutorials/NET-T04.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
+- [x] **NET-T05** — [NET-T05: Health checks and logs](tutorials/NET-T05.md) — authored Markdown with practical steps, diagram, independent task and answer key; real novice/software verification pending.
 
 ### OPS tool labs (3)
 

@@ -3,7 +3,7 @@
 **Version:** 0.3 (human skills, hardware, CS and learner-support expansion)  
 **Updated:** 2026-10-19  
 **Audience:** Complete beginners, including learners with little or no prior computer experience  
-**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT and MLE core strands (with capstones and many tool labs); MLE-T03 remains planned. Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
+**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT, MLE, MOB and NET core strands (with capstones and tool labs); OPS01–OPS04 written. Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
 
 > **North star:** Take a learner from "I do not know how to use this" to "I understand the wider digital world, can choose a direction, and can independently build something useful in that field."
 
@@ -264,6 +264,12 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 **Chain:** E09 + (WEB02 or SDE02) → MOB01 → MOB02 → MOB03 → MOB04 → MOB05 → MOB-C.
 
+
+**Authored new pathway:** [MOB01](tutorials/MOB01.md) → [MOB02](tutorials/MOB02.md) → [MOB03](tutorials/MOB03.md) → [MOB04](tutorials/MOB04.md) → [MOB05](tutorials/MOB05.md) → [MOB-C](tutorials/MOB-C.md).
+
+**Authored tool labs:** [MOB-T01: Chrome DevTools PWA](tutorials/MOB-T01.md) · [MOB-T02: Capacitor](tutorials/MOB-T02.md) · [MOB-T03: Android Studio](tutorials/MOB-T03.md). Original roadmap bridge WEB02/SDE02 remains planned; introductory E09/UX modules serve as interim foundations, not equivalent evidence of missing module completion. Device and signing tests pending.
+
+
 ### DAN: Data analysis and business intelligence
 
 - **DAN01:** Good questions, data collection, quality and ethics.
@@ -305,7 +311,7 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 **Authored pathway:** [MLE01](tutorials/MLE01.md) → [MLE02](tutorials/MLE02.md) → [MLE03](tutorials/MLE03.md) → [MLE04](tutorials/MLE04.md) → [MLE05](tutorials/MLE05.md) → [MLE-C](tutorials/MLE-C.md).
 
-**Authored ML tool labs:** [MLE-T01: scikit-learn](tutorials/MLE-T01.md) · [MLE-T02: Orange Data Mining](tutorials/MLE-T02.md). **Planned:** MLE-T03 (KNIME). MLE-T01's teaching script has a documented local scikit-learn 1.8.0 execution; real classroom training and independent model audits remain pending.
+**Authored ML tool labs:** [MLE-T01: scikit-learn](tutorials/MLE-T01.md) · [MLE-T02: Orange Data Mining](tutorials/MLE-T02.md). **Now authored:** [MLE-T03: KNIME Analytics Platform](tutorials/MLE-T03.md). MLE-T01's teaching script has a documented local scikit-learn 1.8.0 execution; real classroom training and independent model audits remain pending.
 
 
 ### AIA: Applied AI, generative AI and AI systems
@@ -417,6 +423,12 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 **Chain:** E08 + F06 → NET01 → NET02 → NET03 → NET04 → NET05 → NET-C.
 
+
+**Authored new pathway:** [NET01](tutorials/NET01.md) → [NET02](tutorials/NET02.md) → [NET03](tutorials/NET03.md) → [NET04](tutorials/NET04.md) → [NET05](tutorials/NET05.md) → [NET-C](tutorials/NET-C.md).
+
+**Authored tool labs:** [NET-T01: Network diagnostics](tutorials/NET-T01.md) · [NET-T02: Wireshark](tutorials/NET-T02.md) · [NET-T03: Linux terminal](tutorials/NET-T03.md) · [NET-T04: Docker](tutorials/NET-T04.md) · [NET-T05: Health checks and logs](tutorials/NET-T05.md). All network activity is scoped to authorized devices. Live tool and restore verification remain pending.
+
+
 ### GEO: GIS, satellite imagery and geospatial analysis
 
 - **GEO01:** Maps, scale, coordinates, layers and projections.
@@ -469,6 +481,10 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 - **OPS-C:** Capstone: create and demonstrate a repeatable digital office process.
 
 **Chain:** E13 + IG → OPS01 → OPS02 → OPS03 → OPS04 → OPS05 → OPS-C.
+
+
+**Authored first four modules:** [OPS01](tutorials/OPS01.md) → [OPS02](tutorials/OPS02.md) → [OPS03](tutorials/OPS03.md) → [OPS04](tutorials/OPS04.md). **Planned:** OPS05, OPS-C and OPS-T01–OPS-T03. The simulated reconciliation in OPS03 is not actual business income, and calendar/email illustrations are not live actions.
+
 
 ## 8. Cross-track bridges and specialization pathways
 
