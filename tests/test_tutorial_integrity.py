@@ -49,6 +49,11 @@ class AuditorTests(unittest.TestCase):
             result = audit_repository(root)
             self.assertEqual(result["missing_lesson_count"], 1)
 
+    def test_inline_code_links_are_examples(self):
+        tick = chr(96)
+        source = "Example " + tick + "[Fake](missing.md)" + tick + " and [Real](exists.md)\\n"
+        self.assertEqual(list(extract_links(source)), [(1, "exists.md")])
+
     def test_code_fences_do_not_produce_links(self):
         source = "~~~md\n[Fake](absent.md)\n~~~\n[Real](present.md)\n"
         self.assertEqual(list(extract_links(source)), [(4, "present.md")])

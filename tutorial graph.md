@@ -1994,3 +1994,10 @@ Reverse order is **content creation order**, not the learner route. Each lesson 
 
 
 ICT-T01–ICT-T20 now exist in the written curriculum. 0 pre-existing tool modules were recognized in the authoring checklist. Learner order still follows foundation prerequisites, not the reverse writing queue. Real hands-on results and first-time learner validation remain NOT RUN.
+
+
+### Android zero-to-device micro-sequence (2026-10-20)
+
+[ICT-T01](tutorials/ICT-T01.md) → [ICT-T01.1](tutorials/ICT-T01.1.md) → [ICT-T01.2](tutorials/ICT-T01.2.md) → [ICT-T01.3](tutorials/ICT-T01.3.md) → [ICT-T01.4](tutorials/ICT-T01.4.md) → [ICT-T01.5](tutorials/ICT-T01.5.md) → [ICT-T01.6](tutorials/ICT-T01.6.md) → [ICT-T02](tutorials/ICT-T02.md).
+
+These six micro-lessons are authored companion modules, not completed live learner trials.

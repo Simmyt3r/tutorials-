@@ -108,3 +108,10 @@ A GitHub Actions [report workflow](../.github/workflows/tutorial-integrity.yml) 
 - [ ] Instructor/reviewer authorizes course release based on actual evidence.
 
 **Until these boxes are earned, the materials remain authored instructional drafts, even if all Markdown files are present.**
+
+
+## 10. Extra micro-lesson checkpoint for first-time Android users
+
+The course also contains six finer-grained Android lessons, [ICT-T01.1](../tutorials/ICT-T01.1.md) through [ICT-T01.6](../tutorials/ICT-T01.6.md). Record progress separately for recognizing Home/status bar, Back/Home/Recents, read-only Quick Settings, reversible brightness adjustment, notification privacy and independent device navigation. Conceptual practice is valid but no hands-on proficiency should be claimed until observed with consent.
+
+**Structural audit note:** Initial 2026-10-20 diagnostic report found three relative links that were **intentional Markdown syntax examples**, not repository file links. Those examples have been explicitly marked as inline source snippets, and the auditor has been taught not to mistake inline code for a real link. Remaining content-level warnings (such as capstones without clearly identified worked answers) require human editorial review rather than automatic claims of a pass.

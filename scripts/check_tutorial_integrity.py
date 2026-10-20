@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote
 
-CHECKLIST = re.compile(r"^\s*-\s+\[([ xX])\]\s+\*\*([A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*)\*\*", re.M)
+CHECKLIST = re.compile(r"^\s*-\s+\[([ xX])\]\s+\*\*([A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*(?:\\.\\d+)?)\*\*", re.M)
 LINK = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
 FENCE_MARKERS = ("~~~", chr(96) * 3)
 
@@ -35,7 +35,10 @@ def extract_links(source: str):
             continue
         if fence_char is not None:
             continue
-        for match in LINK.finditer(line):
+        tick = chr(96)
+        inline_code = re.compile(r"(?<!" + re.escape(tick) + r")(" + re.escape(tick) + r"+)(.*?)\\1(?!" + re.escape(tick) + r")")
+        visible = inline_code.sub("", line)
+        for match in LINK.finditer(visible):
             value = match.group(1).strip()
             if value.startswith("<") and ">" in value:
                 value = value[1:value.index(">")]

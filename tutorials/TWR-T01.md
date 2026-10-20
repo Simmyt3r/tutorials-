@@ -58,9 +58,9 @@ Create a folder `practice-twr-t01`. Use only the fake identities, records or fil
 
 2. Create README.md and guide.md in that folder.
 
-3. Add [Guide](guide.md) and a clear heading to README.
+3. Add the Markdown syntax `[Guide](guide.md)` and a clear heading to README.
 
-4. Add three numbered steps and [Home](README.md) to guide.
+4. Add three numbered steps and the syntax `[Home](README.md)` to guide.
 
 5. Open Markdown Preview through Command Palette.
 

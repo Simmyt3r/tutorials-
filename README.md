@@ -749,3 +749,10 @@ All **ICT-T01 through ICT-T20** have standalone Markdown lessons. 0 other alread
 - [ICT-T01–ICT-T20 beginner pilot and lesson sign-off plan](docs/ICT_BEGINNER_PILOT.md), with per-tool observations, privacy safeguards, assisted-vs-independent results, evidence records and retesting.
 
 **Current authored content inventory:** 541 tutorial Markdown files. The quality artifacts are supporting resources and do not count as new tutorial lessons. CI workflow execution, initial repository-wide link report, actual tool operations and human novice pilots have **not yet been verified** by this commit. A passing unit test is not a passing classroom practical.
+
+
+### Android micro-lessons: six smaller steps before other ICT tools
+
+[ICT-T01.1](tutorials/ICT-T01.1.md) → [ICT-T01.2](tutorials/ICT-T01.2.md) → [ICT-T01.3](tutorials/ICT-T01.3.md) → [ICT-T01.4](tutorials/ICT-T01.4.md) → [ICT-T01.5](tutorials/ICT-T01.5.md) → [ICT-T01.6](tutorials/ICT-T01.6.md).
+
+These are six existing Markdown lessons that have now been linked in the TODO source of truth; they were not newly written here. Learners can practice Home, navigation, Quick Settings, safe brightness, privacy-aware notifications and independent recovery before progressing. No learner/device pilot has been run.

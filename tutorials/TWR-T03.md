@@ -95,7 +95,7 @@ The workflow must preserve ownership, keep unknown fields unknown, reject invali
 
 ## Independent assignment
 
-Draft a change repairing [Basics](basic.md) versus actual basics.md and show expected case-sensitive verification.
+Draft a change repairing the example Markdown link `[Basics](basic.md)` versus the actual file named basics.md and show expected case-sensitive verification.
 
 **Submit:** a clearly named practice artifact, diagram and text explanation, changed-input example, two deliberately incorrect cases, safe recovery, source/version or tool-state notes, and completed verification table. A paper response demonstrates conceptual mastery, not execution of a third-party application.
 

@@ -998,3 +998,15 @@ This release completes written **IoT** and **Applied Mathematics** core/capstone
 - [ ] Verify key code/simulator examples in actual supported environments and record versions and outputs.
 - [ ] Recruit genuine consenting novice learners, run pilot exercises and revise confusing steps.
 - [ ] Perform specialist accessibility, privacy and safety review before competency certification.
+
+
+## First-phone micro-lessons (authored, NOT pilot-tested)
+
+These six fine-grained lessons follow the general [ICT-T01](tutorials/ICT-T01.md) introduction and lead toward the actual learner navigation gate. They count in the 541 standalone Markdown file inventory, but none has a recorded classroom pilot.
+
+- [x] **ICT-T01.1** — [Android beginner micro-lesson 1](tutorials/ICT-T01.1.md) — authored practice; device-level and novice pilot verification pending.
+- [x] **ICT-T01.2** — [Android beginner micro-lesson 2](tutorials/ICT-T01.2.md) — authored practice; device-level and novice pilot verification pending.
+- [x] **ICT-T01.3** — [Android beginner micro-lesson 3](tutorials/ICT-T01.3.md) — authored practice; device-level and novice pilot verification pending.
+- [x] **ICT-T01.4** — [Android beginner micro-lesson 4](tutorials/ICT-T01.4.md) — authored practice; device-level and novice pilot verification pending.
+- [x] **ICT-T01.5** — [Android beginner micro-lesson 5](tutorials/ICT-T01.5.md) — authored practice; device-level and novice pilot verification pending.
+- [x] **ICT-T01.6** — [Android beginner micro-lesson 6](tutorials/ICT-T01.6.md) — authored practice; device-level and novice pilot verification pending.
