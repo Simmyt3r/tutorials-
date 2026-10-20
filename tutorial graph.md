@@ -1716,3 +1716,21 @@ flowchart LR
     P57 -->|"Next lesson recommendation"| L
 ~~~
 
+
+
+## 20. Reverse-order WEB tool lab authoring update (2026-10-20)
+
+The **authoring queue** is being processed from the bottom of [TODO.md](TODO.md) upward. The following are written Markdown lessons, **not externally validated runtime exercises**:
+
+- [WEB-T13: Deploy a Static Website to Vercel Safely](tutorials/WEB-T13.md)
+- [WEB-T12: Test an HTTP API with curl](tutorials/WEB-T12.md)
+- [WEB-T11: Create and Query a Local PostgreSQL Practice Database](tutorials/WEB-T11.md)
+- [WEB-T10: Build and Validate a Simple PHP Form](tutorials/WEB-T10.md)
+- [WEB-T09: Start a Small Flask JSON Service](tutorials/WEB-T09.md)
+- [WEB-T08: Style a Responsive Page with Tailwind CSS](tutorials/WEB-T08.md)
+- [WEB-T07: Create an Interactive React Task List](tutorials/WEB-T07.md)
+- [WEB-T06: Run and Build a Vanilla JavaScript Site with Vite](tutorials/WEB-T06.md)
+- [WEB-T05: Use Node.js and npm for a Reproducible Mini-project](tutorials/WEB-T05.md)
+- [WEB-T04: Create a GitHub Repository, Branch and Pull Request](tutorials/WEB-T04.md)
+
+**Next writing targets:** WEB-T03 → WEB-T02 → WEB-T01 → WEB-C → WEB06 → WEB01, then the next outstanding track upward. The learner's prerequisite sequence is **not reversed**: [Z01](tutorials/Z01.md) and other foundation modules precede beginner web concepts; tool labs are scheduled only after their prerequisites are demonstrated. Tool version and novice classroom review remain open.

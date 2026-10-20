@@ -5,11 +5,11 @@
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
 **State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV, DSC and EDU core specializations (plus EDU-T01–EDU-T04 labs) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
-**Authored Markdown tutorial files on main (current batch):** 334, including 25 new OPS/PM/QAE/RES tutorials. All remain subject to classroom/tool-specific verification. Written content is not novice-validated or proof of tool execution.
+**Authored Markdown tutorial files on main (current batch):** 344, including 10 reverse-order WEB tool tutorials (WEB-T13 through WEB-T04). All remain subject to classroom/tool-specific verification. Written content is not novice-validated or proof of tool execution.
 
 ## Publishing order and immediate action list
 
-**Next planned batch:** RES02–RES05, RES-C and RES-T01–RES-T02; SDE01–SDE06, SDE-C and SDE-T01–SDE-T05; SEC01–SEC05 and SEC-C. The Office/Product/QA/Research batch is now authored. Named software and independent novice validation remain outstanding. Other roadmap nodes remain planned. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
+**Reverse-order course authoring (latest):** WEB-T13 down through WEB-T04 have been drafted; continue with WEB-T03, WEB-T02, WEB-T01, then WEB-C, WEB06 through WEB01, and move upward through the remaining checklist. RES/SDE/SEC remain outstanding. The Office/Product/QA/Research batch is now authored. Named software and independent novice validation remain outstanding. Other roadmap nodes remain planned. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -828,16 +828,16 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 - [ ] **WEB-T01** — Visual Studio Code
 - [ ] **WEB-T02** — Browser developer tools
 - [ ] **WEB-T03** — Git (local)
-- [ ] **WEB-T04** — GitHub
-- [ ] **WEB-T05** — Node.js and npm
-- [ ] **WEB-T06** — Vite
-- [ ] **WEB-T07** — React
-- [ ] **WEB-T08** — Tailwind CSS
-- [ ] **WEB-T09** — Flask
-- [ ] **WEB-T10** — PHP
-- [ ] **WEB-T11** — PostgreSQL or MySQL
-- [ ] **WEB-T12** — Postman / Insomnia / curl
-- [ ] **WEB-T13** — Vercel / another supported host
+- [x] **WEB-T04** — [Create a GitHub Repository, Branch and Pull Request](tutorials/WEB-T04.md) — authored with practical, independent variation, diagram, answer key and rubric; live software/novice checks pending.
+- [x] **WEB-T05** — [Use Node.js and npm for a Reproducible Mini-project](tutorials/WEB-T05.md) — authored with practical, independent variation, diagram, answer key and rubric; live software/novice checks pending.
+- [x] **WEB-T06** — [Run and Build a Vanilla JavaScript Site with Vite](tutorials/WEB-T06.md) — authored with practical, independent variation, diagram, answer key and rubric; live software/novice checks pending.
+- [x] **WEB-T07** — [Create an Interactive React Task List](tutorials/WEB-T07.md) — authored with practical, independent variation, diagram, answer key and rubric; live software/novice checks pending.
+- [x] **WEB-T08** — [Style a Responsive Page with Tailwind CSS](tutorials/WEB-T08.md) — authored with practical, independent variation, diagram, answer key and rubric; live software/novice checks pending.
+- [x] **WEB-T09** — [Start a Small Flask JSON Service](tutorials/WEB-T09.md) — authored with practical, independent variation, diagram, answer key and rubric; live software/novice checks pending.
+- [x] **WEB-T10** — [Build and Validate a Simple PHP Form](tutorials/WEB-T10.md) — authored with practical, independent variation, diagram, answer key and rubric; live software/novice checks pending.
+- [x] **WEB-T11** — [Create and Query a Local PostgreSQL Practice Database](tutorials/WEB-T11.md) — authored with practical, independent variation, diagram, answer key and rubric; live software/novice checks pending.
+- [x] **WEB-T12** — [Test an HTTP API with curl](tutorials/WEB-T12.md) — authored with practical, independent variation, diagram, answer key and rubric; live software/novice checks pending.
+- [x] **WEB-T13** — [Deploy a Static Website to Vercel Safely](tutorials/WEB-T13.md) — authored with practical, independent variation, diagram, answer key and rubric; live software/novice checks pending.
 
 ## Pilot release and ongoing maintenance gates
 

@@ -527,3 +527,12 @@ All 25 have a Mermaid process diagram with a text alternative, a sequenced pract
 **Research Methods begun (1):** [RES01](tutorials/RES01.md). Later research lessons and labs remain planned.
 
 **Current inventory:** 334 authored Markdown tutorials under tutorials/. All 25 new lesson files passed internal Markdown link checks, Mermaid diagram presence and balanced code fences. Classroom execution, independent accessibility testing and external account/tool versions remain pending.
+
+
+### Reverse-order web development practicals: 10 new tutorials (October 20, 2026)
+
+Following the last uncompleted checklist entries **from bottom to top**, newly authored 10 guided web-development tool labs: [WEB-T13: Vercel](tutorials/WEB-T13.md) · [WEB-T12: curl](tutorials/WEB-T12.md) · [WEB-T11: PostgreSQL (psql)](tutorials/WEB-T11.md) · [WEB-T10: PHP](tutorials/WEB-T10.md) · [WEB-T09: Flask](tutorials/WEB-T09.md) · [WEB-T08: Tailwind CSS](tutorials/WEB-T08.md) · [WEB-T07: React](tutorials/WEB-T07.md) · [WEB-T06: Vite](tutorials/WEB-T06.md) · [WEB-T05: Node.js and npm](tutorials/WEB-T05.md) · [WEB-T04: GitHub web interface](tutorials/WEB-T04.md).
+
+These are complete **written** lessons with diagrams, text alternatives, step-by-step exercises, independently changed datasets, self-checks, troubleshooting, model answers, 30-point rubrics and no fabricated test results. For actual learners, the **learning order remains WEB01 → WEB06 → relevant tool labs**; reversing the writing queue must not reverse beginner prerequisites. Written tutorial count after this batch: **344** under `tutorials/`. Tool execution on individual computers, vendor UI/version verification and real novice review remain pending.
+
+**Next reverse-order authoring:** WEB-T03, WEB-T02 and WEB-T01, followed by WEB-C, WEB06–WEB01. Full checklist in [TODO](TODO.md).
