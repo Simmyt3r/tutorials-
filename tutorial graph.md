@@ -1809,3 +1809,14 @@ The next ten written modules have been added:
 - [SFT-T08: Canva: Draw a Clear Team Communication Process](tutorials/SFT-T08.md)
 
 These are authored Markdown tutorials; the actual software and beginner tests have not been performed. Learners must follow [SFT core progression](tutorials/SFT01.md) and module prerequisites, **not** the reversed content-authoring order. Next authoring SFT-T07 through SFT-T01.
+
+
+## 24. Soft-skills lab authoring (SFT-T07 through SFT-T03)
+
+- [SFT-T07: LibreOffice Calc: Track an Honest Team Budget](tutorials/SFT-T07.md)
+- [SFT-T06: LibreOffice Impress: Make a Clear Three-Slide Briefing](tutorials/SFT-T06.md)
+- [SFT-T05: Trello: Run a Small Team Task Board](tutorials/SFT-T05.md)
+- [SFT-T04: Google Meet: Organize a Respectful Online Team Meeting](tutorials/SFT-T04.md)
+- [SFT-T03: Google Docs: Give and Respond to Constructive Comments](tutorials/SFT-T03.md)
+
+**Content status:** Authored, unverified software execution and novice testing. **Next writing targets:** SFT-T02 and SFT-T01, then earlier unfinished software lessons. Actual learner progression follows each module's prerequisites, not the backwards writing queue.

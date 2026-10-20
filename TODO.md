@@ -1,6 +1,6 @@
 # TODO: Complete Markdown Tutorial Production Plan
 
-**Inventory update (2026-10-20):** 411 authored `.md` lessons currently present under `tutorials/`, verified against the repository tree. Track completion for each tutorial separately from classroom validation. The next bottom-to-top block is TWR-T03 → TWR-T02 → TWR-T01 → TWR-C → TWR05…TWR01.
+**Inventory update (2026-10-20):** 416 authored `.md` lessons currently present under `tutorials/`, verified against the repository tree. Track completion for each tutorial separately from classroom validation. The next bottom-to-top block is TWR-T03 → TWR-T02 → TWR-T01 → TWR-C → TWR05…TWR01.
 
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
@@ -801,11 +801,11 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 - [ ] **SFT-T01** — Notes / document editor
 - [ ] **SFT-T02** — Email client (Gmail or alternative)
-- [ ] **SFT-T03** — Google Docs comments / offline peer review
-- [ ] **SFT-T04** — Google Meet / Teams / face-to-face simulation
-- [ ] **SFT-T05** — Trello / paper task board
-- [ ] **SFT-T06** — Slides / accessible presentation method
-- [ ] **SFT-T07** — Spreadsheet
+- [x] **SFT-T03** — [Google Docs: Give and Respond to Constructive Comments](tutorials/SFT-T03.md) — authored with reproducible guided task, changed example, diagram, answers and rubric; novice/software verification pending.
+- [x] **SFT-T04** — [Google Meet: Organize a Respectful Online Team Meeting](tutorials/SFT-T04.md) — authored with reproducible guided task, changed example, diagram, answers and rubric; novice/software verification pending.
+- [x] **SFT-T05** — [Trello: Run a Small Team Task Board](tutorials/SFT-T05.md) — authored with reproducible guided task, changed example, diagram, answers and rubric; novice/software verification pending.
+- [x] **SFT-T06** — [LibreOffice Impress: Make a Clear Three-Slide Briefing](tutorials/SFT-T06.md) — authored with reproducible guided task, changed example, diagram, answers and rubric; novice/software verification pending.
+- [x] **SFT-T07** — [LibreOffice Calc: Track an Honest Team Budget](tutorials/SFT-T07.md) — authored with reproducible guided task, changed example, diagram, answers and rubric; novice/software verification pending.
 - [x] **SFT-T08** — [Canva: Draw a Clear Team Communication Process](tutorials/SFT-T08.md) — standalone practical Markdown authored; live named-tool and learner checks outstanding.
 - [x] **SFT-T09** — [Practice Customer Support: Triage a Fictional Inbox](tutorials/SFT-T09.md) — standalone practical Markdown authored; live named-tool and learner checks outstanding.
 - [x] **SFT-T10** — [Shared Decision Log: Record Who Decided What and Why](tutorials/SFT-T10.md) — standalone practical Markdown authored; live named-tool and learner checks outstanding.

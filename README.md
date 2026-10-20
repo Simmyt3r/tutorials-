@@ -1,6 +1,6 @@
 # Tutorials
 
-**Verified repository inventory on main (2026-10-20):** 411 authored Markdown lessons in `tutorials/`. This counts files, not classroom-tested competencies. The Web Development series (WEB01–WEB06, WEB-C, WEB-T01–WEB-T13) is authored in full.
+**Verified repository inventory on main (2026-10-20):** 416 authored Markdown lessons in `tutorials/`. This counts files, not classroom-tested competencies. The Web Development series (WEB01–WEB06, WEB-C, WEB-T01–WEB-T13) is authored in full.
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
@@ -588,3 +588,14 @@ The ten remaining web lessons have now been authored as separate Markdown files:
 - [SFT-T08: Canva: Draw a Clear Team Communication Process](tutorials/SFT-T08.md)
 
 These five written labs contain exact guided practice, text-described diagrams, changed-data assignments, answers, ethics/accessibility notes and rubrics. Actual vendor UI/tool operation and novice classroom review are pending. **Current Markdown tutorial inventory: 411.** The next authoring block is SFT-T07 through SFT-T01.
+
+
+### Second reverse-order soft-skills tools release (20 October 2026)
+
+- [SFT-T07: LibreOffice Calc: Track an Honest Team Budget](tutorials/SFT-T07.md)
+- [SFT-T06: LibreOffice Impress: Make a Clear Three-Slide Briefing](tutorials/SFT-T06.md)
+- [SFT-T05: Trello: Run a Small Team Task Board](tutorials/SFT-T05.md)
+- [SFT-T04: Google Meet: Organize a Respectful Online Team Meeting](tutorials/SFT-T04.md)
+- [SFT-T03: Google Docs: Give and Respond to Constructive Comments](tutorials/SFT-T03.md)
+
+The repo now has **416 authored tutorial Markdown files**. SFT-T12 through SFT-T03 are written in the latest two batches, with software execution and independent novice usability checks still to be completed. The next bottom-to-top modules are SFT-T02 and SFT-T01.
