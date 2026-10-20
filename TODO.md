@@ -1,5 +1,7 @@
 # TODO: Complete Markdown Tutorial Production Plan
 
+**Latest bottom-to-top ICT batch (2026-10-20):** ICT-T13, ICT-T12, ICT-T11, ICT-T10 and ICT-T09 now authored. The live repository has **499** standalone Markdown tutorials. Next reverse authoring ICT-T08 through ICT-T04; no named-tool or novice execution claimed.
+
 **Reverse-order ICT writing update, 2026-10-20:** ICT-T18 through ICT-T14 now have detailed authored Markdown tutorials. Exact repository tutorial file count at this commit: **494**. Continue ICT-T13 through ICT-T09. No real account, device or first-time learner tests are claimed.
 
 **ICT reverse-order addition (2026-10-20):** ICT-T20 and ICT-T19 have written tutorials. Exact authored tutorial count here: 476. Next reverse-order gap: ICT-T18 then ICT-T17. Paper practice is not tool validation.
@@ -8,7 +10,7 @@
 
 **Latest reverse-order batch (20 October 2026):** SFT-T02, SFT-T01, MAT-T03, MAT-T02, MAT-T01 authored. Verified file count after this commit: 446. Next writing targets: IOT-T03 → IOT-T01, then ICT-T20 downwards. Real tool and novice validation not implied.
 
-**Inventory update (2026-10-20):** 494 authored `.md` lessons currently in `tutorials/`. Earlier release notes below contain historical counts.
+**Inventory update (2026-10-20):** 499 authored `.md` lessons currently in `tutorials/`. Earlier release notes below contain historical counts.
 
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
@@ -706,11 +708,11 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 - [ ] **ICT-T06** — Gmail / another available email client
 - [ ] **ICT-T07** — Google Drive / OneDrive / local folders
 - [ ] **ICT-T08** — Google Docs
-- [ ] **ICT-T09** — LibreOffice Writer / Microsoft Word
-- [ ] **ICT-T10** — Google Sheets
-- [ ] **ICT-T11** — LibreOffice Calc / Microsoft Excel
-- [ ] **ICT-T12** — Google Slides
-- [ ] **ICT-T13** — LibreOffice Impress / PowerPoint
+- [x] **ICT-T09** — [LibreOffice Writer: Create a Structured Two-Page Practice Report](tutorials/ICT-T09.md) — detailed practical authored with diagrams, exact example, changed-data test, answers and rubric; real software/novice validation pending.
+- [x] **ICT-T10** — [Google Sheets: Enter Data, Calculate Totals and Share Read-Only](tutorials/ICT-T10.md) — detailed practical authored with diagrams, exact example, changed-data test, answers and rubric; real software/novice validation pending.
+- [x] **ICT-T11** — [LibreOffice Calc: Make and Verify a Mini-Shop Sales Sheet](tutorials/ICT-T11.md) — detailed practical authored with diagrams, exact example, changed-data test, answers and rubric; real software/novice validation pending.
+- [x] **ICT-T12** — [Google Slides: Create and Share a Four-Slide Teaching Deck Safely](tutorials/ICT-T12.md) — detailed practical authored with diagrams, exact example, changed-data test, answers and rubric; real software/novice validation pending.
+- [x] **ICT-T13** — [LibreOffice Impress: Build, Rehearse and Export an Accessible Presentation](tutorials/ICT-T13.md) — detailed practical authored with diagrams, exact example, changed-data test, answers and rubric; real software/novice validation pending.
 - [x] **ICT-T14** — [Google Forms: Create a Privacy-Safe Practice Quiz and Review Responses](tutorials/ICT-T14.md) — authored full beginner practical, safe scenario, diagram, changed-data assessment and model answers; named-tool/novice validation pending.
 - [x] **ICT-T15** — [PDF Viewer and Print-to-PDF: Create, Open and Check a Document](tutorials/ICT-T15.md) — authored full beginner practical, safe scenario, diagram, changed-data assessment and model answers; named-tool/novice validation pending.
 - [x] **ICT-T16** — [Video Meetings: Join Safely, Use Captions and Record Accurate Notes](tutorials/ICT-T16.md) — authored full beginner practical, safe scenario, diagram, changed-data assessment and model answers; named-tool/novice validation pending.

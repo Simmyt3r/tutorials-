@@ -1898,3 +1898,14 @@ These are written teaching materials. Tool execution and deployment claims are e
 - [ICT-T14: Google Forms: Create a Privacy-Safe Practice Quiz and Review Responses](tutorials/ICT-T14.md)
 
 Learner progression continues forward from core skills; reverse order applies only to writing. Vendor UI verification and novice testing are not yet completed. Next target: ICT-T13.
+
+
+### ICT reverse-order authoring: ICT-T13 through ICT-T09 (20 October 2026)
+
+- [ICT-T13: LibreOffice Impress: Build, Rehearse and Export an Accessible Presentation](tutorials/ICT-T13.md)
+- [ICT-T12: Google Slides: Create and Share a Four-Slide Teaching Deck Safely](tutorials/ICT-T12.md)
+- [ICT-T11: LibreOffice Calc: Make and Verify a Mini-Shop Sales Sheet](tutorials/ICT-T11.md)
+- [ICT-T10: Google Sheets: Enter Data, Calculate Totals and Share Read-Only](tutorials/ICT-T10.md)
+- [ICT-T09: LibreOffice Writer: Create a Structured Two-Page Practice Report](tutorials/ICT-T09.md)
+
+Learners still progress from prerequisite skills upward in normal order. Written course modules do not constitute actual validated tool proficiency. Next authoring ICT-T08 through ICT-T04.

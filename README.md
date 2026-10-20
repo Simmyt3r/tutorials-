@@ -666,3 +666,14 @@ The current authored tutorial count is **476** Markdown lessons under tutorials/
 - [ICT-T14: Google Forms: Create a Privacy-Safe Practice Quiz and Review Responses](tutorials/ICT-T14.md)
 
 The current actual authored lesson-file count is **494**. Detailed practicals include exact fictional outputs, safety controls, error recovery and transparent NOT RUN statuses. They do not assert actual account modifications or classroom novice reviews. **Next reverse-order files:** ICT-T13 through ICT-T09.
+
+
+### ICT tools: Office documents, presentation and spreadsheets (20 October 2026)
+
+- [ICT-T13: LibreOffice Impress: Build, Rehearse and Export an Accessible Presentation](tutorials/ICT-T13.md)
+- [ICT-T12: Google Slides: Create and Share a Four-Slide Teaching Deck Safely](tutorials/ICT-T12.md)
+- [ICT-T11: LibreOffice Calc: Make and Verify a Mini-Shop Sales Sheet](tutorials/ICT-T11.md)
+- [ICT-T10: Google Sheets: Enter Data, Calculate Totals and Share Read-Only](tutorials/ICT-T10.md)
+- [ICT-T09: LibreOffice Writer: Create a Structured Two-Page Practice Report](tutorials/ICT-T09.md)
+
+**Current Markdown lesson files:** 499. The full ICT-T18→ICT-T09 reverse-order block is written; every new file includes an expected output, software steps, error recovery and an independent task. Named-tool execution and novice pilot evidence remain pending. Next writing block: ICT-T08 through ICT-T04.
