@@ -1,5 +1,7 @@
 # TODO: Complete Markdown Tutorial Production Plan
 
+**Current verified inventory (20 October 2026): 541 authored Markdown tutorials.** This continuation authored 25 new lessons in DevOps, Data Science, Health Informatics, Hardware Support and foundational ICT (including 6 Android micro-lessons). Checkmarks record manuscript existence only; named-tool execution and beginner proficiency are separate reviews. Parallel ICT lessons already present were retained.
+
 **Latest reverse-order ICT software lab batch, 20 October 2026:** ICT-T08, ICT-T07, ICT-T06, ICT-T05, ICT-T04 authored and linked; **516** standalone Markdown tutorials at this commit. Next content batch: ICT-T03→ICT-T01 then HWS-T06→HWS-T05, subject to current repository state. Real device, account and novice verification NOT RUN.
 
 **Verified index snapshot (2026-10-20): 511 authored tutorial files.** The 25 new BLC/BUS/CAR/CSC/DAN/DBE/DEV software labs are linked and checked. Classroom, vendor UI and actual tool-operation validation remain outstanding.
@@ -14,18 +16,18 @@
 
 **Latest reverse-order batch (20 October 2026):** SFT-T02, SFT-T01, MAT-T03, MAT-T02, MAT-T01 authored. Verified file count after this commit: 446. Next writing targets: IOT-T03 → IOT-T01, then ICT-T20 downwards. Real tool and novice validation not implied.
 
-**Inventory update (2026-10-20):** 511 standalone Markdown lessons currently in `tutorials/`. Earlier figures appearing within historical release notes are snapshots.
+**Inventory update (2026-10-20):** 541 actual `.md` tutorial files in `tutorials/` at latest index. Old figures in dated history are snapshots.
 
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
 **State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV, DSC and EDU core specializations (plus EDU-T01–EDU-T04 labs) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
-**Authored Markdown tutorial files on main (current batch):** 511. Latest 25 new labs: BLC, BUS, CAR, CSC, DAN, DBE and DEV. Parallel reverse-order ICT tutorials have been preserved. Live named-tool and novice review pending.
+**Authored Markdown tutorial files on main (current batch):** 541; 25 new top-down lessons and six ICT-T01 micro-gates have been added, while concurrent files are preserved. Software/novice/assistive testing is pending.
 
 ## Publishing order and immediate action list
 
-**Current top-to-bottom authoring:** through DEV-T02 in the software-lab checklist, with 25 new written labs indexed. Next DEV-T03–DEV-T05 and subsequent specialization tools. Any concurrent bottom-up ICT work is preserved, not replaced.
+**Current top-to-bottom authoring:** DEV-T01–05, DSC-T01–05, HLT-T01–02, HWS-T01–06 and ICT-T01–08 have authored files. ICT-T01.1–ICT-T01.6 break Android fundamentals into smaller steps. Current 25-lesson continuation is written; next focus on quality review and additional micro-skills.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -629,17 +631,17 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 - [x] **DEV-T01** — [DEV-T01 authored hands-on tutorial](tutorials/DEV-T01.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
 - [x] **DEV-T02** — [DEV-T02 authored hands-on tutorial](tutorials/DEV-T02.md) — practical software steps, worked example, Mermaid and text flow, changed-input independent exercise, answer check and rubric; live tool/novice testing pending.
-- [ ] **DEV-T03** — Vercel / another supported platform
-- [ ] **DEV-T04** — Prometheus / basic hosted monitoring
-- [ ] **DEV-T05** — Sentry / basic error logging
+- [x] **DEV-T03** — [DEV-T03 hands-on tutorial](tutorials/DEV-T03.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
+- [x] **DEV-T04** — [DEV-T04 hands-on tutorial](tutorials/DEV-T04.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
+- [x] **DEV-T05** — [DEV-T05 hands-on tutorial](tutorials/DEV-T05.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
 
 ### DSC tool labs (5)
 
-- [ ] **DSC-T01** — JupyterLab / Jupyter Notebook
-- [ ] **DSC-T02** — Python pandas
-- [ ] **DSC-T03** — Matplotlib
-- [ ] **DSC-T04** — NumPy
-- [ ] **DSC-T05** — SciPy / statsmodels
+- [x] **DSC-T01** — [DSC-T01 hands-on tutorial](tutorials/DSC-T01.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
+- [x] **DSC-T02** — [DSC-T02 hands-on tutorial](tutorials/DSC-T02.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
+- [x] **DSC-T03** — [DSC-T03 hands-on tutorial](tutorials/DSC-T03.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
+- [x] **DSC-T04** — [DSC-T04 hands-on tutorial](tutorials/DSC-T04.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
+- [x] **DSC-T05** — [DSC-T05 hands-on tutorial](tutorials/DSC-T05.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
 
 ### EDU tool labs (4)
 
@@ -690,23 +692,31 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### HLT tool labs (2)
 
-- [ ] **HLT-T01** — Synthetic FHIR JSON / validation tools
-- [ ] **HLT-T02** — FHIR sandbox / local mock API
+- [x] **HLT-T01** — [HLT-T01 hands-on tutorial](tutorials/HLT-T01.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
+- [x] **HLT-T02** — [HLT-T02 hands-on tutorial](tutorials/HLT-T02.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
 
 ### HWS tool labs (6)
 
-- [ ] **HWS-T01** — Windows Device Manager: inspect a practice driver
-- [ ] **HWS-T02** — Windows Settings / Update: safe update and restore
-- [ ] **HWS-T03** — Print queue: inspect, cancel and test a job
-- [ ] **HWS-T04** — disk/backup tools: practice recovery of non-sensitive files
-- [ ] **HWS-T05** — event/log viewer: record evidence without indiscriminately deleting system logs
-- [ ] **HWS-T06** — ticket tracker or spreadsheet: document support request and closeout
+- [x] **HWS-T01** — [HWS-T01 hands-on tutorial](tutorials/HWS-T01.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
+- [x] **HWS-T02** — [HWS-T02 hands-on tutorial](tutorials/HWS-T02.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
+- [x] **HWS-T03** — [HWS-T03 hands-on tutorial](tutorials/HWS-T03.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
+- [x] **HWS-T04** — [HWS-T04 hands-on tutorial](tutorials/HWS-T04.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
+- [x] **HWS-T05** — [HWS-T05 hands-on tutorial](tutorials/HWS-T05.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
+- [x] **HWS-T06** — [HWS-T06 hands-on tutorial](tutorials/HWS-T06.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
 
 ### ICT tool labs (20)
 
-- [ ] **ICT-T01** — Android Home, Settings and quick controls
-- [ ] **ICT-T02** — Android Files / Files by Google
-- [ ] **ICT-T03** — Windows desktop and File Explorer
+- [x] **ICT-T01** — [ICT-T01 hands-on tutorial](tutorials/ICT-T01.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
+
+**ICT-T01 six-part zero-beginner practical sequence (authored supplemental units):**
+  - [x] **ICT-T01.1** — [Android 1/6 micro-practical](tutorials/ICT-T01.1.md) — short device-navigation, error recovery and mastery evidence step; class/device testing pending.
+  - [x] **ICT-T01.2** — [Android 2/6 micro-practical](tutorials/ICT-T01.2.md) — short device-navigation, error recovery and mastery evidence step; class/device testing pending.
+  - [x] **ICT-T01.3** — [Android 3/6 micro-practical](tutorials/ICT-T01.3.md) — short device-navigation, error recovery and mastery evidence step; class/device testing pending.
+  - [x] **ICT-T01.4** — [Android 4/6 micro-practical](tutorials/ICT-T01.4.md) — short device-navigation, error recovery and mastery evidence step; class/device testing pending.
+  - [x] **ICT-T01.5** — [Android 5/6 micro-practical](tutorials/ICT-T01.5.md) — short device-navigation, error recovery and mastery evidence step; class/device testing pending.
+  - [x] **ICT-T01.6** — [Android 6/6 micro-practical](tutorials/ICT-T01.6.md) — short device-navigation, error recovery and mastery evidence step; class/device testing pending.
+- [x] **ICT-T02** — [ICT-T02 hands-on tutorial](tutorials/ICT-T02.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
+- [x] **ICT-T03** — [ICT-T03 hands-on tutorial](tutorials/ICT-T03.md) — actual Markdown lesson present; includes diagrams, guided practice, expected results, independent exercise, troubleshooting, rubric. Live software and learner trials pending.
 - [x] **ICT-T04** — [Android Keyboard and Windows Notepad: Type, Correct and Save Practice Text](tutorials/ICT-T04.md) — authored Markdown with 14+ detailed steps, example, diagram, independent exercise, answer key and 30-point rubric; live test pending.
 - [x] **ICT-T05** — [Chrome or Firefox: Use Tabs, Addresses and Reliable Search](tutorials/ICT-T05.md) — authored Markdown with 14+ detailed steps, example, diagram, independent exercise, answer key and 30-point rubric; live test pending.
 - [x] **ICT-T06** — [Gmail: Compose, Attach and Review a Safe Practice Draft](tutorials/ICT-T06.md) — authored Markdown with 14+ detailed steps, example, diagram, independent exercise, answer key and 30-point rubric; live test pending.
@@ -930,7 +940,7 @@ This release completes written **IoT** and **Applied Mathematics** core/capstone
 
 **Verified current written inventory: 476 standalone Markdown tutorial files** in `tutorials/`. All 25 named lessons exist and are marked authored in TODO. Software operation, current vendor-version compatibility, classroom novice review, accessibility pilots, model training and security assessment remain separate, incomplete quality gates.
 
-**Next top-to-bottom batch:** DEV-T03–DEV-T05, DSC-T01 onwards, then field-specific tool labs. Recheck current tree and TODO before authoring.
+**Next top-to-bottom batch:** expand remaining named-tool modules into six-step beginner units where needed, verify broken relative links, and pilot lessons with novice learners. Check current GitHub tree before authoring in parallel.
 
 
 ### Top-to-bottom applied software curriculum batch · 25 tutorials · 20 October 2026
@@ -954,3 +964,24 @@ This release completes written **IoT** and **Applied Mathematics** core/capstone
 **Authored does not mean tested.** These are standalone teaching manuscripts, with expected outputs, guided and independent practicals, troubleshooting, text-accessible Mermaid diagrams and scoring rubrics. The authoring pass did not run Hardhat, Docker, CI, spreadsheet cloud accounts, Power BI, Looker Studio, external databases, Apache Airflow, or live classroom pilot; vendor-version checks remain pending.
 
 **Next top-down checklist gap:** DEV-T03 (Vercel/other supported deployment) through DEV-T05 (monitoring and error logging), followed by the remaining data science and specialty software labs. Update actual status only after reviewing current repository state.
+
+
+### Applied tutorials authoring release: 25 lessons · 20 October 2026
+
+**DevOps (3):** [DEV-T03](tutorials/DEV-T03.md) · [DEV-T04](tutorials/DEV-T04.md) · [DEV-T05](tutorials/DEV-T05.md).
+
+**Data Science (5):** [DSC-T01](tutorials/DSC-T01.md) · [DSC-T02](tutorials/DSC-T02.md) · [DSC-T03](tutorials/DSC-T03.md) · [DSC-T04](tutorials/DSC-T04.md) · [DSC-T05](tutorials/DSC-T05.md).
+
+**Health Informatics (2):** [HLT-T01](tutorials/HLT-T01.md) · [HLT-T02](tutorials/HLT-T02.md).
+
+**Windows hardware support (6):** [HWS-T01](tutorials/HWS-T01.md) · [HWS-T02](tutorials/HWS-T02.md) · [HWS-T03](tutorials/HWS-T03.md) · [HWS-T04](tutorials/HWS-T04.md) · [HWS-T05](tutorials/HWS-T05.md) · [HWS-T06](tutorials/HWS-T06.md).
+
+**Foundational ICT (3):** [ICT-T01](tutorials/ICT-T01.md) · [ICT-T02](tutorials/ICT-T02.md) · [ICT-T03](tutorials/ICT-T03.md).
+
+**Fine-grained Android skills (6):** [ICT-T01.1](tutorials/ICT-T01.1.md) · [ICT-T01.2](tutorials/ICT-T01.2.md) · [ICT-T01.3](tutorials/ICT-T01.3.md) · [ICT-T01.4](tutorials/ICT-T01.4.md) · [ICT-T01.5](tutorials/ICT-T01.5.md) · [ICT-T01.6](tutorials/ICT-T01.6.md).
+
+**Verified authored lesson inventory: 541 Markdown tutorials** counted from the live `tutorials/` tree. **25** new lesson files authored in this continuation; 5 parallel ICT-T04–T08 lessons were previously authored and left untouched.
+
+**Distinguish manuscript from validation:** Each lesson includes learner-facing steps, safe fictional examples, expected and changed-input results, text-accessible diagrams, 30-point assessment and an explicit NOT RUN status for live tool and first-time learner testing. Tool tests, platform deployments, Windows operations and FHIR compliance are *not* certified here.
+
+**Next quality gate:** Link-check all tutorial references; test key code snippets and source documentation against actual software versions; pilot the zero-to-ICT sequence with a true novice and track corrections in separate QA records.
