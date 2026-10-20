@@ -1887,3 +1887,14 @@ Written lessons, not real Android/Windows device test evidence. Next writing tar
 **Next top-to-bottom batch:** BLC-T02, BUS-T01–T04, CAR-T01–T03 and CSC practice labs, after checking the repository for other parallel commits.
 
 These are written teaching materials. Tool execution and deployment claims are explicitly outside the scope of this release.
+
+
+### Reverse-order ICT practicals ICT-T18–ICT-T14 (20 October 2026)
+
+- [ICT-T18: Password Managers and Multifactor Authentication: Protect a Practice Account](tutorials/ICT-T18.md)
+- [ICT-T17: Google Calendar: Create Events, Reminders and a Conflict-Free Practice Week](tutorials/ICT-T17.md)
+- [ICT-T16: Video Meetings: Join Safely, Use Captions and Record Accurate Notes](tutorials/ICT-T16.md)
+- [ICT-T15: PDF Viewer and Print-to-PDF: Create, Open and Check a Document](tutorials/ICT-T15.md)
+- [ICT-T14: Google Forms: Create a Privacy-Safe Practice Quiz and Review Responses](tutorials/ICT-T14.md)
+
+Learner progression continues forward from core skills; reverse order applies only to writing. Vendor UI verification and novice testing are not yet completed. Next target: ICT-T13.

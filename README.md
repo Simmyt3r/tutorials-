@@ -655,3 +655,14 @@ The current authored tutorial count is **476** Markdown lessons under tutorials/
 **Verified current written inventory: 476 standalone Markdown tutorial files** in `tutorials/`. All 25 named lessons exist and are marked authored in TODO. Software operation, current vendor-version compatibility, classroom novice review, accessibility pilots, model training and security assessment remain separate, incomplete quality gates.
 
 **Next top-to-bottom batch:** BLC-T02, BUS-T01–T04, CAR-T01–T03 and CSC practice labs, after checking the repository for other parallel commits.
+
+
+### Reverse-order Everyday ICT practical release: ICT-T18 through ICT-T14 (20 October 2026)
+
+- [ICT-T18: Password Managers and Multifactor Authentication: Protect a Practice Account](tutorials/ICT-T18.md)
+- [ICT-T17: Google Calendar: Create Events, Reminders and a Conflict-Free Practice Week](tutorials/ICT-T17.md)
+- [ICT-T16: Video Meetings: Join Safely, Use Captions and Record Accurate Notes](tutorials/ICT-T16.md)
+- [ICT-T15: PDF Viewer and Print-to-PDF: Create, Open and Check a Document](tutorials/ICT-T15.md)
+- [ICT-T14: Google Forms: Create a Privacy-Safe Practice Quiz and Review Responses](tutorials/ICT-T14.md)
+
+The current actual authored lesson-file count is **494**. Detailed practicals include exact fictional outputs, safety controls, error recovery and transparent NOT RUN statuses. They do not assert actual account modifications or classroom novice reviews. **Next reverse-order files:** ICT-T13 through ICT-T09.

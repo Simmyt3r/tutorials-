@@ -1,12 +1,14 @@
 # TODO: Complete Markdown Tutorial Production Plan
 
+**Reverse-order ICT writing update, 2026-10-20:** ICT-T18 through ICT-T14 now have detailed authored Markdown tutorials. Exact repository tutorial file count at this commit: **494**. Continue ICT-T13 through ICT-T09. No real account, device or first-time learner tests are claimed.
+
 **ICT reverse-order addition (2026-10-20):** ICT-T20 and ICT-T19 have written tutorials. Exact authored tutorial count here: 476. Next reverse-order gap: ICT-T18 then ICT-T17. Paper practice is not tool validation.
 
 **Reverse-order IoT authoring (2026-10-20):** IOT-T03, IOT-T02 and IOT-T01 have now been authored. Verified count at this commit: 467. Continue with ICT-T20 downwards. No real hardware/tool tests are claimed.
 
 **Latest reverse-order batch (20 October 2026):** SFT-T02, SFT-T01, MAT-T03, MAT-T02, MAT-T01 authored. Verified file count after this commit: 446. Next writing targets: IOT-T03 → IOT-T01, then ICT-T20 downwards. Real tool and novice validation not implied.
 
-**Inventory update (2026-10-20):** 476 authored `.md` lessons currently in `tutorials/`. Earlier release notes below contain historical counts.
+**Inventory update (2026-10-20):** 494 authored `.md` lessons currently in `tutorials/`. Earlier release notes below contain historical counts.
 
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
@@ -709,11 +711,11 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 - [ ] **ICT-T11** — LibreOffice Calc / Microsoft Excel
 - [ ] **ICT-T12** — Google Slides
 - [ ] **ICT-T13** — LibreOffice Impress / PowerPoint
-- [ ] **ICT-T14** — Google Forms / Microsoft Forms
-- [ ] **ICT-T15** — PDF viewer / built-in print-to-PDF
-- [ ] **ICT-T16** — Video conferencing tool (Meet / Teams / Zoom)
-- [ ] **ICT-T17** — Calendar / reminders / task app
-- [ ] **ICT-T18** — Password manager and multifactor authentication
+- [x] **ICT-T14** — [Google Forms: Create a Privacy-Safe Practice Quiz and Review Responses](tutorials/ICT-T14.md) — authored full beginner practical, safe scenario, diagram, changed-data assessment and model answers; named-tool/novice validation pending.
+- [x] **ICT-T15** — [PDF Viewer and Print-to-PDF: Create, Open and Check a Document](tutorials/ICT-T15.md) — authored full beginner practical, safe scenario, diagram, changed-data assessment and model answers; named-tool/novice validation pending.
+- [x] **ICT-T16** — [Video Meetings: Join Safely, Use Captions and Record Accurate Notes](tutorials/ICT-T16.md) — authored full beginner practical, safe scenario, diagram, changed-data assessment and model answers; named-tool/novice validation pending.
+- [x] **ICT-T17** — [Google Calendar: Create Events, Reminders and a Conflict-Free Practice Week](tutorials/ICT-T17.md) — authored full beginner practical, safe scenario, diagram, changed-data assessment and model answers; named-tool/novice validation pending.
+- [x] **ICT-T18** — [Password Managers and Multifactor Authentication: Protect a Practice Account](tutorials/ICT-T18.md) — authored full beginner practical, safe scenario, diagram, changed-data assessment and model answers; named-tool/novice validation pending.
 - [x] **ICT-T19** — [Device Storage and Backup: Copy, Restore and Verify Practice Files](tutorials/ICT-T19.md) — detailed standalone tutorial with guided steps, independent task, diagram, answers and assessment; live device review pending.
 - [x] **ICT-T20** — [Android Camera and Gallery: Capture, Crop and Protect a Practice Photo](tutorials/ICT-T20.md) — detailed standalone tutorial with guided steps, independent task, diagram, answers and assessment; live device review pending.
 
