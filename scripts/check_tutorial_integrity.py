@@ -36,7 +36,7 @@ def extract_links(source: str):
         if fence_char is not None:
             continue
         tick = chr(96)
-        inline_code = re.compile(r"(?<!" + re.escape(tick) + r")(" + re.escape(tick) + r"+)(.*?)\\1(?!" + re.escape(tick) + r")")
+        inline_code = re.compile(r"(?<!" + re.escape(tick) + r")(" + re.escape(tick) + r"+)(.*?)\1(?!" + re.escape(tick) + r")")
         visible = inline_code.sub("", line)
         for match in LINK.finditer(visible):
             value = match.group(1).strip()
