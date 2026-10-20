@@ -1,0 +1,4 @@
+# Generated local practice work is not source code.
+_work/
+__pycache__/
+*.pyc
