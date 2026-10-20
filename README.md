@@ -741,3 +741,11 @@ The current actual authored lesson-file count is **494**. Detailed practicals in
 
 
 All **ICT-T01 through ICT-T20** have standalone Markdown lessons. 0 other already-existing one-tool documents on main were linked into the authoring checklist rather than rewritten. Actual tutorial-file count: **541**. Remaining un-authored checklist items: none identified. Independent software operation, beginner pilots and specialist verification remain outstanding.
+
+
+### Quality gate: structural checks and an actual beginner pilot protocol (20 October 2026)
+
+- [Read-only curriculum integrity auditor](scripts/check_tutorial_integrity.py), with [offline unit tests](tests/test_tutorial_integrity.py) and [diagnostic GitHub workflow](.github/workflows/tutorial-integrity.yml).
+- [ICT-T01–ICT-T20 beginner pilot and lesson sign-off plan](docs/ICT_BEGINNER_PILOT.md), with per-tool observations, privacy safeguards, assisted-vs-independent results, evidence records and retesting.
+
+**Current authored content inventory:** 541 tutorial Markdown files. The quality artifacts are supporting resources and do not count as new tutorial lessons. CI workflow execution, initial repository-wide link report, actual tool operations and human novice pilots have **not yet been verified** by this commit. A passing unit test is not a passing classroom practical.

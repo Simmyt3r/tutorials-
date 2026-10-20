@@ -1,0 +1,49 @@
+name: Tutorial structure report
+
+on:
+  push:
+    paths:
+      - "tutorials/**"
+      - "TODO.md"
+      - "README.md"
+      - "tutorial graph.md"
+      - "scripts/check_tutorial_integrity.py"
+      - "tests/test_tutorial_integrity.py"
+      - ".github/workflows/tutorial-integrity.yml"
+  pull_request:
+    paths:
+      - "tutorials/**"
+      - "TODO.md"
+      - "README.md"
+      - "tutorial graph.md"
+      - "scripts/check_tutorial_integrity.py"
+      - "tests/test_tutorial_integrity.py"
+      - ".github/workflows/tutorial-integrity.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  structure-report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Unit-test the read-only auditor
+        run: python -m unittest discover -s tests -p "test_tutorial_integrity.py" -v
+      - name: Write curriculum integrity report (diagnostic phase)
+        run: python scripts/check_tutorial_integrity.py --output reports/tutorial-integrity.json
+      - name: Upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: tutorial-structure-report
+          path: reports/tutorial-integrity.json
+          retention-days: 14
+
+# Diagnostic mode deliberately does not fail on legacy broken links.
+# After the report is reviewed and existing issues are corrected,
+# use --strict for a blocking structural gate.
+# This workflow does not execute vendor software or simulate learner proficiency.
