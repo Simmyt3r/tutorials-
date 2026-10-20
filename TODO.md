@@ -6,18 +6,18 @@
 
 **Latest reverse-order batch (20 October 2026):** SFT-T02, SFT-T01, MAT-T03, MAT-T02, MAT-T01 authored. Verified file count after this commit: 446. Next writing targets: IOT-T03 → IOT-T01, then ICT-T20 downwards. Real tool and novice validation not implied.
 
-**Inventory update (2026-10-20):** 476 authored `.md` lessons currently present under `tutorials/`, verified against the repository tree. Track completion for each tutorial separately from classroom validation. The next bottom-to-top block is TWR-T03 → TWR-T02 → TWR-T01 → TWR-C → TWR05…TWR01.
+**Inventory update (2026-10-20):** 476 authored `.md` lessons currently in `tutorials/`. Earlier release notes below contain historical counts.
 
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
 **State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV, DSC and EDU core specializations (plus EDU-T01–EDU-T04 labs) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
-**Authored Markdown tutorial files on main (current batch):** 441. This top-to-bottom batch adds 25 lessons in IOT, MAT, ACC, AGR and AIA. Real learner and platform verification remain outstanding.
+**Authored Markdown tutorial files on main (current batch):** 476. This release adds 18 AIA tools, 6 AIR tools and BLC-T01. Learner and tool validation remain pending.
 
 ## Publishing order and immediate action list
 
-**Current top-to-bottom authoring:** IOT01–IOT05/IOT-C, MAT01–MAT05/MAT-C, ACC-T01–T04, AGR-T01–T03 and AIA-T01–T06 have authored files. Next: AIA-T07–T24 and the following tool labs. Keep learner testing, product-version checks and publication quality gates separately recorded.
+**Current top-to-bottom authoring:** AIA-T01–AIA-T24 tool route complete in written Markdown, AIR-T01–AIR-T06 authored and BLC-T01 authored. Next BLC-T02, BUS and CAR labs; other parallel work preserved.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -547,37 +547,37 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 - [x] **AIA-T04** — [AIA-T04 authored hands-on tutorial](tutorials/AIA-T04.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
 - [x] **AIA-T05** — [AIA-T05 authored hands-on tutorial](tutorials/AIA-T05.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
 - [x] **AIA-T06** — [AIA-T06 authored hands-on tutorial](tutorials/AIA-T06.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
-- [ ] **AIA-T07** — Canva AI features (where available)
-- [ ] **AIA-T08** — Teachable Machine
-- [ ] **AIA-T09** — Hugging Face Spaces
-- [ ] **AIA-T10** — Google AI Studio (eligible access)
-- [ ] **AIA-T11** — Python + API client
-- [ ] **AIA-T12** — Ollama (capable local computer)
-- [ ] **AIA-T13** — LM Studio (capable computer)
-- [ ] **AIA-T14** — Open WebUI (supported local environment)
-- [ ] **AIA-T15** — n8n
-- [ ] **AIA-T16** — Flowise
-- [ ] **AIA-T17** — LangChain
-- [ ] **AIA-T18** — LangGraph
-- [ ] **AIA-T19** — Chroma / Qdrant
-- [ ] **AIA-T20** — Ragas / custom evaluation script
-- [ ] **AIA-T21** — Gradio
-- [ ] **AIA-T22** — Streamlit
-- [ ] **AIA-T23** — Label Studio
-- [ ] **AIA-T24** — Hugging Face Transformers
+- [x] **AIA-T07** — [AIA-T07 authored practical](tutorials/AIA-T07.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T08** — [AIA-T08 authored practical](tutorials/AIA-T08.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T09** — [AIA-T09 authored practical](tutorials/AIA-T09.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T10** — [AIA-T10 authored practical](tutorials/AIA-T10.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T11** — [AIA-T11 authored practical](tutorials/AIA-T11.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T12** — [AIA-T12 authored practical](tutorials/AIA-T12.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T13** — [AIA-T13 authored practical](tutorials/AIA-T13.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T14** — [AIA-T14 authored practical](tutorials/AIA-T14.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T15** — [AIA-T15 authored practical](tutorials/AIA-T15.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T16** — [AIA-T16 authored practical](tutorials/AIA-T16.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T17** — [AIA-T17 authored practical](tutorials/AIA-T17.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T18** — [AIA-T18 authored practical](tutorials/AIA-T18.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T19** — [AIA-T19 authored practical](tutorials/AIA-T19.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T20** — [AIA-T20 authored practical](tutorials/AIA-T20.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T21** — [AIA-T21 authored practical](tutorials/AIA-T21.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T22** — [AIA-T22 authored practical](tutorials/AIA-T22.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T23** — [AIA-T23 authored practical](tutorials/AIA-T23.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIA-T24** — [AIA-T24 authored practical](tutorials/AIA-T24.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
 
 ### AIR tool labs (6)
 
-- [ ] **AIR-T01** — PyTorch
-- [ ] **AIR-T02** — TensorFlow / Keras
-- [ ] **AIR-T03** — Hugging Face Datasets
-- [ ] **AIR-T04** — Hugging Face Transformers
-- [ ] **AIR-T05** — MLflow
-- [ ] **AIR-T06** — Weights & Biases (optional external account)
+- [x] **AIR-T01** — [AIR-T01 authored practical](tutorials/AIR-T01.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIR-T02** — [AIR-T02 authored practical](tutorials/AIR-T02.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIR-T03** — [AIR-T03 authored practical](tutorials/AIR-T03.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIR-T04** — [AIR-T04 authored practical](tutorials/AIR-T04.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIR-T05** — [AIR-T05 authored practical](tutorials/AIR-T05.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
+- [x] **AIR-T06** — [AIR-T06 authored practical](tutorials/AIR-T06.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
 
 ### BLC tool labs (2)
 
-- [ ] **BLC-T01** — Remix IDE
+- [x] **BLC-T01** — [BLC-T01 authored practical](tutorials/BLC-T01.md) — guided instructions, diagram, worked example, independent assessment and rubric; live software/novice checks pending.
 - [ ] **BLC-T02** — Hardhat / local chain
 
 ### BUS tool labs (4)
@@ -910,3 +910,16 @@ This release completes written **IoT** and **Applied Mathematics** core/capstone
 **Content-review status:** Authored Markdown with guided exercises, diagrams and text alternatives, answer keys, independent changed-data problems, troubleshooting and marking rubrics. **Not independently novice tested, certified for hardware/health use, or execution-verified in all named products.**
 
 **Next top-down content gap:** AIA-T07 through AIA-T24 (each one tool per lesson), followed by remaining specialty practical labs; separately, complete beginner-pilot and link/dependency validation.
+
+
+### Top-to-bottom authoring release: 25 AI and blockchain labs (2026-10-20)
+
+**Applied AI tools (18):** [AIA-T07](tutorials/AIA-T07.md) · [AIA-T08](tutorials/AIA-T08.md) · [AIA-T09](tutorials/AIA-T09.md) · [AIA-T10](tutorials/AIA-T10.md) · [AIA-T11](tutorials/AIA-T11.md) · [AIA-T12](tutorials/AIA-T12.md) · [AIA-T13](tutorials/AIA-T13.md) · [AIA-T14](tutorials/AIA-T14.md) · [AIA-T15](tutorials/AIA-T15.md) · [AIA-T16](tutorials/AIA-T16.md) · [AIA-T17](tutorials/AIA-T17.md) · [AIA-T18](tutorials/AIA-T18.md) · [AIA-T19](tutorials/AIA-T19.md) · [AIA-T20](tutorials/AIA-T20.md) · [AIA-T21](tutorials/AIA-T21.md) · [AIA-T22](tutorials/AIA-T22.md) · [AIA-T23](tutorials/AIA-T23.md) · [AIA-T24](tutorials/AIA-T24.md).
+
+**AI Research / MLOps tools (6):** [AIR-T01](tutorials/AIR-T01.md) · [AIR-T02](tutorials/AIR-T02.md) · [AIR-T03](tutorials/AIR-T03.md) · [AIR-T04](tutorials/AIR-T04.md) · [AIR-T05](tutorials/AIR-T05.md) · [AIR-T06](tutorials/AIR-T06.md).
+
+**Blockchain (1):** [BLC-T01](tutorials/BLC-T01.md).
+
+**Verified current written inventory: 476 standalone Markdown tutorial files** in `tutorials/`. All 25 named lessons exist and are marked authored in TODO. Software operation, current vendor-version compatibility, classroom novice review, accessibility pilots, model training and security assessment remain separate, incomplete quality gates.
+
+**Next top-to-bottom batch:** BLC-T02, BUS-T01–T04, CAR-T01–T03 and CSC practice labs, after checking the repository for other parallel commits.
