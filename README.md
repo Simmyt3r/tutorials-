@@ -702,3 +702,14 @@ The current actual authored lesson-file count is **494**. Detailed practicals in
 **Authored does not mean tested.** These are standalone teaching manuscripts, with expected outputs, guided and independent practicals, troubleshooting, text-accessible Mermaid diagrams and scoring rubrics. The authoring pass did not run Hardhat, Docker, CI, spreadsheet cloud accounts, Power BI, Looker Studio, external databases, Apache Airflow, or live classroom pilot; vendor-version checks remain pending.
 
 **Next top-down checklist gap:** DEV-T03 (Vercel/other supported deployment) through DEV-T05 (monitoring and error logging), followed by the remaining data science and specialty software labs. Update actual status only after reviewing current repository state.
+
+
+### Reverse-order ICT labs: Docs, Drive, email, browsers and typing (20 October 2026)
+
+- [ICT-T08: Google Docs: Write, Review and Share a Beginner-Friendly Notice](tutorials/ICT-T08.md)
+- [ICT-T07: Google Drive: Organize, Find and Restrict Access to Practice Files](tutorials/ICT-T07.md)
+- [ICT-T06: Gmail: Compose, Attach and Review a Safe Practice Draft](tutorials/ICT-T06.md)
+- [ICT-T05: Chrome or Firefox: Use Tabs, Addresses and Reliable Search](tutorials/ICT-T05.md)
+- [ICT-T04: Android Keyboard and Windows Notepad: Type, Correct and Save Practice Text](tutorials/ICT-T04.md)
+
+**Actual authored Markdown lesson count:** 516. Each new guide includes a complete safe example, realistic numbered tool steps, diagram and accessible description, independent task, model answer, troubleshooting and test rubric. No real Google account, browser, device, or novice student was operated/observed by the authoring pass. Next bottom-to-top batch: ICT-T03→ICT-T01, HWS-T06→HWS-T05.

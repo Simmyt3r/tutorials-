@@ -1939,3 +1939,14 @@ Learners still progress from prerequisite skills upward in normal order. Written
 
 
 This batch is deliberately based on synthetic practice data; no real bank payment, smart-contract transfer, employment application, student record or production deployment was performed.
+
+
+### ICT-T08→ICT-T04 authored (20 October 2026)
+
+- [ICT-T08: Google Docs: Write, Review and Share a Beginner-Friendly Notice](tutorials/ICT-T08.md)
+- [ICT-T07: Google Drive: Organize, Find and Restrict Access to Practice Files](tutorials/ICT-T07.md)
+- [ICT-T06: Gmail: Compose, Attach and Review a Safe Practice Draft](tutorials/ICT-T06.md)
+- [ICT-T05: Chrome or Firefox: Use Tabs, Addresses and Reliable Search](tutorials/ICT-T05.md)
+- [ICT-T04: Android Keyboard and Windows Notepad: Type, Correct and Save Practice Text](tutorials/ICT-T04.md)
+
+Reverse order is **content creation order**, not the learner route. Each lesson links to earlier foundational prerequisites. Real Google Docs/Drive/Gmail and device operation, classroom validation, and accessibility checks are separate pending gates. The next writing gap begins with ICT-T03.

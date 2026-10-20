@@ -1,5 +1,7 @@
 # TODO: Complete Markdown Tutorial Production Plan
 
+**Latest reverse-order ICT software lab batch, 20 October 2026:** ICT-T08, ICT-T07, ICT-T06, ICT-T05, ICT-T04 authored and linked; **516** standalone Markdown tutorials at this commit. Next content batch: ICT-T03→ICT-T01 then HWS-T06→HWS-T05, subject to current repository state. Real device, account and novice verification NOT RUN.
+
 **Verified index snapshot (2026-10-20): 511 authored tutorial files.** The 25 new BLC/BUS/CAR/CSC/DAN/DBE/DEV software labs are linked and checked. Classroom, vendor UI and actual tool-operation validation remain outstanding.
 
 **Latest bottom-to-top ICT batch (2026-10-20):** ICT-T13, ICT-T12, ICT-T11, ICT-T10 and ICT-T09 now authored. The live repository has **499** standalone Markdown tutorials. Next reverse authoring ICT-T08 through ICT-T04; no named-tool or novice execution claimed.
@@ -705,11 +707,11 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 - [ ] **ICT-T01** — Android Home, Settings and quick controls
 - [ ] **ICT-T02** — Android Files / Files by Google
 - [ ] **ICT-T03** — Windows desktop and File Explorer
-- [ ] **ICT-T04** — Android keyboard / Windows Notepad
-- [ ] **ICT-T05** — Chrome / Firefox / Edge
-- [ ] **ICT-T06** — Gmail / another available email client
-- [ ] **ICT-T07** — Google Drive / OneDrive / local folders
-- [ ] **ICT-T08** — Google Docs
+- [x] **ICT-T04** — [Android Keyboard and Windows Notepad: Type, Correct and Save Practice Text](tutorials/ICT-T04.md) — authored Markdown with 14+ detailed steps, example, diagram, independent exercise, answer key and 30-point rubric; live test pending.
+- [x] **ICT-T05** — [Chrome or Firefox: Use Tabs, Addresses and Reliable Search](tutorials/ICT-T05.md) — authored Markdown with 14+ detailed steps, example, diagram, independent exercise, answer key and 30-point rubric; live test pending.
+- [x] **ICT-T06** — [Gmail: Compose, Attach and Review a Safe Practice Draft](tutorials/ICT-T06.md) — authored Markdown with 14+ detailed steps, example, diagram, independent exercise, answer key and 30-point rubric; live test pending.
+- [x] **ICT-T07** — [Google Drive: Organize, Find and Restrict Access to Practice Files](tutorials/ICT-T07.md) — authored Markdown with 14+ detailed steps, example, diagram, independent exercise, answer key and 30-point rubric; live test pending.
+- [x] **ICT-T08** — [Google Docs: Write, Review and Share a Beginner-Friendly Notice](tutorials/ICT-T08.md) — authored Markdown with 14+ detailed steps, example, diagram, independent exercise, answer key and 30-point rubric; live test pending.
 - [x] **ICT-T09** — [LibreOffice Writer: Create a Structured Two-Page Practice Report](tutorials/ICT-T09.md) — detailed practical authored with diagrams, exact example, changed-data test, answers and rubric; real software/novice validation pending.
 - [x] **ICT-T10** — [Google Sheets: Enter Data, Calculate Totals and Share Read-Only](tutorials/ICT-T10.md) — detailed practical authored with diagrams, exact example, changed-data test, answers and rubric; real software/novice validation pending.
 - [x] **ICT-T11** — [LibreOffice Calc: Make and Verify a Mini-Shop Sales Sheet](tutorials/ICT-T11.md) — detailed practical authored with diagrams, exact example, changed-data test, answers and rubric; real software/novice validation pending.
