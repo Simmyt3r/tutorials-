@@ -1,11 +1,13 @@
 # TODO: Complete Markdown Tutorial Production Plan
 
+**Inventory update (2026-10-20):** 379 authored `.md` lessons currently present under `tutorials/`, verified against the repository tree. Track completion for each tutorial separately from classroom validation. The next bottom-to-top block is TWR-T03 → TWR-T02 → TWR-T01 → TWR-C → TWR05…TWR01.
+
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
 **State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV, DSC and EDU core specializations (plus EDU-T01–EDU-T04 labs) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
-**Authored Markdown tutorial files on main (current batch):** 369, including the recent RES/SDE/SEC (25) and WEB-T04–WEB-T13 (10) authoring batches. All remain subject to classroom and tool-version verification.
+**Authored Markdown tutorial files on main (current batch):** 379, with the WEB core and 13 WEB tool labs now authored and the latest RES/SDE/SEC additions retained. Real learner/tool validation is pending.
 
 ## Publishing order and immediate action list
 

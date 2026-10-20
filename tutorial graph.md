@@ -1778,3 +1778,6 @@ The next ten written modules have been added:
 - [WEB01: HTML: Build Your First Meaningful Web Page](tutorials/WEB01.md)
 
 **Authoring order** (bottom-to-top checklist): WEB-T03 → WEB-T02 → WEB-T01 → WEB-C → WEB06 → WEB05 → WEB04 → WEB03 → WEB02 → WEB01. **Learner order remains forward**, following the [WEB01](tutorials/WEB01.md) to [WEB-C](tutorials/WEB-C.md) prerequisites. Every newly authored lesson contains one Mermaid diagram with text alternative, guided and independent tasks, answer key, safety caveats, and a 30-point rubric. The next authoring queue is TWR-T03 through TWR01. Live tool versions and novice classroom tests remain unverified.
+
+
+**Repository inventory correction (2026-10-20):** The actual tree now contains **379 authored tutorial Markdown files**, including WEB01–WEB06, WEB-C and all WEB-T01–WEB-T13 labs. Counts from earlier dated release notes represent snapshots, not today's current total. Device-specific execution and novice classroom validation have not been completed by this commit.

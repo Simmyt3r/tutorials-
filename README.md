@@ -1,5 +1,7 @@
 # Tutorials
 
+**Verified repository inventory on main (2026-10-20):** 379 authored Markdown lessons in `tutorials/`. This counts files, not classroom-tested competencies. The Web Development series (WEB01–WEB06, WEB-C, WEB-T01–WEB-T13) is authored in full.
+
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
 > **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT, MLE, MOB, NET, OPS, PM and QAE core specializations are authored with capstones and practical software labs; RES01 now begins Research Methods; the wider curriculum remains planned. There is not yet a runnable learning application.
@@ -564,4 +566,4 @@ The ten remaining web lessons have now been authored as separate Markdown files:
 - [WEB02: CSS: Create a Responsive and Accessible Layout](tutorials/WEB02.md)
 - [WEB01: HTML: Build Your First Meaningful Web Page](tutorials/WEB01.md)
 
-**Written inventory:** 354 tutorial Markdown files. Web core modules, capstone and all 13 Web tool labs now have authored files. The learner route is still **[WEB01](tutorials/WEB01.md) → [WEB02](tutorials/WEB02.md) → [WEB03](tutorials/WEB03.md) → [WEB04](tutorials/WEB04.md) → [WEB05](tutorials/WEB05.md) → [WEB06](tutorials/WEB06.md) → [WEB-C](tutorials/WEB-C.md)**, with hands-on tools introduced at appropriate competency levels. Authorship is not evidence of full live software verification or beginner classroom readiness. Next authoring queue: TWR-T03 onward.
+**Written inventory:** 379 tutorial Markdown files. Web core modules, capstone and all 13 Web tool labs now have authored files. The learner route is still **[WEB01](tutorials/WEB01.md) → [WEB02](tutorials/WEB02.md) → [WEB03](tutorials/WEB03.md) → [WEB04](tutorials/WEB04.md) → [WEB05](tutorials/WEB05.md) → [WEB06](tutorials/WEB06.md) → [WEB-C](tutorials/WEB-C.md)**, with hands-on tools introduced at appropriate competency levels. Authorship is not evidence of full live software verification or beginner classroom readiness. Next authoring queue: TWR-T03 onward.
