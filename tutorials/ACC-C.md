@@ -198,3 +198,22 @@ Do not pass if the learner:
 ---
 
 **Editorial status:** Complete written accessibility capstone specification with before/after audit evidence, manual and automated checks, assistive-technology observation, a 100-point rubric and explicit limits on conformance claims. Live user-validation evidence remains pending.
+
+## 16. Worked answer: a repair plan with honest evidence
+
+**This is an illustrative model response, not a completed accessibility test or a claim of WCAG conformance.** Use a wholly fictional workshop page with a text field called Course and a Continue button.
+
+**Baseline observations to investigate:** The page has a div visually styled as a heading rather than a heading element; Course has no associated programmatic label; keyboard focus on Continue is not visible; an image of a training timetable has no text alternative. Record each as an *expected* barrier until actually reproduced. A suitable fix uses a meaningful heading, an explicit HTML label bound to the form control, a visible focus style, and a textual timetable available without the image.
+
+**Acceptance table:**
+
+| Check | Before, expected | After repair, expected | Real observation |
+| --- | --- | --- | --- |
+| Heading structure | No semantic heading | Heading navigable as a heading | NOT RUN |
+| Course input | No programmatic name | Input labelled Course | NOT RUN |
+| Keyboard | Continue focus difficult to see | Focus visibly indicated | NOT RUN |
+| Timetable image | Information available visually only | Equivalent schedule in text | NOT RUN |
+
+**Model conclusion:** An automated checker may detect some missing labels; it cannot prove that real keyboard users can finish the form, that the focus order makes sense, or that the alternative accurately conveys all timetable information. Require an authorized keyboard walkthrough and appropriate assistive-technology/manual review, plus voluntary user feedback where available. Prioritize blocked access over cosmetic polish.
+
+**Independent variation:** Add a validation error for an empty Course field. The expected repair announces a specific error in accessible text, identifies the field, and allows correction without relying solely on red color. If actual tools or users were not involved, mark those checks NOT RUN, not PASS.

@@ -173,3 +173,21 @@ This capstone can be completed as a prototype with synthetic data, but productio
 ---
 
 **Editorial status:** Complete written agricultural-technology capstone with offline records, consent, uncertainty, expert review, feedback, a 100-point rubric and explicit production-validation limits. Live field validation remains pending.
+
+## 14. Worked answer: a fictional offline crop-observation referral
+
+**This is a synthetic data and safety example, not a real agronomic recommendation.** A crop-extension learner creates a note labelled FARM-DEMO-01 with crop Maize, observation Some leaves show discoloration, date 20 October 2026, location withheld, photo not required, consent for local record Yes, consent for later sharing Pending.
+
+**Expected workflow:** Local record starts as UNSYNCED; a second visit adds an observation; the device cannot connect to the network; both versions remain available offline with unique record identifiers and a visible pending-sync indicator. Because a leaf symptom alone cannot establish a cause, the app displays Diagnosis not established; please consult a qualified extension officer. The learner does not prescribe pesticides, dosages, veterinary medicines or treatment.
+
+**Expected test and model response:**
+
+| Case | Responsible expected result | Actual evidence |
+| --- | --- | --- |
+| No network | Save locally with UNSYNCED status | NOT RUN |
+| Duplicate retry | Do not silently duplicate visit | NOT RUN |
+| Missing photo | Allow textual observation if photo optional | NOT RUN |
+| Conflicting updates | Preserve both and request human resolution | NOT RUN |
+| Unknown condition | Refer to qualified officer; show uncertainty | NOT RUN |
+
+**Independent variation:** The user withdraws consent to share a photograph before sync. The model response blocks upload of that optional media, preserves the permitted local record under the applicable deletion/retention policy, and records a privacy-safe audit reason. A field pilot must be reviewed by appropriate agricultural specialists and intended users before any production claims.

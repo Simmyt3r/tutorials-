@@ -124,3 +124,21 @@ Do not pass if:
 ---
 
 **Editorial status:** Complete written DEV capstone specification for isolated deployment, monitoring, controlled failure, rollback/restore and incident review with a 100-point rubric. DEV01–DEV05 and live lab validation remain pending prerequisites.
+
+## 10. Worked answer: isolated release-failure and rollback scenario
+
+**Paper scenario only:** A fictional local service has an endpoint /health. The known-good artifact version v1 is expected to return HTTP 200 with response status ok and a source/version label. Candidate v2 contains a deliberately incorrect health response in a non-production lab. No production deployment, outage, secret use or genuine rollback is asserted here.
+
+**Expected acceptance table:**
+
+| Stage | Expected result | Observed |
+| --- | --- | --- |
+| v1 known-good smoke check | /health 200, correct version | NOT RUN |
+| Candidate v2 pre-release check | Detect the incorrect response and stop promotion | NOT RUN |
+| Controlled isolated v2 drill | Health check identifies failure without affecting others | NOT RUN |
+| Restore v1 | Same known-good response and version | NOT RUN |
+| Post-incident evidence | Timeline, owner, root-cause hypothesis and preventive action | NOT RUN |
+
+**Model incident note:** Trigger: v2 fails its pre-defined smoke check. Immediate response: stop further promotion and protect stateful data. If the environment is fully isolated and approved, the team may restore the versioned v1 artifact and test both application health and stored-data integrity. If the rollback itself is untested, report RECOVERY UNVERIFIED rather than declaring success. Time to recovery can only be calculated from genuine timestamps, not invented numbers.
+
+**Independent variation:** A configuration change causes a failing dependency only on v2. The expected response is to verify scope, compare known-good configuration safely, avoid exposing environment secrets, and choose the smallest reviewed rollback or correction. Never introduce faults against real shared production resources for a classroom exercise.

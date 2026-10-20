@@ -147,3 +147,32 @@ Do not pass if:
 ---
 
 **Editorial status:** Complete written CSC capstone specification with correctness, data representation, testing, performance and explanation requirements plus a 100-point rubric. Live learner validation remains pending.
+
+## 12. Worked answer: identify duplicate values with a set
+
+**Fully specified synthetic task:** Given a list of integers, return the first value that repeats while scanning left to right; return None if all are distinct. Example [3, 2, 3, 5] returns 3.
+
+~~~python
+def first_repeat(values):
+    seen = set()
+    for value in values:
+        if value in seen:
+            return value
+        seen.add(value)
+    return None
+~~~
+
+**Expected checking cases (the code has not been executed in this authoring pass):**
+
+| Input | Expected output | Why |
+| --- | --- | --- |
+| [3, 2, 3, 5] | 3 | Third item repeats first |
+| [] | None | No values |
+| [4] | None | Only one value |
+| [7, 7] | 7 | Immediate repeat |
+| [1, 2, 3] | None | Distinct values |
+| [2, 1, 1, 2] | 1 | First repeated item encountered is second 1 |
+
+**Design comparison:** A nested-loop baseline can inspect many earlier elements for every new element, requiring up to quadratic comparisons in the list size. A set-based approach performs one membership lookup/insert per item, with **expected** O(n) time under ordinary hash-table assumptions and up to O(n) extra space. It relies on hashable input values. That distinction matters; timing improvements cannot be claimed without real runs.
+
+**Independent variation:** For [9, 8, 9, 8], the model returns 9. Explain why returning 8 would violate the chosen first-encounter rule. Verify with a clean interpreter and preserve any surprising actual output in the test log rather than editing expected answers.

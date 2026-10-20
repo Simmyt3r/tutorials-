@@ -142,3 +142,21 @@ Do not pass if:
 ---
 
 **Editorial status:** Complete written DBE capstone with schema design, validated imports, permissions, backup/restore, restartable pipelines, failure drills, a 100-point rubric and explicit no-production-data constraints. Live learner/system validation remains pending.
+
+## 11. Worked answer: validated restartable five-row import
+
+**Synthetic illustration, not a database migration that has actually run.** A tiny fictional order source contains five input records with IDs 101–105. Four have valid integer quantities greater than zero; row 105 has quantity UNKNOWN. The loader requires quantity to be a positive integer and order IDs to be unique.
+
+**Predicted first-run result:** 5 source rows, 4 accepted into staging/final tables, 1 quarantined with a recorded reason, 0 silently dropped. Published valid-ID set is {101,102,103,104}. If the same versioned batch is submitted again with an upsert keyed by (source_batch_id, order_id) or an equivalent idempotency strategy, the count remains **4**, not 8. The loader must not manufacture a quantity for row 105.
+
+| Test | Expected | Observed |
+| --- | --- | --- |
+| First valid load | Four unique rows in final | NOT RUN |
+| Invalid quantity | Row 105 quarantined, not published | NOT RUN |
+| Repeat same batch | Four final rows, no duplicate | NOT RUN |
+| Interrupted after two rows | Restart yields four final rows, no duplicate | NOT RUN |
+| Restore backup | Known practice records recovered and compared | NOT RUN |
+
+**Explanation:** Keeping every source record accounted for is more important than displaying a pleasing import percentage. A checkpoint or transactional commit boundary must have a documented meaning; retries require idempotency verification, not optimism. Limit the lab role to its actual needed permissions. A file called backup is not proof that restoration works until tested.
+
+**Independent variation:** A second valid batch has IDs 106 and 107 but 107 duplicates a natural business key already present. The safe result is a defined quarantine or authorized update policy with an auditable reason, not a silent fifth or sixth duplicate.

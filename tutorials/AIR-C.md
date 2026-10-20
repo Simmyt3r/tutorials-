@@ -191,3 +191,15 @@ Do not pass if the learner:
 ---
 
 **Editorial status:** Complete written AI research/MLOps capstone with baseline comparison, lawful data, tracked experiments, reproducibility, model-card evidence, monitoring and rollback. Live replication validation remains pending.
+
+## 15. Worked answer: a reproducible comparison without invented runs
+
+**Illustrative calculation only:** Consider a tiny, labelled synthetic evaluation set of ten fictional examples. The baseline makes six correct predictions (6/10 = 60%) and a candidate makes seven correct predictions (7/10 = 70%). The observed difference *if those hypothetical counts actually occurred* would be 10 percentage points, not a verified lift in the real world.
+
+A complete study would freeze the test set and metrics before comparison, record seed, data provenance, preprocessing, dependencies, training/run identifiers, latency or resource cost, and classify all invalid or missing predictions in advance. It would check for duplicates or shared individuals/records across training and test. Retain every failed run; cherry-picking only the seventh success is not acceptable.
+
+**Model decision:** On ten examples the difference is too fragile to support deployment or broad fairness claims. The candidate remains experimental. A model card should say Intended use: classroom synthetic classification; Provenance: invented exercise; Performance: UNTESTED in real tools; Limitations: tiny sample, unknown generalization and subgroup behavior; Not intended for medical, financial or hiring decisions.
+
+**Failure and rollback case:** The candidate's latency rises above a threshold chosen before testing. Expected response is to stop promotion and retain the known-good baseline artifact plus version manifest. Actual metric and rollback verification remain NOT RUN until a real controlled lab exists.
+
+**Independent variation:** If the candidate correctly predicts five of ten cases while the baseline has six, the hypothetical difference is minus 10 percentage points; the learner should report deterioration plainly and investigate error patterns instead of rewriting the success threshold.

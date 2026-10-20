@@ -163,3 +163,21 @@ Customer research and pilots should support accessible communication, local lang
 ---
 
 **Editorial status:** Complete written business-validation capstone specification with customer evidence, economics, ethical sales, recordkeeping, measurement, compliance awareness and a 100-point rubric. Live pilot validation remains pending.
+
+## 12. Worked answer: transparent small-pilot economics and decision
+
+**All prospects, sales and prices below are invented educational data.** A fictional campus printing service sets a pre-pilot threshold of at least four completed paid dummy orders from eight eligible prospects. The imagined offer price is ₦500 per order, direct variable cost ₦180 per order and fixed pilot setup cost ₦1,200.
+
+**Worked hypothetical outcome:** Eight prospects are approached, three place a completed order, five do not. Conversion is 3/8 = 37.5%. Revenue is 3 × ₦500 = ₦1,500; variable costs are 3 × ₦180 = ₦540; contribution is ₦960; after setup, the illustrative pilot result is ₦960 − ₦1,200 = **negative ₦240** before other omitted costs. The original four-order success threshold was not met.
+
+| Question | Model response |
+| --- | --- |
+| Continue the unchanged offer? | Not yet; the pre-set threshold failed |
+| What was learned? | Three hypothetical buyers showed interest, but demand and economics remain uncertain |
+| What is missing? | Time/labor, delivery, disputes, taxes where applicable and independent actual receipts |
+| Next experiment? | Test a clearer service package or lower setup cost with a new pre-registered threshold |
+| Are three fictional sales proof of real demand? | Absolutely not; this is a paper scenario |
+
+**Ethical practice:** Explain the full price before payment, never invent testimonials or claim guaranteed income. A real pilot requires appropriate consents, accurate cash records and applicable compliance checks.
+
+**Independent variation:** With five hypothetical paid orders instead, revenue is ₦2,500, variable cost ₦900, contribution ₦1,600 and illustrative result after setup is positive ₦400 before omissions. That would exceed a threshold of four orders, but still would not demonstrate long-term profitability or actual sales.

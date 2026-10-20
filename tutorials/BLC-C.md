@@ -127,3 +127,23 @@ Do not pass if the learner:
 ---
 
 **Editorial status:** Complete written blockchain capstone specification using only local/test-network resources, with explicit no-real-funds rules, security/failure evidence and a mandatory ordinary-database comparison. Live learner/security validation remains pending.
+
+## 10. Worked answer: fictional certificate-status ledger and database alternative
+
+**Simulation only; no real wallet, contract, transaction, testnet action, or security audit is claimed.** Use two authorized issuer roles and a demo certificate token ID CERT-0001 with no person-linked data. A proposal says an issuer may mark it VALID or REVOKED, and a reader can inspect the current state.
+
+**Model test matrix:**
+
+| Case | Expected state/evidence | Real observation |
+| --- | --- | --- |
+| Authorized issue CERT-0001 | State VALID with inspectable test receipt | NOT RUN |
+| Unapproved issuer attempts state change | Rejected; current state unchanged | NOT RUN |
+| Authorized revoke | State REVOKED with new history entry | NOT RUN |
+| Repeated revoke | Defined idempotent rejection or no-op | NOT RUN |
+| Wrong network/wallet | Stop; no operation on real funds | NOT RUN |
+
+**Architecture explanation:** Roles need an explicit authorization source. Hashes or signatures do not prove that the original certificate data was truthful. Do not store real student identities on an immutable public ledger. A lost private test key may prevent further action; do not portray it as recoverable merely because the token history persists.
+
+**Required database comparison:** If only one institution issues and manages certificates, a normal SQL database with permissions, backups and audit logs is probably simpler, cheaper, easier to correct and easier to respect privacy rights. A ledger would need a justified multi-party trust requirement, not marketing language.
+
+**Independent variation:** A certificate is entered with the wrong fictional title. Propose a correction or revocation record that preserves a test history without declaring immutable incorrect data automatically fixable. No live blockchain activity is part of the written answer.
