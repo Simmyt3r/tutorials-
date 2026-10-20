@@ -63,11 +63,8 @@ flowchart LR
    ~~~js
 
    const amounts = [1200, 800, 500]
-
    const sum = amounts.reduce((total, value) => total + value, 0)
-
    console.log(`Total fictional donations: NGN ${sum}`)
-
    if (sum !== 2500) process.exitCode = 1
 
    ~~~

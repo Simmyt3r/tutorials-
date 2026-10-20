@@ -61,35 +61,20 @@ flowchart LR
    ~~~php
 
    <?php
-
    $title = trim((string) ($_POST['title'] ?? ''));
-
    $copies = filter_var($_POST['copies'] ?? null, FILTER_VALIDATE_INT,
-
        ['options' => ['min_range' => 1, 'max_range' => 50]]);
-
    $submitted = $_SERVER['REQUEST_METHOD'] === 'POST';
-
-   $valid = $submitted && $title !== '' && mb_strlen($title) <= 40 && $copies !== false;
-
+   $valid = $submitted && $title !== '' && mb_strlen($title) <= 40 && $copies !== false && $copies !== null;
    ?>
-
    <!doctype html><html lang="en"><head><meta charset="utf-8"><title>Practice Print Order</title></head>
-
    <body><main><h1>Practice Print Order</h1>
-
    <form method="post"><label>Job title <input name="title" maxlength="40" required></label>
-
    <label>Copies <input name="copies" type="number" min="1" max="50" required></label>
-
    <button type="submit">Check order</button></form>
-
    <?php if ($submitted): ?>
-
    <p role="status"><?php if ($valid): ?>Order checked: <?= htmlspecialchars($title, ENT_QUOTES, 'UTF-8') ?>; copies: <?= (int) $copies ?>
-
    <?php else: ?>Please enter a title and 1–50 whole-number copies.<?php endif; ?></p>
-
    <?php endif; ?></main></body></html>
 
    ~~~

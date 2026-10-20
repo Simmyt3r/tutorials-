@@ -65,21 +65,13 @@ flowchart LR
    ~~~python
 
    from flask import Flask, jsonify
-
    app = Flask(__name__)
-
    TOPICS = [{'id': 1, 'name': 'HTML'}, {'id': 2, 'name': 'CSS'}]
-
    @app.get('/health')
-
    def health():
-
        return jsonify(status='ok')
-
    @app.get('/topics')
-
    def topics():
-
        return jsonify(TOPICS)
 
    ~~~
@@ -95,13 +87,9 @@ flowchart LR
    ~~~python
 
    from app import app
-
    with app.test_client() as client:
-
        response = client.get('/health')
-
        assert response.status_code == 200
-
        assert response.get_json() == {'status': 'ok'}
 
    ~~~

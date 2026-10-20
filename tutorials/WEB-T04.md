@@ -67,11 +67,8 @@ flowchart LR
    ~~~md
 
    # Class rules
-
    1. Ask before sharing someone's work.
-
    2. Name the file clearly.
-
    3. Save a copy before editing.
 
    ~~~

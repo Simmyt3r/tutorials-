@@ -63,39 +63,22 @@ flowchart LR
    ~~~jsx
 
    import { useState } from 'react'
-
    const starter = [
-
      { id: 'a', label: 'Read instructions' },
-
      { id: 'b', label: 'Complete example' }
-
    ]
-
    export default function App() {
-
      const [done, setDone] = useState([])
-
      function toggle(id) {
-
        setDone(old => old.includes(id) ? old.filter(x => x !== id) : [...old, id])
-
      }
-
      return <main>
-
        <h1>Practice checklist</h1>
-
        <p>{done.length} of {starter.length} finished</p>
-
        <ul>{starter.map(task => <li key={task.id}>
-
          <label><input type="checkbox" checked={done.includes(task.id)} onChange={() => toggle(task.id)} /> {task.label}</label>
-
        </li>)}</ul>
-
      </main>
-
    }
 
    ~~~

@@ -65,31 +65,23 @@ flowchart LR
    ~~~js
 
    import { defineConfig } from 'vite'
-
    import tailwindcss from '@tailwindcss/vite'
-
    export default defineConfig({ plugins: [tailwindcss()] })
 
    ~~~
 
-5. Replace `src/style.css` (or the CSS file imported by `main.js`) with `@import "tailwindcss";`. Ensure `main.js` imports that CSS file; a utility class will not work if the stylesheet is not loaded.
+5. Replace `src/style.css` (or the CSS file imported by `main.js`) with `@import "tailwindcss";`. Then **replace the starter `src/main.js`** with only `import "./style.css";`. This deliberately removes the default Vite demo code that normally writes into `#app`; otherwise it could overwrite the new static card or fail if `#app` was removed.
 
 6. Put this accessible practice card in `index.html` body (preserve the Vite entry script):
 
    ~~~html
 
    <main class="mx-auto max-w-3xl p-4 sm:p-8">
-
      <section class="rounded-xl border border-slate-300 bg-white p-5 shadow-sm">
-
        <h1 class="text-2xl font-bold text-slate-950 sm:text-3xl">Community Workshop</h1>
-
        <p class="mt-3 text-base leading-7 text-slate-800">Free beginner ICT practice, Friday 10:00.</p>
-
        <a class="mt-4 inline-block rounded bg-blue-700 px-4 py-3 font-semibold text-white focus-visible:outline-4 focus-visible:outline-offset-2" href="mailto:training@example.invalid">Contact organizer</a>
-
      </section>
-
    </main>
 
    ~~~

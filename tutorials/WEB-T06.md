@@ -60,11 +60,21 @@ flowchart LR
 
 3. Run `cd notice-lab` and `npm install`. The tool reads `package.json` and creates `node_modules`; do not commit `node_modules`.
 
-4. Open `index.html`. Replace the h1 and paragraph inside the existing page with `Training Notice` and `Today we practise web tools.` Preserve the module script included by the scaffold.
+4. In the vanilla Vite starter, the visible content is normally inserted by `src/main.js`, **not written as a heading directly in `index.html`**. Keep `index.html`'s `<div id="app"></div>` and module script. Replace `src/main.js` with:
+
+   ~~~js
+   import './style.css'
+   document.querySelector('#app').innerHTML = `
+     <main>
+       <h1>Training Notice</h1>
+       <p>Today we practise web tools.</p>
+     </main>
+   `
+   ~~~
 
 5. Run `npm run dev` and open the local HTTP URL printed by Vite. Do not assume it will use a particular port if one is busy.
 
-6. Edit the paragraph to `Tomorrow we practise independently.` Save the file and observe whether the browser updates via hot reload.
+6. Edit the paragraph in `src/main.js` to `Tomorrow we practise independently.` Save the file and observe whether the browser updates via hot reload.
 
 7. Use keyboard navigation and responsive browser widths to verify heading order and legibility. Record exact observations.
 

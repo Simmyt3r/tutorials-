@@ -61,9 +61,7 @@ flowchart LR
    ~~~html
 
    <!doctype html>
-
    <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Practice Shop</title></head>
-
    <body><main><h1>Practice Shop</h1><p>Open Monday to Friday.</p><a href="mailto:hello@example.invalid">Contact example</a></main></body></html>
 
    ~~~

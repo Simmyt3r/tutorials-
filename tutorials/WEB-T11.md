@@ -65,13 +65,9 @@ flowchart LR
    ~~~sql
 
    CREATE TABLE attendance (
-
      learner_code TEXT PRIMARY KEY,
-
      session_name TEXT NOT NULL,
-
      attended BOOLEAN NOT NULL
-
    );
 
    ~~~
@@ -81,11 +77,8 @@ flowchart LR
    ~~~sql
 
    INSERT INTO attendance VALUES
-
    ('L001','Intro to Web',TRUE),
-
    ('L002','Intro to Web',FALSE),
-
    ('L003','Intro to Web',TRUE);
 
    ~~~
