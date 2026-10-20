@@ -1,8 +1,10 @@
 # TODO: Complete Markdown Tutorial Production Plan
 
+**Reverse-order IoT authoring (2026-10-20):** IOT-T03, IOT-T02 and IOT-T01 have now been authored. Verified count at this commit: 467. Continue with ICT-T20 downwards. No real hardware/tool tests are claimed.
+
 **Latest reverse-order batch (20 October 2026):** SFT-T02, SFT-T01, MAT-T03, MAT-T02, MAT-T01 authored. Verified file count after this commit: 446. Next writing targets: IOT-T03 → IOT-T01, then ICT-T20 downwards. Real tool and novice validation not implied.
 
-**Inventory update (2026-10-20):** 446 authored `.md` lessons currently present under `tutorials/`, verified against the repository tree. Track completion for each tutorial separately from classroom validation. The next bottom-to-top block is TWR-T03 → TWR-T02 → TWR-T01 → TWR-C → TWR05…TWR01.
+**Inventory update (2026-10-20):** 467 authored `.md` lessons currently present under `tutorials/`, verified against the repository tree. Track completion for each tutorial separately from classroom validation. The next bottom-to-top block is TWR-T03 → TWR-T02 → TWR-T01 → TWR-C → TWR05…TWR01.
 
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
@@ -715,9 +717,9 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### IOT tool labs (3)
 
-- [ ] **IOT-T01** — Tinkercad Circuits / Wokwi simulator
-- [ ] **IOT-T02** — Arduino IDE (optional kit)
-- [ ] **IOT-T03** — ESP32-compatible simulator / development tools
+- [x] **IOT-T01** — [Wokwi: Simulate an Arduino LED and Resistor Circuit](tutorials/IOT-T01.md) — authored one-tool simulator/IDE lab with example, diagram, assessment and safety controls; live tests pending.
+- [x] **IOT-T02** — [Arduino IDE: Verify a Blink Sketch and Read Compiler Feedback](tutorials/IOT-T02.md) — authored one-tool simulator/IDE lab with example, diagram, assessment and safety controls; live tests pending.
+- [x] **IOT-T03** — [ESP32 in Wokwi: Simulate an LED Status Indicator](tutorials/IOT-T03.md) — authored one-tool simulator/IDE lab with example, diagram, assessment and safety controls; live tests pending.
 
 ### MAT tool labs (3)
 

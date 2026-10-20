@@ -1854,3 +1854,11 @@ This release completes written **IoT** and **Applied Mathematics** core/capstone
 - [MAT-T01: GeoGebra: Construct and Check Geometry with a Dynamic Diagram](tutorials/MAT-T01.md)
 
 These are authored learning assets with actual trial/learner validation pending; learner prerequisites remain forward-directed even as the authoring queue proceeds backwards. Next targets: IOT-T03 through IOT-T01, then ICT-T20 down.
+
+
+## Reverse-order IoT practice authored (2026-10-20)
+- [IOT-T03: ESP32 in Wokwi: Simulate an LED Status Indicator](tutorials/IOT-T03.md)
+- [IOT-T02: Arduino IDE: Verify a Blink Sketch and Read Compiler Feedback](tutorials/IOT-T02.md)
+- [IOT-T01: Wokwi: Simulate an Arduino LED and Resistor Circuit](tutorials/IOT-T01.md)
+
+Virtual/low-voltage teaching only; no mains wiring. Actual simulator/tool and novice testing remain pending. Writing queue continues at ICT-T20.
