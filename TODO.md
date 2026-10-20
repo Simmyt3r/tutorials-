@@ -7,11 +7,11 @@
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
 **State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV, DSC and EDU core specializations (plus EDU-T01–EDU-T04 labs) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
-**Authored Markdown tutorial files on main (current batch):** 406; 27 new SEC, TWR, HLT and HWS lessons committed in this continuation. Written content remains learner/tool-review pending.
+**Authored Markdown tutorial files on main (current batch):** 441. This top-to-bottom batch adds 25 lessons in IOT, MAT, ACC, AGR and AIA. Real learner and platform verification remain outstanding.
 
 ## Publishing order and immediate action list
 
-**Current top-to-bottom authoring:** Cybersecurity software labs, all Technical Writing modules/tools, Health Informatics core/capstone and Computer Hardware core/capstone now have authored Markdown files. The previously completed WEB writing batch is retained. Next: IOT01–IOT05 and IOT-C; technical, novice, accessibility and live-tool validation still remain open.
+**Current top-to-bottom authoring:** IOT01–IOT05/IOT-C, MAT01–MAT05/MAT-C, ACC-T01–T04, AGR-T01–T03 and AIA-T01–T06 have authored files. Next: AIA-T07–T24 and the following tool labs. Keep learner testing, product-version checks and publication quality gates separately recorded.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -367,21 +367,21 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### IOT: Hardware, sensors and automation
 
-- [ ] **IOT-C** — Capstone: simulate or build a low-voltage, safely supervised sensor alert.
-- [ ] **IOT01** — Electricity, components and safe handling at a basic level.
-- [ ] **IOT02** — Switches, inputs, outputs and block diagrams.
-- [ ] **IOT03** — Simple microcontroller or simulator programming.
-- [ ] **IOT04** — Sensors, readings, calibration and reliability.
-- [ ] **IOT05** — Basic automation logic, documentation and testing.
+- [x] **IOT-C** — [IOT-C authored hands-on tutorial](tutorials/IOT-C.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **IOT01** — [IOT01 authored hands-on tutorial](tutorials/IOT01.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **IOT02** — [IOT02 authored hands-on tutorial](tutorials/IOT02.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **IOT03** — [IOT03 authored hands-on tutorial](tutorials/IOT03.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **IOT04** — [IOT04 authored hands-on tutorial](tutorials/IOT04.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **IOT05** — [IOT05 authored hands-on tutorial](tutorials/IOT05.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
 
 ### MAT: Mathematics for data, simulation and machine learning
 
-- [ ] **MAT-C** — Explain and implement a numerical example with a hand calculation and notebook.
-- [ ] **MAT01** — Algebra refresher, functions, graphs, notation and units.
-- [ ] **MAT02** — Vectors, matrices and basic linear algebra visualizations.
-- [ ] **MAT03** — Probability, conditional probability and distributions.
-- [ ] **MAT04** — Rates of change, derivatives, gradients and optimization intuition.
-- [ ] **MAT05** — Sampling, uncertainty, numerical computing and error.
+- [x] **MAT-C** — [MAT-C authored hands-on tutorial](tutorials/MAT-C.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **MAT01** — [MAT01 authored hands-on tutorial](tutorials/MAT01.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **MAT02** — [MAT02 authored hands-on tutorial](tutorials/MAT02.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **MAT03** — [MAT03 authored hands-on tutorial](tutorials/MAT03.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **MAT04** — [MAT04 authored hands-on tutorial](tutorials/MAT04.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **MAT05** — [MAT05 authored hands-on tutorial](tutorials/MAT05.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
 
 ### MED: Video, audio and digital media
 
@@ -522,25 +522,25 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### ACC tool labs (4)
 
-- [ ] **ACC-T01** — NVDA on Windows (supported setup)
-- [ ] **ACC-T02** — Android TalkBack
-- [ ] **ACC-T03** — axe DevTools / browser accessibility checks
-- [ ] **ACC-T04** — Keyboard-only browser workflow
+- [x] **ACC-T01** — [ACC-T01 authored hands-on tutorial](tutorials/ACC-T01.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **ACC-T02** — [ACC-T02 authored hands-on tutorial](tutorials/ACC-T02.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **ACC-T03** — [ACC-T03 authored hands-on tutorial](tutorials/ACC-T03.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **ACC-T04** — [ACC-T04 authored hands-on tutorial](tutorials/ACC-T04.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
 
 ### AGR tool labs (3)
 
-- [ ] **AGR-T01** — KoboToolbox / ODK Collect
-- [ ] **AGR-T02** — QGIS
-- [ ] **AGR-T03** — Teachable Machine / sample classification notebook
+- [x] **AGR-T01** — [AGR-T01 authored hands-on tutorial](tutorials/AGR-T01.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **AGR-T02** — [AGR-T02 authored hands-on tutorial](tutorials/AGR-T02.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **AGR-T03** — [AGR-T03 authored hands-on tutorial](tutorials/AGR-T03.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
 
 ### AIA tool labs (24)
 
-- [ ] **AIA-T01** — ChatGPT
-- [ ] **AIA-T02** — Google Gemini
-- [ ] **AIA-T03** — Microsoft Copilot
-- [ ] **AIA-T04** — Claude
-- [ ] **AIA-T05** — Perplexity
-- [ ] **AIA-T06** — NotebookLM
+- [x] **AIA-T01** — [AIA-T01 authored hands-on tutorial](tutorials/AIA-T01.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **AIA-T02** — [AIA-T02 authored hands-on tutorial](tutorials/AIA-T02.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **AIA-T03** — [AIA-T03 authored hands-on tutorial](tutorials/AIA-T03.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **AIA-T04** — [AIA-T04 authored hands-on tutorial](tutorials/AIA-T04.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **AIA-T05** — [AIA-T05 authored hands-on tutorial](tutorials/AIA-T05.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
+- [x] **AIA-T06** — [AIA-T06 authored hands-on tutorial](tutorials/AIA-T06.md) — includes explanatory diagram, worked example, guided steps, independent assignment, answer check, rubric and declared validation limits.
 - [ ] **AIA-T07** — Canva AI features (where available)
 - [ ] **AIA-T08** — Teachable Machine
 - [ ] **AIA-T09** — Hugging Face Spaces
@@ -887,3 +887,20 @@ These files contain real exercises, numeric/code examples, accessible Mermaid di
 - **Computer hardware, support and safety (8):** [HWS01](tutorials/HWS01.md) · [HWS02](tutorials/HWS02.md) · [HWS03](tutorials/HWS03.md) · [HWS04](tutorials/HWS04.md) · [HWS05](tutorials/HWS05.md) · [HWS06](tutorials/HWS06.md) · [HWS07](tutorials/HWS07.md) · [HWS-C](tutorials/HWS-C.md).
 
 **Current repository inventory:** 406 actual `.md` tutorial files under `tutorials/`. These are authored learning resources, not evidence of a classroom novice study, medical-device validation, security scan, professional hardware repair or named application acceptance test. **Next top-down content strand:** IOT01–IOT05 and IOT-C (low-voltage/simulation only), followed by additional missing specialization labs and teaching-quality review.
+
+
+### 2026-10-20: Top-to-bottom course continuation, 25 new lessons
+
+This release completes written **IoT** and **Applied Mathematics** core/capstone paths, all four **ACC** accessibility tool labs, all three **AGR** agricultural tool labs, and the first six **AIA** one-tool AI literacy labs. Work was authored from the earliest incomplete core track downward through subsequent practical strands.
+
+- **IoT, 6 lessons:** [IOT01](tutorials/IOT01.md) · [IOT02](tutorials/IOT02.md) · [IOT03](tutorials/IOT03.md) · [IOT04](tutorials/IOT04.md) · [IOT05](tutorials/IOT05.md) · [IOT-C](tutorials/IOT-C.md).
+- **Applied Mathematics, 6 lessons:** [MAT01](tutorials/MAT01.md) · [MAT02](tutorials/MAT02.md) · [MAT03](tutorials/MAT03.md) · [MAT04](tutorials/MAT04.md) · [MAT05](tutorials/MAT05.md) · [MAT-C](tutorials/MAT-C.md).
+- **Accessibility practice, 4 lessons:** [ACC-T01](tutorials/ACC-T01.md) · [ACC-T02](tutorials/ACC-T02.md) · [ACC-T03](tutorials/ACC-T03.md) · [ACC-T04](tutorials/ACC-T04.md).
+- **Agricultural Technology practice, 3 lessons:** [AGR-T01](tutorials/AGR-T01.md) · [AGR-T02](tutorials/AGR-T02.md) · [AGR-T03](tutorials/AGR-T03.md).
+- **Applied AI user literacy, 6 lessons:** [AIA-T01](tutorials/AIA-T01.md) · [AIA-T02](tutorials/AIA-T02.md) · [AIA-T03](tutorials/AIA-T03.md) · [AIA-T04](tutorials/AIA-T04.md) · [AIA-T05](tutorials/AIA-T05.md) · [AIA-T06](tutorials/AIA-T06.md).
+
+**Actual lesson-file inventory at this commit:** 441 standalone Markdown tutorial files in `tutorials/`, excluding README, graph, template and TODO. Older inventory numbers in historical release notes are snapshots, not current totals.
+
+**Content-review status:** Authored Markdown with guided exercises, diagrams and text alternatives, answer keys, independent changed-data problems, troubleshooting and marking rubrics. **Not independently novice tested, certified for hardware/health use, or execution-verified in all named products.**
+
+**Next top-down content gap:** AIA-T07 through AIA-T24 (each one tool per lesson), followed by remaining specialty practical labs; separately, complete beginner-pilot and link/dependency validation.
