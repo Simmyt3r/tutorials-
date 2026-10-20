@@ -1,6 +1,6 @@
 # Tutorials
 
-**Verified repository inventory on main (2026-10-20):** 476 authored Markdown lessons in `tutorials/`. This counts files, not classroom-tested competencies. The Web Development series (WEB01–WEB06, WEB-C, WEB-T01–WEB-T13) is authored in full.
+**Curriculum inventory (October 2026):** 500+ authored Markdown lessons in `tutorials/`. Exact counts change as additional lessons are committed. This counts files, not classroom-tested competencies. The Web Development series (WEB01–WEB06, WEB-C, WEB-T01–WEB-T13) is authored in full.
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 

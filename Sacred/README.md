@@ -1,6 +1,6 @@
 # Sacred: 25 cloud-platform internals and build-your-own mini platforms
 
-**Purpose:** A technical knowledge library complementary to the 476+ beginner lessons in `tutorials/`. Learn what a cloud platform actually does and run **small, local, deliberately non-production replicas** of its essential ideas. These are NOT copies of Vercel, Aiven, Hugging Face or any company's proprietary infrastructure.
+**Purpose:** A technical knowledge library complementary to the 500+ beginner lessons in `tutorials/`. Learn what a cloud platform actually does and run **small, local, deliberately non-production replicas** of its essential ideas. These are NOT copies of Vercel, Aiven, Hugging Face or any company's proprietary infrastructure.
 
 ## Start here (Windows, Linux or macOS)
 
