@@ -124,8 +124,25 @@ If no computer can execute the workflow, draw the model-validation diagram, calc
 
 ## 11. References and next lesson
 
-**Next:** [MLE-T02](MLE-T02.md) (planned if not yet authored)  
+**Next:** [MLE-T02](MLE-T02.md) (authored Orange Data Mining tutorial)  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)  
 **Official tool reference:** https://scikit-learn.org/stable/common_pitfalls
 
 **Author verification:** Source code and UI directions are authored teaching material. They are not claims of actual model training without separately recorded execution.
+
+## Local example execution check (2026-10-20)
+
+The provided Python example was executed once in a separate local Python environment with **scikit-learn 1.8.0** using its bundled Iris data (no live student data). Actual observed output:
+
+~~~text
+train/val/test: 90 30 30
+validation dummy 0.333
+validation scaled_logreg 0.933
+selected scaled_logreg
+test accuracy 0.933
+[[10  0  0]
+ [ 0  9  1]
+ [ 0  1  9]]
+~~~
+
+This confirms the sample script's basic execution for this environment, **not** compatibility with every learner's device, real-world performance, independent audit, or novice classroom success. Re-run in each supported environment and retain an honest environment-specific test record.

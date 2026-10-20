@@ -3,7 +3,7 @@
 **Version:** 0.3 (human skills, hardware, CS and learner-support expansion)  
 **Updated:** 2026-10-19  
 **Audience:** Complete beginners, including learners with little or no prior computer experience  
-**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA and UX core strands (with capstones/tool labs); MED01–MED04 are newly authored. Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
+**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT and MLE core strands (with capstones and many tool labs); MLE-T03 remains planned. Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
 
 > **North star:** Take a learner from "I do not know how to use this" to "I understand the wider digital world, can choose a direction, and can independently build something useful in that field."
 
@@ -302,6 +302,12 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 **Chain:** DSC02 + DSC03 → MLE01 → MLE02 → MLE03 → MLE04 → MLE05 → MLE-C.
 
+
+**Authored pathway:** [MLE01](tutorials/MLE01.md) → [MLE02](tutorials/MLE02.md) → [MLE03](tutorials/MLE03.md) → [MLE04](tutorials/MLE04.md) → [MLE05](tutorials/MLE05.md) → [MLE-C](tutorials/MLE-C.md).
+
+**Authored ML tool labs:** [MLE-T01: scikit-learn](tutorials/MLE-T01.md) · [MLE-T02: Orange Data Mining](tutorials/MLE-T02.md). **Planned:** MLE-T03 (KNIME). MLE-T01's teaching script has a documented local scikit-learn 1.8.0 execution; real classroom training and independent model audits remain pending.
+
+
 ### AIA: Applied AI, generative AI and AI systems
 
 - **AIA01:** What AI can and cannot do; rule systems vs trained models.
@@ -372,6 +378,12 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 **Chain:** (E06 or E11) + F09 → MKT01 → MKT02 → MKT03 → MKT04 → MKT05 → MKT-C.
 
+
+**Authored pathway:** [MKT01](tutorials/MKT01.md) → [MKT02](tutorials/MKT02.md) → [MKT03](tutorials/MKT03.md) → [MKT04](tutorials/MKT04.md) → [MKT05](tutorials/MKT05.md) → [MKT-C](tutorials/MKT-C.md).
+
+**Authored software tool labs:** [MKT-T01: Canva](tutorials/MKT-T01.md) · [MKT-T02: Meta Business Suite](tutorials/MKT-T02.md) · [MKT-T03: Google Search Console](tutorials/MKT-T03.md) · [MKT-T04: Google Analytics 4](tutorials/MKT-T04.md). All campaign metrics used for practice are synthetic; live permissions, ethical analytics and account-specific menus must be verified.
+
+
 ### PM: Product and project management
 
 - **PM01:** Product goals, users and problem definition.
@@ -434,7 +446,7 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 **Chain:** E11 + F08 → MED01 → MED02 → MED03 → MED04 → MED05 → MED-C.
 
 
-**Authored MED foundation:** [MED01](tutorials/MED01.md) → [MED02](tutorials/MED02.md) → [MED03](tutorials/MED03.md) → [MED04](tutorials/MED04.md). **Not yet authored:** MED05, MED-C, MED-T01–MED-T05. Real recording, editing and caption synchronization must be verified separately.
+**Authored MED complete chain:** [MED01](tutorials/MED01.md) → [MED02](tutorials/MED02.md) → [MED03](tutorials/MED03.md) → [MED04](tutorials/MED04.md) → [MED05](tutorials/MED05.md) → [MED-C](tutorials/MED-C.md). **Authored MED labs:** [MED-T01: Phone camera](tutorials/MED-T01.md) · [MED-T02: Audacity](tutorials/MED-T02.md) · [MED-T03: Kdenlive / Shotcut](tutorials/MED-T03.md) · [MED-T04: OBS Studio](tutorials/MED-T04.md) · [MED-T05: DaVinci Resolve](tutorials/MED-T05.md). Real filming, accessibility, export and learner QA pending.
 
 ### IOT: Hardware, sensors and introductory automation
 

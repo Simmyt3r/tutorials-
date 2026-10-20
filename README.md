@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA and UX core specializations are authored, with software tool labs and the first four MED lessons; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT and MLE core specializations are authored, with their capstone specifications and many practical software labs; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -466,7 +466,7 @@ Fifteen authored Markdown lessons, including all seven GEO core/capstone files a
 
 **Graphic design foundation:** [GRA01: Graphic Composition and Hierarchy](tutorials/GRA01.md). GRA02–GRA05/GRA-C and graphics tool labs remain planned.
 
-**Repository inventory:** 259 Markdown tutorial files under tutorials/ as of October 20, 2026, including 25 new graphic design, UX and media lessons after the previous batch. Authored content is **not equivalent to novice-tested or production-ready software**. Many planned prerequisite bridges, especially GRA03 for the original GMD graph and OPS03 for the original GOV graph, are still not authored; use the cited existing foundations and do not claim missing prerequisites are complete.
+**Repository inventory:** 284 Markdown tutorial files under tutorials/ as of October 20, 2026, including 25 newly authored media, marketing and machine-learning modules after the previous batch. Authored content is **not equivalent to novice-tested or production-ready software**. Many planned prerequisite bridges, especially GRA03 for the original GMD graph and OPS03 for the original GOV graph, are still not authored; use the cited existing foundations and do not claim missing prerequisites are complete.
 
 
 ### Graphic design, UX/UI and digital media (25 new Markdown lessons)
@@ -484,3 +484,16 @@ Fifteen authored Markdown lessons, including all seven GEO core/capstone files a
 All 25 have a Mermaid process diagram with a text alternative, a sequenced practical, changed-data independent assignment, answer key, common errors, 30-point rubric and explicit author verification status. **Authored is not classroom-tested or evidence of actual application execution.**
 
 **Next planned batch:** MED05, MED-C and MED-T01–MED-T05, followed by further specialty-track modules. All prerequisites must be checked for actually published files, not only planned roadmap nodes.
+
+
+### Media, marketing and machine-learning release: 25 new lessons
+
+**Digital Media completed (7 newly authored):** [MED05: Publication and attribution](tutorials/MED05.md) · [MED-C: Video capstone](tutorials/MED-C.md) · [MED-T01: Phone camera](tutorials/MED-T01.md) · [MED-T02: Audacity](tutorials/MED-T02.md) · [MED-T03: Kdenlive / Shotcut](tutorials/MED-T03.md) · [MED-T04: OBS Studio](tutorials/MED-T04.md) · [MED-T05: DaVinci Resolve](tutorials/MED-T05.md). With MED01–MED04 previously authored, the six-module-and-capstone MED pathway and five tool labs are now written. Independent recording/export and learner validation remain pending.
+
+**Digital Marketing completed (10 newly authored):** [MKT01: Audience needs](tutorials/MKT01.md) · [MKT02: Content planning](tutorials/MKT02.md) · [MKT03: Search discovery](tutorials/MKT03.md) · [MKT04: Funnel metrics](tutorials/MKT04.md) · [MKT05: Experiments and budgets](tutorials/MKT05.md) · [MKT-C: Marketing capstone](tutorials/MKT-C.md) · [MKT-T01: Canva](tutorials/MKT-T01.md) · [MKT-T02: Meta Business Suite](tutorials/MKT-T02.md) · [MKT-T03: Google Search Console](tutorials/MKT-T03.md) · [MKT-T04: Google Analytics 4](tutorials/MKT-T04.md). Uses only imaginary campaign records, explicitly distinguishes simulated metrics from published results, and does not require paid advertising.
+
+**Machine Learning core completed (8 newly authored):** [MLE01: ML basics](tutorials/MLE01.md) · [MLE02: Splits and metrics](tutorials/MLE02.md) · [MLE03: Pipelines](tutorials/MLE03.md) · [MLE04: Model types and errors](tutorials/MLE04.md) · [MLE05: Drift and deployment](tutorials/MLE05.md) · [MLE-C: ML capstone](tutorials/MLE-C.md) · [MLE-T01: scikit-learn](tutorials/MLE-T01.md) · [MLE-T02: Orange Data Mining](tutorials/MLE-T02.md). The third planned Machine Learning tool, **MLE-T03 KNIME**, remains unwritten; [MLE-T01](tutorials/MLE-T01.md) includes a scikit-learn code example with a reproducible local execution record. Orange GUI workflow was written but not independently run.
+
+**Current published Markdown inventory:** 284 files under tutorials/. The new tutorials include diagrams, accessible text alternatives, guided steps, independent tasks, model solutions, safety limits and rubrics. Markdown authorship is separate from classroom validation, third-party UI version checks, legal compliance and deployment readiness.
+
+**Next batch:** MLE-T03, MOB01–MOB05, MOB-C and practical mobile labs, then the next outstanding specializations in [TODO.md](TODO.md).

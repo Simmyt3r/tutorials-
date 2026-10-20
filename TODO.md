@@ -5,11 +5,11 @@
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
 **State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV, DSC and EDU core specializations (plus EDU-T01–EDU-T04 labs) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
-**Authored Markdown tutorial files on main (current batch):** 259, including 25 new GRA/UX/MED tutorials. All remain subject to classroom/tool-specific verification. Written content is not novice-validated or proof of tool execution.
+**Authored Markdown tutorial files on main (current batch):** 284, including 25 new MED/MKT/MLE tutorials. All remain subject to classroom/tool-specific verification. Written content is not novice-validated or proof of tool execution.
 
 ## Publishing order and immediate action list
 
-**Next planned batch:** MED05, MED-C and MED-T01–MED-T05, then MKT01–MKT05 and other specialist modules. The current 25-file batch finishes GRA (5 core/capstone and 6 tool labs), UX (6 core/capstone and 4 tool labs), and starts MED01–MED04. Other roadmap nodes remain planned. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
+**Next planned batch:** MLE-T03 (KNIME) plus MOB01–MOB05, MOB-C and mobile tool labs, followed by another specialization. The 25-file MED/MKT/MLE batch is now authored; live tool and classroom QA remain separate release gates. Other roadmap nodes remain planned. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -383,30 +383,30 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### MED: Video, audio and digital media
 
-- [ ] **MED-C** — Capstone: publish a short tutorial with clear audio, captions and credits.
+- [x] **MED-C** — [MED-C: Video capstone](tutorials/MED-C.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
 - [x] **MED01** — [MED01 authored tutorial](tutorials/MED01.md) — comprehensive written material; actual learner and named software tests still pending.
 - [x] **MED02** — [MED02 authored tutorial](tutorials/MED02.md) — comprehensive written material; actual learner and named software tests still pending.
 - [x] **MED03** — [MED03 authored tutorial](tutorials/MED03.md) — comprehensive written material; actual learner and named software tests still pending.
 - [x] **MED04** — [MED04 authored tutorial](tutorials/MED04.md) — comprehensive written material; actual learner and named software tests still pending.
-- [ ] **MED05** — Publication, attribution and feedback.
+- [x] **MED05** — [MED05: Publication and attribution](tutorials/MED05.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
 
 ### MKT: Digital marketing and sales
 
-- [ ] **MKT-C** — Capstone: run or simulate a measurable marketing campaign.
-- [ ] **MKT01** — Audience, positioning and clear messages.
-- [ ] **MKT02** — Content planning, storytelling and visual assets.
-- [ ] **MKT03** — Website discovery, search basics and social distribution.
-- [ ] **MKT04** — Reach, conversion, attribution and respectful analytics.
-- [ ] **MKT05** — Campaign tests, budgeting, reporting and improvement.
+- [x] **MKT-C** — [MKT-C: Marketing capstone](tutorials/MKT-C.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MKT01** — [MKT01: Audience needs](tutorials/MKT01.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MKT02** — [MKT02: Content planning](tutorials/MKT02.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MKT03** — [MKT03: Search discovery](tutorials/MKT03.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MKT04** — [MKT04: Funnel metrics](tutorials/MKT04.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MKT05** — [MKT05: Experiments and budgets](tutorials/MKT05.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
 
 ### MLE: Machine learning
 
-- [ ] **MLE-C** — Capstone: compare a baseline and model with a documented evaluation.
-- [ ] **MLE01** — Learning from examples, labels and basic algorithms.
-- [ ] **MLE02** — Train/validation/test splits, leakage, baselines and metrics.
-- [ ] **MLE03** — Features, preprocessing and pipelines.
-- [ ] **MLE04** — Supervised and unsupervised approaches and error analysis.
-- [ ] **MLE05** — Responsible deployment, monitoring and model drift.
+- [x] **MLE-C** — [MLE-C: ML capstone](tutorials/MLE-C.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MLE01** — [MLE01: ML basics](tutorials/MLE01.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MLE02** — [MLE02: Splits and metrics](tutorials/MLE02.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MLE03** — [MLE03: Pipelines](tutorials/MLE03.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MLE04** — [MLE04: Model types and errors](tutorials/MLE04.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MLE05** — [MLE05: Drift and deployment](tutorials/MLE05.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
 
 ### MOB: Mobile app development
 
@@ -723,23 +723,23 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### MED tool labs (5)
 
-- [ ] **MED-T01** — Phone camera app
-- [ ] **MED-T02** — Audacity
-- [ ] **MED-T03** — Kdenlive / Shotcut
-- [ ] **MED-T04** — OBS Studio
-- [ ] **MED-T05** — DaVinci Resolve (suitable PC required)
+- [x] **MED-T01** — [MED-T01: Phone camera](tutorials/MED-T01.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MED-T02** — [MED-T02: Audacity](tutorials/MED-T02.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MED-T03** — [MED-T03: Kdenlive / Shotcut](tutorials/MED-T03.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MED-T04** — [MED-T04: OBS Studio](tutorials/MED-T04.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MED-T05** — [MED-T05: DaVinci Resolve](tutorials/MED-T05.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
 
 ### MKT tool labs (4)
 
-- [ ] **MKT-T01** — Canva
-- [ ] **MKT-T02** — Meta Business Suite (where available)
-- [ ] **MKT-T03** — Google Search Console (owned demo site)
-- [ ] **MKT-T04** — Google Analytics (consent-aware demo)
+- [x] **MKT-T01** — [MKT-T01: Canva](tutorials/MKT-T01.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MKT-T02** — [MKT-T02: Meta Business Suite](tutorials/MKT-T02.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MKT-T03** — [MKT-T03: Google Search Console](tutorials/MKT-T03.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MKT-T04** — [MKT-T04: Google Analytics 4](tutorials/MKT-T04.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
 
 ### MLE tool labs (3)
 
-- [ ] **MLE-T01** — scikit-learn
-- [ ] **MLE-T02** — Orange Data Mining
+- [x] **MLE-T01** — [MLE-T01: scikit-learn](tutorials/MLE-T01.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
+- [x] **MLE-T02** — [MLE-T02: Orange Data Mining](tutorials/MLE-T02.md) — authored with guided work, independent assignment, diagram and answer key; actual tool/learner validation pending.
 - [ ] **MLE-T03** — KNIME Analytics Platform
 
 ### MOB tool labs (3)
