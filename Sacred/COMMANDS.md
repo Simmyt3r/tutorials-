@@ -43,3 +43,7 @@ Stop serving with **Ctrl+C**. If port 8765 is occupied, use another unprivileged
 | Security finding | localhost and dummy data only |
 
 If a check fails, inspect `Sacred/_work/<ID>/` and the exact error before retrying. Running `run` again refreshes the demonstration and may overwrite synthetic output in that lab; never treat `_work` as a production database.
+
+## Capstone: two same-origin live API checks
+
+After `python Sacred/lab.py run SAC25` and `python Sacred/lab.py serve SAC25 --port 8765`, open `http://127.0.0.1:8765/`, click **Load lesson** and **Run toy predictor**, or visit `/api/lessons` and `/api/predict?text=good%20clear` directly. The first reads one synthetic SQLite row, and the second uses fixed keyword rules (no trained model). Browser tests are manual; `check` verifies local file/database invariants only.

@@ -187,7 +187,24 @@ def generate(lab, work):
         put(w / "events.jsonl", '{"event":"page_view","duration_ms":12}\n{"event":"page_view","duration_ms":18}\n{"event":"error","duration_ms":5}\n')
         put(w / "metrics.txt", "sacred_requests_total 3\nsacred_errors_total 1\n")
     elif n == 25:
-        put(w / "site/index.html", "<h1>Sacred integrated mini cloud</h1><p>Use only on localhost.</p>\n")
+        put(w / "site/index.html", """<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Mini Cloud</title></head>
+<body><h1>Sacred integrated mini cloud</h1>
+<p>Local practice only; no login or private data.</p>
+<button id="lessons">Load lesson</button> <button id="predict">Run toy predictor</button>
+<pre id="output" aria-live="polite">Choose a test above.</pre>
+<script>
+const output = document.getElementById('output');
+document.getElementById('lessons').addEventListener('click', async () => {
+  try { const r = await fetch('/api/lessons'); output.textContent = JSON.stringify(await r.json(), null, 2); }
+  catch (e) { output.textContent = 'Request failed: ' + String(e); }
+});
+document.getElementById('predict').addEventListener('click', async () => {
+  try { const r = await fetch('/api/predict?text=good%20clear'); output.textContent = JSON.stringify(await r.json(), null, 2); }
+  catch (e) { output.textContent = 'Request failed: ' + String(e); }
+});
+</script></body></html>
+""")
         with sql(w / "app.db") as db:
             db.execute("CREATE TABLE IF NOT EXISTS lessons(id INTEGER PRIMARY KEY, name TEXT NOT NULL)")
             db.execute("INSERT OR IGNORE INTO lessons VALUES (1,'Find a file')")
@@ -286,7 +303,7 @@ def serve(lab, work, port):
         site = w / "releases" / read(w / "active.json")["release"]
     if lab == "SAC25":
         site = w / "site"
-    if site.is_dir() and lab not in {"SAC14"}:
+    if site.is_dir() and lab not in {"SAC14", "SAC25"}:
         class Handler(SimpleHTTPRequestHandler):
             def __init__(self, *args, **kwargs):
                 super().__init__(*args, directory=str(site), **kwargs)
@@ -297,7 +314,7 @@ def serve(lab, work, port):
                 query = parse_qs(parsed.query)
                 if parsed.path == "/health":
                     value = {"ok": True, "lab": lab}
-                elif lab in {"SAC14", "SAC15"} and parsed.path in {"/predict", "/api/predict"}:
+                elif lab in {"SAC14", "SAC15", "SAC25"} and parsed.path in {"/predict", "/api/predict"}:
                     value = toy_predict(query.get("text", [""])[0])
                 elif lab == "SAC07" and parsed.path.startswith("/api/"):
                     task = parsed.path.removeprefix("/api/")
@@ -313,6 +330,9 @@ def serve(lab, work, port):
                 elif lab == "SAC18" and parsed.path == "/api/tasks":
                     with sql(w / "backend.db") as db:
                         value = {"tasks": [{"id": a, "title": b} for a, b in db.execute("SELECT id,title FROM tasks")]}
+                elif lab == "SAC25" and parsed.path == "/api/lessons":
+                    with sql(w / "app.db") as db:
+                        value = {"lessons": [{"id": a, "name": b} for a, b in db.execute("SELECT id,name FROM lessons")]}
                 elif lab == "SAC08" and parsed.path == "/asset":
                     payload = (w / "origin.txt").read_bytes()
                     self.send_response(200)
@@ -322,7 +342,7 @@ def serve(lab, work, port):
                     self.end_headers()
                     self.wfile.write(payload)
                     return
-                elif lab == "SAC14" and parsed.path == "/":
+                elif lab in {"SAC14", "SAC25"} and parsed.path == "/":
                     payload = (w / "site/index.html").read_bytes()
                     self.send_response(200)
                     self.send_header("Content-Type", "text/html; charset=utf-8")

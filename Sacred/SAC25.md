@@ -46,7 +46,7 @@ python Sacred/lab.py serve SAC25 --port 8765
 
 ## 4. What successful verification means
 
-Website, SQLite record and toy inference metadata exist. Serve shows HTML only. Checker validates database row and artifact integrity, not orchestration of live production services.
+Website, SQLite record and toy inference metadata exist. The local frontend can call two same-origin JSON APIs. The checker verifies the database and artifact integrity; HTTP responses still require observed manual browser/API checks.
 
 `check` verifies the miniature's manifest hashes and a specific local invariant. It **does not** certify real platform access, application security, performance, production tenancy or external connectivity. Record actual version, output and PASS/FAIL/NOT RUN.
 
@@ -54,7 +54,7 @@ Website, SQLite record and toy inference metadata exist. Serve shows HTML only. 
 
 1. List previous module responsibilities: SAC01 website, SAC06 deployment/rollback, SAC09 managed SQL, SAC13 model registry, SAC15 inference, SAC22 authorization, SAC24 monitoring.
 2. Inspect generated `site/index.html`, `app.db` (lesson id=1, Find a file) and `deployment.json` (release practice-v1, toy prediction label and database backend SQLite).
-3. Serve localhost HTML page and confirm browser content. The current capstone homepage does not automatically call the database or inference; do not pretend it does. The pieces are an artifact bundle showing where integrations would go.
+3. Serve localhost HTML page and confirm browser content. Use the **Load lesson** and **Run toy predictor** buttons. These call local `/api/lessons` and `/api/predict` endpoints respectively and display JSON. This demonstrates frontend → local API → SQLite and a separate toy inference path, but does **not** add authorization or any real model.
 4. Draw a true request flow: Browser → reverse proxy → frontend → authenticated API → database and inference → response → metrics. Identify which components are **not** implemented by the toy.
 5. Write control-plane flow for onboarding a new customer: verify ownership/consent → allocate namespace → provision isolated storage/compute → set quotas → create billing record → configure monitoring → document deletion path.
 6. Make an integration design that safely connects the SAC18 synthetic `/api/tasks` endpoint to a frontend on a separate loopback port via controlled requests. Explain CORS, separate origins and permissions; do not weaken browser security to make a toy work.
@@ -67,13 +67,13 @@ Website, SQLite record and toy inference metadata exist. Serve shows HTML only. 
 
 ## 6. Common problems and how to recover
 
-A browser success proves only the local static page. If database access/inference was never connected through an API, record them as staged sample artifacts. Never claim production readiness.
+A browser page loading proves static HTTP only. Check each button separately, compare `/api/lessons` against the SQLite dummy record and verify `/api/predict` identifies the method as fixed rules. Never call this secure authentication or real hosted AI.
 
 Treat generated `_work` as disposable. If a practice edit breaks the checksum, describe why before running `python Sacred/lab.py run SAC25` again. This reset may overwrite only the synthetic working artifacts, not a production application.
 
 ## 7. What the real platform has that this one lacks
 
-No true multi-service container orchestration, API auth, vendor-scale reliability, managed control plane, DNS, TLS, distributed compute, automated rollouts, billing, incident response or audited isolation.
+No separate multi-service container orchestration, API authentication, vendor-scale reliability, managed control plane, DNS, TLS, distributed compute, automated rollouts, billing, incident response or audited isolation. Its same-process API is a learning integration only.
 
 For a real public product, require isolation, credential management, auditable access control, monitoring, backups, policies, independent testing and an approved owner. Never expose this mini service through port forwarding or a public tunnel.
 
