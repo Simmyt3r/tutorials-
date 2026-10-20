@@ -15,7 +15,7 @@ import sqlite3
 import sys
 import tempfile
 import time
-from datetime import datetime, timezone
+from contextlib import contextmanager
 from http.server import BaseHTTPRequestHandler, SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
@@ -50,9 +50,17 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+@contextmanager
 def sql(path):
     db = sqlite3.connect(path)
-    return db
+    try:
+        yield db
+        db.commit()
+    except BaseException:
+        db.rollback()
+        raise
+    finally:
+        db.close()
 
 
 def toy_predict(text):
@@ -162,7 +170,8 @@ def generate(lab, work):
         put(w / "src/index.html", "<h1>CI build input</h1>\n")
         if "<h1>" not in (w / "src/index.html").read_text(encoding="utf-8"):
             raise RuntimeError("Build check failed")
-        shutil.copy2(w / "src/index.html", w / "dist/index.html") if (w / "dist").mkdir(exist_ok=True) is None else None
+        (w / "dist").mkdir(exist_ok=True)
+        shutil.copy2(w / "src/index.html", w / "dist/index.html")
         put(w / "build.json", {"checks": ["html_heading", "artifact_exists"], "outcome": "success"})
     elif n == 22:
         secret = secrets.token_bytes(32)

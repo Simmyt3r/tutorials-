@@ -1,8 +1,10 @@
 # Tutorials
 
-**Verified repository inventory on main (2026-10-20):** 446 authored Markdown lessons in `tutorials/`. This counts files, not classroom-tested competencies. The Web Development series (WEB01–WEB06, WEB-C, WEB-T01–WEB-T13) is authored in full.
+**Verified repository inventory on main (2026-10-20):** 476 authored Markdown lessons in `tutorials/`. This counts files, not classroom-tested competencies. The Web Development series (WEB01–WEB06, WEB-C, WEB-T01–WEB-T13) is authored in full.
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
+
+**New infrastructure knowledge library:** [Sacred: 25 cloud-platform internals and mini-service labs](Sacred/README.md). Includes provider-inspired tutorials for hosting, DNS, Vercel, Aiven, Hugging Face, Supabase, Neon, registries, authentication, email and monitoring, plus a local Python engine and separate testing workflow. This is a local educational model, **not a production cloud service**.
 
 > **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT, MLE, MOB, NET, OPS, PM and QAE core specializations are authored with capstones and practical software labs; RES01 now begins Research Methods; the wider curriculum remains planned. There is not yet a runnable learning application.
 
