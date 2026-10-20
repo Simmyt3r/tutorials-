@@ -548,7 +548,7 @@ These are complete **written** lessons with diagrams, text alternatives, step-by
 
 **Cybersecurity foundations (6):** [SEC01](tutorials/SEC01.md) · [SEC02](tutorials/SEC02.md) · [SEC03](tutorials/SEC03.md) · [SEC04](tutorials/SEC04.md) · [SEC05](tutorials/SEC05.md) · [SEC-C](tutorials/SEC-C.md).
 
-**Current repository count: 369 Markdown tutorials.** Each new file includes a labelled Mermaid diagram, a text alternative, 9+ guided actions, a checked example, changed-data independent assignment, solution notes, troubleshooting and a 30-point rubric. Security work is limited to authorized defensive exercises. These tutorials have **not** been verified by a novice pilot or actual named-tool tests; neither a written CI workflow nor a synthetic study is a live result. Upcoming top-to-bottom: SEC-T01–SEC-T04, then Technical Writing. The separate reverse-order WEB writing queue is retained below.
+**Historical RES/SDE/SEC release inventory: 369 Markdown tutorials.** Each new file includes a labelled Mermaid diagram, a text alternative, 9+ guided actions, a checked example, changed-data independent assignment, solution notes, troubleshooting and a 30-point rubric. Security work is limited to authorized defensive exercises. These tutorials have **not** been verified by a novice pilot or actual named-tool tests; neither a written CI workflow nor a synthetic study is a live result. Upcoming top-to-bottom: SEC-T01–SEC-T04, then Technical Writing. The separate reverse-order WEB writing queue is retained below.
 
 
 ### Reverse-order Web Development completion (2026-10-20)
@@ -566,4 +566,14 @@ The ten remaining web lessons have now been authored as separate Markdown files:
 - [WEB02: CSS: Create a Responsive and Accessible Layout](tutorials/WEB02.md)
 - [WEB01: HTML: Build Your First Meaningful Web Page](tutorials/WEB01.md)
 
-**Written inventory:** 379 tutorial Markdown files. Web core modules, capstone and all 13 Web tool labs now have authored files. The learner route is still **[WEB01](tutorials/WEB01.md) → [WEB02](tutorials/WEB02.md) → [WEB03](tutorials/WEB03.md) → [WEB04](tutorials/WEB04.md) → [WEB05](tutorials/WEB05.md) → [WEB06](tutorials/WEB06.md) → [WEB-C](tutorials/WEB-C.md)**, with hands-on tools introduced at appropriate competency levels. Authorship is not evidence of full live software verification or beginner classroom readiness. Next authoring queue: TWR-T03 onward.
+**Historical WEB release inventory:** 379 tutorial Markdown files. Web core modules, capstone and all 13 Web tool labs now have authored files. The learner route is still **[WEB01](tutorials/WEB01.md) → [WEB02](tutorials/WEB02.md) → [WEB03](tutorials/WEB03.md) → [WEB04](tutorials/WEB04.md) → [WEB05](tutorials/WEB05.md) → [WEB06](tutorials/WEB06.md) → [WEB-C](tutorials/WEB-C.md)**, with hands-on tools introduced at appropriate competency levels. Authorship is not evidence of full live software verification or beginner classroom readiness. Next authoring queue: TWR-T03 onward.
+
+
+### Top-to-bottom continuation: 27 new Markdown lessons (2026-10-20)
+
+- **Cybersecurity practical labs (4):** [SEC-T01](tutorials/SEC-T01.md) · [SEC-T02](tutorials/SEC-T02.md) · [SEC-T03](tutorials/SEC-T03.md) · [SEC-T04](tutorials/SEC-T04.md).
+- **Technical writing, capstone and software tools (9):** [TWR01](tutorials/TWR01.md) · [TWR02](tutorials/TWR02.md) · [TWR03](tutorials/TWR03.md) · [TWR04](tutorials/TWR04.md) · [TWR05](tutorials/TWR05.md) · [TWR-C](tutorials/TWR-C.md) · [TWR-T01](tutorials/TWR-T01.md) · [TWR-T02](tutorials/TWR-T02.md) · [TWR-T03](tutorials/TWR-T03.md).
+- **Health informatics and synthetic EHR (6):** [HLT01](tutorials/HLT01.md) · [HLT02](tutorials/HLT02.md) · [HLT03](tutorials/HLT03.md) · [HLT04](tutorials/HLT04.md) · [HLT05](tutorials/HLT05.md) · [HLT-C](tutorials/HLT-C.md).
+- **Computer hardware, support and safety (8):** [HWS01](tutorials/HWS01.md) · [HWS02](tutorials/HWS02.md) · [HWS03](tutorials/HWS03.md) · [HWS04](tutorials/HWS04.md) · [HWS05](tutorials/HWS05.md) · [HWS06](tutorials/HWS06.md) · [HWS07](tutorials/HWS07.md) · [HWS-C](tutorials/HWS-C.md).
+
+**Current repository inventory:** 406 actual `.md` tutorial files under `tutorials/`. These are authored learning resources, not evidence of a classroom novice study, medical-device validation, security scan, professional hardware repair or named application acceptance test. **Next top-down content strand:** IOT01–IOT05 and IOT-C (low-voltage/simulation only), followed by additional missing specialization labs and teaching-quality review.

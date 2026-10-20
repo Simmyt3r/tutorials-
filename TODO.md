@@ -7,11 +7,11 @@
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
 **State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV, DSC and EDU core specializations (plus EDU-T01–EDU-T04 labs) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
-**Authored Markdown tutorial files on main (current batch):** 379, with the WEB core and 13 WEB tool labs now authored and the latest RES/SDE/SEC additions retained. Real learner/tool validation is pending.
+**Authored Markdown tutorial files on main (current batch):** 406; 27 new SEC, TWR, HLT and HWS lessons committed in this continuation. Written content remains learner/tool-review pending.
 
 ## Publishing order and immediate action list
 
-**Reverse-order course authoring (latest):** WEB-T13 through WEB-T01 and WEB-C, WEB06 through WEB01 are now written. **Next reverse-order queue:** TWR-T03 → TWR-T02 → TWR-T01, then TWR-C → TWR05 through TWR01. Do not reverse the learning prerequisite order. RES/SDE/SEC remain outstanding. The Office/Product/QA/Research batch is now authored. Named software and independent novice validation remain outstanding. Other roadmap nodes remain planned. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
+**Current top-to-bottom authoring:** Cybersecurity software labs, all Technical Writing modules/tools, Health Informatics core/capstone and Computer Hardware core/capstone now have authored Markdown files. The previously completed WEB writing batch is retained. Next: IOT01–IOT05 and IOT-C; technical, novice, accessibility and live-tool validation still remain open.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -347,23 +347,23 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### HLT: Health informatics and healthcare systems
 
-- [ ] **HLT-C** — Demonstrate a synthetic medical-record workflow with role-based access and audit events.
-- [ ] **HLT01** — Patient journey, records, appointments and clinical versus administrative roles.
-- [ ] **HLT02** — Structured health data, coding concepts and interoperability fundamentals.
-- [ ] **HLT03** — Consent, access control, audit logs and retention.
-- [ ] **HLT04** — Patient-safety validation, human oversight and downtime workflows.
-- [ ] **HLT05** — Design and usability testing using only synthetic or properly authorized examples.
+- [x] **HLT-C** — [Demonstrate a synthetic medical-record workflow with role-based access and audit events](tutorials/HLT-C.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **HLT01** — [Patient journey, records, appointments and clinical versus administrative roles](tutorials/HLT01.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **HLT02** — [Structured health data, coding concepts and interoperability fundamentals](tutorials/HLT02.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **HLT03** — [Consent, access control, audit logs and retention](tutorials/HLT03.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **HLT04** — [Patient-safety validation, human oversight and downtime workflows](tutorials/HLT04.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **HLT05** — [Design and usability testing using only synthetic or properly authorized examples](tutorials/HLT05.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
 
 ### HWS: Computer hardware and technical support
 
-- [ ] **HWS-C** — Capstone: support a fictional office with several device faults
-- [ ] **HWS01** — Computers, components, ports, storage, RAM and peripherals
-- [ ] **HWS02** — Safe work, ergonomics, static electricity and fault recording
-- [ ] **HWS03** — Operating system setup, updates, drivers and storage management
-- [ ] **HWS04** — Printers, scanners, keyboards, connectivity and common device errors
-- [ ] **HWS05** — Malware awareness, backup, restoration and data privacy
-- [ ] **HWS06** — Troubleshooting method, logs, decision trees and customer communication
-- [ ] **HWS07** — Repair-or-replace decisions, service quality, e-waste and responsible disposal
+- [x] **HWS-C** — [Capstone: support a fictional office with several device faults](tutorials/HWS-C.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **HWS01** — [Computers, components, ports, storage, RAM and peripherals](tutorials/HWS01.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **HWS02** — [Safe work, ergonomics, static electricity and fault recording](tutorials/HWS02.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **HWS03** — [Operating system setup, updates, drivers and storage management](tutorials/HWS03.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **HWS04** — [Printers, scanners, keyboards, connectivity and common device errors](tutorials/HWS04.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **HWS05** — [Malware awareness, backup, restoration and data privacy](tutorials/HWS05.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **HWS06** — [Troubleshooting method, logs, decision trees and customer communication](tutorials/HWS06.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **HWS07** — [Repair-or-replace decisions, service quality, e-waste and responsible disposal](tutorials/HWS07.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
 
 ### IOT: Hardware, sensors and automation
 
@@ -490,12 +490,12 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### TWR: Technical writing, documentation and instruction
 
-- [ ] **TWR-C** — Publish and revise one beginner-tested tutorial with an exercise.
-- [ ] **TWR01** — Explain unfamiliar terms, audiences and task outcomes.
-- [ ] **TWR02** — Write step-by-step procedures, commands and expected screenshots.
-- [ ] **TWR03** — Markdown, diagrams, documentation navigation and revision.
-- [ ] **TWR04** — Usability-test instructions with a genuine novice.
-- [ ] **TWR05** — Version documentation, accessibility, licenses and maintenance.
+- [x] **TWR-C** — [Publish and revise one beginner-tested tutorial with an exercise](tutorials/TWR-C.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **TWR01** — [Explain unfamiliar terms, audiences and task outcomes](tutorials/TWR01.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **TWR02** — [Write step-by-step procedures, commands and expected screenshots](tutorials/TWR02.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **TWR03** — [Markdown, diagrams, documentation navigation and revision](tutorials/TWR03.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **TWR04** — [Usability-test instructions with a genuine novice](tutorials/TWR04.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **TWR05** — [Version documentation, accessibility, licenses and maintenance](tutorials/TWR05.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
 
 ### UX: UI/UX and product design
 
@@ -792,10 +792,10 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### SEC tool labs (4)
 
-- [ ] **SEC-T01** — Browser security settings
-- [ ] **SEC-T02** — Password manager / MFA setup
-- [ ] **SEC-T03** — OWASP Juice Shop in local authorized lab
-- [ ] **SEC-T04** — OWASP ZAP on local authorized app
+- [x] **SEC-T01** — [Browser security settings](tutorials/SEC-T01.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **SEC-T02** — [Password manager / MFA setup](tutorials/SEC-T02.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **SEC-T03** — [OWASP Juice Shop in local authorized lab](tutorials/SEC-T03.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **SEC-T04** — [OWASP ZAP on local authorized app](tutorials/SEC-T04.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
 
 ### SFT tool labs (12)
 
@@ -814,9 +814,9 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### TWR tool labs (3)
 
-- [ ] **TWR-T01** — Markdown editor / VS Code
-- [ ] **TWR-T02** — diagrams.net
-- [ ] **TWR-T03** — GitHub
+- [x] **TWR-T01** — [Markdown editor / VS Code](tutorials/TWR-T01.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **TWR-T02** — [diagrams.net](tutorials/TWR-T02.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
+- [x] **TWR-T03** — [GitHub](tutorials/TWR-T03.md) — authored practice lesson with worked example, Mermaid diagram, independent assignment and rubric; live learner/tool verification pending.
 
 ### UX tool labs (4)
 
@@ -877,3 +877,13 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 **Cybersecurity fundamentals (6):** [SEC01](tutorials/SEC01.md) · [SEC02](tutorials/SEC02.md) · [SEC03](tutorials/SEC03.md) · [SEC04](tutorials/SEC04.md) · [SEC05](tutorials/SEC05.md) · [SEC-C](tutorials/SEC-C.md).
 
 These files contain real exercises, numeric/code examples, accessible Mermaid diagrams, independent assessment and worked checking guides. They are **written tutorials**, not evidence of successful tool operation, ethical approval or novice mastery. Next: SEC-T01–SEC-T04; then Technical Writing (TWR).
+
+
+### Top-to-bottom continuation: 27 new Markdown lessons (2026-10-20)
+
+- **Cybersecurity practical labs (4):** [SEC-T01](tutorials/SEC-T01.md) · [SEC-T02](tutorials/SEC-T02.md) · [SEC-T03](tutorials/SEC-T03.md) · [SEC-T04](tutorials/SEC-T04.md).
+- **Technical writing, capstone and software tools (9):** [TWR01](tutorials/TWR01.md) · [TWR02](tutorials/TWR02.md) · [TWR03](tutorials/TWR03.md) · [TWR04](tutorials/TWR04.md) · [TWR05](tutorials/TWR05.md) · [TWR-C](tutorials/TWR-C.md) · [TWR-T01](tutorials/TWR-T01.md) · [TWR-T02](tutorials/TWR-T02.md) · [TWR-T03](tutorials/TWR-T03.md).
+- **Health informatics and synthetic EHR (6):** [HLT01](tutorials/HLT01.md) · [HLT02](tutorials/HLT02.md) · [HLT03](tutorials/HLT03.md) · [HLT04](tutorials/HLT04.md) · [HLT05](tutorials/HLT05.md) · [HLT-C](tutorials/HLT-C.md).
+- **Computer hardware, support and safety (8):** [HWS01](tutorials/HWS01.md) · [HWS02](tutorials/HWS02.md) · [HWS03](tutorials/HWS03.md) · [HWS04](tutorials/HWS04.md) · [HWS05](tutorials/HWS05.md) · [HWS06](tutorials/HWS06.md) · [HWS07](tutorials/HWS07.md) · [HWS-C](tutorials/HWS-C.md).
+
+**Current repository inventory:** 406 actual `.md` tutorial files under `tutorials/`. These are authored learning resources, not evidence of a classroom novice study, medical-device validation, security scan, professional hardware repair or named application acceptance test. **Next top-down content strand:** IOT01–IOT05 and IOT-C (low-voltage/simulation only), followed by additional missing specialization labs and teaching-quality review.
