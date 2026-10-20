@@ -3,7 +3,7 @@
 **Version:** 0.3 (human skills, hardware, CS and learner-support expansion)  
 **Updated:** 2026-10-19  
 **Audience:** Complete beginners, including learners with little or no prior computer experience  
-**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU, FIN, GEO, GMD and GOV core strands (with their capstone specifications and selected tool labs), plus GRA01. Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
+**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA and UX core strands (with capstones/tool labs); MED01–MED04 are newly authored. Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
 
 > **North star:** Take a learner from "I do not know how to use this" to "I understand the wider digital world, can choose a direction, and can independently build something useful in that field."
 
@@ -327,7 +327,9 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 **Chain:** E04 + F08 → GRA01 → GRA02 → GRA03 → GRA04 → GRA05 → GRA-C.
 
 
-**Authored starting node:** [GRA01: Graphic Composition and Hierarchy](tutorials/GRA01.md). GRA02–GRA05/GRA-C remain planned, including vendor-specific graphic-design labs. Written skills are not yet novice-tested.
+**Authored GRA sequence:** [GRA01](tutorials/GRA01.md) → [GRA02](tutorials/GRA02.md) → [GRA03](tutorials/GRA03.md) → [GRA04](tutorials/GRA04.md) → [GRA05](tutorials/GRA05.md) → [GRA-C](tutorials/GRA-C.md).
+
+**Authored graphic tools:** [GRA-T01](tutorials/GRA-T01.md) · [GRA-T02](tutorials/GRA-T02.md) · [GRA-T03](tutorials/GRA-T03.md) · [GRA-T04](tutorials/GRA-T04.md) · [GRA-T05](tutorials/GRA-T05.md) · [GRA-T06](tutorials/GRA-T06.md). All are Markdown authored; real use/novice assessment pending.
 
 ### UX: User experience and interface design
 
@@ -339,6 +341,11 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 - **UX-C:** Capstone: redesign a problematic workflow and test a prototype.
 
 **Chain:** (E04 or E09) + F09 → UX01 → UX02 → UX03 → UX04 → UX05 → UX-C.
+
+
+**Authored UX sequence:** [UX01](tutorials/UX01.md) → [UX02](tutorials/UX02.md) → [UX03](tutorials/UX03.md) → [UX04](tutorials/UX04.md) → [UX05](tutorials/UX05.md) → [UX-C](tutorials/UX-C.md).
+
+**Authored UX tool labs:** [UX-T01](tutorials/UX-T01.md) · [UX-T02](tutorials/UX-T02.md) · [UX-T03](tutorials/UX-T03.md) · [UX-T04](tutorials/UX-T04.md). Real user studies and accessibility performance remain pending; fictional examples are not measured findings.
 
 ### BUS: Business development and entrepreneurship
 
@@ -425,6 +432,9 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 - **MED-C:** Capstone: publish a short tutorial with clear audio, captions and credits.
 
 **Chain:** E11 + F08 → MED01 → MED02 → MED03 → MED04 → MED05 → MED-C.
+
+
+**Authored MED foundation:** [MED01](tutorials/MED01.md) → [MED02](tutorials/MED02.md) → [MED03](tutorials/MED03.md) → [MED04](tutorials/MED04.md). **Not yet authored:** MED05, MED-C, MED-T01–MED-T05. Real recording, editing and caption synchronization must be verified separately.
 
 ### IOT: Hardware, sensors and introductory automation
 

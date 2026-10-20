@@ -5,11 +5,11 @@
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
 **State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV, DSC and EDU core specializations (plus EDU-T01–EDU-T04 labs) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
-**Authored tutorial files verified on main (current batch):** 234, including the 25 new GEO/GMD/GOV/GRA lessons. Written content is not novice-validated or proof of tool execution.
+**Authored Markdown tutorial files on main (current batch):** 259, including 25 new GRA/UX/MED tutorials. All remain subject to classroom/tool-specific verification. Written content is not novice-validated or proof of tool execution.
 
 ## Publishing order and immediate action list
 
-**Next planned batch:** GRA02–GRA05, GRA-C, then practical GRA-T01–GRA-T06. The five remaining GEO tool labs, six GMD core/capstone files, five GMD tool labs, six GOV core/capstone files, two GOV tool labs and GRA01 were authored in the latest 25-file batch. Other roadmap nodes remain planned. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
+**Next planned batch:** MED05, MED-C and MED-T01–MED-T05, then MKT01–MKT05 and other specialist modules. The current 25-file batch finishes GRA (5 core/capstone and 6 tool labs), UX (6 core/capstone and 4 tool labs), and starts MED01–MED04. Other roadmap nodes remain planned. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -336,12 +336,12 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### GRA: Graphic design and visual communication
 
-- [ ] **GRA-C** — Capstone: produce a consistent identity pack and three real-use designs.
+- [x] **GRA-C** — [GRA-C authored tutorial](tutorials/GRA-C.md) — comprehensive written material; actual learner and named software tests still pending.
 - [x] **GRA01** — [GRA01: Graphic Composition and Hierarchy](tutorials/GRA01.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
-- [ ] **GRA02** — Typography, colour and accessible legibility.
-- [ ] **GRA03** — Raster vs vector graphics, image size and file formats.
-- [ ] **GRA04** — Practical tools, editing, layouts and reusable templates.
-- [ ] **GRA05** — Identity systems, branding, feedback and export for print/screens.
+- [x] **GRA02** — [GRA02 authored tutorial](tutorials/GRA02.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **GRA03** — [GRA03 authored tutorial](tutorials/GRA03.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **GRA04** — [GRA04 authored tutorial](tutorials/GRA04.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **GRA05** — [GRA05 authored tutorial](tutorials/GRA05.md) — comprehensive written material; actual learner and named software tests still pending.
 
 ### HLT: Health informatics and healthcare systems
 
@@ -384,10 +384,10 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 ### MED: Video, audio and digital media
 
 - [ ] **MED-C** — Capstone: publish a short tutorial with clear audio, captions and credits.
-- [ ] **MED01** — Audience, story and storyboard.
-- [ ] **MED02** — Basic shooting, audio, lighting and consent.
-- [ ] **MED03** — Editing clips, images, audio and transitions.
-- [ ] **MED04** — Captions, accessible exports and file optimization.
+- [x] **MED01** — [MED01 authored tutorial](tutorials/MED01.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **MED02** — [MED02 authored tutorial](tutorials/MED02.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **MED03** — [MED03 authored tutorial](tutorials/MED03.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **MED04** — [MED04 authored tutorial](tutorials/MED04.md) — comprehensive written material; actual learner and named software tests still pending.
 - [ ] **MED05** — Publication, attribution and feedback.
 
 ### MKT: Digital marketing and sales
@@ -497,12 +497,12 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### UX: UI/UX and product design
 
-- [ ] **UX-C** — Capstone: redesign a problematic workflow and test a prototype.
-- [ ] **UX01** — User needs, interviews and observation.
-- [ ] **UX02** — User journeys, task flows and information architecture.
-- [ ] **UX03** — Wireframes, prototypes and design systems.
-- [ ] **UX04** — Accessibility, mobile usability and readable content.
-- [ ] **UX05** — Usability tests, findings and iteration.
+- [x] **UX-C** — [UX-C authored tutorial](tutorials/UX-C.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **UX01** — [UX01 authored tutorial](tutorials/UX01.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **UX02** — [UX02 authored tutorial](tutorials/UX02.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **UX03** — [UX03 authored tutorial](tutorials/UX03.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **UX04** — [UX04 authored tutorial](tutorials/UX04.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **UX05** — [UX05 authored tutorial](tutorials/UX05.md) — comprehensive written material; actual learner and named software tests still pending.
 
 ### WEB: Web development
 
@@ -665,12 +665,12 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### GRA tool labs (6)
 
-- [ ] **GRA-T01** — Canva
-- [ ] **GRA-T02** — GIMP
-- [ ] **GRA-T03** — Inkscape
-- [ ] **GRA-T04** — Krita
-- [ ] **GRA-T05** — Adobe Photoshop (optional paid path)
-- [ ] **GRA-T06** — Adobe Illustrator (optional paid path)
+- [x] **GRA-T01** — [GRA-T01 authored tutorial](tutorials/GRA-T01.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **GRA-T02** — [GRA-T02 authored tutorial](tutorials/GRA-T02.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **GRA-T03** — [GRA-T03 authored tutorial](tutorials/GRA-T03.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **GRA-T04** — [GRA-T04 authored tutorial](tutorials/GRA-T04.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **GRA-T05** — [GRA-T05 authored tutorial](tutorials/GRA-T05.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **GRA-T06** — [GRA-T06 authored tutorial](tutorials/GRA-T06.md) — comprehensive written material; actual learner and named software tests still pending.
 
 ### HLT tool labs (2)
 
@@ -818,10 +818,10 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 ### UX tool labs (4)
 
-- [ ] **UX-T01** — Figma
-- [ ] **UX-T02** — Penpot
-- [ ] **UX-T03** — FigJam / diagrams.net
-- [ ] **UX-T04** — Browser accessibility inspector
+- [x] **UX-T01** — [UX-T01 authored tutorial](tutorials/UX-T01.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **UX-T02** — [UX-T02 authored tutorial](tutorials/UX-T02.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **UX-T03** — [UX-T03 authored tutorial](tutorials/UX-T03.md) — comprehensive written material; actual learner and named software tests still pending.
+- [x] **UX-T04** — [UX-T04 authored tutorial](tutorials/UX-T04.md) — comprehensive written material; actual learner and named software tests still pending.
 
 ### WEB tool labs (13)
 

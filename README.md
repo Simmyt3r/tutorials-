@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU, FIN, GEO, GMD and GOV core specializations are authored, with EDU, FIN, GEO, GMD and GOV tool labs and the initial GRA module; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA and UX core specializations are authored, with software tool labs and the first four MED lessons; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -466,4 +466,21 @@ Fifteen authored Markdown lessons, including all seven GEO core/capstone files a
 
 **Graphic design foundation:** [GRA01: Graphic Composition and Hierarchy](tutorials/GRA01.md). GRA02–GRA05/GRA-C and graphics tool labs remain planned.
 
-**Repository inventory:** 234 Markdown tutorial files under tutorials/ as of this batch, including exactly 25 new modules. Authored content is **not equivalent to novice-tested or production-ready software**. Many planned prerequisite bridges, especially GRA03 for the original GMD graph and OPS03 for the original GOV graph, are still not authored; use the cited existing foundations and do not claim missing prerequisites are complete.
+**Repository inventory:** 259 Markdown tutorial files under tutorials/ as of October 20, 2026, including 25 new graphic design, UX and media lessons after the previous batch. Authored content is **not equivalent to novice-tested or production-ready software**. Many planned prerequisite bridges, especially GRA03 for the original GMD graph and OPS03 for the original GOV graph, are still not authored; use the cited existing foundations and do not claim missing prerequisites are complete.
+
+
+### Graphic design, UX/UI and digital media (25 new Markdown lessons)
+
+**GRA remaining core and capstone (5):** [GRA02](tutorials/GRA02.md) · [GRA03](tutorials/GRA03.md) · [GRA04](tutorials/GRA04.md) · [GRA05](tutorials/GRA05.md) · [GRA-C](tutorials/GRA-C.md).
+
+**GRA hands-on software (6):** [GRA-T01](tutorials/GRA-T01.md) · [GRA-T02](tutorials/GRA-T02.md) · [GRA-T03](tutorials/GRA-T03.md) · [GRA-T04](tutorials/GRA-T04.md) · [GRA-T05](tutorials/GRA-T05.md) · [GRA-T06](tutorials/GRA-T06.md). Paid Adobe software is optional; free GIMP/Inkscape/Krita alternatives provided.
+
+**UX core and capstone (6):** [UX01](tutorials/UX01.md) · [UX02](tutorials/UX02.md) · [UX03](tutorials/UX03.md) · [UX04](tutorials/UX04.md) · [UX05](tutorials/UX05.md) · [UX-C](tutorials/UX-C.md).
+
+**UX tool labs (4):** [UX-T01](tutorials/UX-T01.md) · [UX-T02](tutorials/UX-T02.md) · [UX-T03](tutorials/UX-T03.md) · [UX-T04](tutorials/UX-T04.md).
+
+**MED foundations begun (4):** [MED01](tutorials/MED01.md) · [MED02](tutorials/MED02.md) · [MED03](tutorials/MED03.md) · [MED04](tutorials/MED04.md). MED05 and MED-C plus media-specific labs remain planned.
+
+All 25 have a Mermaid process diagram with a text alternative, a sequenced practical, changed-data independent assignment, answer key, common errors, 30-point rubric and explicit author verification status. **Authored is not classroom-tested or evidence of actual application execution.**
+
+**Next planned batch:** MED05, MED-C and MED-T01–MED-T05, followed by further specialty-track modules. All prerequisites must be checked for actually published files, not only planned roadmap nodes.
