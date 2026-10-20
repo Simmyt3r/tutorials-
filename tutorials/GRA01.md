@@ -84,7 +84,7 @@ Use an annotated paper flow, describe all visuals in words, avoid reliance on co
 
 ## 12. Continue learning
 
-**Next:** [GRA02](GRA02.md)  
+**Next:** GRA02 (planned, not yet authored; see [Tutorial Graph](../tutorial%20graph.md))  
 **Graph:** [Tutorial Graph](../tutorial%20graph.md)  
 **Official documentation:** https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html
 

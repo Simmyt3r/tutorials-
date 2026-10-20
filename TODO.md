@@ -5,9 +5,11 @@
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
 **State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV, DSC and EDU core specializations (plus EDU-T01–EDU-T04 labs) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
+**Authored tutorial files verified on main (current batch):** 234, including the 25 new GEO/GMD/GOV/GRA lessons. Written content is not novice-validated or proof of tool execution.
+
 ## Publishing order and immediate action list
 
-**Next planned batch:** GEO-T04–GEO-T08 (remaining GIS tool labs), then GMD01–GMD05 (game/media design pathway). The GEO core and capstone plus the first three GEO tool labs are authored. Other planned files are not published. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
+**Next planned batch:** GRA02–GRA05, GRA-C, then practical GRA-T01–GRA-T06. The five remaining GEO tool labs, six GMD core/capstone files, five GMD tool labs, six GOV core/capstone files, two GOV tool labs and GRA01 were authored in the latest 25-file batch. Other roadmap nodes remain planned. Live learner, system, usability, accessibility and evidence-based validation remain outstanding.
 
 - [x] **DFD01** — [Understanding and Drawing a Level 1 Data Flow Diagram](tutorials/DFD01.md), with three diagrams, data dictionary, worked case, individual assignment and rubric.
 - [x] **DFD02** — [Level 2 DFD: assessment, feedback and recovery](tutorials/DFD02.md), with parent–child boundary balancing, seven subprocesses, worked budget assessment, digital café case and grading rubric.
@@ -316,26 +318,26 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 
 ### GMD: 2D/3D graphics, animation and game development
 
-- [ ] **GMD-C** — Deliver a small interactive game or an animated educational asset.
-- [ ] **GMD01** — Assets, frames, timeline, layers, vector versus raster.
-- [ ] **GMD02** — Illustration, sprites, character sheets and basic animation.
-- [ ] **GMD03** — 3D meshes, scenes, transforms, camera and lighting.
-- [ ] **GMD04** — Game objects, interactions, scoring, feedback and sound.
-- [ ] **GMD05** — Playtesting, performance, accessibility and export.
+- [x] **GMD-C** — [GMD-C: Learning Game Capstone](tutorials/GMD-C.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GMD01** — [GMD01: Visual Assets, Frames and Layers](tutorials/GMD01.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GMD02** — [GMD02: Sprite Sheets and Frame-by-Frame Animation](tutorials/GMD02.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GMD03** — [GMD03: 3D Objects, Transforms and Lighting](tutorials/GMD03.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GMD04** — [GMD04: Game Interaction and Scoring](tutorials/GMD04.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GMD05** — [GMD05: Playtesting, Accessibility and Export](tutorials/GMD05.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
 
 ### GOV: Public-sector digital services and civic technology
 
-- [ ] **GOV-C** — Test an accessible citizen-service mock-up, including a low-tech alternative.
-- [ ] **GOV01** — Citizens, accessibility, public-service journeys and service maps.
-- [ ] **GOV02** — Forms, identity concepts, eligibility and inclusion.
-- [ ] **GOV03** — Workflow transparency, records, procurement and accountability basics.
-- [ ] **GOV04** — Privacy impact, security, grievance routes and public feedback.
-- [ ] **GOV05** — Service metrics, responsible open data and pilot evaluation.
+- [x] **GOV-C** — [GOV-C: Citizen-Service Capstone](tutorials/GOV-C.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GOV01** — [GOV01: Accessible Citizen Journeys](tutorials/GOV01.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GOV02** — [GOV02: Inclusive Forms and Eligibility](tutorials/GOV02.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GOV03** — [GOV03: Case Status, Roles and Audit](tutorials/GOV03.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GOV04** — [GOV04: Privacy and Grievances](tutorials/GOV04.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GOV05** — [GOV05: Service Metrics and Pilot Evaluation](tutorials/GOV05.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
 
 ### GRA: Graphic design and visual communication
 
 - [ ] **GRA-C** — Capstone: produce a consistent identity pack and three real-use designs.
-- [ ] **GRA01** — Composition, hierarchy, contrast and spacing.
+- [x] **GRA01** — [GRA01: Graphic Composition and Hierarchy](tutorials/GRA01.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
 - [ ] **GRA02** — Typography, colour and accessible legibility.
 - [ ] **GRA03** — Raster vs vector graphics, image size and file formats.
 - [ ] **GRA04** — Practical tools, editing, layouts and reusable templates.
@@ -642,24 +644,24 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 - [x] **GEO-T01** — [OpenStreetMap Practice](tutorials/GEO-T01.md) — authored hands-on guide; independent actual application testing pending.
 - [x] **GEO-T02** — [Google Earth Pro Placemarks](tutorials/GEO-T02.md) — authored hands-on guide; independent actual application testing pending.
 - [x] **GEO-T03** — [QGIS CSV-to-Map Practical](tutorials/GEO-T03.md) — authored hands-on guide; independent actual application testing pending.
-- [ ] **GEO-T04** — QGIS processing tools
-- [ ] **GEO-T05** — Copernicus Browser
-- [ ] **GEO-T06** — QGIS raster calculator
-- [ ] **GEO-T07** — Google Earth Engine (eligible access required)
-- [ ] **GEO-T08** — PostgreSQL + PostGIS
+- [x] **GEO-T04** — [GEO-T04: QGIS Processing: Buffer, Dissolve and Clip](tutorials/GEO-T04.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GEO-T05** — [GEO-T05: Copernicus Browser: Sentinel-2 and NDVI](tutorials/GEO-T05.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GEO-T06** — [GEO-T06: QGIS Raster Calculator: Safe NDVI](tutorials/GEO-T06.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GEO-T07** — [GEO-T07: Earth Engine: First NDVI Script](tutorials/GEO-T07.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GEO-T08** — [GEO-T08: PostGIS: Spatial Distance Queries](tutorials/GEO-T08.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
 
 ### GMD tool labs (5)
 
-- [ ] **GMD-T01** — Pencil2D
-- [ ] **GMD-T02** — Blender
-- [ ] **GMD-T03** — Godot Engine
-- [ ] **GMD-T04** — Scratch
-- [ ] **GMD-T05** — Unity (optional resource-heavy path)
+- [x] **GMD-T01** — [GMD-T01: Pencil2D Animation Lab](tutorials/GMD-T01.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GMD-T02** — [GMD-T02: Blender Badge Lab](tutorials/GMD-T02.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GMD-T03** — [GMD-T03: Godot Button Quiz Lab](tutorials/GMD-T03.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GMD-T04** — [GMD-T04: Scratch Three-Round Game](tutorials/GMD-T04.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GMD-T05** — [GMD-T05: Unity 2D Scene Lab](tutorials/GMD-T05.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
 
 ### GOV tool labs (2)
 
-- [ ] **GOV-T01** — Figma / Penpot
-- [ ] **GOV-T02** — Google Forms / local sample portal
+- [x] **GOV-T01** — [GOV-T01: Penpot Service Prototype](tutorials/GOV-T01.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
+- [x] **GOV-T02** — [GOV-T02: Google Forms Practice Intake](tutorials/GOV-T02.md) — authored Markdown with guided, independent and assessment material; live novice/tool validation outstanding.
 
 ### GRA tool labs (6)
 

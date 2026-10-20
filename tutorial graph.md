@@ -3,7 +3,7 @@
 **Version:** 0.3 (human skills, hardware, CS and learner-support expansion)  
 **Updated:** 2026-10-19  
 **Audience:** Complete beginners, including learners with little or no prior computer experience  
-**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU, FIN and GEO core strands (with selected tool labs and capstone specifications). Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
+**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU, FIN, GEO, GMD and GOV core strands (with their capstone specifications and selected tool labs), plus GRA01. Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
 
 > **North star:** Take a learner from "I do not know how to use this" to "I understand the wider digital world, can choose a direction, and can independently build something useful in that field."
 
@@ -326,6 +326,9 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 **Chain:** E04 + F08 → GRA01 → GRA02 → GRA03 → GRA04 → GRA05 → GRA-C.
 
+
+**Authored starting node:** [GRA01: Graphic Composition and Hierarchy](tutorials/GRA01.md). GRA02–GRA05/GRA-C remain planned, including vendor-specific graphic-design labs. Written skills are not yet novice-tested.
+
 ### UX: User experience and interface design
 
 - **UX01:** User needs, interviews and observation.
@@ -410,7 +413,7 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 **Authored GEO sequence:** [GEO01](tutorials/GEO01.md) → [GEO02](tutorials/GEO02.md) → [GEO03](tutorials/GEO03.md) → [GEO04](tutorials/GEO04.md) → [GEO05](tutorials/GEO05.md) → [GEO06](tutorials/GEO06.md) → [GEO-C](tutorials/GEO-C.md).
 
-**Practical tool labs authored:** [GEO-T01](tutorials/GEO-T01.md) (OpenStreetMap), [GEO-T02](tutorials/GEO-T02.md) (Google Earth Pro), [GEO-T03](tutorials/GEO-T03.md) (QGIS CSV and layout). GEO-T04–GEO-T08 remain planned. Classroom, live software and independent coordinate/imagery verification are not yet complete.
+**Practical tool labs authored:** [GEO-T01](tutorials/GEO-T01.md) (OpenStreetMap), [GEO-T02](tutorials/GEO-T02.md) (Google Earth Pro), [GEO-T03](tutorials/GEO-T03.md) (QGIS CSV and layout). [GEO-T04: QGIS Processing: Buffer, Dissolve and Clip](tutorials/GEO-T04.md) · [GEO-T05: Copernicus Browser: Sentinel-2 and NDVI](tutorials/GEO-T05.md) · [GEO-T06: QGIS Raster Calculator: Safe NDVI](tutorials/GEO-T06.md) · [GEO-T07: Earth Engine: First NDVI Script](tutorials/GEO-T07.md) · [GEO-T08: PostGIS: Spatial Distance Queries](tutorials/GEO-T08.md). All eight GEO tool labs are now authored; classroom, live software and independent coordinate/imagery verification remain pending.
 
 ### MED: Digital media, video and audio production
 
@@ -651,6 +654,11 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **GMD-C:** Deliver a small interactive game or an animated educational asset.
 - **Sequence:** GRA03 → GMD01 → GMD02 → GMD03 (optional for 2D games); SDE02 + GMD02 → GMD04 → GMD05 → GMD-C.
 
+
+**Authored new pathway:** [GMD01](tutorials/GMD01.md) → [GMD02](tutorials/GMD02.md) → [GMD03](tutorials/GMD03.md) → [GMD04](tutorials/GMD04.md) → [GMD05](tutorials/GMD05.md) → [GMD-C](tutorials/GMD-C.md).
+
+**Tool practice authored:** [GMD-T01: Pencil2D Animation Lab](tutorials/GMD-T01.md) · [GMD-T02: Blender Badge Lab](tutorials/GMD-T02.md) · [GMD-T03: Godot Button Quiz Lab](tutorials/GMD-T03.md) · [GMD-T04: Scratch Three-Round Game](tutorials/GMD-T04.md) · [GMD-T05: Unity 2D Scene Lab](tutorials/GMD-T05.md). **Bridge:** GRA03 and SDE02 in the original dependency graph remain planned; use authored E04, F08 and F07 foundations for early theory, but do not award mastery for absent modules. Classroom execution/export checks pending.
+
 ### BLC: Blockchain and distributed systems
 - **BLC01:** Ledgers, replication, consensus and trust assumptions.
 - **BLC02:** Hashing, signatures, wallets and key custody concepts.
@@ -706,6 +714,11 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **GOV05:** Service metrics, responsible open data and pilot evaluation.
 - **GOV-C:** Test an accessible citizen-service mock-up, including a low-tech alternative.
 - **Sequence:** OPS03 + F09 → GOV01 → GOV02 → GOV03 → GOV04 → GOV05 → GOV-C.
+
+
+**Authored new pathway:** [GOV01](tutorials/GOV01.md) → [GOV02](tutorials/GOV02.md) → [GOV03](tutorials/GOV03.md) → [GOV04](tutorials/GOV04.md) → [GOV05](tutorials/GOV05.md) → [GOV-C](tutorials/GOV-C.md).
+
+**Tool practice authored:** [GOV-T01: Penpot Service Prototype](tutorials/GOV-T01.md) · [GOV-T02: Google Forms Practice Intake](tutorials/GOV-T02.md). **Bridge:** OPS03 in the original chain is not yet authored; use existing F09, F12 and GOV01 before applied work, and do not imply missing prerequisites were taught. Mock services are not official government systems.
 
 ### MAT: Applied mathematics for advanced technology
 - **MAT01:** Algebra refresher, functions, graphs, notation and units.

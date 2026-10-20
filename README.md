@@ -2,7 +2,7 @@
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU, FIN and GEO core specializations are authored, alongside selected EDU, FIN and GEO practical software labs; the wider curriculum remains planned. There is not yet a runnable learning application.
+> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU, FIN, GEO, GMD and GOV core specializations are authored, with EDU, FIN, GEO, GMD and GOV tool labs and the initial GRA module; the wider curriculum remains planned. There is not yet a runnable learning application.
 
 ## About this project
 
@@ -438,7 +438,7 @@ The following 10 EDU files have been authored as Markdown lessons and practical 
 
 ### GIS, remote sensing and mapping (GEO)
 
-Ten authored Markdown lessons, including all seven GEO core/capstone files and the first three practical software labs. Lessons use synthetic locations and worked examples, teach careful coordinate handling, explain CRS/area pitfalls, and require evidence/uncertainty notes. They have **not** been independently piloted with novice learners or executed in every named software environment.
+Fifteen authored Markdown lessons, including all seven GEO core/capstone files and all eight practical software labs. Lessons use synthetic locations and worked examples, teach careful coordinate handling, explain CRS/area pitfalls, and require evidence/uncertainty notes. They have **not** been independently piloted with novice learners or executed in every named software environment.
 
 - [GEO01: Map Basics, Coordinates and Scale](tutorials/GEO01.md)
 - [GEO02: Responsible GPS and Accuracy](tutorials/GEO02.md)
@@ -451,4 +451,19 @@ Ten authored Markdown lessons, including all seven GEO core/capstone files and t
 - [GEO-T02: Google Earth Pro Placemarks](tutorials/GEO-T02.md)
 - [GEO-T03: QGIS CSV-to-Map Practical](tutorials/GEO-T03.md)
 
-**Next GEO labs:** GEO-T04 (QGIS processing), GEO-T05 (Copernicus Browser), GEO-T06 (QGIS raster calculator), GEO-T07 (Earth Engine, access dependent) and GEO-T08 (PostGIS). These are **planned**, not yet authored. Live spatial dataset validation, source licensing, accessibility and field verification remain distinct release gates.
+**GEO tool labs completed in Markdown:** [GEO-T04: QGIS Processing: Buffer, Dissolve and Clip](tutorials/GEO-T04.md) · [GEO-T05: Copernicus Browser: Sentinel-2 and NDVI](tutorials/GEO-T05.md) · [GEO-T06: QGIS Raster Calculator: Safe NDVI](tutorials/GEO-T06.md) · [GEO-T07: Earth Engine: First NDVI Script](tutorials/GEO-T07.md) · [GEO-T08: PostGIS: Spatial Distance Queries](tutorials/GEO-T08.md). Live spatial dataset validation, source licensing, accessibility and field verification remain distinct release gates.
+
+
+### New in batch 25: Game design and civic technology
+
+**GMD core and capstone (6 authored files):** [GMD01: Visual Assets, Frames and Layers](tutorials/GMD01.md) · [GMD02: Sprite Sheets and Frame-by-Frame Animation](tutorials/GMD02.md) · [GMD03: 3D Objects, Transforms and Lighting](tutorials/GMD03.md) · [GMD04: Game Interaction and Scoring](tutorials/GMD04.md) · [GMD05: Playtesting, Accessibility and Export](tutorials/GMD05.md) · [GMD-C: Learning Game Capstone](tutorials/GMD-C.md).
+
+**GMD one-tool practical labs (5 authored files):** [GMD-T01: Pencil2D Animation Lab](tutorials/GMD-T01.md) · [GMD-T02: Blender Badge Lab](tutorials/GMD-T02.md) · [GMD-T03: Godot Button Quiz Lab](tutorials/GMD-T03.md) · [GMD-T04: Scratch Three-Round Game](tutorials/GMD-T04.md) · [GMD-T05: Unity 2D Scene Lab](tutorials/GMD-T05.md).
+
+**GOV core and capstone (6 authored files):** [GOV01: Accessible Citizen Journeys](tutorials/GOV01.md) · [GOV02: Inclusive Forms and Eligibility](tutorials/GOV02.md) · [GOV03: Case Status, Roles and Audit](tutorials/GOV03.md) · [GOV04: Privacy and Grievances](tutorials/GOV04.md) · [GOV05: Service Metrics and Pilot Evaluation](tutorials/GOV05.md) · [GOV-C: Citizen-Service Capstone](tutorials/GOV-C.md).
+
+**GOV software practice (2 authored files):** [GOV-T01: Penpot Service Prototype](tutorials/GOV-T01.md) · [GOV-T02: Google Forms Practice Intake](tutorials/GOV-T02.md).
+
+**Graphic design foundation:** [GRA01: Graphic Composition and Hierarchy](tutorials/GRA01.md). GRA02–GRA05/GRA-C and graphics tool labs remain planned.
+
+**Repository inventory:** 234 Markdown tutorial files under tutorials/ as of this batch, including exactly 25 new modules. Authored content is **not equivalent to novice-tested or production-ready software**. Many planned prerequisite bridges, especially GRA03 for the original GMD graph and OPS03 for the original GOV graph, are still not authored; use the cited existing foundations and do not claim missing prerequisites are complete.
