@@ -1798,3 +1798,14 @@ The next ten written modules have been added:
 
 
 **Evidence policy:** Authored Markdown does not mean a learner demonstration or clinical/security/hardware service action was actually performed. Check each prerequisite for real learner mastery before using tools.
+
+
+## 23. Soft-skills tool lab writing in reverse order (2026-10-20)
+
+- [SFT-T12: OBS Studio: Record an Accessible Teaching Demonstration](tutorials/SFT-T12.md)
+- [SFT-T11: Google Calendar: Plan a Realistic Week Without Overbooking](tutorials/SFT-T11.md)
+- [SFT-T10: Shared Decision Log: Record Who Decided What and Why](tutorials/SFT-T10.md)
+- [SFT-T09: Practice Customer Support: Triage a Fictional Inbox](tutorials/SFT-T09.md)
+- [SFT-T08: Canva: Draw a Clear Team Communication Process](tutorials/SFT-T08.md)
+
+These are authored Markdown tutorials; the actual software and beginner tests have not been performed. Learners must follow [SFT core progression](tutorials/SFT01.md) and module prerequisites, **not** the reversed content-authoring order. Next authoring SFT-T07 through SFT-T01.

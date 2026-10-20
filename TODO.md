@@ -1,6 +1,6 @@
 # TODO: Complete Markdown Tutorial Production Plan
 
-**Inventory update (2026-10-20):** 379 authored `.md` lessons currently present under `tutorials/`, verified against the repository tree. Track completion for each tutorial separately from classroom validation. The next bottom-to-top block is TWR-T03 → TWR-T02 → TWR-T01 → TWR-C → TWR05…TWR01.
+**Inventory update (2026-10-20):** 411 authored `.md` lessons currently present under `tutorials/`, verified against the repository tree. Track completion for each tutorial separately from classroom validation. The next bottom-to-top block is TWR-T03 → TWR-T02 → TWR-T01 → TWR-C → TWR05…TWR01.
 
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
@@ -806,11 +806,11 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 - [ ] **SFT-T05** — Trello / paper task board
 - [ ] **SFT-T06** — Slides / accessible presentation method
 - [ ] **SFT-T07** — Spreadsheet
-- [ ] **SFT-T08** — Canva / diagramming tool
-- [ ] **SFT-T09** — Sample support inbox / offline role-play
-- [ ] **SFT-T10** — Shared decision log / plain text
-- [ ] **SFT-T11** — Calendar / planner / paper timetable
-- [ ] **SFT-T12** — Simple teaching screen recording / in-person demo
+- [x] **SFT-T08** — [Canva: Draw a Clear Team Communication Process](tutorials/SFT-T08.md) — standalone practical Markdown authored; live named-tool and learner checks outstanding.
+- [x] **SFT-T09** — [Practice Customer Support: Triage a Fictional Inbox](tutorials/SFT-T09.md) — standalone practical Markdown authored; live named-tool and learner checks outstanding.
+- [x] **SFT-T10** — [Shared Decision Log: Record Who Decided What and Why](tutorials/SFT-T10.md) — standalone practical Markdown authored; live named-tool and learner checks outstanding.
+- [x] **SFT-T11** — [Google Calendar: Plan a Realistic Week Without Overbooking](tutorials/SFT-T11.md) — standalone practical Markdown authored; live named-tool and learner checks outstanding.
+- [x] **SFT-T12** — [OBS Studio: Record an Accessible Teaching Demonstration](tutorials/SFT-T12.md) — standalone practical Markdown authored; live named-tool and learner checks outstanding.
 
 ### TWR tool labs (3)
 
