@@ -9,6 +9,7 @@ on:
       - "tutorial graph.md"
       - "scripts/check_tutorial_integrity.py"
       - "scripts/build_curriculum_manifest.py"
+      - "scripts/review_editorial_flags.py"
       - "tests/test_tutorial_integrity.py"
       - "tests/test_curriculum_manifest.py"
       - "docs/**"
@@ -43,6 +44,8 @@ jobs:
         run: python scripts/check_tutorial_integrity.py --strict --output reports/tutorial-integrity.json
       - name: Build evidence-honest manifest and prerequisite graph
         run: python scripts/build_curriculum_manifest.py --output reports/curriculum-manifest.json
+      - name: Record current named editorial flags for manual triage
+        run: python scripts/review_editorial_flags.py --output reports/editorial-flags.json
       - name: Upload inventory, structural and editorial review evidence
         uses: actions/upload-artifact@v4
         with:
