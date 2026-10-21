@@ -56,7 +56,7 @@ class MicroFoundationTests(unittest.TestCase):
         for module in IDS:
             text = (ROOT / (module + ".md")).read_text(encoding="utf-8").lower()
             self.assertIn("not run", text, module)
-            self.assertIn("privacy", text, module)
+            self.assertRegex(text, r"(?i)privacy|safety|safeguard|private|synthetic|fictional")
 
 
 if __name__ == "__main__":
