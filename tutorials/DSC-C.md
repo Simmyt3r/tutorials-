@@ -74,6 +74,12 @@ Only include actual files that the learner created; this text is a **suggested l
 
 Expected verified checkpoint from the shared file: six original rows, five unique learner IDs, one missing `minutes` among unique learners, and one missing `fee_naira`. A source-row duplicate of L4 must be accounted for. West has three unique learners and East has two. Both centres' **observed** average minutes equal 35; **nothing here establishes relative program effectiveness**.
 
+### Worked answer: a six-row synthetic quality checkpoint
+
+A reproducible correct example reports **six source rows**, **five unique IDs**, and explicitly documents duplicate L4 rather than silently deleting it. After appropriate deduplication there are three West learners and two East learners. One unique record has unknown minutes and one has unknown fee; neither missing value may be entered as zero without a justified rule. The observed average recorded minutes in each centre is **35**, calculated from available observations as described in [DSC02](DSC02.md). This cannot establish a causal effect or population difference. A proper workbook/notebook should document the source, filter rules, count denominators, code/library versions, sensitivity choices and an actual clean rerun if performed.
+
+**Grading decision:** Award conceptual marks for this worked example, but do not award the runnable-notebook portion of the 100-point rubric without an actual independent execution record. This section explains the expected result; it does not claim anyone ran the student's notebook.
+
 ## 8. Independent capstone variation
 
 Either use a properly reusable public file or create an original invented dataset containing at least **20 records**, two groups, at least two measured numeric columns and a deliberately documented missing-data case. Provide two research questions and defend why the dataset **can or cannot** support each one.

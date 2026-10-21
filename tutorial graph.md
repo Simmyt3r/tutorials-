@@ -1164,6 +1164,17 @@ A beginner often understands a demonstration and still cannot repeat it later. E
 6. **GEO-T03-G:** Recreate a second simple map without guided clicks.
 7. **Only after the gate:** Move to GEO-T04 (buffer/area), then GEO-T05 (imagery), then GEO-T06 (NDVI). This prevents satellite tools from being taught as magic buttons.
 
+
+### Newly authored micro-steps and genuine mastery gates · 21 October 2026
+
+**Spreadsheet:** [ICT-T10.1](tutorials/ICT-T10.1.md) → [ICT-T10.2](tutorials/ICT-T10.2.md) → [ICT-T10.3](tutorials/ICT-T10.3.md) → [ICT-T10.4](tutorials/ICT-T10.4.md) → [ICT-T10.5](tutorials/ICT-T10.5.md) → [ICT-T10.6](tutorials/ICT-T10.6.md) → [ICT-T10-G](tutorials/ICT-T10-G.md). Each item is a separate file; the gate requires a fresh fictional budget, working formulas, checked output and observed source/PDF export.
+
+**AI assistant:** [AIA-T01.1](tutorials/AIA-T01.1.md) → [AIA-T01.2](tutorials/AIA-T01.2.md) → [AIA-T01.3](tutorials/AIA-T01.3.md) → [AIA-T01.4](tutorials/AIA-T01.4.md) → [AIA-T01.5](tutorials/AIA-T01.5.md) → [AIA-T01.6](tutorials/AIA-T01.6.md) → [AIA-T01-G](tutorials/AIA-T01-G.md). Every task distinguishes an independently verified response from an untested model answer. Study mode and provider controls differ by account/context.
+
+**QGIS:** [GEO-T03.1](tutorials/GEO-T03.1.md) → [GEO-T03.2](tutorials/GEO-T03.2.md) → [GEO-T03.3](tutorials/GEO-T03.3.md) → [GEO-T03.4](tutorials/GEO-T03.4.md) → [GEO-T03.5](tutorials/GEO-T03.5.md) → [GEO-T03-G](tutorials/GEO-T03-G.md). Learners practise invented longitude/latitude coordinates, category symbols, portable QGIS projects and accessible PDF maps before an independent gate.
+
+**All manuscript files exist; no real novice, software-version or classroom competency sign-off is implied.** See [QA backlog](docs/QA_TASKS_2026-10-21.md), [manifest generator](scripts/build_curriculum_manifest.py) and [rights policy](docs/CONTENT_RIGHTS_AND_PRACTICE_DATA_POLICY.md).
+
 ### Practice across skill levels
 
 | Stage | Guided assistance | Assignment | Advance when... |

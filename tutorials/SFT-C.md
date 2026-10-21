@@ -189,6 +189,12 @@ Each learner must have attributable evidence for:
 - one blocker/recovery action;
 - one ethical/inclusive decision.
 
+### Worked answer: a fictional blocker, negotiation and closeout
+
+A stakeholder asks for live chat one day before an agreed accessible-documentation demo. A reasonable learner response is: (1) acknowledge the request and why it matters; (2) explain the agreed fixed scope and current test evidence; (3) offer options: keep the demo and schedule chat as a separately estimated future change, or formally change scope after owner approval; (4) record decision and risk without promising an untested release. When a deliberately staged PDF accessibility check fails, the learner logs the observed error, assigns an owner, communicates impact, corrects the document and retests. An honest closeout says **document corrected only if retest observed**; otherwise it states remediation pending. Mentoring means the peer repeats the step themselves, not that the mentor completes their assessment.
+
+**Review example:** A polished group presentation does not pass an individual who cannot demonstrate their own contribution or who hides a failed test. Record personal evidence and accommodations, not accent, eye contact or personality traits.
+
 ## 7. Assessment rubric (100 points)
 
 | Area | Points |

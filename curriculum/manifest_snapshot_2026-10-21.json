@@ -1,0 +1,5058 @@
+{
+  "schema": "tutorial-tree-snapshot-v1",
+  "date": "2026-10-21",
+  "source": "GitHub main commit tree; paths are verified blobs",
+  "note": "ID and path snapshot only. Null prerequisite/tool/title means unextracted, not absent; run scripts/build_curriculum_manifest.py in checked-out repository for richer declared metadata and cycle analysis. All review/pilot flags are unverified.",
+  "count": 561,
+  "items": [
+    {
+      "id": "ACC-C",
+      "path": "tutorials/ACC-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ACC-C.md"
+    },
+    {
+      "id": "ACC-T01",
+      "path": "tutorials/ACC-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ACC-T01.md"
+    },
+    {
+      "id": "ACC-T02",
+      "path": "tutorials/ACC-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ACC-T02.md"
+    },
+    {
+      "id": "ACC-T03",
+      "path": "tutorials/ACC-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ACC-T03.md"
+    },
+    {
+      "id": "ACC-T04",
+      "path": "tutorials/ACC-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ACC-T04.md"
+    },
+    {
+      "id": "ACC01",
+      "path": "tutorials/ACC01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ACC01.md"
+    },
+    {
+      "id": "ACC02",
+      "path": "tutorials/ACC02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ACC02.md"
+    },
+    {
+      "id": "ACC03",
+      "path": "tutorials/ACC03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ACC03.md"
+    },
+    {
+      "id": "ACC04",
+      "path": "tutorials/ACC04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ACC04.md"
+    },
+    {
+      "id": "ACC05",
+      "path": "tutorials/ACC05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ACC05.md"
+    },
+    {
+      "id": "AGR-C",
+      "path": "tutorials/AGR-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AGR-C.md"
+    },
+    {
+      "id": "AGR-T01",
+      "path": "tutorials/AGR-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AGR-T01.md"
+    },
+    {
+      "id": "AGR-T02",
+      "path": "tutorials/AGR-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AGR-T02.md"
+    },
+    {
+      "id": "AGR-T03",
+      "path": "tutorials/AGR-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AGR-T03.md"
+    },
+    {
+      "id": "AGR01",
+      "path": "tutorials/AGR01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AGR01.md"
+    },
+    {
+      "id": "AGR02",
+      "path": "tutorials/AGR02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AGR02.md"
+    },
+    {
+      "id": "AGR03",
+      "path": "tutorials/AGR03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AGR03.md"
+    },
+    {
+      "id": "AGR04",
+      "path": "tutorials/AGR04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AGR04.md"
+    },
+    {
+      "id": "AGR05",
+      "path": "tutorials/AGR05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AGR05.md"
+    },
+    {
+      "id": "AIA-C",
+      "path": "tutorials/AIA-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-C.md"
+    },
+    {
+      "id": "AIA-T01-G",
+      "path": "tutorials/AIA-T01-G.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T01-G.md"
+    },
+    {
+      "id": "AIA-T01.1",
+      "path": "tutorials/AIA-T01.1.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T01.1.md"
+    },
+    {
+      "id": "AIA-T01.2",
+      "path": "tutorials/AIA-T01.2.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T01.2.md"
+    },
+    {
+      "id": "AIA-T01.3",
+      "path": "tutorials/AIA-T01.3.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T01.3.md"
+    },
+    {
+      "id": "AIA-T01.4",
+      "path": "tutorials/AIA-T01.4.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T01.4.md"
+    },
+    {
+      "id": "AIA-T01.5",
+      "path": "tutorials/AIA-T01.5.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T01.5.md"
+    },
+    {
+      "id": "AIA-T01.6",
+      "path": "tutorials/AIA-T01.6.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T01.6.md"
+    },
+    {
+      "id": "AIA-T01",
+      "path": "tutorials/AIA-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T01.md"
+    },
+    {
+      "id": "AIA-T02",
+      "path": "tutorials/AIA-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T02.md"
+    },
+    {
+      "id": "AIA-T03",
+      "path": "tutorials/AIA-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T03.md"
+    },
+    {
+      "id": "AIA-T04",
+      "path": "tutorials/AIA-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T04.md"
+    },
+    {
+      "id": "AIA-T05",
+      "path": "tutorials/AIA-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T05.md"
+    },
+    {
+      "id": "AIA-T06",
+      "path": "tutorials/AIA-T06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T06.md"
+    },
+    {
+      "id": "AIA-T07",
+      "path": "tutorials/AIA-T07.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T07.md"
+    },
+    {
+      "id": "AIA-T08",
+      "path": "tutorials/AIA-T08.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T08.md"
+    },
+    {
+      "id": "AIA-T09",
+      "path": "tutorials/AIA-T09.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T09.md"
+    },
+    {
+      "id": "AIA-T10",
+      "path": "tutorials/AIA-T10.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T10.md"
+    },
+    {
+      "id": "AIA-T11",
+      "path": "tutorials/AIA-T11.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T11.md"
+    },
+    {
+      "id": "AIA-T12",
+      "path": "tutorials/AIA-T12.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T12.md"
+    },
+    {
+      "id": "AIA-T13",
+      "path": "tutorials/AIA-T13.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T13.md"
+    },
+    {
+      "id": "AIA-T14",
+      "path": "tutorials/AIA-T14.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T14.md"
+    },
+    {
+      "id": "AIA-T15",
+      "path": "tutorials/AIA-T15.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T15.md"
+    },
+    {
+      "id": "AIA-T16",
+      "path": "tutorials/AIA-T16.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T16.md"
+    },
+    {
+      "id": "AIA-T17",
+      "path": "tutorials/AIA-T17.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T17.md"
+    },
+    {
+      "id": "AIA-T18",
+      "path": "tutorials/AIA-T18.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T18.md"
+    },
+    {
+      "id": "AIA-T19",
+      "path": "tutorials/AIA-T19.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T19.md"
+    },
+    {
+      "id": "AIA-T20",
+      "path": "tutorials/AIA-T20.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T20.md"
+    },
+    {
+      "id": "AIA-T21",
+      "path": "tutorials/AIA-T21.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T21.md"
+    },
+    {
+      "id": "AIA-T22",
+      "path": "tutorials/AIA-T22.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T22.md"
+    },
+    {
+      "id": "AIA-T23",
+      "path": "tutorials/AIA-T23.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T23.md"
+    },
+    {
+      "id": "AIA-T24",
+      "path": "tutorials/AIA-T24.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA-T24.md"
+    },
+    {
+      "id": "AIA01",
+      "path": "tutorials/AIA01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA01.md"
+    },
+    {
+      "id": "AIA02",
+      "path": "tutorials/AIA02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA02.md"
+    },
+    {
+      "id": "AIA03",
+      "path": "tutorials/AIA03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA03.md"
+    },
+    {
+      "id": "AIA04",
+      "path": "tutorials/AIA04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA04.md"
+    },
+    {
+      "id": "AIA05",
+      "path": "tutorials/AIA05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIA05.md"
+    },
+    {
+      "id": "AIR-C",
+      "path": "tutorials/AIR-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIR-C.md"
+    },
+    {
+      "id": "AIR-T01",
+      "path": "tutorials/AIR-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIR-T01.md"
+    },
+    {
+      "id": "AIR-T02",
+      "path": "tutorials/AIR-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIR-T02.md"
+    },
+    {
+      "id": "AIR-T03",
+      "path": "tutorials/AIR-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIR-T03.md"
+    },
+    {
+      "id": "AIR-T04",
+      "path": "tutorials/AIR-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIR-T04.md"
+    },
+    {
+      "id": "AIR-T05",
+      "path": "tutorials/AIR-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIR-T05.md"
+    },
+    {
+      "id": "AIR-T06",
+      "path": "tutorials/AIR-T06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIR-T06.md"
+    },
+    {
+      "id": "AIR01",
+      "path": "tutorials/AIR01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIR01.md"
+    },
+    {
+      "id": "AIR02",
+      "path": "tutorials/AIR02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIR02.md"
+    },
+    {
+      "id": "AIR03",
+      "path": "tutorials/AIR03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIR03.md"
+    },
+    {
+      "id": "AIR04",
+      "path": "tutorials/AIR04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIR04.md"
+    },
+    {
+      "id": "AIR05",
+      "path": "tutorials/AIR05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/AIR05.md"
+    },
+    {
+      "id": "BLC-C",
+      "path": "tutorials/BLC-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BLC-C.md"
+    },
+    {
+      "id": "BLC-T01",
+      "path": "tutorials/BLC-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BLC-T01.md"
+    },
+    {
+      "id": "BLC-T02",
+      "path": "tutorials/BLC-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BLC-T02.md"
+    },
+    {
+      "id": "BLC01",
+      "path": "tutorials/BLC01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BLC01.md"
+    },
+    {
+      "id": "BLC02",
+      "path": "tutorials/BLC02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BLC02.md"
+    },
+    {
+      "id": "BLC03",
+      "path": "tutorials/BLC03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BLC03.md"
+    },
+    {
+      "id": "BLC04",
+      "path": "tutorials/BLC04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BLC04.md"
+    },
+    {
+      "id": "BLC05",
+      "path": "tutorials/BLC05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BLC05.md"
+    },
+    {
+      "id": "BUS-C",
+      "path": "tutorials/BUS-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BUS-C.md"
+    },
+    {
+      "id": "BUS-T01",
+      "path": "tutorials/BUS-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BUS-T01.md"
+    },
+    {
+      "id": "BUS-T02",
+      "path": "tutorials/BUS-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BUS-T02.md"
+    },
+    {
+      "id": "BUS-T03",
+      "path": "tutorials/BUS-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BUS-T03.md"
+    },
+    {
+      "id": "BUS-T04",
+      "path": "tutorials/BUS-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BUS-T04.md"
+    },
+    {
+      "id": "BUS01",
+      "path": "tutorials/BUS01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BUS01.md"
+    },
+    {
+      "id": "BUS02",
+      "path": "tutorials/BUS02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BUS02.md"
+    },
+    {
+      "id": "BUS03",
+      "path": "tutorials/BUS03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BUS03.md"
+    },
+    {
+      "id": "BUS04",
+      "path": "tutorials/BUS04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BUS04.md"
+    },
+    {
+      "id": "BUS05",
+      "path": "tutorials/BUS05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BUS05.md"
+    },
+    {
+      "id": "BUS06",
+      "path": "tutorials/BUS06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/BUS06.md"
+    },
+    {
+      "id": "CAR-C",
+      "path": "tutorials/CAR-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CAR-C.md"
+    },
+    {
+      "id": "CAR-T01",
+      "path": "tutorials/CAR-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CAR-T01.md"
+    },
+    {
+      "id": "CAR-T02",
+      "path": "tutorials/CAR-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CAR-T02.md"
+    },
+    {
+      "id": "CAR-T03",
+      "path": "tutorials/CAR-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CAR-T03.md"
+    },
+    {
+      "id": "CAR01",
+      "path": "tutorials/CAR01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CAR01.md"
+    },
+    {
+      "id": "CAR02",
+      "path": "tutorials/CAR02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CAR02.md"
+    },
+    {
+      "id": "CAR03",
+      "path": "tutorials/CAR03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CAR03.md"
+    },
+    {
+      "id": "CAR04",
+      "path": "tutorials/CAR04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CAR04.md"
+    },
+    {
+      "id": "CAR05",
+      "path": "tutorials/CAR05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CAR05.md"
+    },
+    {
+      "id": "CSC-C",
+      "path": "tutorials/CSC-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CSC-C.md"
+    },
+    {
+      "id": "CSC-T01",
+      "path": "tutorials/CSC-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CSC-T01.md"
+    },
+    {
+      "id": "CSC-T02",
+      "path": "tutorials/CSC-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CSC-T02.md"
+    },
+    {
+      "id": "CSC-T03",
+      "path": "tutorials/CSC-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CSC-T03.md"
+    },
+    {
+      "id": "CSC-T04",
+      "path": "tutorials/CSC-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CSC-T04.md"
+    },
+    {
+      "id": "CSC-T05",
+      "path": "tutorials/CSC-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CSC-T05.md"
+    },
+    {
+      "id": "CSC01",
+      "path": "tutorials/CSC01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CSC01.md"
+    },
+    {
+      "id": "CSC02",
+      "path": "tutorials/CSC02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CSC02.md"
+    },
+    {
+      "id": "CSC03",
+      "path": "tutorials/CSC03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CSC03.md"
+    },
+    {
+      "id": "CSC04",
+      "path": "tutorials/CSC04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CSC04.md"
+    },
+    {
+      "id": "CSC05",
+      "path": "tutorials/CSC05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CSC05.md"
+    },
+    {
+      "id": "CSC06",
+      "path": "tutorials/CSC06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CSC06.md"
+    },
+    {
+      "id": "CSC07",
+      "path": "tutorials/CSC07.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/CSC07.md"
+    },
+    {
+      "id": "DAN-C",
+      "path": "tutorials/DAN-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DAN-C.md"
+    },
+    {
+      "id": "DAN-T01",
+      "path": "tutorials/DAN-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DAN-T01.md"
+    },
+    {
+      "id": "DAN-T02",
+      "path": "tutorials/DAN-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DAN-T02.md"
+    },
+    {
+      "id": "DAN-T03",
+      "path": "tutorials/DAN-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DAN-T03.md"
+    },
+    {
+      "id": "DAN-T04",
+      "path": "tutorials/DAN-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DAN-T04.md"
+    },
+    {
+      "id": "DAN-T05",
+      "path": "tutorials/DAN-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DAN-T05.md"
+    },
+    {
+      "id": "DAN-T06",
+      "path": "tutorials/DAN-T06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DAN-T06.md"
+    },
+    {
+      "id": "DAN01",
+      "path": "tutorials/DAN01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DAN01.md"
+    },
+    {
+      "id": "DAN02",
+      "path": "tutorials/DAN02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DAN02.md"
+    },
+    {
+      "id": "DAN03",
+      "path": "tutorials/DAN03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DAN03.md"
+    },
+    {
+      "id": "DAN04",
+      "path": "tutorials/DAN04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DAN04.md"
+    },
+    {
+      "id": "DAN05",
+      "path": "tutorials/DAN05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DAN05.md"
+    },
+    {
+      "id": "DAN06",
+      "path": "tutorials/DAN06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DAN06.md"
+    },
+    {
+      "id": "DBE-C",
+      "path": "tutorials/DBE-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DBE-C.md"
+    },
+    {
+      "id": "DBE-T01",
+      "path": "tutorials/DBE-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DBE-T01.md"
+    },
+    {
+      "id": "DBE-T02",
+      "path": "tutorials/DBE-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DBE-T02.md"
+    },
+    {
+      "id": "DBE-T03",
+      "path": "tutorials/DBE-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DBE-T03.md"
+    },
+    {
+      "id": "DBE-T04",
+      "path": "tutorials/DBE-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DBE-T04.md"
+    },
+    {
+      "id": "DBE01",
+      "path": "tutorials/DBE01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DBE01.md"
+    },
+    {
+      "id": "DBE02",
+      "path": "tutorials/DBE02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DBE02.md"
+    },
+    {
+      "id": "DBE03",
+      "path": "tutorials/DBE03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DBE03.md"
+    },
+    {
+      "id": "DBE04",
+      "path": "tutorials/DBE04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DBE04.md"
+    },
+    {
+      "id": "DBE05",
+      "path": "tutorials/DBE05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DBE05.md"
+    },
+    {
+      "id": "DCL-G",
+      "path": "tutorials/DCL-G.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DCL-G.md"
+    },
+    {
+      "id": "DCL01",
+      "path": "tutorials/DCL01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DCL01.md"
+    },
+    {
+      "id": "DCL02",
+      "path": "tutorials/DCL02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DCL02.md"
+    },
+    {
+      "id": "DCL03",
+      "path": "tutorials/DCL03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DCL03.md"
+    },
+    {
+      "id": "DCL04",
+      "path": "tutorials/DCL04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DCL04.md"
+    },
+    {
+      "id": "DCL05",
+      "path": "tutorials/DCL05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DCL05.md"
+    },
+    {
+      "id": "DCL06",
+      "path": "tutorials/DCL06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DCL06.md"
+    },
+    {
+      "id": "DCL07",
+      "path": "tutorials/DCL07.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DCL07.md"
+    },
+    {
+      "id": "DCL08",
+      "path": "tutorials/DCL08.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DCL08.md"
+    },
+    {
+      "id": "DEV-C",
+      "path": "tutorials/DEV-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DEV-C.md"
+    },
+    {
+      "id": "DEV-T01",
+      "path": "tutorials/DEV-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DEV-T01.md"
+    },
+    {
+      "id": "DEV-T02",
+      "path": "tutorials/DEV-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DEV-T02.md"
+    },
+    {
+      "id": "DEV-T03",
+      "path": "tutorials/DEV-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DEV-T03.md"
+    },
+    {
+      "id": "DEV-T04",
+      "path": "tutorials/DEV-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DEV-T04.md"
+    },
+    {
+      "id": "DEV-T05",
+      "path": "tutorials/DEV-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DEV-T05.md"
+    },
+    {
+      "id": "DEV01",
+      "path": "tutorials/DEV01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DEV01.md"
+    },
+    {
+      "id": "DEV02",
+      "path": "tutorials/DEV02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DEV02.md"
+    },
+    {
+      "id": "DEV03",
+      "path": "tutorials/DEV03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DEV03.md"
+    },
+    {
+      "id": "DEV04",
+      "path": "tutorials/DEV04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DEV04.md"
+    },
+    {
+      "id": "DEV05",
+      "path": "tutorials/DEV05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DEV05.md"
+    },
+    {
+      "id": "DFD01",
+      "path": "tutorials/DFD01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DFD01.md"
+    },
+    {
+      "id": "DFD02",
+      "path": "tutorials/DFD02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DFD02.md"
+    },
+    {
+      "id": "DFD03",
+      "path": "tutorials/DFD03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DFD03.md"
+    },
+    {
+      "id": "DFD04",
+      "path": "tutorials/DFD04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DFD04.md"
+    },
+    {
+      "id": "DFD05",
+      "path": "tutorials/DFD05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DFD05.md"
+    },
+    {
+      "id": "DSC-C",
+      "path": "tutorials/DSC-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DSC-C.md"
+    },
+    {
+      "id": "DSC-T01",
+      "path": "tutorials/DSC-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DSC-T01.md"
+    },
+    {
+      "id": "DSC-T02",
+      "path": "tutorials/DSC-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DSC-T02.md"
+    },
+    {
+      "id": "DSC-T03",
+      "path": "tutorials/DSC-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DSC-T03.md"
+    },
+    {
+      "id": "DSC-T04",
+      "path": "tutorials/DSC-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DSC-T04.md"
+    },
+    {
+      "id": "DSC-T05",
+      "path": "tutorials/DSC-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DSC-T05.md"
+    },
+    {
+      "id": "DSC01",
+      "path": "tutorials/DSC01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DSC01.md"
+    },
+    {
+      "id": "DSC02",
+      "path": "tutorials/DSC02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DSC02.md"
+    },
+    {
+      "id": "DSC03",
+      "path": "tutorials/DSC03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DSC03.md"
+    },
+    {
+      "id": "DSC04",
+      "path": "tutorials/DSC04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DSC04.md"
+    },
+    {
+      "id": "DSC05",
+      "path": "tutorials/DSC05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/DSC05.md"
+    },
+    {
+      "id": "E01",
+      "path": "tutorials/E01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/E01.md"
+    },
+    {
+      "id": "E02",
+      "path": "tutorials/E02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/E02.md"
+    },
+    {
+      "id": "E03",
+      "path": "tutorials/E03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/E03.md"
+    },
+    {
+      "id": "E04",
+      "path": "tutorials/E04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/E04.md"
+    },
+    {
+      "id": "E05",
+      "path": "tutorials/E05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/E05.md"
+    },
+    {
+      "id": "E06",
+      "path": "tutorials/E06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/E06.md"
+    },
+    {
+      "id": "E07",
+      "path": "tutorials/E07.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/E07.md"
+    },
+    {
+      "id": "E08",
+      "path": "tutorials/E08.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/E08.md"
+    },
+    {
+      "id": "E09",
+      "path": "tutorials/E09.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/E09.md"
+    },
+    {
+      "id": "E10",
+      "path": "tutorials/E10.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/E10.md"
+    },
+    {
+      "id": "E11",
+      "path": "tutorials/E11.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/E11.md"
+    },
+    {
+      "id": "E12",
+      "path": "tutorials/E12.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/E12.md"
+    },
+    {
+      "id": "E13",
+      "path": "tutorials/E13.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/E13.md"
+    },
+    {
+      "id": "EDU-C",
+      "path": "tutorials/EDU-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/EDU-C.md"
+    },
+    {
+      "id": "EDU-T01",
+      "path": "tutorials/EDU-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/EDU-T01.md"
+    },
+    {
+      "id": "EDU-T02",
+      "path": "tutorials/EDU-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/EDU-T02.md"
+    },
+    {
+      "id": "EDU-T03",
+      "path": "tutorials/EDU-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/EDU-T03.md"
+    },
+    {
+      "id": "EDU-T04",
+      "path": "tutorials/EDU-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/EDU-T04.md"
+    },
+    {
+      "id": "EDU01",
+      "path": "tutorials/EDU01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/EDU01.md"
+    },
+    {
+      "id": "EDU02",
+      "path": "tutorials/EDU02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/EDU02.md"
+    },
+    {
+      "id": "EDU03",
+      "path": "tutorials/EDU03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/EDU03.md"
+    },
+    {
+      "id": "EDU04",
+      "path": "tutorials/EDU04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/EDU04.md"
+    },
+    {
+      "id": "EDU05",
+      "path": "tutorials/EDU05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/EDU05.md"
+    },
+    {
+      "id": "EG",
+      "path": "tutorials/EG.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/EG.md"
+    },
+    {
+      "id": "F01",
+      "path": "tutorials/F01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/F01.md"
+    },
+    {
+      "id": "F02",
+      "path": "tutorials/F02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/F02.md"
+    },
+    {
+      "id": "F03",
+      "path": "tutorials/F03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/F03.md"
+    },
+    {
+      "id": "F04",
+      "path": "tutorials/F04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/F04.md"
+    },
+    {
+      "id": "F05",
+      "path": "tutorials/F05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/F05.md"
+    },
+    {
+      "id": "F06",
+      "path": "tutorials/F06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/F06.md"
+    },
+    {
+      "id": "F07",
+      "path": "tutorials/F07.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/F07.md"
+    },
+    {
+      "id": "F08",
+      "path": "tutorials/F08.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/F08.md"
+    },
+    {
+      "id": "F09",
+      "path": "tutorials/F09.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/F09.md"
+    },
+    {
+      "id": "F10",
+      "path": "tutorials/F10.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/F10.md"
+    },
+    {
+      "id": "F11",
+      "path": "tutorials/F11.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/F11.md"
+    },
+    {
+      "id": "F12",
+      "path": "tutorials/F12.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/F12.md"
+    },
+    {
+      "id": "FG",
+      "path": "tutorials/FG.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/FG.md"
+    },
+    {
+      "id": "FIN-C",
+      "path": "tutorials/FIN-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/FIN-C.md"
+    },
+    {
+      "id": "FIN-T01",
+      "path": "tutorials/FIN-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/FIN-T01.md"
+    },
+    {
+      "id": "FIN-T02",
+      "path": "tutorials/FIN-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/FIN-T02.md"
+    },
+    {
+      "id": "FIN-T03",
+      "path": "tutorials/FIN-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/FIN-T03.md"
+    },
+    {
+      "id": "FIN-T04",
+      "path": "tutorials/FIN-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/FIN-T04.md"
+    },
+    {
+      "id": "FIN01",
+      "path": "tutorials/FIN01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/FIN01.md"
+    },
+    {
+      "id": "FIN02",
+      "path": "tutorials/FIN02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/FIN02.md"
+    },
+    {
+      "id": "FIN03",
+      "path": "tutorials/FIN03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/FIN03.md"
+    },
+    {
+      "id": "FIN04",
+      "path": "tutorials/FIN04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/FIN04.md"
+    },
+    {
+      "id": "FIN05",
+      "path": "tutorials/FIN05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/FIN05.md"
+    },
+    {
+      "id": "GEO-C",
+      "path": "tutorials/GEO-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO-C.md"
+    },
+    {
+      "id": "GEO-T01",
+      "path": "tutorials/GEO-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO-T01.md"
+    },
+    {
+      "id": "GEO-T02",
+      "path": "tutorials/GEO-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO-T02.md"
+    },
+    {
+      "id": "GEO-T03-G",
+      "path": "tutorials/GEO-T03-G.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO-T03-G.md"
+    },
+    {
+      "id": "GEO-T03.1",
+      "path": "tutorials/GEO-T03.1.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO-T03.1.md"
+    },
+    {
+      "id": "GEO-T03.2",
+      "path": "tutorials/GEO-T03.2.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO-T03.2.md"
+    },
+    {
+      "id": "GEO-T03.3",
+      "path": "tutorials/GEO-T03.3.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO-T03.3.md"
+    },
+    {
+      "id": "GEO-T03.4",
+      "path": "tutorials/GEO-T03.4.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO-T03.4.md"
+    },
+    {
+      "id": "GEO-T03.5",
+      "path": "tutorials/GEO-T03.5.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO-T03.5.md"
+    },
+    {
+      "id": "GEO-T03",
+      "path": "tutorials/GEO-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO-T03.md"
+    },
+    {
+      "id": "GEO-T04",
+      "path": "tutorials/GEO-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO-T04.md"
+    },
+    {
+      "id": "GEO-T05",
+      "path": "tutorials/GEO-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO-T05.md"
+    },
+    {
+      "id": "GEO-T06",
+      "path": "tutorials/GEO-T06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO-T06.md"
+    },
+    {
+      "id": "GEO-T07",
+      "path": "tutorials/GEO-T07.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO-T07.md"
+    },
+    {
+      "id": "GEO-T08",
+      "path": "tutorials/GEO-T08.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO-T08.md"
+    },
+    {
+      "id": "GEO01",
+      "path": "tutorials/GEO01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO01.md"
+    },
+    {
+      "id": "GEO02",
+      "path": "tutorials/GEO02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO02.md"
+    },
+    {
+      "id": "GEO03",
+      "path": "tutorials/GEO03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO03.md"
+    },
+    {
+      "id": "GEO04",
+      "path": "tutorials/GEO04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO04.md"
+    },
+    {
+      "id": "GEO05",
+      "path": "tutorials/GEO05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO05.md"
+    },
+    {
+      "id": "GEO06",
+      "path": "tutorials/GEO06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GEO06.md"
+    },
+    {
+      "id": "GMD-C",
+      "path": "tutorials/GMD-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GMD-C.md"
+    },
+    {
+      "id": "GMD-T01",
+      "path": "tutorials/GMD-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GMD-T01.md"
+    },
+    {
+      "id": "GMD-T02",
+      "path": "tutorials/GMD-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GMD-T02.md"
+    },
+    {
+      "id": "GMD-T03",
+      "path": "tutorials/GMD-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GMD-T03.md"
+    },
+    {
+      "id": "GMD-T04",
+      "path": "tutorials/GMD-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GMD-T04.md"
+    },
+    {
+      "id": "GMD-T05",
+      "path": "tutorials/GMD-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GMD-T05.md"
+    },
+    {
+      "id": "GMD01",
+      "path": "tutorials/GMD01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GMD01.md"
+    },
+    {
+      "id": "GMD02",
+      "path": "tutorials/GMD02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GMD02.md"
+    },
+    {
+      "id": "GMD03",
+      "path": "tutorials/GMD03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GMD03.md"
+    },
+    {
+      "id": "GMD04",
+      "path": "tutorials/GMD04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GMD04.md"
+    },
+    {
+      "id": "GMD05",
+      "path": "tutorials/GMD05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GMD05.md"
+    },
+    {
+      "id": "GOV-C",
+      "path": "tutorials/GOV-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GOV-C.md"
+    },
+    {
+      "id": "GOV-T01",
+      "path": "tutorials/GOV-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GOV-T01.md"
+    },
+    {
+      "id": "GOV-T02",
+      "path": "tutorials/GOV-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GOV-T02.md"
+    },
+    {
+      "id": "GOV01",
+      "path": "tutorials/GOV01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GOV01.md"
+    },
+    {
+      "id": "GOV02",
+      "path": "tutorials/GOV02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GOV02.md"
+    },
+    {
+      "id": "GOV03",
+      "path": "tutorials/GOV03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GOV03.md"
+    },
+    {
+      "id": "GOV04",
+      "path": "tutorials/GOV04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GOV04.md"
+    },
+    {
+      "id": "GOV05",
+      "path": "tutorials/GOV05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GOV05.md"
+    },
+    {
+      "id": "GRA-C",
+      "path": "tutorials/GRA-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GRA-C.md"
+    },
+    {
+      "id": "GRA-T01",
+      "path": "tutorials/GRA-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GRA-T01.md"
+    },
+    {
+      "id": "GRA-T02",
+      "path": "tutorials/GRA-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GRA-T02.md"
+    },
+    {
+      "id": "GRA-T03",
+      "path": "tutorials/GRA-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GRA-T03.md"
+    },
+    {
+      "id": "GRA-T04",
+      "path": "tutorials/GRA-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GRA-T04.md"
+    },
+    {
+      "id": "GRA-T05",
+      "path": "tutorials/GRA-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GRA-T05.md"
+    },
+    {
+      "id": "GRA-T06",
+      "path": "tutorials/GRA-T06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GRA-T06.md"
+    },
+    {
+      "id": "GRA01",
+      "path": "tutorials/GRA01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GRA01.md"
+    },
+    {
+      "id": "GRA02",
+      "path": "tutorials/GRA02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GRA02.md"
+    },
+    {
+      "id": "GRA03",
+      "path": "tutorials/GRA03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GRA03.md"
+    },
+    {
+      "id": "GRA04",
+      "path": "tutorials/GRA04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GRA04.md"
+    },
+    {
+      "id": "GRA05",
+      "path": "tutorials/GRA05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/GRA05.md"
+    },
+    {
+      "id": "HLT-C",
+      "path": "tutorials/HLT-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HLT-C.md"
+    },
+    {
+      "id": "HLT-T01",
+      "path": "tutorials/HLT-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HLT-T01.md"
+    },
+    {
+      "id": "HLT-T02",
+      "path": "tutorials/HLT-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HLT-T02.md"
+    },
+    {
+      "id": "HLT01",
+      "path": "tutorials/HLT01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HLT01.md"
+    },
+    {
+      "id": "HLT02",
+      "path": "tutorials/HLT02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HLT02.md"
+    },
+    {
+      "id": "HLT03",
+      "path": "tutorials/HLT03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HLT03.md"
+    },
+    {
+      "id": "HLT04",
+      "path": "tutorials/HLT04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HLT04.md"
+    },
+    {
+      "id": "HLT05",
+      "path": "tutorials/HLT05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HLT05.md"
+    },
+    {
+      "id": "HWS-C",
+      "path": "tutorials/HWS-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HWS-C.md"
+    },
+    {
+      "id": "HWS-T01",
+      "path": "tutorials/HWS-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HWS-T01.md"
+    },
+    {
+      "id": "HWS-T02",
+      "path": "tutorials/HWS-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HWS-T02.md"
+    },
+    {
+      "id": "HWS-T03",
+      "path": "tutorials/HWS-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HWS-T03.md"
+    },
+    {
+      "id": "HWS-T04",
+      "path": "tutorials/HWS-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HWS-T04.md"
+    },
+    {
+      "id": "HWS-T05",
+      "path": "tutorials/HWS-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HWS-T05.md"
+    },
+    {
+      "id": "HWS-T06",
+      "path": "tutorials/HWS-T06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HWS-T06.md"
+    },
+    {
+      "id": "HWS01",
+      "path": "tutorials/HWS01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HWS01.md"
+    },
+    {
+      "id": "HWS02",
+      "path": "tutorials/HWS02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HWS02.md"
+    },
+    {
+      "id": "HWS03",
+      "path": "tutorials/HWS03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HWS03.md"
+    },
+    {
+      "id": "HWS04",
+      "path": "tutorials/HWS04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HWS04.md"
+    },
+    {
+      "id": "HWS05",
+      "path": "tutorials/HWS05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HWS05.md"
+    },
+    {
+      "id": "HWS06",
+      "path": "tutorials/HWS06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HWS06.md"
+    },
+    {
+      "id": "HWS07",
+      "path": "tutorials/HWS07.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/HWS07.md"
+    },
+    {
+      "id": "I01",
+      "path": "tutorials/I01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/I01.md"
+    },
+    {
+      "id": "I02",
+      "path": "tutorials/I02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/I02.md"
+    },
+    {
+      "id": "I03",
+      "path": "tutorials/I03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/I03.md"
+    },
+    {
+      "id": "I04",
+      "path": "tutorials/I04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/I04.md"
+    },
+    {
+      "id": "I05",
+      "path": "tutorials/I05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/I05.md"
+    },
+    {
+      "id": "I06",
+      "path": "tutorials/I06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/I06.md"
+    },
+    {
+      "id": "I07",
+      "path": "tutorials/I07.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/I07.md"
+    },
+    {
+      "id": "I08",
+      "path": "tutorials/I08.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/I08.md"
+    },
+    {
+      "id": "I09",
+      "path": "tutorials/I09.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/I09.md"
+    },
+    {
+      "id": "I10",
+      "path": "tutorials/I10.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/I10.md"
+    },
+    {
+      "id": "I11",
+      "path": "tutorials/I11.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/I11.md"
+    },
+    {
+      "id": "ICT-T01.1",
+      "path": "tutorials/ICT-T01.1.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T01.1.md"
+    },
+    {
+      "id": "ICT-T01.2",
+      "path": "tutorials/ICT-T01.2.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T01.2.md"
+    },
+    {
+      "id": "ICT-T01.3",
+      "path": "tutorials/ICT-T01.3.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T01.3.md"
+    },
+    {
+      "id": "ICT-T01.4",
+      "path": "tutorials/ICT-T01.4.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T01.4.md"
+    },
+    {
+      "id": "ICT-T01.5",
+      "path": "tutorials/ICT-T01.5.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T01.5.md"
+    },
+    {
+      "id": "ICT-T01.6",
+      "path": "tutorials/ICT-T01.6.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T01.6.md"
+    },
+    {
+      "id": "ICT-T01",
+      "path": "tutorials/ICT-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T01.md"
+    },
+    {
+      "id": "ICT-T02",
+      "path": "tutorials/ICT-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T02.md"
+    },
+    {
+      "id": "ICT-T03",
+      "path": "tutorials/ICT-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T03.md"
+    },
+    {
+      "id": "ICT-T04",
+      "path": "tutorials/ICT-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T04.md"
+    },
+    {
+      "id": "ICT-T05",
+      "path": "tutorials/ICT-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T05.md"
+    },
+    {
+      "id": "ICT-T06",
+      "path": "tutorials/ICT-T06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T06.md"
+    },
+    {
+      "id": "ICT-T07",
+      "path": "tutorials/ICT-T07.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T07.md"
+    },
+    {
+      "id": "ICT-T08",
+      "path": "tutorials/ICT-T08.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T08.md"
+    },
+    {
+      "id": "ICT-T09",
+      "path": "tutorials/ICT-T09.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T09.md"
+    },
+    {
+      "id": "ICT-T10-G",
+      "path": "tutorials/ICT-T10-G.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T10-G.md"
+    },
+    {
+      "id": "ICT-T10.1",
+      "path": "tutorials/ICT-T10.1.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T10.1.md"
+    },
+    {
+      "id": "ICT-T10.2",
+      "path": "tutorials/ICT-T10.2.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T10.2.md"
+    },
+    {
+      "id": "ICT-T10.3",
+      "path": "tutorials/ICT-T10.3.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T10.3.md"
+    },
+    {
+      "id": "ICT-T10.4",
+      "path": "tutorials/ICT-T10.4.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T10.4.md"
+    },
+    {
+      "id": "ICT-T10.5",
+      "path": "tutorials/ICT-T10.5.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T10.5.md"
+    },
+    {
+      "id": "ICT-T10.6",
+      "path": "tutorials/ICT-T10.6.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T10.6.md"
+    },
+    {
+      "id": "ICT-T10",
+      "path": "tutorials/ICT-T10.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T10.md"
+    },
+    {
+      "id": "ICT-T11",
+      "path": "tutorials/ICT-T11.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T11.md"
+    },
+    {
+      "id": "ICT-T12",
+      "path": "tutorials/ICT-T12.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T12.md"
+    },
+    {
+      "id": "ICT-T13",
+      "path": "tutorials/ICT-T13.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T13.md"
+    },
+    {
+      "id": "ICT-T14",
+      "path": "tutorials/ICT-T14.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T14.md"
+    },
+    {
+      "id": "ICT-T15",
+      "path": "tutorials/ICT-T15.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T15.md"
+    },
+    {
+      "id": "ICT-T16",
+      "path": "tutorials/ICT-T16.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T16.md"
+    },
+    {
+      "id": "ICT-T17",
+      "path": "tutorials/ICT-T17.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T17.md"
+    },
+    {
+      "id": "ICT-T18",
+      "path": "tutorials/ICT-T18.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T18.md"
+    },
+    {
+      "id": "ICT-T19",
+      "path": "tutorials/ICT-T19.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T19.md"
+    },
+    {
+      "id": "ICT-T20",
+      "path": "tutorials/ICT-T20.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ICT-T20.md"
+    },
+    {
+      "id": "IG",
+      "path": "tutorials/IG.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/IG.md"
+    },
+    {
+      "id": "IOT-C",
+      "path": "tutorials/IOT-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/IOT-C.md"
+    },
+    {
+      "id": "IOT-T01",
+      "path": "tutorials/IOT-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/IOT-T01.md"
+    },
+    {
+      "id": "IOT-T02",
+      "path": "tutorials/IOT-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/IOT-T02.md"
+    },
+    {
+      "id": "IOT-T03",
+      "path": "tutorials/IOT-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/IOT-T03.md"
+    },
+    {
+      "id": "IOT01",
+      "path": "tutorials/IOT01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/IOT01.md"
+    },
+    {
+      "id": "IOT02",
+      "path": "tutorials/IOT02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/IOT02.md"
+    },
+    {
+      "id": "IOT03",
+      "path": "tutorials/IOT03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/IOT03.md"
+    },
+    {
+      "id": "IOT04",
+      "path": "tutorials/IOT04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/IOT04.md"
+    },
+    {
+      "id": "IOT05",
+      "path": "tutorials/IOT05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/IOT05.md"
+    },
+    {
+      "id": "LRN-G",
+      "path": "tutorials/LRN-G.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/LRN-G.md"
+    },
+    {
+      "id": "LRN01",
+      "path": "tutorials/LRN01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/LRN01.md"
+    },
+    {
+      "id": "LRN02",
+      "path": "tutorials/LRN02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/LRN02.md"
+    },
+    {
+      "id": "LRN03",
+      "path": "tutorials/LRN03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/LRN03.md"
+    },
+    {
+      "id": "LRN04",
+      "path": "tutorials/LRN04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/LRN04.md"
+    },
+    {
+      "id": "LRN05",
+      "path": "tutorials/LRN05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/LRN05.md"
+    },
+    {
+      "id": "LRN06",
+      "path": "tutorials/LRN06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/LRN06.md"
+    },
+    {
+      "id": "LRN07",
+      "path": "tutorials/LRN07.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/LRN07.md"
+    },
+    {
+      "id": "LRN08",
+      "path": "tutorials/LRN08.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/LRN08.md"
+    },
+    {
+      "id": "MAT-C",
+      "path": "tutorials/MAT-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MAT-C.md"
+    },
+    {
+      "id": "MAT-T01",
+      "path": "tutorials/MAT-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MAT-T01.md"
+    },
+    {
+      "id": "MAT-T02",
+      "path": "tutorials/MAT-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MAT-T02.md"
+    },
+    {
+      "id": "MAT-T03",
+      "path": "tutorials/MAT-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MAT-T03.md"
+    },
+    {
+      "id": "MAT01",
+      "path": "tutorials/MAT01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MAT01.md"
+    },
+    {
+      "id": "MAT02",
+      "path": "tutorials/MAT02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MAT02.md"
+    },
+    {
+      "id": "MAT03",
+      "path": "tutorials/MAT03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MAT03.md"
+    },
+    {
+      "id": "MAT04",
+      "path": "tutorials/MAT04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MAT04.md"
+    },
+    {
+      "id": "MAT05",
+      "path": "tutorials/MAT05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MAT05.md"
+    },
+    {
+      "id": "MED-C",
+      "path": "tutorials/MED-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MED-C.md"
+    },
+    {
+      "id": "MED-T01",
+      "path": "tutorials/MED-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MED-T01.md"
+    },
+    {
+      "id": "MED-T02",
+      "path": "tutorials/MED-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MED-T02.md"
+    },
+    {
+      "id": "MED-T03",
+      "path": "tutorials/MED-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MED-T03.md"
+    },
+    {
+      "id": "MED-T04",
+      "path": "tutorials/MED-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MED-T04.md"
+    },
+    {
+      "id": "MED-T05",
+      "path": "tutorials/MED-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MED-T05.md"
+    },
+    {
+      "id": "MED01",
+      "path": "tutorials/MED01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MED01.md"
+    },
+    {
+      "id": "MED02",
+      "path": "tutorials/MED02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MED02.md"
+    },
+    {
+      "id": "MED03",
+      "path": "tutorials/MED03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MED03.md"
+    },
+    {
+      "id": "MED04",
+      "path": "tutorials/MED04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MED04.md"
+    },
+    {
+      "id": "MED05",
+      "path": "tutorials/MED05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MED05.md"
+    },
+    {
+      "id": "MKT-C",
+      "path": "tutorials/MKT-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MKT-C.md"
+    },
+    {
+      "id": "MKT-T01",
+      "path": "tutorials/MKT-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MKT-T01.md"
+    },
+    {
+      "id": "MKT-T02",
+      "path": "tutorials/MKT-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MKT-T02.md"
+    },
+    {
+      "id": "MKT-T03",
+      "path": "tutorials/MKT-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MKT-T03.md"
+    },
+    {
+      "id": "MKT-T04",
+      "path": "tutorials/MKT-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MKT-T04.md"
+    },
+    {
+      "id": "MKT01",
+      "path": "tutorials/MKT01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MKT01.md"
+    },
+    {
+      "id": "MKT02",
+      "path": "tutorials/MKT02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MKT02.md"
+    },
+    {
+      "id": "MKT03",
+      "path": "tutorials/MKT03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MKT03.md"
+    },
+    {
+      "id": "MKT04",
+      "path": "tutorials/MKT04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MKT04.md"
+    },
+    {
+      "id": "MKT05",
+      "path": "tutorials/MKT05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MKT05.md"
+    },
+    {
+      "id": "MLE-C",
+      "path": "tutorials/MLE-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MLE-C.md"
+    },
+    {
+      "id": "MLE-T01",
+      "path": "tutorials/MLE-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MLE-T01.md"
+    },
+    {
+      "id": "MLE-T02",
+      "path": "tutorials/MLE-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MLE-T02.md"
+    },
+    {
+      "id": "MLE-T03",
+      "path": "tutorials/MLE-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MLE-T03.md"
+    },
+    {
+      "id": "MLE01",
+      "path": "tutorials/MLE01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MLE01.md"
+    },
+    {
+      "id": "MLE02",
+      "path": "tutorials/MLE02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MLE02.md"
+    },
+    {
+      "id": "MLE03",
+      "path": "tutorials/MLE03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MLE03.md"
+    },
+    {
+      "id": "MLE04",
+      "path": "tutorials/MLE04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MLE04.md"
+    },
+    {
+      "id": "MLE05",
+      "path": "tutorials/MLE05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MLE05.md"
+    },
+    {
+      "id": "MOB-C",
+      "path": "tutorials/MOB-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MOB-C.md"
+    },
+    {
+      "id": "MOB-T01",
+      "path": "tutorials/MOB-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MOB-T01.md"
+    },
+    {
+      "id": "MOB-T02",
+      "path": "tutorials/MOB-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MOB-T02.md"
+    },
+    {
+      "id": "MOB-T03",
+      "path": "tutorials/MOB-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MOB-T03.md"
+    },
+    {
+      "id": "MOB01",
+      "path": "tutorials/MOB01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MOB01.md"
+    },
+    {
+      "id": "MOB02",
+      "path": "tutorials/MOB02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MOB02.md"
+    },
+    {
+      "id": "MOB03",
+      "path": "tutorials/MOB03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MOB03.md"
+    },
+    {
+      "id": "MOB04",
+      "path": "tutorials/MOB04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MOB04.md"
+    },
+    {
+      "id": "MOB05",
+      "path": "tutorials/MOB05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/MOB05.md"
+    },
+    {
+      "id": "NET-C",
+      "path": "tutorials/NET-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/NET-C.md"
+    },
+    {
+      "id": "NET-T01",
+      "path": "tutorials/NET-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/NET-T01.md"
+    },
+    {
+      "id": "NET-T02",
+      "path": "tutorials/NET-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/NET-T02.md"
+    },
+    {
+      "id": "NET-T03",
+      "path": "tutorials/NET-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/NET-T03.md"
+    },
+    {
+      "id": "NET-T04",
+      "path": "tutorials/NET-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/NET-T04.md"
+    },
+    {
+      "id": "NET-T05",
+      "path": "tutorials/NET-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/NET-T05.md"
+    },
+    {
+      "id": "NET01",
+      "path": "tutorials/NET01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/NET01.md"
+    },
+    {
+      "id": "NET02",
+      "path": "tutorials/NET02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/NET02.md"
+    },
+    {
+      "id": "NET03",
+      "path": "tutorials/NET03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/NET03.md"
+    },
+    {
+      "id": "NET04",
+      "path": "tutorials/NET04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/NET04.md"
+    },
+    {
+      "id": "NET05",
+      "path": "tutorials/NET05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/NET05.md"
+    },
+    {
+      "id": "OPS-C",
+      "path": "tutorials/OPS-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/OPS-C.md"
+    },
+    {
+      "id": "OPS-T01",
+      "path": "tutorials/OPS-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/OPS-T01.md"
+    },
+    {
+      "id": "OPS-T02",
+      "path": "tutorials/OPS-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/OPS-T02.md"
+    },
+    {
+      "id": "OPS-T03",
+      "path": "tutorials/OPS-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/OPS-T03.md"
+    },
+    {
+      "id": "OPS01",
+      "path": "tutorials/OPS01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/OPS01.md"
+    },
+    {
+      "id": "OPS02",
+      "path": "tutorials/OPS02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/OPS02.md"
+    },
+    {
+      "id": "OPS03",
+      "path": "tutorials/OPS03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/OPS03.md"
+    },
+    {
+      "id": "OPS04",
+      "path": "tutorials/OPS04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/OPS04.md"
+    },
+    {
+      "id": "OPS05",
+      "path": "tutorials/OPS05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/OPS05.md"
+    },
+    {
+      "id": "PM-C",
+      "path": "tutorials/PM-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/PM-C.md"
+    },
+    {
+      "id": "PM-T01",
+      "path": "tutorials/PM-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/PM-T01.md"
+    },
+    {
+      "id": "PM-T02",
+      "path": "tutorials/PM-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/PM-T02.md"
+    },
+    {
+      "id": "PM-T03",
+      "path": "tutorials/PM-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/PM-T03.md"
+    },
+    {
+      "id": "PM01",
+      "path": "tutorials/PM01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/PM01.md"
+    },
+    {
+      "id": "PM02",
+      "path": "tutorials/PM02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/PM02.md"
+    },
+    {
+      "id": "PM03",
+      "path": "tutorials/PM03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/PM03.md"
+    },
+    {
+      "id": "PM04",
+      "path": "tutorials/PM04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/PM04.md"
+    },
+    {
+      "id": "PM05",
+      "path": "tutorials/PM05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/PM05.md"
+    },
+    {
+      "id": "QAE-C",
+      "path": "tutorials/QAE-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/QAE-C.md"
+    },
+    {
+      "id": "QAE-T01",
+      "path": "tutorials/QAE-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/QAE-T01.md"
+    },
+    {
+      "id": "QAE-T02",
+      "path": "tutorials/QAE-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/QAE-T02.md"
+    },
+    {
+      "id": "QAE-T03",
+      "path": "tutorials/QAE-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/QAE-T03.md"
+    },
+    {
+      "id": "QAE-T04",
+      "path": "tutorials/QAE-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/QAE-T04.md"
+    },
+    {
+      "id": "QAE01",
+      "path": "tutorials/QAE01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/QAE01.md"
+    },
+    {
+      "id": "QAE02",
+      "path": "tutorials/QAE02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/QAE02.md"
+    },
+    {
+      "id": "QAE03",
+      "path": "tutorials/QAE03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/QAE03.md"
+    },
+    {
+      "id": "QAE04",
+      "path": "tutorials/QAE04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/QAE04.md"
+    },
+    {
+      "id": "QAE05",
+      "path": "tutorials/QAE05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/QAE05.md"
+    },
+    {
+      "id": "RES-C",
+      "path": "tutorials/RES-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/RES-C.md"
+    },
+    {
+      "id": "RES-T01",
+      "path": "tutorials/RES-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/RES-T01.md"
+    },
+    {
+      "id": "RES-T02",
+      "path": "tutorials/RES-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/RES-T02.md"
+    },
+    {
+      "id": "RES01",
+      "path": "tutorials/RES01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/RES01.md"
+    },
+    {
+      "id": "RES02",
+      "path": "tutorials/RES02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/RES02.md"
+    },
+    {
+      "id": "RES03",
+      "path": "tutorials/RES03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/RES03.md"
+    },
+    {
+      "id": "RES04",
+      "path": "tutorials/RES04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/RES04.md"
+    },
+    {
+      "id": "RES05",
+      "path": "tutorials/RES05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/RES05.md"
+    },
+    {
+      "id": "SDE-C",
+      "path": "tutorials/SDE-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SDE-C.md"
+    },
+    {
+      "id": "SDE-T01",
+      "path": "tutorials/SDE-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SDE-T01.md"
+    },
+    {
+      "id": "SDE-T02",
+      "path": "tutorials/SDE-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SDE-T02.md"
+    },
+    {
+      "id": "SDE-T03",
+      "path": "tutorials/SDE-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SDE-T03.md"
+    },
+    {
+      "id": "SDE-T04",
+      "path": "tutorials/SDE-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SDE-T04.md"
+    },
+    {
+      "id": "SDE-T05",
+      "path": "tutorials/SDE-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SDE-T05.md"
+    },
+    {
+      "id": "SDE01",
+      "path": "tutorials/SDE01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SDE01.md"
+    },
+    {
+      "id": "SDE02",
+      "path": "tutorials/SDE02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SDE02.md"
+    },
+    {
+      "id": "SDE03",
+      "path": "tutorials/SDE03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SDE03.md"
+    },
+    {
+      "id": "SDE04",
+      "path": "tutorials/SDE04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SDE04.md"
+    },
+    {
+      "id": "SDE05",
+      "path": "tutorials/SDE05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SDE05.md"
+    },
+    {
+      "id": "SDE06",
+      "path": "tutorials/SDE06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SDE06.md"
+    },
+    {
+      "id": "SEC-C",
+      "path": "tutorials/SEC-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SEC-C.md"
+    },
+    {
+      "id": "SEC-T01",
+      "path": "tutorials/SEC-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SEC-T01.md"
+    },
+    {
+      "id": "SEC-T02",
+      "path": "tutorials/SEC-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SEC-T02.md"
+    },
+    {
+      "id": "SEC-T03",
+      "path": "tutorials/SEC-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SEC-T03.md"
+    },
+    {
+      "id": "SEC-T04",
+      "path": "tutorials/SEC-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SEC-T04.md"
+    },
+    {
+      "id": "SEC01",
+      "path": "tutorials/SEC01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SEC01.md"
+    },
+    {
+      "id": "SEC02",
+      "path": "tutorials/SEC02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SEC02.md"
+    },
+    {
+      "id": "SEC03",
+      "path": "tutorials/SEC03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SEC03.md"
+    },
+    {
+      "id": "SEC04",
+      "path": "tutorials/SEC04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SEC04.md"
+    },
+    {
+      "id": "SEC05",
+      "path": "tutorials/SEC05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SEC05.md"
+    },
+    {
+      "id": "SFT-C",
+      "path": "tutorials/SFT-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-C.md"
+    },
+    {
+      "id": "SFT-G1",
+      "path": "tutorials/SFT-G1.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-G1.md"
+    },
+    {
+      "id": "SFT-G2",
+      "path": "tutorials/SFT-G2.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-G2.md"
+    },
+    {
+      "id": "SFT-G3",
+      "path": "tutorials/SFT-G3.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-G3.md"
+    },
+    {
+      "id": "SFT-T01",
+      "path": "tutorials/SFT-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-T01.md"
+    },
+    {
+      "id": "SFT-T02",
+      "path": "tutorials/SFT-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-T02.md"
+    },
+    {
+      "id": "SFT-T03",
+      "path": "tutorials/SFT-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-T03.md"
+    },
+    {
+      "id": "SFT-T04",
+      "path": "tutorials/SFT-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-T04.md"
+    },
+    {
+      "id": "SFT-T05",
+      "path": "tutorials/SFT-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-T05.md"
+    },
+    {
+      "id": "SFT-T06",
+      "path": "tutorials/SFT-T06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-T06.md"
+    },
+    {
+      "id": "SFT-T07",
+      "path": "tutorials/SFT-T07.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-T07.md"
+    },
+    {
+      "id": "SFT-T08",
+      "path": "tutorials/SFT-T08.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-T08.md"
+    },
+    {
+      "id": "SFT-T09",
+      "path": "tutorials/SFT-T09.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-T09.md"
+    },
+    {
+      "id": "SFT-T10",
+      "path": "tutorials/SFT-T10.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-T10.md"
+    },
+    {
+      "id": "SFT-T11",
+      "path": "tutorials/SFT-T11.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-T11.md"
+    },
+    {
+      "id": "SFT-T12",
+      "path": "tutorials/SFT-T12.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT-T12.md"
+    },
+    {
+      "id": "SFT01",
+      "path": "tutorials/SFT01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT01.md"
+    },
+    {
+      "id": "SFT02",
+      "path": "tutorials/SFT02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT02.md"
+    },
+    {
+      "id": "SFT03",
+      "path": "tutorials/SFT03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT03.md"
+    },
+    {
+      "id": "SFT04",
+      "path": "tutorials/SFT04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT04.md"
+    },
+    {
+      "id": "SFT05",
+      "path": "tutorials/SFT05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT05.md"
+    },
+    {
+      "id": "SFT06",
+      "path": "tutorials/SFT06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT06.md"
+    },
+    {
+      "id": "SFT07",
+      "path": "tutorials/SFT07.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT07.md"
+    },
+    {
+      "id": "SFT08",
+      "path": "tutorials/SFT08.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT08.md"
+    },
+    {
+      "id": "SFT09",
+      "path": "tutorials/SFT09.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT09.md"
+    },
+    {
+      "id": "SFT10",
+      "path": "tutorials/SFT10.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT10.md"
+    },
+    {
+      "id": "SFT11",
+      "path": "tutorials/SFT11.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT11.md"
+    },
+    {
+      "id": "SFT12",
+      "path": "tutorials/SFT12.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT12.md"
+    },
+    {
+      "id": "SFT13",
+      "path": "tutorials/SFT13.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT13.md"
+    },
+    {
+      "id": "SFT14",
+      "path": "tutorials/SFT14.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT14.md"
+    },
+    {
+      "id": "SFT15",
+      "path": "tutorials/SFT15.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT15.md"
+    },
+    {
+      "id": "SFT16",
+      "path": "tutorials/SFT16.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT16.md"
+    },
+    {
+      "id": "SFT17",
+      "path": "tutorials/SFT17.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT17.md"
+    },
+    {
+      "id": "SFT18",
+      "path": "tutorials/SFT18.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT18.md"
+    },
+    {
+      "id": "SFT19",
+      "path": "tutorials/SFT19.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT19.md"
+    },
+    {
+      "id": "SFT20",
+      "path": "tutorials/SFT20.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT20.md"
+    },
+    {
+      "id": "SFT21",
+      "path": "tutorials/SFT21.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT21.md"
+    },
+    {
+      "id": "SFT22",
+      "path": "tutorials/SFT22.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT22.md"
+    },
+    {
+      "id": "SFT23",
+      "path": "tutorials/SFT23.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT23.md"
+    },
+    {
+      "id": "SFT24",
+      "path": "tutorials/SFT24.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT24.md"
+    },
+    {
+      "id": "SFT25",
+      "path": "tutorials/SFT25.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT25.md"
+    },
+    {
+      "id": "SFT26",
+      "path": "tutorials/SFT26.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT26.md"
+    },
+    {
+      "id": "SFT27",
+      "path": "tutorials/SFT27.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT27.md"
+    },
+    {
+      "id": "SFT28",
+      "path": "tutorials/SFT28.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT28.md"
+    },
+    {
+      "id": "SFT29",
+      "path": "tutorials/SFT29.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT29.md"
+    },
+    {
+      "id": "SFT30",
+      "path": "tutorials/SFT30.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/SFT30.md"
+    },
+    {
+      "id": "TWR-C",
+      "path": "tutorials/TWR-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/TWR-C.md"
+    },
+    {
+      "id": "TWR-T01",
+      "path": "tutorials/TWR-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/TWR-T01.md"
+    },
+    {
+      "id": "TWR-T02",
+      "path": "tutorials/TWR-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/TWR-T02.md"
+    },
+    {
+      "id": "TWR-T03",
+      "path": "tutorials/TWR-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/TWR-T03.md"
+    },
+    {
+      "id": "TWR01",
+      "path": "tutorials/TWR01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/TWR01.md"
+    },
+    {
+      "id": "TWR02",
+      "path": "tutorials/TWR02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/TWR02.md"
+    },
+    {
+      "id": "TWR03",
+      "path": "tutorials/TWR03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/TWR03.md"
+    },
+    {
+      "id": "TWR04",
+      "path": "tutorials/TWR04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/TWR04.md"
+    },
+    {
+      "id": "TWR05",
+      "path": "tutorials/TWR05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/TWR05.md"
+    },
+    {
+      "id": "UX-C",
+      "path": "tutorials/UX-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/UX-C.md"
+    },
+    {
+      "id": "UX-T01",
+      "path": "tutorials/UX-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/UX-T01.md"
+    },
+    {
+      "id": "UX-T02",
+      "path": "tutorials/UX-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/UX-T02.md"
+    },
+    {
+      "id": "UX-T03",
+      "path": "tutorials/UX-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/UX-T03.md"
+    },
+    {
+      "id": "UX-T04",
+      "path": "tutorials/UX-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/UX-T04.md"
+    },
+    {
+      "id": "UX01",
+      "path": "tutorials/UX01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/UX01.md"
+    },
+    {
+      "id": "UX02",
+      "path": "tutorials/UX02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/UX02.md"
+    },
+    {
+      "id": "UX03",
+      "path": "tutorials/UX03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/UX03.md"
+    },
+    {
+      "id": "UX04",
+      "path": "tutorials/UX04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/UX04.md"
+    },
+    {
+      "id": "UX05",
+      "path": "tutorials/UX05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/UX05.md"
+    },
+    {
+      "id": "WEB-C",
+      "path": "tutorials/WEB-C.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB-C.md"
+    },
+    {
+      "id": "WEB-T01",
+      "path": "tutorials/WEB-T01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB-T01.md"
+    },
+    {
+      "id": "WEB-T02",
+      "path": "tutorials/WEB-T02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB-T02.md"
+    },
+    {
+      "id": "WEB-T03",
+      "path": "tutorials/WEB-T03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB-T03.md"
+    },
+    {
+      "id": "WEB-T04",
+      "path": "tutorials/WEB-T04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB-T04.md"
+    },
+    {
+      "id": "WEB-T05",
+      "path": "tutorials/WEB-T05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB-T05.md"
+    },
+    {
+      "id": "WEB-T06",
+      "path": "tutorials/WEB-T06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB-T06.md"
+    },
+    {
+      "id": "WEB-T07",
+      "path": "tutorials/WEB-T07.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB-T07.md"
+    },
+    {
+      "id": "WEB-T08",
+      "path": "tutorials/WEB-T08.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB-T08.md"
+    },
+    {
+      "id": "WEB-T09",
+      "path": "tutorials/WEB-T09.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB-T09.md"
+    },
+    {
+      "id": "WEB-T10",
+      "path": "tutorials/WEB-T10.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB-T10.md"
+    },
+    {
+      "id": "WEB-T11",
+      "path": "tutorials/WEB-T11.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB-T11.md"
+    },
+    {
+      "id": "WEB-T12",
+      "path": "tutorials/WEB-T12.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB-T12.md"
+    },
+    {
+      "id": "WEB-T13",
+      "path": "tutorials/WEB-T13.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB-T13.md"
+    },
+    {
+      "id": "WEB01",
+      "path": "tutorials/WEB01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB01.md"
+    },
+    {
+      "id": "WEB02",
+      "path": "tutorials/WEB02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB02.md"
+    },
+    {
+      "id": "WEB03",
+      "path": "tutorials/WEB03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB03.md"
+    },
+    {
+      "id": "WEB04",
+      "path": "tutorials/WEB04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB04.md"
+    },
+    {
+      "id": "WEB05",
+      "path": "tutorials/WEB05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB05.md"
+    },
+    {
+      "id": "WEB06",
+      "path": "tutorials/WEB06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/WEB06.md"
+    },
+    {
+      "id": "Z01",
+      "path": "tutorials/Z01.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/Z01.md"
+    },
+    {
+      "id": "Z02",
+      "path": "tutorials/Z02.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/Z02.md"
+    },
+    {
+      "id": "Z03",
+      "path": "tutorials/Z03.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/Z03.md"
+    },
+    {
+      "id": "Z04",
+      "path": "tutorials/Z04.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/Z04.md"
+    },
+    {
+      "id": "Z05",
+      "path": "tutorials/Z05.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/Z05.md"
+    },
+    {
+      "id": "Z06",
+      "path": "tutorials/Z06.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/Z06.md"
+    },
+    {
+      "id": "ZG",
+      "path": "tutorials/ZG.md",
+      "prerequisites": null,
+      "tools": null,
+      "technical_review": "not_verified",
+      "novice_pilot": "not_run",
+      "link": "https://github.com/Simmyt3r/tutorials-/blob/main/tutorials/ZG.md"
+    }
+  ]
+}

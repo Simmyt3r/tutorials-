@@ -1,6 +1,6 @@
 # Tutorials
 
-**Curriculum inventory (October 2026):** 500+ authored Markdown lessons in `tutorials/`. Exact counts change as additional lessons are committed. This counts files, not classroom-tested competencies. The Web Development series (WEB01–WEB06, WEB-C, WEB-T01–WEB-T13) is authored in full.
+**Curriculum inventory (21 October 2026):** 561 authored Markdown lessons in `tutorials/`, including 20 new spreadsheet, AI assistant and QGIS micro-lessons. This counts manuscripts, not verified classroom competencies. This counts files, not classroom-tested competencies. The Web Development series (WEB01–WEB06, WEB-C, WEB-T01–WEB-T13) is authored in full.
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
@@ -761,3 +761,16 @@ These are six existing Markdown lessons that have now been linked in the TODO so
 ### First structural QA baseline (20 October 2026)
 
 The automated pilot integrity workflow found three apparent broken links that were Markdown syntax exercises rather than real file dependencies. Source examples are now labelled as literal code, and the structural checker ignores code spans. Its checklist parser now supports six additional ICT-T01.1–ICT-T01.6 micro-lessons. Structural errors are a **blocking CI failure**; editorial answer/assessment warnings are reported for human review. A green structural job does not establish that 541 lessons are pedagogically or operationally validated.
+
+
+### New zero-to-tool micro-lessons (20) · 21 October 2026
+
+**Spreadsheets:** [ICT-T10.1](tutorials/ICT-T10.1.md) → [ICT-T10.2](tutorials/ICT-T10.2.md) → [ICT-T10.3](tutorials/ICT-T10.3.md) → [ICT-T10.4](tutorials/ICT-T10.4.md) → [ICT-T10.5](tutorials/ICT-T10.5.md) → [ICT-T10.6](tutorials/ICT-T10.6.md) → [ICT-T10-G](tutorials/ICT-T10-G.md). First cells to an independently verified fictional budget.
+
+**AI assistants:** [AIA-T01.1](tutorials/AIA-T01.1.md) → [AIA-T01.2](tutorials/AIA-T01.2.md) → [AIA-T01.3](tutorials/AIA-T01.3.md) → [AIA-T01.4](tutorials/AIA-T01.4.md) → [AIA-T01.5](tutorials/AIA-T01.5.md) → [AIA-T01.6](tutorials/AIA-T01.6.md) → [AIA-T01-G](tutorials/AIA-T01-G.md). Safe prompts, independent practice, verification and AI literacy gate.
+
+**QGIS:** [GEO-T03.1](tutorials/GEO-T03.1.md) → [GEO-T03.2](tutorials/GEO-T03.2.md) → [GEO-T03.3](tutorials/GEO-T03.3.md) → [GEO-T03.4](tutorials/GEO-T03.4.md) → [GEO-T03.5](tutorials/GEO-T03.5.md) → [GEO-T03-G](tutorials/GEO-T03-G.md). Interface, fake CSV coordinates, symbology, portable source, PDF and independent map gate.
+
+**QA controls:** [Reproducible curriculum manifest generator](scripts/build_curriculum_manifest.py) · [Manifest regression tests](tests/test_curriculum_manifest.py) · [Screenshot, licence and practice-data policy](docs/CONTENT_RIGHTS_AND_PRACTICE_DATA_POLICY.md) · [Editorial warning triage](docs/EDITORIAL_WARNING_REVIEW_2026-10-21.md) · [34-item release backlog](docs/QA_TASKS_2026-10-21.md) · [Assessment evidence template](docs/ASSESSMENT_EVIDENCE_TEMPLATE.md) · [Manuscript inventory snapshot](curriculum/manifest_snapshot_2026-10-21.json).
+
+**Release boundary:** New guides and structural checks are authored; most named-software execution, diagram-rendering/accessibility and novice pilots remain pending. A checked manuscript is not a certified course.

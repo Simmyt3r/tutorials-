@@ -99,6 +99,12 @@ flowchart LR
 - Three-slide presentation or equivalent
 - Final reflection
 
+### Worked answer: a strictly fictional pilot budget and process
+
+For a sample ₦45,000 ceiling, a **10% reserve equals ₦4,500**, leaving ₦40,500 to allocate. One arithmetically balanced illustration is staff training ₦15,000, printed guides ₦12,000, transport ₦9,000, incidentals ₦4,500, plus reserve ₦4,500. Total = ₦45,000. Percentages of total are about 33.3%, 26.7%, 20.0%, 10.0% and 10.0%, respectively. These are dummy allocations, not a procurement estimate. A safe sample reminder process first checks consent and the current session date, sends only through an authorized channel where permitted, records any error, and maintains a paper fallback. An incomplete registration field is marked UNKNOWN rather than guessed; duplicates are investigated using a legitimate key, not blindly merged.
+
+**Assessor note:** A learner may propose other defensible allocations if each sum and contingency is explained. Real contact permissions, accessibility and novice performance remain separate evidence gates.
+
 ## 6. Assessment rubric (100 points)
 
 | Area | Points |

@@ -1,8 +1,8 @@
 # TODO: Complete Markdown Tutorial Production Plan
 
-**Current authoring reconciliation (2026-10-20):** 541 standalone authored Markdown lessons, 0 new first-time ICT files plus 0 existing tool lesson files previously unchecked in this tracker. Missing lesson IDs still unchecked: none. This inventory does NOT mean the courses were live-tested or approved in classrooms.
+**Current authoring reconciliation (2026-10-21):** 561 standalone authored Markdown lessons, 0 new first-time ICT files plus 0 existing tool lesson files previously unchecked in this tracker. Missing lesson IDs still unchecked: none. This inventory does NOT mean the courses were live-tested or approved in classrooms.
 
-**Current verified inventory (20 October 2026): 541 authored Markdown tutorials.** This continuation authored 25 new lessons in DevOps, Data Science, Health Informatics, Hardware Support and foundational ICT (including 6 Android micro-lessons). Checkmarks record manuscript existence only; named-tool execution and beginner proficiency are separate reviews. Parallel ICT lessons already present were retained.
+**Current verified manuscript inventory (21 October 2026): 561 authored Markdown tutorials.** This continuation authored 25 new lessons in DevOps, Data Science, Health Informatics, Hardware Support and foundational ICT (including 6 Android micro-lessons). Checkmarks record manuscript existence only; named-tool execution and beginner proficiency are separate reviews. Parallel ICT lessons already present were retained.
 
 **Latest reverse-order ICT software lab batch, 20 October 2026:** ICT-T08, ICT-T07, ICT-T06, ICT-T05, ICT-T04 authored and linked; **516** standalone Markdown tutorials at this commit. Next content batch: ICT-T03→ICT-T01 then HWS-T06→HWS-T05, subject to current repository state. Real device, account and novice verification NOT RUN.
 
@@ -18,14 +18,41 @@
 
 **Latest reverse-order batch (20 October 2026):** SFT-T02, SFT-T01, MAT-T03, MAT-T02, MAT-T01 authored. Verified file count after this commit: 446. Next writing targets: IOT-T03 → IOT-T01, then ICT-T20 downwards. Real tool and novice validation not implied.
 
-**Inventory update (2026-10-20):** 541 actual `.md` tutorial files in `tutorials/` at latest index. Old figures in dated history are snapshots.
+**Inventory update (2026-10-21):** 561 actual `.md` tutorial files in `tutorials/` at latest index. Includes 20 micro-lessons and independent gates. Old figures in dated history are snapshots.
 
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-16  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
 **State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV, DSC and EDU core specializations (plus EDU-T01–EDU-T04 labs) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
 
-**Authored Markdown tutorial files on main (current batch):** 541; 25 new top-down lessons and six ICT-T01 micro-gates have been added, while concurrent files are preserved. Software/novice/assistive testing is pending.
+**Authored Markdown tutorial files on main (current batch):** 561; 25 new top-down lessons and six ICT-T01 micro-gates have been added, while concurrent files are preserved. Software/novice/assistive testing is pending.
+
+## New micro-skills, completed as manuscripts (21 October 2026)
+
+The following 20 files each have original guided instructions, a diagram, text description, changed-data independent task, worked answers and a rubric. Their names are recorded here to keep the publishing tracker synchronized; actual novice/tool operation is **not certified**.
+
+- [x] **ICT-T10.1** — [ICT-T10.1 micro-lesson](tutorials/ICT-T10.1.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **ICT-T10.2** — [ICT-T10.2 micro-lesson](tutorials/ICT-T10.2.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **ICT-T10.3** — [ICT-T10.3 micro-lesson](tutorials/ICT-T10.3.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **ICT-T10.4** — [ICT-T10.4 micro-lesson](tutorials/ICT-T10.4.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **ICT-T10.5** — [ICT-T10.5 micro-lesson](tutorials/ICT-T10.5.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **ICT-T10.6** — [ICT-T10.6 micro-lesson](tutorials/ICT-T10.6.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **ICT-T10-G** — [ICT-T10-G micro-lesson](tutorials/ICT-T10-G.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **AIA-T01.1** — [AIA-T01.1 micro-lesson](tutorials/AIA-T01.1.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **AIA-T01.2** — [AIA-T01.2 micro-lesson](tutorials/AIA-T01.2.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **AIA-T01.3** — [AIA-T01.3 micro-lesson](tutorials/AIA-T01.3.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **AIA-T01.4** — [AIA-T01.4 micro-lesson](tutorials/AIA-T01.4.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **AIA-T01.5** — [AIA-T01.5 micro-lesson](tutorials/AIA-T01.5.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **AIA-T01.6** — [AIA-T01.6 micro-lesson](tutorials/AIA-T01.6.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **AIA-T01-G** — [AIA-T01-G micro-lesson](tutorials/AIA-T01-G.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **GEO-T03.1** — [GEO-T03.1 micro-lesson](tutorials/GEO-T03.1.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **GEO-T03.2** — [GEO-T03.2 micro-lesson](tutorials/GEO-T03.2.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **GEO-T03.3** — [GEO-T03.3 micro-lesson](tutorials/GEO-T03.3.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **GEO-T03.4** — [GEO-T03.4 micro-lesson](tutorials/GEO-T03.4.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **GEO-T03.5** — [GEO-T03.5 micro-lesson](tutorials/GEO-T03.5.md) — authored; real hardware/tool and novice assessment pending.
+- [x] **GEO-T03-G** — [GEO-T03-G micro-lesson](tutorials/GEO-T03-G.md) — authored; real hardware/tool and novice assessment pending.
+
+**Operational QA:** [Manifest generator](scripts/build_curriculum_manifest.py) · [Rights policy](docs/CONTENT_RIGHTS_AND_PRACTICE_DATA_POLICY.md) · [QA backlog](docs/QA_TASKS_2026-10-21.md) · [Editorial warning triage](docs/EDITORIAL_WARNING_REVIEW_2026-10-21.md). Older dated counts in this file are historical snapshots.
 
 ## Publishing order and immediate action list
 
@@ -38,10 +65,10 @@
 - [x] **DFD05** — [Practical Mermaid Markdown DFD tutorial](tutorials/DFD05.md): author .md diagrams, learn syntax, render/debug, compare changes, balance context/Level 1, and complete a library capstone.
 - [ ] Conduct novice classroom pilots of Z01–ZG; record misconceptions, accessibility barriers and unclear steps, then revise.
 - [x] Create a consistent, comprehensive [Markdown tutorial authoring template](TUTORIAL_TEMPLATE.md).
-- [ ] Establish a real inventory/manifest with module ID, path, prerequisites, reviewed status, tools and links; **do not** mark inventory-only nodes as published.
-- [ ] Add automated checks for duplicate IDs, missing published files, broken internal Markdown links and prerequisite cycles.
+- [x] Establish a **reproducible manuscript manifest generator and dated path inventory snapshot**, with module ID/path, declared-prerequisite extraction, tool metadata if present, GitHub link and review/test status. Metadata gaps remain flagged, no inventory-only nodes are invented. [Evidence](scripts/build_curriculum_manifest.py) · [Snapshot](curriculum/manifest_snapshot_2026-10-21.json).
+- [x] Add automated audit logic for duplicate IDs, missing files, local Markdown links and declared-prerequisite cycles with [regression tests](tests/test_curriculum_manifest.py) and [workflow](.github/workflows/tutorial-integrity.yml). Structural check is strict; new dependency graph report is diagnostic pending full review.
 - [ ] Organize novice-review sessions for DFD01–DFD05 and record where instructions caused confusion.
-- [ ] Establish screenshot/test-data licensing and privacy policy.
+- [x] Establish [screenshot, licence and synthetic practice-data review policy](docs/CONTENT_RIGHTS_AND_PRACTICE_DATA_POLICY.md). Existing 561 manuscripts still require module-by-module compliance verification.
 - [ ] Publish a first end-to-end Z → I → F → E → specialty pilot route before optimizing coverage.
 
 ### Non-negotiable quality checklist for **every** .md tutorial
@@ -877,7 +904,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 - [ ] Validate all hands-on answers, grading rubrics and expected screenshots/artifacts.
 - [ ] Conduct final sensitivity, privacy, copyright and accessibility review before release.
 - [ ] Distinguish learner attempts, demonstrated mastery and verified completion in records.
-- [ ] Keep the main [README](README.md) and [curriculum graph](tutorial%20graph.md) updated.
+- [x] Update [README](README.md) and [curriculum graph](tutorial%20graph.md) with 20 new micro-lesson links and status as of 21 October 2026. Keep updating with future changes.
 - [ ] Repeat content and software-tool checks whenever a platform/version changes.
 
 ## Inventory summary (planned work, not completed content)
