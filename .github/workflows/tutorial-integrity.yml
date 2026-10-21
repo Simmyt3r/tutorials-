@@ -25,6 +25,8 @@ on:
       - "scripts/build_curriculum_manifest.py"
       - "tests/test_tutorial_integrity.py"
       - "tests/test_curriculum_manifest.py"
+      - "tests/test_micro_curriculum.py"
+      - "scripts/review_editorial_flags.py"
       - ".github/workflows/tutorial-integrity.yml"
   workflow_dispatch:
 
@@ -44,7 +46,7 @@ jobs:
       - name: Write curriculum integrity report (strict structural gate)
         run: python scripts/check_tutorial_integrity.py --strict --output reports/tutorial-integrity.json
       - name: Build evidence-honest manifest and prerequisite graph
-        run: python scripts/build_curriculum_manifest.py --output reports/curriculum-manifest.json
+        run: python scripts/build_curriculum_manifest.py --strict --output reports/curriculum-manifest.json
       - name: Record current named editorial flags for manual triage
         run: python scripts/review_editorial_flags.py --output reports/editorial-flags.json
       - name: Upload inventory, structural and editorial review evidence
@@ -54,5 +56,5 @@ jobs:
           path: reports/*.json
           retention-days: 14
 
-# Manifest prereq findings are diagnostic until every historical prerequisite reference
-# has been manually reviewed. Structural errors are strict; no classroom testing is claimed.
+# Missing declared prerequisites and cycles now block structural CI.
+# A green structural job remains distinct from classroom/software validation.
