@@ -12,6 +12,7 @@ on:
       - "scripts/review_editorial_flags.py"
       - "tests/test_tutorial_integrity.py"
       - "tests/test_curriculum_manifest.py"
+      - "tests/test_micro_curriculum.py"
       - "docs/**"
       - ".github/workflows/tutorial-integrity.yml"
   pull_request:
