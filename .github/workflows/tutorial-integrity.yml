@@ -8,7 +8,10 @@ on:
       - "README.md"
       - "tutorial graph.md"
       - "scripts/check_tutorial_integrity.py"
+      - "scripts/build_curriculum_manifest.py"
       - "tests/test_tutorial_integrity.py"
+      - "tests/test_curriculum_manifest.py"
+      - "docs/**"
       - ".github/workflows/tutorial-integrity.yml"
   pull_request:
     paths:
@@ -17,7 +20,9 @@ on:
       - "README.md"
       - "tutorial graph.md"
       - "scripts/check_tutorial_integrity.py"
+      - "scripts/build_curriculum_manifest.py"
       - "tests/test_tutorial_integrity.py"
+      - "tests/test_curriculum_manifest.py"
       - ".github/workflows/tutorial-integrity.yml"
   workflow_dispatch:
 
@@ -32,17 +37,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Unit-test the read-only auditor
-        run: python -m unittest discover -s tests -p "test_tutorial_integrity.py" -v
+      - name: Unit-test structural and prerequisite auditing
+        run: python -m unittest discover -s tests -p "test_*.py" -v
       - name: Write curriculum integrity report (strict structural gate)
         run: python scripts/check_tutorial_integrity.py --strict --output reports/tutorial-integrity.json
-      - name: Upload report
+      - name: Build evidence-honest manifest and prerequisite graph
+        run: python scripts/build_curriculum_manifest.py --output reports/curriculum-manifest.json
+      - name: Upload inventory, structural and editorial review evidence
         uses: actions/upload-artifact@v4
         with:
-          name: tutorial-structure-report
-          path: reports/tutorial-integrity.json
+          name: tutorial-structure-and-manifest
+          path: reports/*.json
           retention-days: 14
 
-# Strict mode now fails on broken local links, missing checklist files and unclosed fences.
-# Editorial warnings remain report-only until a human reviewer examines them.
-# This workflow does not execute vendor software or simulate learner proficiency.
+# Manifest prereq findings are diagnostic until every historical prerequisite reference
+# has been manually reviewed. Structural errors are strict; no classroom testing is claimed.
