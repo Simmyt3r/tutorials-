@@ -2,11 +2,13 @@
 
 **Curriculum inventory (22 October 2026):** 561 authored Markdown tutorials in `tutorials/`, including 20 fine-grained spreadsheet, AI-assistant and QGIS lessons. This is a manuscript count, not evidence of classroom-tested competencies. The Web Development series (WEB01–WEB06, WEB-C, WEB-T01–WEB-T13) is authored in full.
 
+**Historical-note convention:** Older batch summaries below record the status at the time they were written. For current authoring gaps, use the latest inventory and TODO checklist rather than a historical “next planned” sentence.
+
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
 **New infrastructure knowledge library:** [Sacred: 25 cloud-platform internals and mini-service labs](Sacred/README.md). Includes provider-inspired tutorials for hosting, DNS, Vercel, Aiven, Hugging Face, Supabase, Neon, registries, authentication, email and monitoring, plus a local Python engine and separate testing workflow. This is a local educational model, **not a production cloud service**.
 
- > **Status:** The repository contains 561 authored Markdown tutorials across beginner foundations, DFDs, 37 specialization tracks, cross-cutting strands and software-practice labs. The current graph audit found files for all 558 distinct lesson IDs it explicitly names. Authoring is not the same as live software execution, technical review or novice validation; those release gates remain ongoing. There is not yet a runnable learning application.
+> **Status:** The repository contains 561 authored Markdown tutorials across beginner foundations, DFDs, 37 specialization tracks, cross-cutting strands and software-practice labs. The current graph audit found files for all 558 distinct lesson IDs it explicitly names. Authoring is not the same as live software execution, technical review or novice validation; those release gates remain ongoing. There is not yet a runnable learning application.
 
 ## About this project
 
