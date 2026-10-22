@@ -83,7 +83,7 @@ If no computer can execute the workflow, draw the model-validation diagram, calc
 
 ## 11. References and next lesson
 
-**Next:** MLE-T03 (planned KNIME tutorial; not yet published, see [Tutorial Graph](../tutorial%20graph.md))  
+**Next:** [MLE-T03: KNIME Analytics Platform](MLE-T03.md) (authored; software execution and novice review pending).  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)  
 **Official tool reference:** https://orangedatamining.com/widget-catalog/evaluate/testandscore/
 

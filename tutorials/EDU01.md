@@ -2,7 +2,7 @@
 
 **Module ID:** EDU01  
 **Track:** EDU · Education technology and instructional design · L4  
-**Prerequisites:** F12.md, F08.md, ACC02.md (UX01 is planned, not yet authored)  
+**Prerequisites:** [F12](F12.md), [F08](F08.md), [ACC02](ACC02.md), and [UX01](UX01.md) for the UX foundation. A written prerequisite does not imply learner mastery.  
 **Learning outcome:** Diagnose a beginner learning need, write observable learning goals, and draw a prerequisite sequence.  
 **Time:** 2–4 hours plus separate learner review where applicable  
 **Tools:** Markdown editor or paper; free office editor if relevant; no paid platform needed.  

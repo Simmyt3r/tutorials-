@@ -94,7 +94,7 @@ Prepare printable step-by-step text, storyboard descriptions, scripts and captio
 
 ## 11. Next and references
 
-**Next:** MED05 (planned; not yet authored, see [Tutorial Graph](../tutorial%20graph.md))  
+**Next:** [MED05: Media Publication, Attribution and Feedback](MED05.md).  
 **Graph:** [Tutorial Graph](../tutorial%20graph.md)  
 **Guidance:** https://www.w3.org/WAI/media/av/captions/
 

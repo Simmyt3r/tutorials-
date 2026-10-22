@@ -513,7 +513,7 @@ Before finishing, try to answer aloud:
 - [Mermaid flowchart syntax](https://mermaid.js.org/syntax/flowchart.html)
 - [Mermaid on GitHub Markdown](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)
 
-**Next conceptual lesson:** DFD02: Level 2 DFD, decomposing process 5.0 into observation, comparison with rubrics, feedback, recovery and verified mastery. DFD02 is **planned**, not yet published.
+**Next conceptual lesson:** [DFD02](DFD02.md): Level 2 DFD, decomposing process 5.0 into observation, comparison with rubrics, feedback, recovery and verified mastery. Its written tutorial exists; hands-on novice and diagram-rendering validation remain pending.
 
 ---
 

@@ -86,7 +86,7 @@ Use a printable form, clear headings, calculator, paper timeline or handwritten 
 
 ## 12. Next lesson and documentation
 
-**Next:** OPS05 (planned, not yet authored; consult [Tutorial Graph](../tutorial%20graph.md))  
+**Next:** [OPS05: Records, Permissions, Backups and Confidentiality](OPS05.md).  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)  
 **Official reference:** https://support.google.com/calendar/answer/37113
 
