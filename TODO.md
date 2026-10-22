@@ -2,7 +2,9 @@
 
 **Current authoring reconciliation (2026-10-22):** 561 standalone authored Markdown tutorials. An audit found matching files for all 558 distinct lesson IDs explicitly named in the curriculum graph. No missing lesson IDs are currently known; this does NOT mean the courses were live-tested or approved in classrooms.
 
-**Current verified manuscript inventory (22 October 2026): 561 authored Markdown tutorials.** The curriculum now includes 20 fine-grained spreadsheet, AI-assistant and QGIS lessons. Checkmarks record manuscript existence only; named-tool execution and beginner proficiency are separate reviews. Parallel ICT lessons already present were retained.
+**Current verified manuscript inventory (22 October 2026): 561 authored Markdown tutorials.** The curriculum now includes 20 fine-grained spreadsheet, AI-assistant and QGIS lessons. Checkmarks record manuscript existence only; named-tool execution and beginner proficiency are separate reviews.
+
+**Historical-note convention:** Older dated batch records below preserve the status at their original snapshot. Use the current inventory, graph/file audit and unchecked QA items for today's work. Parallel ICT lessons already present were retained.
 
 **Latest reverse-order ICT software lab batch, 20 October 2026:** ICT-T08, ICT-T07, ICT-T06, ICT-T05, ICT-T04 authored and linked; **516** standalone Markdown tutorials at this commit. Next content batch: ICT-T03→ICT-T01 then HWS-T06→HWS-T05, subject to current repository state. Real device, account and novice verification NOT RUN.
 
@@ -1020,9 +1022,9 @@ This release completes written **IoT** and **Applied Mathematics** core/capstone
 ## Quality and classroom readiness after authoring coverage (2026-10-20)
 
 - [x] Write a standalone [structural repository auditor](scripts/check_tutorial_integrity.py) and synthetic [unit tests](tests/test_tutorial_integrity.py).
-- [x] Add the [report-only CI workflow](.github/workflows/tutorial-integrity.yml) to collect Markdown structure findings without pretending to run third-party tools.
+- [x] Add the [CI workflow](.github/workflows/tutorial-integrity.yml) for structural, prerequisite and curriculum-node audits; reports do not pretend to run third-party tools.
 - [x] Write an [ICT-T01–ICT-T20 beginner pilot protocol](docs/ICT_BEGINNER_PILOT.md) with safe observed-versus-expected records.
-- [x] Inspected the initial structural report, corrected illustrative link parsing, and enabled strict checks for missing lesson files, broken relative links and unclosed fences.
+- [x] Inspected the structural report, corrected illustrative link parsing, and enabled strict checks for missing lesson files, broken relative links, unclosed fences, graph IDs without files and stale 'not yet authored' pointers.
 - [ ] Review the remaining nine preliminary editorial warnings (capstone answer/solution visibility) and resolve or document each decision.
 - [ ] Verify key code/simulator examples in actual supported environments and record versions and outputs.
 - [ ] Recruit genuine consenting novice learners, run pilot exercises and revise confusing steps.
