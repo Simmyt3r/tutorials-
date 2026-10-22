@@ -1,9 +1,9 @@
 # Tutorial Graph: From Zero to Specialization
 
 **Version:** 0.3 (human skills, hardware, CS and learner-support expansion)  
-**Updated:** 2026-10-20  
+**Updated:** 2026-10-22  
 **Audience:** Complete beginners, including learners with little or no prior computer experience  
-**Status:** A living curriculum with authored beginner foundations, multiple specialist tracks, and complete written DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT, MLE, MOB, NET, OPS, PM and QAE strands (with capstones and tool labs); RES and SDE core/capstone/tool labs plus SEC core/capstone authored. Other nodes remain planned; a roadmap node alone does **not** mean a lesson exists. Classroom, tool-version, and applied-system verification remain pending.
+**Status:** A living curriculum with 561 standalone Markdown lesson files under `tutorials/`, spanning foundations, DFDs, cross-cutting strands and 37 specialty tracks. An audit of the 558 distinct lesson IDs explicitly named in this graph found matching files in the current tree. This is authorship evidence only: actual software execution, accessibility, specialist review and novice classroom validation remain separate gates.
 
 > **North star:** Take a learner from "I do not know how to use this" to "I understand the wider digital world, can choose a direction, and can independently build something useful in that field."
 
@@ -18,7 +18,7 @@ This is a **learning dependency graph**, not a fixed classroom timetable. **Soft
 - **Gate** = a practical demonstration of readiness, not just a quiz score.
 - **Bridge** = a short prerequisite module that lets someone change fields without restarting.
 - **Capstone** = a real-world project completed mostly independently.
-- **Status** = planned, drafting, review, authored, published, or needs-update. Authored L0 and DFD lessons are linked in Sections 3 and 19; other curriculum nodes remain planned unless explicitly linked to a created lesson file.
+- **Status** = planned (no file), drafting, authored (Markdown file exists), technically reviewed, novice-reviewed, validated/published, or needs-update. The graph is the learning map; check each module's canonical `tutorials/<ID>.md` file and QA evidence. File existence does not imply that named software was run or a learner demonstrated mastery.
 
 **Principle:** Never assume a learner already understands a term, a device, a button, a command, or a mathematical symbol. Teach the missing prerequisite without embarrassment.
 
@@ -199,7 +199,7 @@ Ask: **What problem do you enjoy solving?** **What do you prefer doing: explaini
 
 ## 7. L4: Specialization map
 
-**v0.3 note:** Three additional specializations (HWS, CSC, SFT) are detailed in Sections 16–17, bringing the current planned total to **37**. The soft-skills strand is also embedded across all learning levels.
+**v0.3 note:** Three additional specializations (HWS, CSC, SFT) are detailed in Sections 16–17, bringing the current catalogue to **37 tracks**. The soft-skills strand is also embedded across all learning levels.
 
 All specializations start after **FG + EG**. The "extra prerequisite" column is the track-specific bridge or knowledge to acquire **before the indicated module**, not an excuse to refuse admission. Paths are suggested orders, not promises of employment.
 
@@ -582,7 +582,7 @@ tutorials/
   WEB01-html-semantics/README.md
 ~~~
 
-These folders are **examples of intended paths**, not currently present. Keep screenshots, source examples and practice exercises in the same lesson folder when needed.
+These nested folders are historical examples only. The current repository stores canonical lessons as flat files such as [Z01](tutorials/Z01.md), [I01](tutorials/I01.md), [F01](tutorials/F01.md), [E01](tutorials/E01.md) and [WEB01](tutorials/WEB01.md) directly under `tutorials/`. Keep supporting assets separately unless a migration is intentionally designed.
 
 ### Module status lifecycle
 
@@ -608,25 +608,28 @@ Each new lesson PR should: (1) include its ID and prerequisite links; (2) run it
 | **5** | Remaining specializations and bridges | Expand breadth without sacrificing lesson quality |
 | **6** | Advanced electives, local-language adaptations and partner projects | Grow based on demand, evidence and resources |
 
-**First writing priority:** Z01, Z02 and Z03, followed by Z04. A beautiful advanced AI curriculum is not useful to a learner who cannot confidently find an app.
+**Original first-writing priority (now authored):** Z01–Z06 and ZG. Keep that beginner-first order for learners; the current authoring priority is quality assurance, stale-reference cleanup, and actual tool/novice validation.
 
 ### Coverage and tracking
 
-Track progress by **published and tested lessons**, not by the number of planned nodes.
+Track progress by **authored, technically reviewed, novice-reviewed and validated lessons as separate states**. Do not count a file as demonstrated skill.
 
-| Area | Planned modules / gates | Published |
-| --- | ---: | ---: |
-| L0 confidence | 7 | 0 |
-| L1 essential ICT | 12 | 0 |
-| L2 shared foundation | 13 | 0 |
-| L3 exploration | 14 | 0 |
-| L4 specializations | 37 tracks (18 original + 16 added in v0.2 + 3 added in v0.3) | 0 |
+### Current manuscript coverage dashboard · 22 October 2026
 
-**Counting note:** These are planning estimates; see Section 14 for the 16 additional tracks and app-level practice. New recovery lessons and sublessons will change counts. Keep a future machine-readable module registry as the source of truth once publishing begins.
+| Scope | Authored files in current tree | What is not implied |
+| --- | --- | --- |
+| Shared foundation L0–L3 | 46 modules/gates | Device proficiency or novice review |
+| Data-flow diagrams | DFD01–DFD05 (5 files) | Diagram rendering in every Markdown viewer |
+| Specialty core/capstones | 37 tracks represented within the 561-file inventory | Per-track technical or classroom certification |
+| Named tool-practice IDs | 206 unique graph IDs; matching tutorial files exist | Live account access, current vendor UI or successful tool execution |
+| Explicit fine-grained sublessons | 20 files across ICT-T10, AIA-T01 and GEO-T03 sequences/gates | Six separate files for every other tool |
+| Total standalone tutorial files | 561 | File count is not a quality score or course completion |
+
+**Inventory source:** [Manifest generator](scripts/build_curriculum_manifest.py) · [21 October tree snapshot](curriculum/manifest_snapshot_2026-10-21.json) · [QA register](docs/QA_TASKS_2026-10-21.md). The dated snapshot is historical; run the generator at the current checkout for an updated inventory.
 
 ## 11. Expanded curriculum: all previously deferred fields are now in the graph
 
-**Change in v0.2:** None of the fields below are merely "future ideas" anymore. Each now has a prerequisite bridge, numbered conceptual lessons, named software-practice routes and a practical capstone. They are **planned**, not yet published. A student can still start at Z01, traverse the shared foundations, and enter any of these tracks through the bridge.
+**Historical design note (v0.2):** The track list below originally described planned coverage. Since then, standalone Markdown lessons have been added for the named conceptual modules, capstones and tool labs in the current tree. Follow the actual links and check each file's evidence status; written content does not certify tool execution or learner competence. A student can still start at Z01, traverse shared foundations, and enter each track through its bridge.
 
 | Track | Field | Entry bridge after FG + EG | Capstone |
 | --- | --- | --- | --- |
@@ -682,7 +685,7 @@ Track progress by **published and tested lessons**, not by the number of planned
 - **Sequence:** DAN01 + F12 → RES01 → RES02 → RES03 → RES04 → RES05 → RES-C.
 
 
-**Authored first module:** [RES01](tutorials/RES01.md). **Planned:** RES02–RES05, RES-C and RES-T01–RES-T02. Fictional study results are not empirical findings.
+**Authored pathway:** [RES01](tutorials/RES01.md) → [RES02](tutorials/RES02.md) → [RES03](tutorials/RES03.md) → [RES04](tutorials/RES04.md) → [RES05](tutorials/RES05.md) → [RES-C](tutorials/RES-C.md). Tool labs: [RES-T01](tutorials/RES-T01.md) and [RES-T02](tutorials/RES-T02.md). Fictional study results are not empirical findings.
 
 ### TWR: Technical writing, documentation and teaching
 - **TWR01:** Explain unfamiliar terms, audiences and task outcomes.
@@ -705,7 +708,7 @@ Track progress by **published and tested lessons**, not by the number of planned
 
 **Authored pathway:** [QAE01](tutorials/QAE01.md) → [QAE02](tutorials/QAE02.md) → [QAE03](tutorials/QAE03.md) → [QAE04](tutorials/QAE04.md) → [QAE05](tutorials/QAE05.md) → [QAE-C](tutorials/QAE-C.md).
 
-**Tool labs:** [QAE-T01](tutorials/QAE-T01.md) · [QAE-T02](tutorials/QAE-T02.md) · [QAE-T03](tutorials/QAE-T03.md) · [QAE-T04](tutorials/QAE-T04.md). The two toy pytest snippets were locally executed once using pytest 9.0.2 (7 passing checks combined); not a production or classroom QA pass. SDE02 is still a planned prerequisite node in the original conceptual chain.
+**Tool labs:** [QAE-T01](tutorials/QAE-T01.md) · [QAE-T02](tutorials/QAE-T02.md) · [QAE-T03](tutorials/QAE-T03.md) · [QAE-T04](tutorials/QAE-T04.md). The two toy pytest snippets were locally executed once using pytest 9.0.2 (7 passing checks combined); not a production or classroom QA pass. [SDE02](tutorials/SDE02.md) is now authored and linked in the prerequisite chain; its file does not itself prove learner mastery.
 
 ### GMD: Digital illustration, 2D/3D design, animation and games
 - **GMD01:** Assets, frames, timeline, layers, vector versus raster.
@@ -719,7 +722,7 @@ Track progress by **published and tested lessons**, not by the number of planned
 
 **Authored new pathway:** [GMD01](tutorials/GMD01.md) → [GMD02](tutorials/GMD02.md) → [GMD03](tutorials/GMD03.md) → [GMD04](tutorials/GMD04.md) → [GMD05](tutorials/GMD05.md) → [GMD-C](tutorials/GMD-C.md).
 
-**Tool practice authored:** [GMD-T01: Pencil2D Animation Lab](tutorials/GMD-T01.md) · [GMD-T02: Blender Badge Lab](tutorials/GMD-T02.md) · [GMD-T03: Godot Button Quiz Lab](tutorials/GMD-T03.md) · [GMD-T04: Scratch Three-Round Game](tutorials/GMD-T04.md) · [GMD-T05: Unity 2D Scene Lab](tutorials/GMD-T05.md). **Bridge:** GRA03 and SDE02 in the original dependency graph remain planned; use authored E04, F08 and F07 foundations for early theory, but do not award mastery for absent modules. Classroom execution/export checks pending.
+**Tool practice authored:** [GMD-T01: Pencil2D Animation Lab](tutorials/GMD-T01.md) · [GMD-T02: Blender Badge Lab](tutorials/GMD-T02.md) · [GMD-T03: Godot Button Quiz Lab](tutorials/GMD-T03.md) · [GMD-T04: Scratch Three-Round Game](tutorials/GMD-T04.md) · [GMD-T05: Unity 2D Scene Lab](tutorials/GMD-T05.md). **Bridge:** [GRA03](tutorials/GRA03.md) and [SDE02](tutorials/SDE02.md) now have standalone files. Classroom execution, export checks and learner mastery remain pending.
 
 ### BLC: Blockchain and distributed systems
 - **BLC01:** Ledgers, replication, consensus and trust assumptions.
@@ -780,7 +783,7 @@ Track progress by **published and tested lessons**, not by the number of planned
 
 **Authored new pathway:** [GOV01](tutorials/GOV01.md) → [GOV02](tutorials/GOV02.md) → [GOV03](tutorials/GOV03.md) → [GOV04](tutorials/GOV04.md) → [GOV05](tutorials/GOV05.md) → [GOV-C](tutorials/GOV-C.md).
 
-**Tool practice authored:** [GOV-T01: Penpot Service Prototype](tutorials/GOV-T01.md) · [GOV-T02: Google Forms Practice Intake](tutorials/GOV-T02.md). **Bridge:** OPS03 in the original chain is not yet authored; use existing F09, F12 and GOV01 before applied work, and do not imply missing prerequisites were taught. Mock services are not official government systems.
+**Tool practice authored:** [GOV-T01: Penpot Service Prototype](tutorials/GOV-T01.md) · [GOV-T02: Google Forms Practice Intake](tutorials/GOV-T02.md). **Bridge:** [OPS03](tutorials/OPS03.md) now has a standalone file. Mock services are not official government systems, and written prerequisites do not establish learner mastery.
 
 ### MAT: Applied mathematics for advanced technology
 - **MAT01:** Algebra refresher, functions, graphs, notation and units.
@@ -861,7 +864,7 @@ This is a **high-level map**; use the precise prerequisites in the tables and nu
 
 ## 12. Software-by-software practice laboratory
 
-**Critical change:** General knowledge alone is not a usable digital skill. Each specialty also contains individual tutorials for the **actual tools**, from first launch and clicking buttons through saving, troubleshooting, real work and independent delivery. The software lessons below are **planned nodes**, not claims that files, subscriptions or labs already exist.
+**Critical change:** General knowledge alone is not a usable digital skill. The current tree contains standalone written tool tutorials for the graph's 206 named software-practice IDs. File existence does not mean subscriptions are available, the named software has been executed, or a learner has passed an independent task.
 
 ### 12.1 Universal tool tutorial format
 
@@ -1196,7 +1199,7 @@ For every tool, provide: **getting-started lesson, task lessons, a mastery gate,
 - Mark each tool as **core**, **optional**, or **resource-gated** in its eventual lesson metadata. The tables show sequencing, not a mandate to buy everything.
 - Use **small sample files** supplied with the lesson, so the learner does not waste time searching for assets.
 - Tutor comments should name the failed subskill and direct the learner to its exact recovery lesson.
-- All entries in this expanded catalogue start at **status: planned**; the existing published count remains zero until real lessons are created and checked.
+- The expanded catalogue began as a plan; its 206 named software-practice IDs now have matching tutorial files in the current tree. Keep authoring status separate from tool execution, technical review and novice validation.
 
 ## 14. Publishing, completeness and quality control (expanded)
 
@@ -1218,9 +1221,9 @@ Before adding a node, check: prerequisite path from Z01; target learner; one eve
 | Minimum per-tool depth | T.1–T.6 plus practical gate where appropriate | Templates/plans only |
 | Data-flow diagrams | Overall and Level 1 DFD below | Diagram specification in this file |
 
-**Careful counting:** v0.3 expands the catalogue from **183 to 206 unique named software-practice tutorial IDs** (12 SFT, 6 HWS and 5 CSC additions). Tool rows represent planned software tutorials; detailed sublesson expansion is exemplary, not yet authored. Avoid reporting the graph's planned IDs as completed classes. A future machine-readable registry should store ID, title, status, prerequisite IDs, tools, alternate pathways and review date, and automatically detect missing references and prerequisite cycles.
+**Careful counting:** v0.3 expands the catalogue from **183 to 206 unique named software-practice tutorial IDs** (12 SFT, 6 HWS and 5 CSC additions); all 206 now have matching files. The 20 fine-grained sublesson files currently cover spreadsheets (ICT-T10), AI assistant literacy (AIA-T01) and QGIS (GEO-T03). The T.1–T.6 pattern is a depth guide, not a requirement to create six separate files for every tool. Use the [manifest generator](scripts/build_curriculum_manifest.py) and [tree snapshot](curriculum/manifest_snapshot_2026-10-21.json); technical and novice validation remains separate.
 
-**Prioritized writing waves after the foundation:** first **ICT software labs**; then the general F/E samplers; then full AIA-T01 and ICT-T10 demonstrations; next one complete specialty capstone; then fill the rest of the 37 tracks based on beginner testing and learner demand. Do not let broad coverage dilute beginner explanations.
+**Original writing waves:** ICT labs, F/E samplers, AIA-T01 and ICT-T10 micro-sequences, and specialty capstones are now represented by written files. The current priority is content correctness, prerequisite accuracy, actual tool/version checks, accessibility and novice review. Do not infer validation from coverage.
 
 ### Authoring template for every new node
 
@@ -1444,7 +1447,7 @@ Human skills are not learned by clicking through productivity apps, but digital 
 | **SFT-T11** | Calendar / planner / paper timetable | Communicate workload and realistic deadlines | SFT06 |
 | **SFT-T12** | Simple teaching screen recording / in-person demo | Coach a peer while preserving their independence | SFT28 |
 
-**All 12 are planned tool-context lessons.** Offline role-play, paper tasks or equivalent accessible formats are valid where accounts, bandwidth, hardware or disability make a platform unsuitable.
+**All 12 SFT tool-context lessons have standalone Markdown files.** Offline role-play, paper tasks or equivalent accessible formats remain valid where accounts, bandwidth, hardware or disability make a platform unsuitable; live tool operation and novice validation are still separate checks.
 
 ### Attach soft skills to technical capstones
 
@@ -1536,10 +1539,10 @@ flowchart TD
 
 - **Existing 34 tracks** remain.
 - **HWS, CSC and SFT** add **3 explicit specializations**.
-- **Total: 37 planned specialization tracks**, all with practical capstone routes.
+- **Total: 37 catalogued specialization tracks**, all with practical capstone routes represented in the curriculum and current manuscript inventory.
 - **LRN and DCL** are mandatory/shared *strands*, not inflated into additional specializations.
 - **SFT includes 30 teachable skill nodes, three intermediate gates and one specialist capstone.**
-- All v0.3 lesson/tool additions have status **planned**, not published.
+- The v0.3 lesson/tool additions now have authored Markdown files in the current tree; technical, accessibility and novice validation remain pending.
 
 ## 18. Make the graph deliver actual learning, not just headings
 
@@ -1771,7 +1774,7 @@ An earlier **reverse-order authoring batch** processed the bottom of [TODO.md](T
 These files contain real exercises, numeric/code examples, accessible Mermaid diagrams, independent assessment and worked checking guides. They are **written tutorials**, not evidence of successful tool operation, ethical approval or novice mastery. Next: SEC-T01–SEC-T04; then Technical Writing (TWR).
 
 
-**Inventory:** 369 tutorial Markdown files including the concurrent WEB-T04–WEB-T13 authoring batch. Earlier historical inventory counts in older release notes refer to those earlier batches. Planned lab nodes SEC-T01–SEC-T04 remain planned; reverse-order WEB-T03–WEB-T01 and WEB core lessons also remain planned. Independent learner, tool-version, security and accessibility review remain release gates.
+**Historical inventory snapshot:** 369 tutorial Markdown files including the concurrent WEB-T04–WEB-T13 authoring batch at that earlier point. Later commits added [SEC-T01–SEC-T04](tutorials/SEC-T01.md) and [WEB-T01–WEB-T03](tutorials/WEB-T01.md), as well as the remaining WEB core lessons. Independent learner, tool-version, security and accessibility review remain release gates.
 
 
 ## 21. Web Development lesson authorship completed in reverse queue (2026-10-20)
