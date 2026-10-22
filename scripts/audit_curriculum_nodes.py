@@ -35,7 +35,7 @@ STALE_REFERENCE = re.compile(
     r"|\bnot yet published\b"
     r"|\blesson file not yet available\b"
     r"|\bwhen its Markdown tutorial is published\b"
-    r"|\b[A-Z][A-Z0-9.-]*\s*\((?:next\s+)?planned\)"
+    r"|(?:\[[^\]]+\]\([^)]+\)|\b[A-Z][A-Z0-9.-]*\b)\s*\((?:next\s+)?planned\)"
     r"|\bnext planned module\b"
     r"|\bplanned\s+(?:GEO-T\d+|tool labs?|prerequisite node)\b",
     re.IGNORECASE,

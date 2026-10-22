@@ -49,6 +49,17 @@ class CurriculumNodeAuditTests(unittest.TestCase):
             ["Z02"],
         )
 
+    def test_linked_module_called_planned_is_reported(self):
+        root = self.make_repo(
+            "**AIA-T07**",
+            {
+                "AIA-T06": "# AIA-T06: Earlier lesson\n**Next:** [AIA-T07](AIA-T07.md) (planned)",
+                "AIA-T07": "# AIA-T07: Next lesson",
+            },
+        )
+        result = audit(root)
+        self.assertEqual(result["stale_reference_count"], 1)
+
     def test_normal_planning_language_is_not_a_stale_pointer(self):
         root = self.make_repo(
             "**Z01** -> **Z02**",
