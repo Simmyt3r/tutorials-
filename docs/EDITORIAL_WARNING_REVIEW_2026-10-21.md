@@ -1,6 +1,6 @@
 # Editorial Warning Review and Resolution Register
 
-**Date:** 21 October 2026. **Status:** PARTIAL REVIEW. This document must not be represented as clearance of all nine historical warnings.
+**Updated:** 22 October 2026. **Status:** PARTIAL REVIEW. This document must not be represented as clearance of all nine historical warnings.
 
 ## 1. What "nine preliminary warnings" actually means
 
@@ -25,12 +25,13 @@ This is a targeted heading-and-explanation review only, not a full line-by-line 
 Run from checked-out repo root:
 
 ~~~sh
+python scripts/audit_curriculum_nodes.py --strict --output reports/curriculum-node-audit.json
 python scripts/review_editorial_flags.py --output reports/editorial-flags.json
-python scripts/check_tutorial_integrity.py --output reports/tutorial-integrity.json
-python scripts/build_curriculum_manifest.py --output reports/curriculum-manifest.json
+python scripts/check_tutorial_integrity.py --strict --output reports/tutorial-integrity.json
+python scripts/build_curriculum_manifest.py --strict --output reports/curriculum-manifest.json
 ~~~
 
-GitHub Actions workflow [tutorial-integrity.yml](../.github/workflows/tutorial-integrity.yml) also creates reports as uploaded artifacts when the workflow runs successfully.
+GitHub Actions workflow [tutorial-integrity.yml](../.github/workflows/tutorial-integrity.yml) creates reports as uploaded artifacts when it runs successfully. The successful [22 October run](https://github.com/Simmyt3r/tutorials-/actions/runs/39782716966) passed 21 unit tests and reported 561 tutorial files, 561 graph IDs, zero missing files, zero stale pointers, and zero structural errors/warnings. The editorial scanner separately flagged 24 current heading/prerequisite items for human triage; this is not the same as the nine historical warnings.
 
 A reviewer must: identify each current warning by ID and commit; inspect the lesson; decide **fix, intentional exception or deferred with owner**; document rationale, location and retest; then re-run report. It is wrong to rewrite the checker solely to hide a valid warning.
 
@@ -38,7 +39,7 @@ A reviewer must: identify each current warning by ID and commit; inspect the les
 
 - **Three improved written capstones:** editorial headings and examples added, not user-tested.
 - **Other historical warning IDs:** cannot be reconstructed reliably from a count alone; comparison with current reports still required.
-- **Full 561+ manuscript scan:** script now available; no claim of a clean current warning report until an actual run with captured outputs is inspected.
+- **Current structural/node scan:** successful run 39782716966 confirms 561/561 graph IDs resolve and no stale pointers remain. The heading-based editorial scan produced 24 current flags across 561 lessons; the artifact exists, but those flags still require human review.
 - **Required closure:** named reviewer signs each remaining warning decision, and high-stakes content gets specialist review.
 
 **Status:** The TODO item about nine historical warnings remains **open** pending a current full report and documented resolutions. This honesty matters more than manufacturing an immaculate dashboard.

@@ -54,7 +54,7 @@ The following 20 files each have original guided instructions, a diagram, text d
 - [x] **GEO-T03.5** — [GEO-T03.5 micro-lesson](tutorials/GEO-T03.5.md) — authored; real hardware/tool and novice assessment pending.
 - [x] **GEO-T03-G** — [GEO-T03-G micro-lesson](tutorials/GEO-T03-G.md) — authored; real hardware/tool and novice assessment pending.
 
-**Operational QA:** [Manifest generator](scripts/build_curriculum_manifest.py) · [Rights policy](docs/CONTENT_RIGHTS_AND_PRACTICE_DATA_POLICY.md) · [QA backlog](docs/QA_TASKS_2026-10-21.md) · [Editorial warning triage](docs/EDITORIAL_WARNING_REVIEW_2026-10-21.md). Older dated counts in this file are historical snapshots.
+**Operational QA:** [Curriculum-node audit](scripts/audit_curriculum_nodes.py) · [Node-audit tests](tests/test_curriculum_nodes.py) · [Manifest generator](scripts/build_curriculum_manifest.py) · [Rights policy](docs/CONTENT_RIGHTS_AND_PRACTICE_DATA_POLICY.md) · [QA backlog](docs/QA_TASKS_2026-10-21.md) · [Editorial warning triage](docs/EDITORIAL_WARNING_REVIEW_2026-10-21.md) · [Latest successful CI run](https://github.com/Simmyt3r/tutorials-/actions/runs/39782716966). Older dated counts in this file are historical snapshots.
 
 ## Publishing order and immediate action list
 
