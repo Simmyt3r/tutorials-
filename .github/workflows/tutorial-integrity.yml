@@ -10,6 +10,8 @@ on:
       - "scripts/check_tutorial_integrity.py"
       - "scripts/build_curriculum_manifest.py"
       - "scripts/review_editorial_flags.py"
+      - "scripts/audit_curriculum_nodes.py"
+      - "tests/test_curriculum_nodes.py"
       - "tests/test_tutorial_integrity.py"
       - "tests/test_curriculum_manifest.py"
       - "tests/test_micro_curriculum.py"
@@ -27,6 +29,8 @@ on:
       - "tests/test_curriculum_manifest.py"
       - "tests/test_micro_curriculum.py"
       - "scripts/review_editorial_flags.py"
+      - "scripts/audit_curriculum_nodes.py"
+      - "tests/test_curriculum_nodes.py"
       - ".github/workflows/tutorial-integrity.yml"
   workflow_dispatch:
 
@@ -43,6 +47,8 @@ jobs:
           python-version: "3.11"
       - name: Unit-test structural and prerequisite auditing
         run: python -m unittest discover -s tests -p "test_*.py" -v
+      - name: Audit graph nodes and stale lesson pointers
+        run: python scripts/audit_curriculum_nodes.py --strict --output reports/curriculum-node-audit.json
       - name: Write curriculum integrity report (strict structural gate)
         run: python scripts/check_tutorial_integrity.py --strict --output reports/tutorial-integrity.json
       - name: Build evidence-honest manifest and prerequisite graph
