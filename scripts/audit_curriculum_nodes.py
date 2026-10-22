@@ -103,6 +103,10 @@ def main() -> int:
     print("Distinct graph module IDs:", result["distinct_graph_module_ids"])
     print("Missing graph files:", result["missing_count"])
     print("Stale existing-module pointers:", result["stale_reference_count"])
+    for item in result["missing_graph_modules"]:
+        print("MISSING", item["expected_path"], "for graph ID", item["id"])
+    for item in result["stale_existing_module_references"]:
+        print("STALE", item["source"], item["line"], "references", item["existing_module_ids"], ":", item["text"])
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(
