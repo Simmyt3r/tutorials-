@@ -3,7 +3,7 @@
 **Version:** 0.3 (human skills, hardware, CS and learner-support expansion)  
 **Updated:** 2026-10-22  
 **Audience:** Complete beginners, including learners with little or no prior computer experience  
-**Status:** A living curriculum with 561 standalone Markdown lesson files under `tutorials/`, spanning foundations, DFDs, cross-cutting strands and 37 specialty tracks. An audit of the 558 distinct lesson IDs explicitly named in this graph found matching files in the current tree. This is authorship evidence only: actual software execution, accessibility, specialist review and novice classroom validation remain separate gates.
+**Status:** A living curriculum with 561 standalone Markdown lesson files under `tutorials/`, spanning foundations, DFDs, cross-cutting strands and 37 specialty tracks. An audit of the 561 distinct lesson IDs explicitly named in this graph found matching files in the current tree. This is authorship evidence only: actual software execution, accessibility, specialist review and novice classroom validation remain separate gates.
 
 > **North star:** Take a learner from "I do not know how to use this" to "I understand the wider digital world, can choose a direction, and can independently build something useful in that field."
 

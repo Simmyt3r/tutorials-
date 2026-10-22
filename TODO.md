@@ -1,6 +1,6 @@
 # TODO: Complete Markdown Tutorial Production Plan
 
-**Current authoring reconciliation (2026-10-22):** 561 standalone authored Markdown tutorials. An audit found matching files for all 558 distinct lesson IDs explicitly named in the curriculum graph. No missing lesson IDs are currently known; this does NOT mean the courses were live-tested or approved in classrooms.
+**Current authoring reconciliation (2026-10-22):** 561 standalone authored Markdown tutorials. An audit found matching files for all 561 distinct lesson IDs explicitly named in the curriculum graph. No missing lesson IDs are currently known; this does NOT mean the courses were live-tested or approved in classrooms.
 
 **Current verified manuscript inventory (22 October 2026): 561 authored Markdown tutorials.** The curriculum now includes 20 fine-grained spreadsheet, AI-assistant and QGIS lessons. Checkmarks record manuscript existence only; named-tool execution and beginner proficiency are separate reviews.
 
@@ -25,7 +25,7 @@
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
 **Generated from curriculum inventory:** 2026-10-22  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State (22 October 2026):** The current `tutorials/` tree contains 561 authored Markdown lessons. The curriculum graph's 558 distinct explicitly named lesson IDs all have matching files. This includes the foundation/gate sequences, DFDs, cross-cutting strands, 37 specialty tracks and named software-practice lessons. Some technical checks have been performed on selected examples, but per-module software-version, accessibility, specialist and novice validation remain separate. **A checklist entry is not evidence of mastery or a successful tool run.**
+**State (22 October 2026):** The current `tutorials/` tree contains 561 authored Markdown lessons. The curriculum graph's 561 distinct explicitly named lesson IDs all have matching files. This includes the foundation/gate sequences, DFDs, cross-cutting strands, 37 specialty tracks and named software-practice lessons. Some technical checks have been performed on selected examples, but per-module software-version, accessibility, specialist and novice validation remain separate. **A checklist entry is not evidence of mastery or a successful tool run.**
 
 **Authored Markdown tutorial files on main (current tree):** 561. The count includes the 20 fine-grained spreadsheet, AI-assistant and QGIS lessons. Software, novice and assistive-technology testing remain separate gates.
 
