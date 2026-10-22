@@ -1,18 +1,18 @@
 # Tutorials
 
-**Curriculum inventory (21 October 2026):** 561 authored Markdown lessons in `tutorials/`, including 20 new spreadsheet, AI assistant and QGIS micro-lessons. This counts manuscripts, not verified classroom competencies. This counts files, not classroom-tested competencies. The Web Development series (WEB01–WEB06, WEB-C, WEB-T01–WEB-T13) is authored in full.
+**Curriculum inventory (22 October 2026):** 561 authored Markdown tutorials in `tutorials/`, including 20 fine-grained spreadsheet, AI-assistant and QGIS lessons. This is a manuscript count, not evidence of classroom-tested competencies. The Web Development series (WEB01–WEB06, WEB-C, WEB-T01–WEB-T13) is authored in full.
 
 A growing collection of practical, step-by-step technical tutorials, examples, and exercises.
 
 **New infrastructure knowledge library:** [Sacred: 25 cloud-platform internals and mini-service labs](Sacred/README.md). Includes provider-inspired tutorials for hosting, DNS, Vercel, Aiven, Hugging Face, Supabase, Neon, registries, authentication, email and monitoring, plus a local Python engine and separate testing workflow. This is a local educational model, **not a production cloud service**.
 
-> **Status:** Curriculum design in progress. Five DFD lessons (DFD01–DFD05), all seven L0 modules (Z01–Z06 and ZG), the full Level 1 sequence (I01–I11 plus IG), the full Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence (E01–E13 plus EG), the full LRN, DCL and SFT strands, complete ACC, AGR, AIA, AIR, BLC, BUS, CAR, CSC, DAN and DBE specializations, and the complete DEV, DSC, EDU, FIN, GEO, GMD, GOV, GRA, UX, MED, MKT, MLE, MOB, NET, OPS, PM and QAE core specializations are authored with capstones and practical software labs; RES01 now begins Research Methods; the wider curriculum remains planned. There is not yet a runnable learning application.
+ > **Status:** The repository contains 561 authored Markdown tutorials across beginner foundations, DFDs, 37 specialization tracks, cross-cutting strands and software-practice labs. The current graph audit found files for all 558 distinct lesson IDs it explicitly names. Authoring is not the same as live software execution, technical review or novice validation; those release gates remain ongoing. There is not yet a runnable learning application.
 
 ## About this project
 
 The goal of **Tutorials** is to help learners move from understanding a concept to using it in practice. Lessons will focus on clear explanations, reproducible steps, and hands-on exercises.
 
-The curriculum is defined in a living roadmap, but lessons and applications are published separately after testing. Do not mistake a planned course or tool exercise for an available tutorial.
+The graph is the learning roadmap. A lesson is available as written material when its standalone Markdown file exists; named-tool execution and mastery are verified only when separately recorded. Do not mistake a planned node for a written tutorial, or a written tutorial for a tested course.
 
 ## Learning roadmap
 
@@ -406,7 +406,7 @@ Maintained at [Simmyt3r/tutorials-](https://github.com/Simmyt3r/tutorials-).
 
 ### Education technology and instructional design (EDU)
 
-The following 10 EDU files have been authored as Markdown lessons and practical labs. The written curriculum is **not yet validated with novice learners**; hosted software and accessibility tests remain pending. Note that UX01 remains a planned prerequisite; EDU01 points to existing F08 and ACC02 as an interim bridge.
+The following 10 EDU files have been authored as Markdown lessons and practical labs. UX01 is now authored and linked as the UX foundation; EDU01 lists F08 and ACC02 as additional foundations. The written curriculum is **not yet validated with novice learners**; hosted software and accessibility tests remain pending.
 
 - [EDU01: Learner needs and prerequisites](tutorials/EDU01.md)
 - [EDU02: Lesson sequencing and cognitive load](tutorials/EDU02.md)
@@ -419,7 +419,7 @@ The following 10 EDU files have been authored as Markdown lessons and practical 
 - [EDU-T03: H5P](tutorials/EDU-T03.md)
 - [EDU-T04: OBS Studio](tutorials/EDU-T04.md)
 
-**Next planned written sequence:** FIN01–FIN05 plus FIN-C for financial technology and digital payments.
+**Financial technology sequence now authored:** FIN01–FIN05, FIN-C and FIN-T01–FIN-T04. Provider execution, security review and classroom validation remain separate release gates.
 
 
 ### Financial technology and digital payments (FIN)
@@ -437,7 +437,7 @@ The following 10 EDU files have been authored as Markdown lessons and practical 
 - [FIN-T03: Local mock verification API with curl/Postman](tutorials/FIN-T03.md)
 - [FIN-T04: LibreOffice Calc statement reconciliation](tutorials/FIN-T04.md)
 
-**Current status:** Authored and linked. The examples have not been independently classroom-tested or provider-certified. The GEO foundational pathway is now authored, with further tool labs planned.
+**Current status:** The GEO foundations, capstone and all eight GEO tool labs are authored and linked. The examples have not been independently classroom-tested or provider-certified; live spatial datasets, licensing, accessibility and field validation remain separate release gates.
 
 
 ### GIS, remote sensing and mapping (GEO)
@@ -468,9 +468,9 @@ Fifteen authored Markdown lessons, including all seven GEO core/capstone files a
 
 **GOV software practice (2 authored files):** [GOV-T01: Penpot Service Prototype](tutorials/GOV-T01.md) · [GOV-T02: Google Forms Practice Intake](tutorials/GOV-T02.md).
 
-**Graphic design foundation:** [GRA01: Graphic Composition and Hierarchy](tutorials/GRA01.md). GRA02–GRA05/GRA-C and graphics tool labs remain planned.
+**Graphic design pathway authored:** [GRA01](tutorials/GRA01.md)–[GRA05](tutorials/GRA05.md), [GRA-C](tutorials/GRA-C.md) and [GRA-T01](tutorials/GRA-T01.md)–[GRA-T06](tutorials/GRA-T06.md). Software execution, print proof and novice review remain pending.
 
-**Repository inventory (historical batch):** 334 Markdown tutorial files under tutorials/ before the new RES/SDE/SEC batch, as of October 20, 2026, after 25 additional office, product-management, QA and research lessons. Authored content is **not equivalent to novice-tested or production-ready software**. Prerequisite bridges must be checked against the current repository: GRA03 and OPS03 are now authored, while WEB02 remains planned; SDE02 is now authored. Use the authored introductory modules as appropriate; do not claim missing prerequisite mastery.
+**Repository inventory (historical batch):** 334 Markdown tutorial files under tutorials/ before the new RES/SDE/SEC batch, as of October 20, 2026, after 25 additional office, product-management, QA and research lessons. Authored content is **not equivalent to novice-tested or production-ready software**. Prerequisite bridges have since been updated: GRA03, OPS03, WEB02 and SDE02 all have standalone files. Written prerequisites do not imply learner mastery.
 
 
 ### Graphic design, UX/UI and digital media (25 new Markdown lessons)
@@ -483,11 +483,11 @@ Fifteen authored Markdown lessons, including all seven GEO core/capstone files a
 
 **UX tool labs (4):** [UX-T01](tutorials/UX-T01.md) · [UX-T02](tutorials/UX-T02.md) · [UX-T03](tutorials/UX-T03.md) · [UX-T04](tutorials/UX-T04.md).
 
-**MED foundations begun (4):** [MED01](tutorials/MED01.md) · [MED02](tutorials/MED02.md) · [MED03](tutorials/MED03.md) · [MED04](tutorials/MED04.md). MED05 and MED-C plus media-specific labs remain planned.
+**MED pathway now authored:** [MED01](tutorials/MED01.md)–[MED05](tutorials/MED05.md), [MED-C](tutorials/MED-C.md) and [MED-T01](tutorials/MED-T01.md)–[MED-T05](tutorials/MED-T05.md). Independent recording/export and learner validation remain pending.
 
 All 25 have a Mermaid process diagram with a text alternative, a sequenced practical, changed-data independent assignment, answer key, common errors, 30-point rubric and explicit author verification status. **Authored is not classroom-tested or evidence of actual application execution.**
 
-**Next planned batch:** MED05, MED-C and MED-T01–MED-T05, followed by further specialty-track modules. All prerequisites must be checked for actually published files, not only planned roadmap nodes.
+**Follow-on status:** MED05, MED-C and MED-T01–MED-T05 were subsequently authored. Continue with further specialty-track quality review; check current files rather than relying on old roadmap notes.
 
 
 ### Media, marketing and machine-learning release: 25 new lessons
@@ -496,9 +496,9 @@ All 25 have a Mermaid process diagram with a text alternative, a sequenced pract
 
 **Digital Marketing completed (10 newly authored):** [MKT01: Audience needs](tutorials/MKT01.md) · [MKT02: Content planning](tutorials/MKT02.md) · [MKT03: Search discovery](tutorials/MKT03.md) · [MKT04: Funnel metrics](tutorials/MKT04.md) · [MKT05: Experiments and budgets](tutorials/MKT05.md) · [MKT-C: Marketing capstone](tutorials/MKT-C.md) · [MKT-T01: Canva](tutorials/MKT-T01.md) · [MKT-T02: Meta Business Suite](tutorials/MKT-T02.md) · [MKT-T03: Google Search Console](tutorials/MKT-T03.md) · [MKT-T04: Google Analytics 4](tutorials/MKT-T04.md). Uses only imaginary campaign records, explicitly distinguishes simulated metrics from published results, and does not require paid advertising.
 
-**Machine Learning core completed (8 newly authored):** [MLE01: ML basics](tutorials/MLE01.md) · [MLE02: Splits and metrics](tutorials/MLE02.md) · [MLE03: Pipelines](tutorials/MLE03.md) · [MLE04: Model types and errors](tutorials/MLE04.md) · [MLE05: Drift and deployment](tutorials/MLE05.md) · [MLE-C: ML capstone](tutorials/MLE-C.md) · [MLE-T01: scikit-learn](tutorials/MLE-T01.md) · [MLE-T02: Orange Data Mining](tutorials/MLE-T02.md). The third planned Machine Learning tool, **MLE-T03 KNIME**, remains unwritten; [MLE-T01](tutorials/MLE-T01.md) includes a scikit-learn code example with a reproducible local execution record. Orange GUI workflow was written but not independently run.
+**Machine Learning core completed (8 newly authored):** [MLE01: ML basics](tutorials/MLE01.md) · [MLE02: Splits and metrics](tutorials/MLE02.md) · [MLE03: Pipelines](tutorials/MLE03.md) · [MLE04: Model types and errors](tutorials/MLE04.md) · [MLE05: Drift and deployment](tutorials/MLE05.md) · [MLE-C: ML capstone](tutorials/MLE-C.md) · [MLE-T01: scikit-learn](tutorials/MLE-T01.md) · [MLE-T02: Orange Data Mining](tutorials/MLE-T02.md). The third Machine Learning tool, [MLE-T03 KNIME](tutorials/MLE-T03.md), has since been authored. [MLE-T01](tutorials/MLE-T01.md) includes a scikit-learn code example with a reproducible local execution record. The Orange GUI workflow was written but not independently run.
 
-**Current published Markdown inventory:** 284 files under tutorials/. The new tutorials include diagrams, accessible text alternatives, guided steps, independent tasks, model solutions, safety limits and rubrics. Markdown authorship is separate from classroom validation, third-party UI version checks, legal compliance and deployment readiness.
+**Historical inventory at this release snapshot:** 284 files under tutorials/. Later commits expanded the tree to 561 authored Markdown tutorials. Across all snapshots, Markdown authorship remains separate from classroom validation, third-party UI version checks, legal compliance and deployment readiness.
 
 **This batch is now authored:** RES02–RES05, RES-C, RES-T01–RES-T02; SDE01–SDE06, SDE-C, SDE-T01–SDE-T05; SEC01–SEC05 and SEC-C. See [TODO.md](TODO.md).
 
@@ -515,7 +515,7 @@ All 25 have a Mermaid process diagram with a text alternative, a sequenced pract
 
 **Networking software labs (5):** [NET-T01: Network diagnostics](tutorials/NET-T01.md) · [NET-T02: Wireshark](tutorials/NET-T02.md) · [NET-T03: Linux terminal](tutorials/NET-T03.md) · [NET-T04: Docker](tutorials/NET-T04.md) · [NET-T05: Health checks and logs](tutorials/NET-T05.md). Wireshark capture requires network authorization; Docker examples bind to loopback on a practice device.
 
-**Office operations begun (4):** [OPS01: Typing and correspondence](tutorials/OPS01.md) · [OPS02: Documents and PDFs](tutorials/OPS02.md) · [OPS03: Spreadsheet reconciliation](tutorials/OPS03.md) · [OPS04: Meetings and tasks](tutorials/OPS04.md). OPS05 and OPS-C, plus OPS software labs, remain planned.
+**Office operations pathway now authored:** [OPS01](tutorials/OPS01.md)–[OPS05](tutorials/OPS05.md), [OPS-C](tutorials/OPS-C.md) and [OPS-T01](tutorials/OPS-T01.md)–[OPS-T03](tutorials/OPS-T03.md). Named software execution and novice classroom validation remain pending.
 
 **Repository inventory:** 309 authored Markdown tutorials in tutorials/. Internal lesson links, diagram presence and Markdown code-fence balance were checked for these 25 new files. Actual user/device/software execution and novice classroom tests remain largely pending.
 
@@ -528,7 +528,7 @@ All 25 have a Mermaid process diagram with a text alternative, a sequenced pract
 
 **Software quality assurance (10 new):** [QAE01](tutorials/QAE01.md) · [QAE02](tutorials/QAE02.md) · [QAE03](tutorials/QAE03.md) · [QAE04](tutorials/QAE04.md) · [QAE05](tutorials/QAE05.md) · [QAE-C](tutorials/QAE-C.md) · [QAE-T01](tutorials/QAE-T01.md) · [QAE-T02](tutorials/QAE-T02.md) · [QAE-T03](tutorials/QAE-T03.md) · [QAE-T04](tutorials/QAE-T04.md). Covers manual checks, defects, pytest, Playwright, spreadsheets and GitHub Issues. Two self-contained sample pytest snippets were executed in an isolated local environment using pytest 9.0.2: 3 and 4 cases respectively, **7 total passed**. Playwright and production/browser scenarios have not been run.
 
-**Research Methods begun (1):** [RES01](tutorials/RES01.md). Later research lessons and labs remain planned.
+**Research Methods pathway now authored:** [RES01](tutorials/RES01.md)–[RES05](tutorials/RES05.md), [RES-C](tutorials/RES-C.md), [RES-T01](tutorials/RES-T01.md) and [RES-T02](tutorials/RES-T02.md). Research results in the exercises remain synthetic, not empirical.
 
 **Inventory after office/QA batch:** 334 authored Markdown tutorials under tutorials/. That prior batch passed internal Markdown link checks, Mermaid diagram presence and balanced code fences. Classroom execution, independent accessibility testing and external account/tool versions remain pending.
 
