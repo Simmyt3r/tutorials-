@@ -13,7 +13,7 @@ from pathlib import Path
 
 ANSWER = re.compile(r"^#{2,4}\s+.*(?:worked|answer|solution|model|verification|expected|guided checkpoint|checking|review questions)", re.I | re.M)
 ASSESS = re.compile(r"^#{2,4}\s+.*(?:rubric|assessment|mastery|grading|evaluation|scoring|review)", re.I | re.M)
-PREREQ = re.compile(r"^\*\*(?:Prerequisites?|Required prerequisites)\s*:\*\*", re.I | re.M)
+PREREQ = re.compile(r"^\s*\*\*(?:(?:Required\s+)?(?:Prerequisites?|Prior lessons|Prerequisite lessons))(?:\s*\([^)]*\))?\s*:\*\*", re.I | re.M)
 
 
 def inspect(root: Path) -> dict:
