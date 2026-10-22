@@ -154,7 +154,7 @@ Imagine a **fictional training centre** adopting this workflow for one small, cl
 ## 14. Recap and related modules
 
 You practised setup, a concrete tool workflow, changed-data verification and honest reporting. **Published prerequisites:** [NET05](NET05.md), [QAE-T04](QAE-T04.md).  
-**Next in reverse authoring sequence:** WEB-T03 (planned, not linked).  
+**Related next authoring-queue lesson:** [WEB-T03](WEB-T03.md). For learner progression, follow WEB01 → WEB06 before selecting tool labs.  
 **Official documentation:** https://docs.github.com/en/pull-requests/collaborating-with-pull-requests  
 **Curriculum:** [Full tutorial graph](../tutorial%20graph.md) · [Work tracker](../TODO.md)
 

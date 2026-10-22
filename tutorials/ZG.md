@@ -224,7 +224,7 @@ A score of 25 with **no successful reopening** is **not a pass**. A paper-only p
 
 | Outcome | When recorded | Next step |
 | --- | --- | --- |
-| **Demonstrated** | At least 24/30 **and** all critical conditions met | Continue to I01 (Files, Folders and Storage) **when its Markdown tutorial is published**; keep practising |
+| **Demonstrated** | At least 24/30 **and** all critical conditions met | Continue to [I01](I01.md) (Files, Folders and Storage) after the gate is passed; keep practising |
 | **Developing** | Some skills observed but score below threshold or critical step missing | Use module-specific recovery and reattempt |
 | **Conceptual readiness** | Learner explains/simulates correctly without real device observation | Arrange appropriate observed device practice |
 | **Not assessed** | No valid evidence yet, including unsuitable equipment | Provide access or schedule a supported evaluation |
@@ -261,7 +261,7 @@ flowchart TD
 | Cannot explain app versus file | [Z05](Z05.md) | Sort file/app/folder examples and locate a practice item |
 | Saves but cannot retrieve content | [Z05](Z05.md) | Save a new practice note in a known location and reopen |
 | Opens wrong app/folder and freezes | [Z06](Z06.md) | Practise observe → safe recovery → verify |
-| Cannot describe issue to helper | [Z06](Z06.md) and SFT01 (planned) | Describe intended result, observed result and one attempted check |
+| Cannot describe issue to helper | [Z06](Z06.md) and [SFT01](SFT01.md) | Describe intended result, observed result and one attempted check |
 | Understands on paper but lacks device | [Z03–Z06](Z03.md) | Arrange supervised device time; record conceptual progress separately |
 
 **A fair reattempt is not a copy of the exact marked answers.** Let the learner show the same skill using different fictional content on a comparable accessible setup.

@@ -145,7 +145,7 @@ Use labelled large-print pictures, unplugged exterior replicas, keyboard-accessi
 
 ## 12. Next and reference
 
-**Next lesson:** [IOT01](IOT01.md) (planned).  
+**Optional next pathway:** [IOT01](IOT01.md) introduces connected-device concepts; follow the IOT sequence when it fits your learning goals.  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md) · [TODO](../TODO.md).  
 **Relevant public guidance:** https://www.cisa.gov/secure-our-world.
 

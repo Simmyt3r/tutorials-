@@ -85,7 +85,7 @@ On paper or in a Markdown file, outline menu choices, write a sample teaching pr
 ## 11. Helpful references and next module
 
 **Prior lessons:** [EDU03 assessment](EDU03.md), [EDU04 accessible delivery](EDU04.md)  
-**Next:** FIN01 in the [curriculum graph](../tutorial%20graph.md) (planned, not published)  
+**Next in the EDU pathway:** [EDU-C](EDU-C.md), the micro-course capstone. Named-software and novice validation remain pending.  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)  
 **Official guidance:** [OBS quick start](https://obsproject.com/kb/quick-start-guide), [Recording guide](https://obsproject.com/kb/standard-recording-output-guide), [Formats guide](https://obsproject.com/kb/audio-video-formats-guide)
 

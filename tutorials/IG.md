@@ -824,7 +824,7 @@ The current rubric is an authored assessment specification, not yet empirical ev
 
 Passing IG opens the shared Level 2 foundation.
 
-**Next planned module:** **F01: Problems and Step-by-Step Thinking**
+**Next authored module:** [F01: Problems and Step-by-Step Thinking](F01.md).
 
 Level 2 introduces problem decomposition, logic, numeracy, data literacy, how software/internet systems work, beginner programming logic, design, user needs, AI awareness, business fundamentals, research and teamwork.
 
