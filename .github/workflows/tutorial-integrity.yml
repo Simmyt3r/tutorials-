@@ -13,6 +13,7 @@ on:
       - "scripts/audit_curriculum_nodes.py"
       - "tests/test_curriculum_nodes.py"
       - "tests/test_editorial_flags.py"
+      - "Sacred/**"
       - "tests/test_tutorial_integrity.py"
       - "tests/test_curriculum_manifest.py"
       - "tests/test_micro_curriculum.py"
@@ -33,6 +34,7 @@ on:
       - "scripts/audit_curriculum_nodes.py"
       - "tests/test_curriculum_nodes.py"
       - "tests/test_editorial_flags.py"
+      - "Sacred/**"
       - ".github/workflows/tutorial-integrity.yml"
   workflow_dispatch:
 
@@ -49,6 +51,8 @@ jobs:
           python-version: "3.11"
       - name: Unit-test structural and prerequisite auditing
         run: python -m unittest discover -s tests -p "test_*.py" -v
+      - name: Run all 25 Sacred local mini-platform labs
+        run: python Sacred/lab.py check
       - name: Audit graph nodes and stale lesson pointers
         run: python scripts/audit_curriculum_nodes.py --strict --output reports/curriculum-node-audit.json
       - name: Write curriculum integrity report (strict structural gate)

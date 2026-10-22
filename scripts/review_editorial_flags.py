@@ -18,7 +18,10 @@ PREREQ = re.compile(r"^\s*\*\*(?:(?:Required\s+)?(?:Prerequisites?|Prior lessons
 
 def inspect(root: Path) -> dict:
     flags = []
-    for lesson in sorted((root / "tutorials").glob("*.md")):
+    main_lessons = sorted((root / "tutorials").glob("*.md"))
+    sacred_lessons = sorted((root / "Sacred").glob("SAC*.md"))
+    lessons = main_lessons + sacred_lessons
+    for lesson in lessons:
         body = lesson.read_text(encoding="utf-8")
         if not ANSWER.search(body):
             flags.append({"id": lesson.stem, "path": lesson.relative_to(root).as_posix(),
@@ -35,8 +38,9 @@ def inspect(root: Path) -> dict:
                           "kind": "prerequisite-field-needs-review",
                           "review_decision": "informational",
                           "reason": "Prerequisites may be explained in another format; inspect actual learning path."})
-    return {"schema": "tutorial-editorial-flags-v1", "lesson_count": len(list((root/"tutorials").glob("*.md"))),
-            "scope": "Current heading-based screening, not historical warning count or human competency review",
+    return {"schema": "tutorial-editorial-flags-v1", "lesson_count": len(lessons),
+            "main_tutorial_count": len(main_lessons), "sacred_lesson_count": len(sacred_lessons),
+            "scope": "Current heading-based screening of main tutorials and Sacred mini-platform studies; not a human competency review",
             "flags": flags, "flag_count": len(flags)}
 
 
@@ -46,7 +50,8 @@ def main():
     p.add_argument("--output", type=Path)
     args = p.parse_args()
     result = inspect(args.root.resolve())
-    print("Editorial flags:", result["flag_count"], "across", result["lesson_count"], "lessons")
+    print("Editorial scan scope:", result["main_tutorial_count"], "main tutorials +", result["sacred_lesson_count"], "Sacred lessons =", result["lesson_count"], "documents")
+    print("Editorial flags:", result["flag_count"])
     print("Every item is a review prompt, not an automatically failed course.")
     for item in result["flags"]:
         print("FLAG", item["id"], item["kind"], ":", item["reason"])

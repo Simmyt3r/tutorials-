@@ -41,6 +41,21 @@ class EditorialFlagTests(unittest.TestCase):
         result = inspect(root)
         self.assertIn("no-explicit-model-answer-heading", [x["kind"] for x in result["flags"] if x["id"] == "Z01"])
 
+    def test_sacred_lessons_are_included_in_editorial_scan(self):
+        root = self.make_repo({
+            "Z01": "# Z01: Start\n**Prerequisites:** None\n### Worked answer\nExample\n## Assessment rubric\nScore",
+        })
+        (root / "Sacred").mkdir()
+        (root / "Sacred" / "SAC01.md").write_text(
+            "# SAC01: Mini hosting lab\n**Prerequisites:** README.md\n## Worked answer\nExample\n## Assessment rubric\nScore",
+            encoding="utf-8",
+        )
+        result = inspect(root)
+        self.assertEqual(result["main_tutorial_count"], 1)
+        self.assertEqual(result["sacred_lesson_count"], 1)
+        self.assertEqual(result["lesson_count"], 2)
+        self.assertEqual(result["flag_count"], 0)
+
     def test_worked_answer_heading_closes_answer_flag(self):
         root = self.make_repo({
             "Z01": "# Z01: Technology\n**Prerequisites:** None\n### Worked answer: sample\n## Assessment rubric\nScore",
