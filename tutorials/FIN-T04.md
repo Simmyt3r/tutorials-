@@ -125,7 +125,7 @@ Copy the synthetic inputs to paper, mark every request, event and decision clear
 ## 12. Links and author-verification record
 
 **Prerequisites:** [FIN03](FIN03.md), [I07](I07.md)  
-**Next:** [FIN-C](FIN-C.md) or the next planned GEO specialization in the [Tutorial Graph](../tutorial%20graph.md)  
+**Next:** [FIN-C](FIN-C.md) for the FIN pathway, or start the authored [GEO01](GEO01.md) foundation for a GIS pathway.  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)  
 **Official references:** [LibreOffice Calc documentation](https://documentation.libreoffice.org/en/english-documentation/calc/), [LibreOffice Help SUMIF](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060181.html)
 

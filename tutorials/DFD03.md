@@ -564,7 +564,7 @@ If the learner struggles, return to the relevant earlier lesson: [DFD01: element
 - [diagrams.net drawing editor](https://app.diagrams.net/)
 - [Mermaid flowchart syntax](https://mermaid.js.org/syntax/flowchart.html)
 
-**Next planned topics:** DFD04 (software-first diagram creation in diagrams.net), then DFD05 (Mermaid diagram authoring and maintenance in Markdown). Both remain planned until authored.
+**Next:** [DFD04](DFD04.md) for diagrams.net, then [DFD05](DFD05.md) for Mermaid diagrams in Markdown. Both written tutorials exist; rendering and novice usability checks remain pending.
 
 ---
 
