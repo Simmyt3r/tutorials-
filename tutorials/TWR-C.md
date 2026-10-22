@@ -138,7 +138,7 @@ Use printable large-text instructions, diagram prose, plain-text filenames and o
 
 ## 12. Next and official documentation
 
-**Next:** [TWR-T01](TWR-T01.md) (next planned)  
+**Optional next practical:** [TWR-T01](TWR-T01.md), a Markdown-editor tool lab.  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md) · [TODO](../TODO.md)  
 **Reference:** https://www.w3.org/WAI/tutorials/
 

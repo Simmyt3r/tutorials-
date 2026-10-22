@@ -108,7 +108,7 @@ Provide numbered text rather than an image-only guide; describe all diagrams and
 ## 12. Follow-up and official documentation
 
 **Prerequisites:** [GEO03](GEO03.md), [GEO01](GEO01.md)  
-**Next:** [GEO-C](GEO-C.md), then planned GEO-T04–GEO-T08 tool labs in the [Tutorial Graph](../tutorial%20graph.md)  
+**Next:** [GEO-C](GEO-C.md), then the authored [GEO-T04](GEO-T04.md)–[GEO-T08](GEO-T08.md) tool labs in the [Tutorial Graph](../tutorial%20graph.md). Live GIS, imagery and coordinate validation remain pending.  
 **Curriculum:** [Tutorial Graph](../tutorial%20graph.md)  
 **Official reading:** [QGIS official user manual](https://documentation.qgis.org/3.44/en/docs/user_manual/), [QGIS print layout](https://documentation.qgis.org/3.44/en/docs/user_manual/print_layout/overview_layout.html)
 

@@ -149,7 +149,7 @@ Provide printed source records, larger text, time for reading, spoken/paper inst
 ## 13. References and progression
 
 **Official product guidance:** https://support.google.com/notebooklm/answer/16246230?hl=en  
-**Next:** [AIA-T07](AIA-T07.md) (planned)  
+**Next tool lesson:** [AIA-T07](AIA-T07.md) (authored; account access and live AI-service testing remain pending).  
 **Learning graph:** [Tutorial Graph](../tutorial%20graph.md) · [TODO](../TODO.md).
 
 **Authoring boundary:** A step-by-step lesson has been written, but no real prompt was submitted on the student's behalf and no third-party model answer is represented as observed.

@@ -136,7 +136,7 @@ Use large print, keyboard-friendly editing, accessible text-based diagram descri
 ## References and progression
 
 Official starting resource: https://www.who.int/teams/digital-health-and-innovation.  
-Next: [HWS01](HWS01.md) (next planned).  
+**Optional next tool lab:** [HLT-T01](HLT-T01.md) introduces FHIR JSON checks with synthetic records.  
 [Curriculum](../tutorial%20graph.md) · [Production TODO](../TODO.md)
 
 **Quality gate:** Draft has instructional content and worked checks; live learner study, actual EHR testing and vendor-UI verification have **not** been conducted here.
