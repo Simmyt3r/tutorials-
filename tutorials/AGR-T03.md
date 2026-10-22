@@ -137,7 +137,7 @@ Provide large-font screenshots only when permitted and necessary, short instruct
 ## 12. Reference, next lesson and verification boundary
 
 **Official documentation:** https://teachablemachine.withgoogle.com/  
-**Next:** [AIA-T01](AIA-T01.md) (planned)  
+**Optional related pathway:** [AIA-T01](AIA-T01.md), the AI-assistant literacy sequence. Its written lessons exist; live service operation and novice review remain pending.  
 **Curriculum:** [Tutorial graph](../tutorial%20graph.md) and [TODO](../TODO.md).
 
 **Release note:** Written teaching material exists; no third-party account, device or actual accessibility/field/AI model tool was operated or certified here.
