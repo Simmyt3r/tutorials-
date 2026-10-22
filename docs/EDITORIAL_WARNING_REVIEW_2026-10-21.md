@@ -31,7 +31,7 @@ python scripts/check_tutorial_integrity.py --strict --output reports/tutorial-in
 python scripts/build_curriculum_manifest.py --strict --output reports/curriculum-manifest.json
 ~~~
 
-GitHub Actions workflow [tutorial-integrity.yml](../.github/workflows/tutorial-integrity.yml) creates reports as uploaded artifacts when it runs successfully. The successful [22 October run](https://github.com/Simmyt3r/tutorials-/actions/runs/39782716966) passed 21 unit tests and reported 561 tutorial files, 561 graph IDs, zero missing files, zero stale pointers, and zero structural errors/warnings. The editorial scanner separately flagged 24 current heading/prerequisite items for human triage; this is not the same as the nine historical warnings.
+GitHub Actions workflow [tutorial-integrity.yml](../.github/workflows/tutorial-integrity.yml) creates reports as uploaded artifacts when it runs successfully. The successful [22 October run](https://github.com/Simmyt3r/tutorials-/actions/runs/39783330486) passed 25 unit tests and reported 561 tutorial files, 561 graph IDs, zero missing files, zero stale pointers, zero structural errors/warnings and zero current editorial flags. The historical nine warnings remain a separate unresolved reconciliation because their original IDs/report were not preserved.
 
 A reviewer must: identify each current warning by ID and commit; inspect the lesson; decide **fix, intentional exception or deferred with owner**; document rationale, location and retest; then re-run report. It is wrong to rewrite the checker solely to hide a valid warning.
 
@@ -39,7 +39,7 @@ A reviewer must: identify each current warning by ID and commit; inspect the les
 
 - **Three improved written capstones:** editorial headings and examples added, not user-tested.
 - **Other historical warning IDs:** cannot be reconstructed reliably from a count alone; comparison with current reports still required.
-- **Current structural/node scan:** successful run 39782716966 confirms 561/561 graph IDs resolve and no stale pointers remain. The heading-based editorial scan produced 24 current flags across 561 lessons; the artifact exists, but those flags still require human review.
+- **Current structural/node scan:** successful run 39783330486 confirms 561/561 graph IDs resolve, no stale pointers remain, and the current heading-based editorial scan has zero flags after the recognized label variants and two targeted lesson edits. This still does not certify accuracy or classroom readiness.
 - **Required closure:** named reviewer signs each remaining warning decision, and high-stakes content gets specialist review.
 
-**Status:** The TODO item about nine historical warnings remains **open** pending a current full report and documented resolutions. This honesty matters more than manufacturing an immaculate dashboard.
+**Status:** The current automated editorial scan is clean, but the TODO item about nine historical warnings remains **open** because its original module IDs and report cannot be reconstructed from the count alone. Do not equate a clean current scan with proof that those historical findings were individually closed.
