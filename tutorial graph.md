@@ -270,7 +270,7 @@ All specializations start after **FG + EG**. The "extra prerequisite" column is 
 
 **Authored new pathway:** [MOB01](tutorials/MOB01.md) → [MOB02](tutorials/MOB02.md) → [MOB03](tutorials/MOB03.md) → [MOB04](tutorials/MOB04.md) → [MOB05](tutorials/MOB05.md) → [MOB-C](tutorials/MOB-C.md).
 
-**Authored tool labs:** [MOB-T01: Chrome DevTools PWA](tutorials/MOB-T01.md) · [MOB-T02: Capacitor](tutorials/MOB-T02.md) · [MOB-T03: Android Studio](tutorials/MOB-T03.md). Original roadmap bridge WEB02/SDE02 remains planned; introductory E09/UX modules serve as interim foundations, not equivalent evidence of missing module completion. Device and signing tests pending.
+**Authored tool labs:** [MOB-T01: Chrome DevTools PWA](tutorials/MOB-T01.md) · [MOB-T02: Capacitor](tutorials/MOB-T02.md) · [MOB-T03: Android Studio](tutorials/MOB-T03.md). The original bridge lessons [WEB02](tutorials/WEB02.md) and [SDE02](tutorials/SDE02.md) now have standalone files; their presence does not prove mastery. Device and signing tests pending.
 
 
 ### DAN: Data analysis and business intelligence
@@ -1207,23 +1207,18 @@ Before adding a node, check: prerequisite path from Z01; target learner; one eve
 
 **Lesson publishing sequence:** planned → drafting → novice review → technical review → published → periodically revalidated. The original per-module status meanings in Section 10 still apply.
 
-### Curriculum coverage dashboard (planning, not completion)
+### Current curriculum coverage dashboard · 22 October 2026
 
-| Scope | Planned design in v0.2 | Publication reality |
+| Scope | Authored Markdown status | Validation boundary |
 | --- | --- | --- |
-| Shared beginning | Z, I, F, E levels and gates | Unpublished |
-| Original specialties | 18 named specializations with capstones | Unpublished |
-| Newly included specialties (v0.2) | 16 named specializations with capstones | Unpublished |
-| Additional specialties (v0.3) | 3 tracks: HWS, CSC and SFT | Unpublished |
-| Cross-cutting foundations (v0.3) | LRN, DCL and SFT practical skills across levels | Unpublished |
-| Total specialization choices | **37 tracks**, with bridges and independent final projects | Unpublished |
-| App-specific practice | Individual software tutorial IDs across beginner, software, data, creative, business, AI and advanced tool areas | Unpublished |
-| Minimum per-tool depth | T.1–T.6 plus practical gate where appropriate | Templates/plans only |
-| Data-flow diagrams | Overall and Level 1 DFD below | Diagram specification in this file |
+| Shared foundation L0–L3 | 46 modules/gates represented by files | Device proficiency and novice review not implied |
+| Data-flow diagrams | DFD01–DFD05 (5 files) | Rendering and independent diagram practice still require review |
+| Specialty core/capstones | 37 tracks represented in the 561-file inventory | Per-track technical, accessibility and classroom validation remain separate |
+| Named tool-practice IDs | 206 unique graph IDs; matching tutorial files exist | Live account access, vendor UI and successful tool execution not implied |
+| Fine-grained sublessons | 20 files across ICT-T10, AIA-T01 and GEO-T03 sequences/gates | This is not a promise of six sub-files for every tool |
+| Total standalone tutorial files | 561 in the current inventory | File count is not a quality score or course completion |
 
-**Careful counting:** v0.3 expands the catalogue from **183 to 206 unique named software-practice tutorial IDs** (12 SFT, 6 HWS and 5 CSC additions); all 206 now have matching files. The 20 fine-grained sublesson files currently cover spreadsheets (ICT-T10), AI assistant literacy (AIA-T01) and QGIS (GEO-T03). The T.1–T.6 pattern is a depth guide, not a requirement to create six separate files for every tool. Use the [manifest generator](scripts/build_curriculum_manifest.py) and [tree snapshot](curriculum/manifest_snapshot_2026-10-21.json); technical and novice validation remains separate.
-
-**Original writing waves:** ICT labs, F/E samplers, AIA-T01 and ICT-T10 micro-sequences, and specialty capstones are now represented by written files. The current priority is content correctness, prerequisite accuracy, actual tool/version checks, accessibility and novice review. Do not infer validation from coverage.
+The old v0.2 table below is superseded by this file-based view. Use the [manifest generator](scripts/build_curriculum_manifest.py), [dated inventory snapshot](curriculum/manifest_snapshot_2026-10-21.json) and [QA register](docs/QA_TASKS_2026-10-21.md). The snapshot is historical; run the generator at the current checkout for a fresh report.
 
 ### Authoring template for every new node
 
