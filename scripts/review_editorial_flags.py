@@ -48,6 +48,8 @@ def main():
     result = inspect(args.root.resolve())
     print("Editorial flags:", result["flag_count"], "across", result["lesson_count"], "lessons")
     print("Every item is a review prompt, not an automatically failed course.")
+    for item in result["flags"]:
+        print("FLAG", item["id"], item["kind"], ":", item["reason"])
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
