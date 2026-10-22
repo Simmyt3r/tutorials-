@@ -1,8 +1,8 @@
 # TODO: Complete Markdown Tutorial Production Plan
 
-**Current authoring reconciliation (2026-10-21):** 561 standalone authored Markdown lessons, 0 new first-time ICT files plus 0 existing tool lesson files previously unchecked in this tracker. Missing lesson IDs still unchecked: none. This inventory does NOT mean the courses were live-tested or approved in classrooms.
+**Current authoring reconciliation (2026-10-22):** 561 standalone authored Markdown tutorials. An audit found matching files for all 558 distinct lesson IDs explicitly named in the curriculum graph. No missing lesson IDs are currently known; this does NOT mean the courses were live-tested or approved in classrooms.
 
-**Current verified manuscript inventory (21 October 2026): 561 authored Markdown tutorials.** This continuation authored 25 new lessons in DevOps, Data Science, Health Informatics, Hardware Support and foundational ICT (including 6 Android micro-lessons). Checkmarks record manuscript existence only; named-tool execution and beginner proficiency are separate reviews. Parallel ICT lessons already present were retained.
+**Current verified manuscript inventory (22 October 2026): 561 authored Markdown tutorials.** The curriculum now includes 20 fine-grained spreadsheet, AI-assistant and QGIS lessons. Checkmarks record manuscript existence only; named-tool execution and beginner proficiency are separate reviews. Parallel ICT lessons already present were retained.
 
 **Latest reverse-order ICT software lab batch, 20 October 2026:** ICT-T08, ICT-T07, ICT-T06, ICT-T05, ICT-T04 authored and linked; **516** standalone Markdown tutorials at this commit. Next content batch: ICT-T03→ICT-T01 then HWS-T06→HWS-T05, subject to current repository state. Real device, account and novice verification NOT RUN.
 
@@ -21,11 +21,11 @@
 **Inventory update (2026-10-21):** 561 actual `.md` tutorial files in `tutorials/` at latest index. Includes 20 micro-lessons and independent gates. Old figures in dated history are snapshots.
 
 **Source of truth:** [Tutorial Graph v0.3](tutorial%20graph.md)  
-**Generated from curriculum inventory:** 2026-10-16  
+**Generated from curriculum inventory:** 2026-10-22  
 **Repository policy:** Every **actual tutorial is a standalone .md file** under tutorials/, with stable ID, title, prerequisites, diagrams, worked examples, exercises, answer key and a mastery check. Supporting reusable assets may live in assets/; they are not replacements for Markdown lessons.  
-**State:** The curriculum lists planned modules and software lessons. DFD01–DFD05, all seven L0 modules (Z01–Z06 plus ZG), the complete Level 1 sequence (I01–I11 plus IG), the complete Level 2 sequence (F01–F12 plus FG), the complete Level 3 sequence, complete LRN and DCL strands, the complete SFT strand (SFT01–SFT30 plus SFT-G1–G3 and SFT-C), the complete ACC, AGR and AIA specializations, the complete AIR specialization, the complete BLC specialization (BLC01–BLC05 plus BLC-C), the complete BUS specialization (BUS01–BUS06 plus BUS-C), the complete CAR specialization (CAR01–CAR05 plus CAR-C), the complete CSC specialization (CSC01–CSC07 plus CSC-C), the complete DAN specialization (DAN01–DAN06 plus DAN-C), the complete DBE specialization (DBE01–DBE05 plus DBE-C), and the complete DEV, DSC and EDU core specializations (plus EDU-T01–EDU-T04 labs) are authored Markdown lessons. Their independent classroom/novice validation remains outstanding; the authoring template is also available. **A checklist entry is not evidence of a published tutorial.**
+**State (22 October 2026):** The current `tutorials/` tree contains 561 authored Markdown lessons. The curriculum graph's 558 distinct explicitly named lesson IDs all have matching files. This includes the foundation/gate sequences, DFDs, cross-cutting strands, 37 specialty tracks and named software-practice lessons. Some technical checks have been performed on selected examples, but per-module software-version, accessibility, specialist and novice validation remain separate. **A checklist entry is not evidence of mastery or a successful tool run.**
 
-**Authored Markdown tutorial files on main (current batch):** 561; 25 new top-down lessons and six ICT-T01 micro-gates have been added, while concurrent files are preserved. Software/novice/assistive testing is pending.
+**Authored Markdown tutorial files on main (current tree):** 561. The count includes the 20 fine-grained spreadsheet, AI-assistant and QGIS lessons. Software, novice and assistive-technology testing remain separate gates.
 
 ## New micro-skills, completed as manuscripts (21 October 2026)
 
@@ -338,7 +338,7 @@ Learning strategies, citizenship and soft skills accompany technical practice fr
 - [x] **EDU04** — [Accessible Learning Delivery and Ethical Analytics](tutorials/EDU04.md) — written lesson authored; live beginner and practical testing still pending.
 - [x] **EDU05** — [Beginner Pilots, Observations and Revision Logs](tutorials/EDU05.md) — written lesson authored; live beginner and practical testing still pending.
 
-**Prerequisite note:** UX01 is planned but not authored; F08 and ACC02 form an interim bridge. Never treat a curriculum-only node as a published lesson.
+**Prerequisite note:** [UX01](tutorials/UX01.md) is authored and available as the UX foundation; F08 and ACC02 are additional foundations. A written prerequisite does not prove learner mastery.
 
 ### FIN: Financial technology and digital payments
 
@@ -907,18 +907,19 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 - [x] Update [README](README.md) and [curriculum graph](tutorial%20graph.md) with 20 new micro-lesson links and status as of 21 October 2026. Keep updating with future changes.
 - [ ] Repeat content and software-tool checks whenever a platform/version changes.
 
-## Inventory summary (planned work, not completed content)
+## Current manuscript inventory and validation boundary · 22 October 2026
 
-| Workstream | Checklist entries | Published now |
-| --- | ---: | ---: |
-| Absolute-zero ICT, technology foundation and exploration | 46 | 46 |
-| Cross-cutting learning, literacy and soft-skills modules | 52 | 52 |
-| Specialty conceptual modules and capstones (excluding SFT modules listed above) | 225 | 65 |
-| Named hands-on software tool tutorials | 206 | 0 |
-| DFD series | 5 | 5 |
-| **Total specialties represented** | **37 tracks** | Not equivalent to published lessons |
+| Inventory measure | Current count | What this means |
+| --- | ---: | --- |
+| Standalone Markdown lessons under `tutorials/` | 561 | Files exist; quality and validation vary by module |
+| Distinct lesson IDs explicitly named in the graph | 558 | All matched to current tutorial files in the graph/file audit |
+| Named software-practice IDs in the graph | 206 | Written files exist; live tool/version validation is not implied |
+| Fine-grained sublessons | 20 | Spreadsheet, AI-assistant and QGIS sequences/gates are separate files |
+| Shared L0–L3 modules and gates | 46 | Written; device and novice validation remain separate |
+| DFD lessons | 5 | Written; render checks and independent diagram practice remain separate |
+| Specialization tracks | 37 | Track coverage is represented; per-track quality review remains necessary |
 
-**Important:** These are named curriculum items and counts of planned deliverables, not a substitute for reviewing each .md file. Sublesson expansions, missing intermediary prerequisites and additional vendor alternatives will increase the total. Some modules appear in multiple educational contexts but should have just one canonical ID and one authored lesson.
+**Important:** These are manuscript and graph-coverage counts, not a substitute for reviewing each lesson. The repository does not treat file existence as a software run, a learner pass, legal approval or a course credential. Re-run the structural, prerequisite and stale-reference audits after curriculum changes.
 
 
 ### Research, software engineering and cybersecurity: 25 authored lessons (2026-10-20)
@@ -929,7 +930,7 @@ SFT01–SFT30, SFT-G1–G3 and SFT-C are already tracked under **Parallel learne
 
 **Cybersecurity fundamentals (6):** [SEC01](tutorials/SEC01.md) · [SEC02](tutorials/SEC02.md) · [SEC03](tutorials/SEC03.md) · [SEC04](tutorials/SEC04.md) · [SEC05](tutorials/SEC05.md) · [SEC-C](tutorials/SEC-C.md).
 
-These files contain real exercises, numeric/code examples, accessible Mermaid diagrams, independent assessment and worked checking guides. They are **written tutorials**, not evidence of successful tool operation, ethical approval or novice mastery. Next: SEC-T01–SEC-T04; then Technical Writing (TWR).
+These files contain written exercises, numeric/code examples, accessible Mermaid diagrams, independent assessment and worked checking guides. They are **written tutorials**, not evidence of successful tool operation, ethical approval or novice mastery. SEC-T01–SEC-T04 and the TWR track have since been authored; actual security/tool execution and novice validation remain separate release gates.
 
 
 ### Top-to-bottom continuation: 27 new Markdown lessons (2026-10-20)
