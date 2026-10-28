@@ -7,8 +7,8 @@
 **Estimated time:** 5–7 hours  
 **Primary tool:** Python 3 interpreter or a plain text editor  
 **Cost / account / platform:** Free Python; desktop preferred; on phone use paper tracing or a trusted classroom interpreter  
-**Content status:** Authored Markdown, NOT independently learner-validated or tool-version verified.  
-**Last software test:** Not yet tested for this lesson; report local versions and observed outcomes separately.  
+**Content status:** Authored manuscript with scoped local checks described below; independent learner validation pending.  
+**Verification scope:** See the targeted verification record; record learner/device execution separately.  
 
 ## 1. Start with a familiar problem
 
@@ -18,14 +18,19 @@ Programs are precise instructions. When a function returns the wrong total, insp
 
 ## 2. Learning outcomes
 
-By the end, you should be able to (1) explain the process in everyday language, (2) perform the guided sequence on **fictional** data, (3) check the expected result and spot one misleading conclusion or failure, and (4) independently transfer the skill to another scenario.
+By the end, you should be able to:
+
+1. Implement a function with explicit parameter/type contracts.
+2. Reject booleans, fractional counts and invalid argument types.
+3. Trace arithmetic and distinguish return values from printed output.
+4. Build and test an independent late-fee function.
 
 **Prerequisite check:** If a term is unfamiliar, revisit [SDE01](SDE01.md), [F07](F07.md). An ID names an authored lesson, not a claim that every learner has mastered it.
 
 ## 3. Diagram and plain-text explanation
 
 ~~~mermaid
-flowchart LR
+flowchart TD
   A["Describe a calculation"]
   B["Define parameters"]
   C["Validate input"]
@@ -94,13 +99,14 @@ def quote(copies: int, bound: bool) -> int:
         raise ValueError('bound must be True or False')
     return copies * 40 + (300 if bound else 0)
 
-assert quote(3, True) == 420
-assert quote(3, False) == 120
-assert quote(0, False) == 0
-print(quote(3, True))
+if __name__ == '__main__':
+    assert quote(3, True) == 420
+    assert quote(3, False) == 120
+    assert quote(0, False) == 0
+    print(quote(3, True))
 ~~~
 
-Run code only in a local, personally owned or explicitly approved practice environment. The expected outputs below are reasoned checks; no runtime execution is claimed in this lesson.
+Run code only in a local, personally owned or explicitly approved practice environment. Expected outputs are predictions. See the scoped verification record for author checks; record your own execution separately.
 
 
 ## 7. Worked result and checks
@@ -117,7 +123,26 @@ Make a separate library late-fee function where days 0–3 cost ₦0, each addit
 
 ## 9. Model answer or checking guide
 
-days=4 -> ₦25; days=7 -> ₦100; days 0 and 3 -> ₦0; days=-1 -> ValueError.
+### Complete independent late-fee function
+
+Save in late_fee.py. Input is a non-negative integer count of days; booleans and strings are rejected rather than silently converted.
+
+~~~python
+def late_fee(days):
+    if type(days) is not int or days < 0:
+        raise ValueError("days must be a nonnegative integer")
+    return max(0, days - 3) * 25
+
+if __name__ == '__main__':
+    for days in (0, 3, 4, 7):
+        print(days, late_fee(days))
+~~~
+
+**Expected lines:** 0 0; 3 0; 4 25; 7 100. The grace period is subtracted before multiplication.
+
+**Trace for day 4:** days-3=1; max(0,1)=1; fee=25. A mistaken days*25 would charge during the grace period. Test -1, 1.5, True and "4" as invalid.
+
+**Import behavior:** Put demonstration prints/assertions under an if __name__ == '__main__' guard when using printing.py as a module in SDE04. Importing quote should define the function without unexpectedly printing a demo result. A return value can be checked by a test; print only sends text to the console.
 
 **Extension:** Teach this topic to a classmate using a new non-sensitive example. Ask them to identify one edge case and one limitation. Record the feedback rather than changing the evidence retrospectively.
 
@@ -129,11 +154,11 @@ Common traps: Mixing strings with integers; forgetting return; indent errors; ac
 
 ## 11. Knowledge check and answers
 
-1. **Why begin with a clear outcome?** It lets you detect whether the exercise actually worked.
-2. **Why separate sample evidence from real evidence?** Fictional data cannot support claims about people or an actual deployed system.
-3. **How should an unperformed software action be recorded?** As **NOT RUN**, not PASS.
-4. **What makes a claim reproducible?** Inputs, assumptions, steps, environment and expected checks are available.
-5. **What must a good conclusion contain?** The specific result, correct scope, at least one limitation and an appropriately cautious claim.
+1. **Why use type(copies) is int here?** The contract rejects booleans and other numeric types; bool is an int subclass.
+2. **Does a type annotation validate inputs automatically?** No; the explicit checks enforce this function's contract.
+3. **Return versus print?** Return supplies a value to the caller; print emits console text.
+4. **What is late_fee(4)?** 25: only one day exceeds the three-day grace period.
+5. **Why guard demonstration calls with __name__?** So importing the function for tests does not execute the demonstration.
 
 ## 12. Mastery rubric (30 points)
 
@@ -155,11 +180,15 @@ Offer a readable printed version, keyboard navigation or assisted input as neede
 
 **Safety boundary:** No external network or user data required; avoid executing unknown downloaded scripts.
 
+### Targeted verification — 28 October 2026
+
+Python 3.12.14 executed ten quote input/contract cases; the independent late-fee cases also passed in the supplied unittest project. Importing printing.py no longer prints its demonstration.
+
 ## 14. References and next step
 
-- **Next in this writing batch:** [SDE03](SDE03.md)
+- **Next learning step:** [SDE03](SDE03.md)
 - **Curriculum map:** [Tutorial Graph](../tutorial%20graph.md)
 - **Repository checklist:** [TODO](../TODO.md)
 - **Official resource for independent verification:** https://docs.python.org/3/tutorial/
 
-**Publication note:** This authored lesson is supplied for internal teaching review; it is not evidence that external tools, APIs, users or real-world research have been tested.
+**Publication note:** Verification covers only the recorded examples and environment. It does not establish independent novice success, deployed-service behavior or a real-world security review.
