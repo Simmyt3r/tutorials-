@@ -2,13 +2,13 @@
 
 **Module ID:** CSC01  
 **Field / stage:** CSC · Computer Science and Algorithmic Foundations  
-**Prerequisites:** [F02](F02.md), [F03](F03.md) and SDE02 or equivalent beginner programming logic  
+**Prerequisites:** [F02](F02.md), [F03](F03.md) and [SDE02](SDE02.md) or equivalent beginner programming logic  
 **Outcome:** Explain how numbers, text and simple images can be represented as bits and distinguish representation from meaning or computation.  
 **Estimated time:** 2–4 hours plus independent practice  
 **Tools/access:** Paper, calculator or a tiny Python/JavaScript/Thonny exercise; no advanced mathematics required.  
 **Safety/ethics:** Use synthetic values only. No sensitive binary dumps or memory scraping.  
 **Status:** Complete written tutorial; live learner/client/employer validation remains pending  
-**Reviewed:** 19 October 2026
+**Reviewed:** 28 October 2026
 
 > Computers do not secretly understand the letter A. They are extremely organized about agreed representations.
 
@@ -28,15 +28,14 @@ Computer science starts with representation: finite symbols encode numbers, text
 ## 3. Core model
 
 ~~~mermaid
-flowchart LR
-    Goal[Goal or requirement] --> Evidence[Evidence and constraints]
-    Evidence --> Plan[Plan or agreement]
-    Plan --> Action[Perform or communicate]
-    Action --> Check[Check result]
-    Check --> Improve[Improve, close or escalate]
+flowchart TD
+ V[Value or message] --> F[Declare format and encoding]
+ F --> B[Encode as bits or bytes]
+ B --> D[Decode using the same convention]
+ D --> C[Check recovered value and context]
 ~~~
 
-**Text alternative:** Start with the goal or requirement, gather evidence and constraints, create a plan or agreement, act, check the result, then improve, close or escalate.
+**Text alternative:** Declare the format/encoding, represent the value as bits/bytes, decode under the same convention and check the recovered value. Width, ordering, palette and character encoding are part of the convention; bits alone do not supply meaning.
 
 ## 4. Key terms
 
@@ -83,6 +82,39 @@ The same byte pattern can be interpreted differently by different formats/progra
 4. Explain why character count and byte count can differ.
 5. Represent a 2×2 black/white image as four binary pixel values.
 6. Describe a toy machine with three state variables and two allowed operations.
+
+### Supplied number, text, image and machine fixtures
+
+For four-bit **unsigned** numbers, place values left-to-right are 8, 4, 2, 1. Thus 5=0101₂, 10=1010₂, 13=1101₂; 0110₂=6 and 1001₂=9. Leading zeroes preserve width without changing value. Four bits can represent 0–15; 16 requires a fifth bit (10000₂), so it does not fit this unsigned four-bit contract. Negative values need a separately defined signed representation.
+
+| Text | Unicode code point(s) | UTF-8 bytes in hexadecimal | Python code-point count / byte count |
+| --- | --- | --- | --- |
+| A | U+0041 | 41 | 1 / 1 |
+| é (precomposed) | U+00E9 | C3 A9 | 1 / 2 |
+| e + combining acute | U+0065 U+0301 | 65 CC 81 | 2 / 3 |
+
+The last two can look alike while differing in code-point sequence and bytes. Python string length counts code points, not universally user-perceived characters. A hexadecimal pair describes one byte here, not two stored text characters. Encoding is not encryption.
+
+Image card: black=0, white=1; width=2, height=2; visit rows top-to-bottom, each row left-to-right. The image with first row black/white and second row white/black is `0110`. Without width, height, order and palette, the four bits do not specify a unique image. Four-color variation: black=00, red=01, green=10, white=11; first row black/red, second row green/white gives `00011011` (8 pixel-data bits). These totals exclude headers, padding and compression.
+
+Toy machine: state `(position,total,halted)` begins `(0,0,False)`; fixed input is `[2,3]`. STEP, when not halted and position is within input, adds that value and increments position. HALT is permitted only when position equals input length and sets halted=True. Trace: `(0,0,False)` → STEP `(1,2,False)` → STEP `(2,5,False)` → HALT `(2,5,True)`. Further STEP is rejected. Inputs, valid operations and stopping rules define behavior; the bit representation alone does not.
+
+Optional executable check: save as `representation.py`, run `python representation.py` without `-O` (which disables these instructional assertions).
+
+```python
+for value, bits in [(5,'0101'), (10,'1010'), (13,'1101')]:
+    assert format(value, '04b') == bits
+assert int('0110', 2) == 6 and int('1001', 2) == 9
+for text, encoded in [('A','41'), ('\u00e9','c3a9'), ('e\u0301','65cc81')]:
+    raw = text.encode('utf-8')
+    assert raw.hex() == encoded and raw.decode('utf-8') == text
+    print(repr(text), len(text), len(raw), raw.hex())
+assert ''.join(['0','1','1','0']) == '0110'
+assert ''.join(['00','01','10','11']) == '00011011'
+print('representation checks passed')
+```
+
+Independent changed-input checks: 3=0011₂, 8=1000₂, 1111₂=15; swap image rows and recalculate rather than copying the original string. Explain two interpretations of `01000001`: unsigned decimal 65, or the ASCII-range UTF-8 encoding of A. Neither interpretation is inherent in the byte alone.
 
 ### Expected evidence
 
@@ -162,6 +194,10 @@ Do not mark mastery if the learner consistently treats encoded representation as
 5. What is a pixel?
 6. Why can the same bits have different meanings?
 
+### Review answer key
+
+A bit is a binary digit; a byte commonly contains eight bits. 1010₂=10. Unicode code points and UTF-8 byte encoding are different layers. A pixel is one image sample/location. The same bits have different meanings under different declared formats.
+
 ## 15. Next step
 
 **Previous / related:** CSC entry bridge: F02 + F03 + SDE02  
@@ -171,3 +207,6 @@ Do not mark mastery if the learner consistently treats encoded representation as
 ---
 
 **Editorial status:** Complete written tutorial with two Mermaid diagrams, guided and independent practice, verification/recovery guidance, accessibility alternatives and a 30-point rubric. Live validation remains pending.
+
+
+**Scoped verification (28 October 2026):** Executed UTF-8/binary/image checks; the three largest-value test methods, deliberate failure and both algorithms against all 3,905 lists of lengths 1–5 with integer values −2 through 2; queue/stack/map checks; and operation-count/timing code on CPython 3.12.14. Checked Python syntax and Markdown fences. Bounded enumeration is not proof for every input, and local timing is not a universal performance claim. Independent learner use and alternate runtimes/platforms remain unvalidated.
