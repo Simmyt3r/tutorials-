@@ -7,8 +7,8 @@
 **Estimated time:** 4–6 hours  
 **Primary tool:** Pencil or local device's built-in info views  
 **Cost / account / platform:** Free; any shared device requires owner permission  
-**Content status:** Authored Markdown, NOT independently learner-validated or tool-version verified.  
-**Last software test:** Not yet tested for this lesson; report local versions and observed outcomes separately.  
+**Content status:** Written lesson with scoped local exercise checks; independent learner and deployed-system validation pending.  
+**Last software test:** 28 October 2026, selected offline Python fixtures; see scoped verification record. No real-system or independent learner test claimed.  
 
 ## 1. Start with a familiar problem
 
@@ -25,7 +25,7 @@ By the end, you should be able to (1) explain the process in everyday language, 
 ## 3. Diagram and plain-text explanation
 
 ~~~mermaid
-flowchart LR
+flowchart TD
   A["Identify system components"]
   B["Draw network boundary"]
   C["Trace a request"]
@@ -85,6 +85,32 @@ When a tool or account is unavailable, first complete the table-and-diagram alte
 
 
 
+### Supplied classroom system and trust-boundary worksheet
+
+Use these invented assets; no network discovery is required. The worksheet authorizes analysis of the supplied records only. Inspecting any actual device requires separate owner authorization.
+
+| Asset | Owner | Data / purpose | Intended exposure |
+| --- | --- | --- | --- |
+| LAP-A, LAP-B, LAP-C | classroom learners | synthetic homework, browser | outbound web; no inbound sharing needed |
+| ROUTER-LAB | lab facilitator | Wi-Fi settings and DNS forwarding | local administration by facilitator only |
+| PORTAL-DEMO | fictional service team | public login page, private dummy notes | HTTPS frontend; app enforces sessions/ownership |
+| DB-DEMO | fictional data owner | dummy accounts and notes | app identity only; no direct browser access |
+| BACKUP-DEMO | fictional recovery owner | recoverable dummy records | restricted recovery process, separate storage |
+
+Trace: browser asks its configured resolver for the portal address, establishes HTTPS to the service, submits a login request, then sends an issued session on subsequent requests. Server code authenticates the session and authorizes each requested object before querying the database. A real deployment may use more components; this is the declared simplified model. DNS resolves names; HTTPS protects transport to the authenticated endpoint; neither proves the application is honest or correctly authorized.
+
+Mark four boundaries: (1) browser-controlled input to server validation, (2) learner to privileged administration, (3) app to database credentials, and (4) live records to backup/recovery access. A router boundary does not imply every device behind it is trusted.
+
+| Supplied observation | Risk / control | What remains unknown |
+| --- | --- | --- |
+| LAP-B has an unreviewed browser extension | page-data disclosure; review permissions and remove only with approval | actual extension behavior |
+| LAP-C has file sharing enabled without a stated need | unnecessary access path; review local permissions/firewall | reachability and shared content |
+| PORTAL-DEMO accepts note IDs from browsers | cross-user disclosure if owner checks are absent; enforce server ownership | whether deployed code enforces it |
+| DB-DEMO has no restore record | availability risk; isolated restore and row checks | backup usability |
+| ROUTER-LAB update status is not recorded | unsupported patch assumptions; inventory and trusted update review | actual vendor/version/advisory applicability |
+
+Expected deliverable: seven asset rows, four labelled boundaries, five exposure/control pairs and explicit unknowns. None of these fictional observations proves a vulnerability on a real device. Failure cards: all websites fail on one laptop but work elsewhere → inspect that authorized client's connection/configuration first; portal returns application errors while other sites work → service owner reviews app/dependency evidence. These are hypotheses, not definitive diagnoses. A listening port alone does not establish exploitation or even unwanted exposure.
+
 ## 7. Worked result and checks
 
 Example: unsafe browser extension may read page content. A control is to audit installed extensions and limit permissions on an authorized device.
@@ -111,11 +137,11 @@ Common traps: Assuming HTTPS means website content is safe; treating every open 
 
 ## 11. Knowledge check and answers
 
-1. **Why begin with a clear outcome?** It lets you detect whether the exercise actually worked.
-2. **Why separate sample evidence from real evidence?** Fictional data cannot support claims about people or an actual deployed system.
-3. **How should an unperformed software action be recorded?** As **NOT RUN**, not PASS.
-4. **What makes a claim reproducible?** Inputs, assumptions, steps, environment and expected checks are available.
-5. **What must a good conclusion contain?** The specific result, correct scope, at least one limitation and an appropriately cautious claim.
+1. **What is a trust boundary?** A point where access or input assumptions change, such as browser to backend.
+2. **Does HTTPS prove a site is safe?** No; transport protection does not establish safe application behavior.
+3. **Does a listening port prove a vulnerability?** No; assess intended service, reachability, configuration and authorization.
+4. **How do client and server failures differ?** They affect different components and require evidence from the appropriate owner.
+5. **What should an uninspected setting be labelled?** Unknown/NOT INSPECTED, with the required authorized check.
 
 ## 12. Mastery rubric (30 points)
 
@@ -145,3 +171,7 @@ Offer a readable printed version, keyboard navigation or assisted input as neede
 - **Official resource for independent verification:** https://www.cisa.gov/cybersecurity
 
 **Publication note:** This authored lesson is supplied for internal teaching review; it is not evidence that external tools, APIs, users or real-world research have been tested.
+
+
+
+**Scoped verification (28 October 2026):** Executed the eight SEC04 unit tests, a deliberately failing expected result and the reverse-owner variation; executed SEC05 exact-content/hash file recovery and a changed-backup failure; checked SEC03 event counts and its 40-second/61-second alert-window variants. Checked Python syntax and Markdown fences. These are synthetic local exercises. Network controls, actual patching, login/session/CSRF integration, deployed role enforcement, browser rendering and independent learner use remain unverified.
