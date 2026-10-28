@@ -2,14 +2,14 @@
 
 **Module ID:** DAN-C  
 **Field:** DAN · Data Analysis and Business Intelligence  
-**Prerequisites:** DAN01–DAN06. DAN04–DAN06 remain required before this capstone can be taken.  
+**Prerequisites:** DAN01–DAN06. Complete and demonstrate the outcomes of all six lessons before attempting this assessment.  
 **Assessment type:** Reproducible analysis package + decision brief  
 **Estimated time:** 6–12 hours  
 **Outcome:** Answer a defined decision question using a documented dataset, reproducible cleaning, descriptive analysis, SQL or relational querying where relevant, honest visualizations and actionable recommendations with limitations  
 **Tools:** Spreadsheet plus SQL/database or another approved reproducible analysis route  
 **Safety/ethics:** Use open, synthetic or authorized data. Minimize personal information and never invent missing values or causal conclusions.  
-**Status:** Complete written capstone specification; DAN04–DAN06 and live learner/stakeholder validation remain pending prerequisites  
-**Reviewed:** 19 October 2026
+**Status:** Complete written capstone specification; Written prerequisite lessons are available; live learner/stakeholder validation remains pending  
+**Reviewed:** 28 October 2026
 
 > The capstone is not 'make a dashboard.' The dashboard is evidence packaging. The actual job is answering a defensible question.
 
@@ -23,6 +23,18 @@ Examples:
 - Which support issue categories are growing fastest relative to request volume?
 
 State the intended decision-maker and what action the analysis may inform.
+
+## 1a. Self-contained starting pack and acceptance checks
+
+For an offline route, use the four invented service-week records in [DAN03](DAN03.md), its cohort definitions and the reproducible numeric route in [DAN06](DAN06.md). Question: which service should receive a complaint-process review, and what completion pattern warrants follow-up? The source is synthetic practice data, not evidence about actual campus services. It has no personal identifiers. Preserve the exact raw file and record its hash.
+
+This clean four-row starting pack is intentionally small. To demonstrate cleaning skills, make a separately labelled synthetic raw variant with (1) one exact duplicate row and (2) one blank completed value. Retain a sidecar correction note giving the original completed value and why it is authoritative **for this invented exercise only**. Deduplicate by service-week; log and repair the blank only from that note. Never apply the expected totals as a reason to invent a repair. The variant has five rows; the corrected clean table has four. If no trustworthy correction exists, retain the unknown and mark the relevant completion result unavailable.
+
+Acceptance checks after the documented correction: 360 requests, 312 completed, 17 complaint-bearing requests; overall completion 86.67%, complaint rate 4.72%; service request totals 300 and 60; weekly completion rates 88.33% and 85.83%. Use the three chart specifications in DAN03 and retain source tables. Investigate the contradiction between complaint counts (Print higher) and rates (Scan higher). Demonstrate one changed-input failure using DAN06's duplicate check; copying a successful output is insufficient reproduction evidence.
+
+For this flat aggregate dataset SQL is optional: explain why it adds no necessary relationship evidence. A relational extension can instead use [DAN05](DAN05.md), but keep its separate order dataset and totals clearly labelled. Do not join unrelated service aggregates to order rows to make the project appear relational. A more advanced independent route should replace the starting pack with at least 20 documented synthetic or authorized records, declare new expected checks and recalculate every conclusion; do not claim those records are observed when invented.
+
+Minimum decision brief: three findings supported by numbers, a plausible alternative explanation for each major interpretation, two actions with a risk and next metric, and explicit scope limitations. Have a peer follow the README without verbal hints. Record whether that handoff occurred; editorial checks cannot substitute for learner/stakeholder validation. The original 100-point rubric and all critical conditions below still apply; a copied reference program alone does not pass the capstone.
 
 ## 2. Data documentation
 
@@ -40,7 +52,7 @@ Required:
 ## 3. Reproducible workflow
 
 ~~~mermaid
-flowchart LR
+flowchart TD
     Q[Decision question] --> Raw[Preserved raw data]
     Raw --> Clean[Documented cleaning]
     Clean --> Explore[Summaries and checks]
@@ -153,3 +165,6 @@ Do not pass if the learner:
 ---
 
 **Editorial status:** Complete written DAN capstone specification with question-first analysis, reproducible cleaning, verification, honest visualization, decision recommendations and a 100-point rubric. Live learner/stakeholder validation remains pending.
+
+
+**Verification record (28 October 2026):** Local checks reproduced the supplied attendance/café totals, queue statistics, all six SQLite query results and the two wrong-grain examples. The DAN06 Python route reproduced its summary on repeated runs, preserved input and rejected a duplicate service-week. Markdown fences were checked. These checks do not establish spreadsheet application behavior, chart accessibility or successful independent learner/stakeholder use; those remain pending.

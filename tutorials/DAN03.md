@@ -8,7 +8,7 @@
 **Tools/access:** Spreadsheet charting or paper chart mock-up; optional dashboard tool.  
 **Safety/ethics:** Use synthetic/authorized data. Do not manipulate axes, categories or color to exaggerate findings.  
 **Status:** Complete written tutorial; live learner validation remains pending  
-**Reviewed:** 19 October 2026
+**Reviewed:** 28 October 2026
 
 > A dashboard with twelve charts and no decision is just a cockpit built for nobody in particular.
 
@@ -28,7 +28,7 @@ Visual analysis should help a specific audience notice patterns and make decisio
 ## 3. Core model
 
 ~~~mermaid
-flowchart LR
+flowchart TD
     Q[Question or requirement] --> D[Data or design evidence]
     D --> M[Method]
     M --> O[Output]
@@ -86,6 +86,24 @@ State observation, interpretation and limitation separately; association is not 
 7. Use text labels as well as color.
 8. Write three findings and one limitation.
 9. Arrange only the useful indicators in a one-page dashboard.
+
+### Supplied service dashboard data and answer checks
+
+This invented aggregate fixture has one row per service-week. Requests are new requests received that week; completed counts refer only to that same request cohort, measured after seven days. Complaints count requests with at least one complaint, once per request. This definition makes each rate bounded by 100%; it is not a count of complaint messages or completions from older backlog.
+
+```csv
+week,service,requests,completed,complaints
+2026-10-05,Print,100,90,5
+2026-10-05,Scan,20,16,2
+2026-10-12,Print,200,170,8
+2026-10-12,Scan,40,36,2
+```
+
+Audience: service manager. Decision: which service needs a process review before increasing capacity? For a bar chart, sum requests by service: Print=300, Scan=60. Use a zero baseline, service labels and units. For a time chart, use weekly dates in order and a 0–100% completion axis: overall week 1 is 106/120=88.33%, week 2 is 206/240=85.83%. Calculate pooled rates from sums; the unweighted average of service percentages answers a different question.
+
+For complaint bars use Print=13/300=4.33%, Scan=4/60=6.67%, with denominator labels. Print has more complaints in count, while Scan has the higher rate. Across both weeks completion is 312/360=86.67%, complaints 17/360=4.72%. Keep these source tables alongside the charts and use text labels so color is not required to read them.
+
+Model findings: demand doubled between the two weeks; pooled completion fell by 2.50 percentage points; Scan's complaint rate exceeds Print's despite fewer complaints. A process review is reasonable, but these four aggregate rows cannot show whether demand caused the completion change or why customers complained. Repeat by drawing the completion chart with an 85–89% scale, then explain the exaggerated impression and restore a clearly labelled full percentage scale. Two weeks do not establish a long-term trend.
 
 ### Expected evidence
 
@@ -166,6 +184,10 @@ Do not mark mastery if the learner knowingly manipulates a chart to mislead, hid
 5. Why avoid color-only meaning?
 6. What makes a dashboard decision-focused?
 
+### Review answer key
+
+Bars compare categories; lines show ordered time. A denominator is the population or exposure behind a rate. A truncated bar baseline can exaggerate magnitude differences. Text labels make meaning available without color perception. A decision-focused dashboard connects a specific audience and question to a few relevant measures.
+
 ## 15. Next step
 
 **Previous / related:** [DAN02: Spreadsheet Formulas, Cleaning, Filtering and Pivots](DAN02.md)  
@@ -175,3 +197,6 @@ Do not mark mastery if the learner knowingly manipulates a chart to mislead, hid
 ---
 
 **Editorial status:** Complete written tutorial with two Mermaid diagrams, guided and independent practice, verification/recovery guidance, accessibility alternatives and a 30-point rubric. Live learner validation remains pending.
+
+
+**Verification record (28 October 2026):** Local checks reproduced the supplied attendance/café totals, queue statistics, all six SQLite query results and the two wrong-grain examples. The DAN06 Python route reproduced its summary on repeated runs, preserved input and rejected a duplicate service-week. Markdown fences were checked. These checks do not establish spreadsheet application behavior, chart accessibility or successful independent learner/stakeholder use; those remain pending.

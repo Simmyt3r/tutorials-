@@ -8,7 +8,7 @@
 **Tools/access:** Paper, spreadsheet or simple table; synthetic dataset supplied in the lesson.  
 **Safety/ethics:** Use synthetic or properly authorized data. Minimize personal data and never infer sensitive traits without a legitimate, ethical basis.  
 **Status:** Complete written tutorial; live learner validation remains pending  
-**Reviewed:** 19 October 2026
+**Reviewed:** 28 October 2026
 
 > Analysis usually goes wrong before the chart. Someone asked a vague question, collected the wrong fields and then expected arithmetic to perform a rescue operation.
 
@@ -28,7 +28,7 @@ Useful analysis starts with a decision question, not a dashboard. Data collectio
 ## 3. Core model
 
 ~~~mermaid
-flowchart LR
+flowchart TD
     Q[Question or requirement] --> D[Data or design evidence]
     D --> M[Method]
     M --> O[Output]
@@ -85,6 +85,32 @@ Collect the least data needed, protect identities and consider who is missing fr
 6. Create rules for missing attended status and duplicate learner-session rows.
 7. Identify one sampling/coverage bias.
 8. Write what the data cannot establish causally.
+
+### Supplied attendance fixture and decision contract
+
+All records below are invented. Save as `attendance.csv`; one row represents one learner-session, keyed by `(learner_id,session_id)`. Dates use year-month-day. `scheduled=1` means invited; blank `attended` means unknown, not absent. IDs are synthetic labels, not anonymization guidance for real student records.
+
+```csv
+learner_id,session_id,date,scheduled,attended,notice_channel
+L01,S01,2026-10-05,1,1,SMS
+L02,S01,2026-10-05,1,0,SMS
+L03,S01,2026-10-05,1,,Email
+L01,S02,2026-10-12,1,1,SMS
+L02,S02,2026-10-12,1,1,Email
+L03,S02,2026-10-12,1,0,Email
+L03,S02,2026-10-12,1,0,Email
+```
+
+Decision-maker: training coordinator. Question: which of these two sessions warrants an attendance follow-up? This fixture covers two sessions, so narrow the four-week question in step 2 to these dates. Channel is optional exploratory context; it does not establish a cause. All other columns define identity, scope or attendance status.
+
+Rules: require nonblank keys, valid dates and scheduled/attended values in `{0,1}` (attended may be blank). Keep raw bytes. Collapse the final exact duplicate once and log its source line; conflicting duplicate statuses must be quarantined for clarification rather than arbitrarily choosing a winner. After deduplication there are six invitations, three confirmed attendances, two confirmed absences and one unknown.
+
+| Session | Invited | Attended | Confirmed absent | Unknown | Absence among known statuses |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| S01 | 3 | 1 | 1 | 1 | 1/2 = 50% |
+| S02 | 3 | 2 | 1 | 0 | 1/3 = 33.33% |
+
+S01's confirmed-absence share of all invitations is 1/3; its true absence share could be 1/3–2/3 depending on the unknown. Do not rank sessions confidently using different missingness. First resolve the unknown status. A pilot collection plan would record status consistently after each session, restrict access, set a deletion date and explain the purpose to participants. This small invited group excludes people never invited and cannot establish why anyone missed a session.
 
 ### Expected evidence
 
@@ -166,6 +192,10 @@ Do not mark mastery if the learner fabricates missing data, treats missing as ze
 5. What is bias?
 6. Why start with the decision question?
 
+### Review answer key
+
+One row is the unit of observation (here, a learner-session). Variable definitions make records comparable. Missing means unknown, not zero. A duplicate repeats the same defined observation; conflicting repeats require investigation. Bias systematically distorts coverage or measurement. The decision question determines which data is needed.
+
 ## 15. Next step
 
 **Previous / related:** [E03: Data Analysis Sampler](E03.md)  
@@ -175,3 +205,6 @@ Do not mark mastery if the learner fabricates missing data, treats missing as ze
 ---
 
 **Editorial status:** Complete written tutorial with two Mermaid diagrams, guided and independent practice, verification/recovery guidance, accessibility alternatives and a 30-point rubric. Live learner validation remains pending.
+
+
+**Verification record (28 October 2026):** Local checks reproduced the supplied attendance/café totals, queue statistics, all six SQLite query results and the two wrong-grain examples. The DAN06 Python route reproduced its summary on repeated runs, preserved input and rejected a duplicate service-week. Markdown fences were checked. These checks do not establish spreadsheet application behavior, chart accessibility or successful independent learner/stakeholder use; those remain pending.

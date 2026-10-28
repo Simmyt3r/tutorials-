@@ -8,7 +8,7 @@
 **Tools/access:** Any spreadsheet program or paper/table simulation; formulas shown generically.  
 **Safety/ethics:** Use synthetic data. Preserve the raw copy and do not overwrite evidence silently.  
 **Status:** Complete written tutorial; live learner validation remains pending  
-**Reviewed:** 19 October 2026
+**Reviewed:** 28 October 2026
 
 > Cleaning data by manually changing cells until the totals look reasonable is not a method. It is an origin story for future confusion.
 
@@ -28,7 +28,7 @@ Spreadsheet analysis becomes reliable when raw data is preserved, cleaning decis
 ## 3. Core model
 
 ~~~mermaid
-flowchart LR
+flowchart TD
     Q[Question or requirement] --> D[Data or design evidence]
     D --> M[Method]
     M --> O[Output]
@@ -87,6 +87,39 @@ Pivots answer grouped questions quickly, but should be checked against known sim
 8. Create a pivot-style summary of Amount by Service.
 9. Manually verify one category total.
 10. Write every transformation in a change log.
+
+### Supplied café input and cleaning rules
+
+Save this invented table as `cafe.csv`. Import IDs as text and numeric fields as numbers; preserve a raw copy. The grain is one order line, `line_id` is the key, price is naira per unit, and `amount` is line revenue before costs. Repeated order IDs can legitimately have several lines.
+
+```csv
+line_id,order_id,service,quantity,unit_price
+L01,A01,Print,2,100
+L02,A02,print,1,100
+L03,A03, SCAN ,3,50
+L04,A04,Bind,1,300
+L05,A05,PRINT,4,100
+L06,A06,Scan,2,50
+L07,A07,Bind,,300
+L08,A08,Print,0,100
+L09,A09,Scan,1,50
+L10,A10,Bind,2,300
+L11,A11,Print,1,100
+L12,A12,Scan,4,50
+```
+
+Trim and title-case service; allow only Print, Scan, Bind. Require unique nonblank line IDs, integer quantity greater than zero and nonnegative numeric price. L07 has unknown quantity; L08 has invalid zero quantity under this contract. Retain both in the quality log and exclude them from revenue summaries. Do not guess repairs. Ten valid rows remain.
+
+In a working sheet with columns A:E matching the CSV, put normalized service in F2 as `=PROPER(TRIM(C2))`. After checking types, put valid-row Amount in G2 as `=D2*E2`; fill down **only valid rows**, leaving excluded rows blank and adding a reason column. Use a separate valid-only table for pivots so exclusions are explicit. Locale settings may use semicolons instead of commas in multi-argument formulas.
+
+| Service | Valid lines | Units | Amount (₦) |
+| --- | ---: | ---: | ---: |
+| Print | 4 | 8 | 800 |
+| Scan | 4 | 10 | 500 |
+| Bind | 2 | 3 | 900 |
+| Total | 10 | 21 | 2200 |
+
+Filter the valid table to Print: four rows, eight units, ₦800. Independently add 200+100+400+100. A second pivot summarizes units by service. Clearing filters must restore ten rows; ordinary `SUM` may include hidden rows, so label full-table and filtered totals separately. For an absolute-reference exercise put a hypothetical 10% discount in J1, then use `=G2*(1-$J$1)` on valid lines: total ₦1980. This is a scenario, not a change to actual revenue. Spot-check L01=200, L06=100 and L12=200 before accepting either pivot.
 
 ### Expected evidence
 
@@ -167,6 +200,10 @@ Do not mark mastery if missing values are fabricated, raw evidence is destroyed,
 5. Why keep a change log?
 6. Why verify a pivot total manually?
 
+### Review answer key
+
+Raw data allows audit and recovery. A relative reference changes when copied. Filtering changes visibility, not the stored records. A pivot groups and summarizes chosen values. The change log explains transformations and reasons. Manual totals detect wrong ranges, exclusions or aggregation choices.
+
 ## 15. Next step
 
 **Previous / related:** [DAN01: Good Questions, Data Collection, Quality and Ethics](DAN01.md)  
@@ -176,3 +213,6 @@ Do not mark mastery if missing values are fabricated, raw evidence is destroyed,
 ---
 
 **Editorial status:** Complete written tutorial with two Mermaid diagrams, guided and independent practice, verification/recovery guidance, accessibility alternatives and a 30-point rubric. Live learner validation remains pending.
+
+
+**Verification record (28 October 2026):** Local checks reproduced the supplied attendance/café totals, queue statistics, all six SQLite query results and the two wrong-grain examples. The DAN06 Python route reproduced its summary on repeated runs, preserved input and rejected a duplicate service-week. Markdown fences were checked. These checks do not establish spreadsheet application behavior, chart accessibility or successful independent learner/stakeholder use; those remain pending.
