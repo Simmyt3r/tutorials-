@@ -7,8 +7,8 @@
 **Estimated time:** 3–4 hours with independent practice  
 **Access:** Free local commands when tools are installed; a computer is recommended; paper alternative below. Provider download may require internet.  
 **Safety:** Use authorized, disposable local labs, synthetic data, no production credentials, no unauthorized availability tests.  
-**Status:** Authored Markdown lesson; technical and novice-lab review pending  
-**Last tested:** Not yet independently executed with learners, platform-specific behavior must be verified in a supervised lab.
+**Status:** Written lesson with scoped local verification; container, platform and novice review pending  
+**Last tested:** 28 October 2026, selected local Git/Python/HTTP/SQLite routes; see verification record. No independent learner or container execution claimed.
 
 ## 1. What you will learn
 
@@ -74,6 +74,25 @@ If the SLO is **99.9% per 30-day, 43,200-minute window**, a *time-based* availab
 5. Draft a five-part incident note: detection time, scope, mitigation, verification, next actions.
 6. For a stateful service, outline encrypted backup storage, retention, access restrictions and a **non-production restore test** with a verifiable record.
 
+### Supplied alert windows and incident card
+
+These invented five-minute windows count valid submission attempts, with every retry counted as a separate attempt. Treat missing telemetry as unknown, not zero failures. An illustrative lab rule alerts when failures exceed 1% in **two consecutive complete windows**, each with at least 100 attempts; alert immediately to the monitoring owner when a window is missing. This is a teaching threshold, not a production paging recommendation.
+
+```csv
+window,successes,failures
+09:00,198,2
+09:05,190,10
+09:10,180,20
+09:15,,
+09:20,199,1
+```
+
+Answer: 09:00 is exactly 1% failure and does not breach the strict `>1%` rule; 09:05 is 5%; 09:10 is 10%, so the second consecutive breach triggers at the end of that window (09:15). The 09:15 window is unknown, resets this consecutive-window evaluation and raises a telemetry investigation. At the end of 09:20's window the rate is 0.5%; one good window alone is not full incident closure. Known windows contain 800 attempts and 33 failures: observed success is 767/800=95.875%. Do not call this the full 25-minute service SLI because one window is missing. At a 99% request-success target the known-window allowance is eight failures and observed excess is 25; this is separate from any time-based budget.
+
+Incident worksheet (all times fictional): detection=09:15; scope=submission failures, read-only browsing not yet checked; owner=lab operator; evidence=two complete breached windows; immediate action=stop candidate rollout and compare release/configuration; mitigation=restore known-good artifact if compatible; verification=smoke test, submission result and data checks, then the predeclared observation window; follow-up=repair telemetry and investigate dependency errors. Record each item as observed, inferred or unknown in a live drill. Three sample log lines above do not prove the 10,000-request aggregate.
+
+For response-time practice use sorted synthetic milliseconds `10,20,30,40,50,60,70,80,90,100`. With the declared nearest-rank method p95 uses position `ceil(0.95*10)=10`, so p95=100 ms. Other interpolation conventions can differ: name the method and sample size. For restoration evidence execute the isolated SQLite drill in [DEV05](DEV05.md); log timestamps, integrity result and expected recovered rows. The static-site restart alone supplies no stateful recovery evidence.
+
 ## 7. Independent task
 
 Use this invented series of valid requests: successes = 198, failures = 2. Calculate the success rate and allowed failures for a 99% request-success SLO over that sample. Write the alert/response steps and a minimal safe log format.
@@ -133,4 +152,8 @@ All calculations and incident notes can be completed on paper; state clearly tha
 - [Docker official documentation](https://docs.docker.com/)
 - [Python standard library](https://docs.python.org/3/library/)
 
-**Author verification:** Markdown authored; classroom novice testing, tool-version review, and actual lab-run evidence remain open.
+**Author verification:** See the scoped verification record below. Independent novice/platform validation remains pending.
+
+
+
+**Verification record (28 October 2026):** Executed local Git tagging, placeholder ignore checks and heading-change revert; five strict calculator tests plus a deliberately failing assertion; ZIP rebuild equality, unpacked tests and dirty-source build refusal; loopback HTTP A/B markers, wrong-marker and stopped-server failures; and the isolated SQLite integrity/row/compatibility restore drill. Checked supplied metric arithmetic, Python syntax and Markdown fences. Docker is unavailable in the verification environment: image build/run, container networking, hosted Actions execution, independent novice use and cross-platform behavior remain unverified. The local HTTP route is not container evidence.
