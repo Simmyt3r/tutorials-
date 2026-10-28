@@ -7,8 +7,8 @@
 **Estimated time:** 5–7 hours  
 **Primary tool:** Paper threat cases plus local synthetic code  
 **Cost / account / platform:** Free offline exercise; no scanning or testing real third-party sites  
-**Content status:** Authored Markdown, NOT independently learner-validated or tool-version verified.  
-**Last software test:** Not yet tested for this lesson; report local versions and observed outcomes separately.  
+**Content status:** Written lesson with scoped local exercise checks; independent learner and deployed-system validation pending.  
+**Last software test:** 28 October 2026, selected offline Python fixtures; see scoped verification record. No real-system or independent learner test claimed.  
 
 ## 1. Start with a familiar problem
 
@@ -25,7 +25,7 @@ By the end, you should be able to (1) explain the process in everyday language, 
 ## 3. Diagram and plain-text explanation
 
 ~~~mermaid
-flowchart LR
+flowchart TD
   A["Model sensitive operation"]
   B["Find trust boundary"]
   C["Select secure default"]
@@ -85,6 +85,92 @@ When a tool or account is unavailable, first complete the table-and-diagram alte
 
 
 
+### Executable offline ownership and output-handling exercise
+
+Create `portal.py` below in an empty local practice directory. It opens no network port and uses only invented in-memory records. `current_user` represents an identity already verified by trusted server-side session middleware; a real handler must never fill it from a submitted owner/user field. This function exercise does **not** implement login, sessions, cookies, CSRF, throttling or a complete web server.
+
+```python
+import html
+import sqlite3
+
+def fixture():
+    db = sqlite3.connect(':memory:')
+    db.execute('CREATE TABLE notes(id TEXT PRIMARY KEY, owner TEXT NOT NULL, body TEXT NOT NULL)')
+    db.executemany('INSERT INTO notes VALUES (?,?,?)',
+                   [('N01', 'learner-a', 'A note'), ('N02', 'learner-b', 'B note')])
+    db.commit()
+    return db
+
+def read_note(db, current_user, note_id):
+    if current_user is None:
+        return 401, 'authentication required'
+    if not isinstance(current_user, str) or current_user not in {'learner-a', 'learner-b'}:
+        return 403, 'forbidden'
+    if not isinstance(note_id, str) or not (1 <= len(note_id) <= 20):
+        return 400, 'invalid note ID'
+    row = db.execute('SELECT body FROM notes WHERE id=? AND owner=?',
+                     (note_id, current_user)).fetchone()
+    if row is None:
+        return 404, 'not found'
+    return 200, row[0]
+
+def render_comment(text):
+    if not isinstance(text, str) or not (1 <= len(text.strip()) <= 200):
+        raise ValueError('comment must contain 1 to 200 nonblank characters')
+    return '<p>' + html.escape(text.strip(), quote=True) + '</p>'
+```
+
+Create `test_portal.py` and run `python -m unittest -v`. No external packages or account are needed.
+
+```python
+import unittest
+from portal import fixture, read_note, render_comment
+
+class PortalTests(unittest.TestCase):
+    def setUp(self):
+        self.db = fixture()
+        self.addCleanup(self.db.close)
+
+    def test_own_note(self):
+        self.assertEqual(read_note(self.db, 'learner-a', 'N01'), (200, 'A note'))
+
+    def test_cross_owner_and_missing_are_indistinguishable(self):
+        denied = read_note(self.db, 'learner-a', 'N02')
+        self.assertEqual(denied, (404, 'not found'))
+        self.assertEqual(denied, read_note(self.db, 'learner-a', 'N99'))
+
+    def test_no_session(self):
+        self.assertEqual(read_note(self.db, None, 'N01')[0], 401)
+
+    def test_unknown_identity(self):
+        self.assertEqual(read_note(self.db, 'admin', 'N01')[0], 403)
+
+    def test_invalid_identifier(self):
+        for value in (None, 7, '', 'N' * 21):
+            with self.subTest(value=value):
+                self.assertEqual(read_note(self.db, 'learner-a', value)[0], 400)
+
+    def test_quote_is_literal_data(self):
+        self.assertEqual(read_note(self.db, 'learner-a', "O'Brien"), (404, 'not found'))
+        self.assertEqual(self.db.execute('SELECT COUNT(*) FROM notes').fetchone()[0], 2)
+
+    def test_html_text_encoding(self):
+        self.assertEqual(render_comment(' <b>hello</b> & bye '),
+                         '<p>&lt;b&gt;hello&lt;/b&gt; &amp; bye</p>')
+
+    def test_blank_and_large_comment(self):
+        for value in ('   ', 'x' * 201, None):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                render_comment(value)
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+Expected: eight tests pass. Deliberately change the own-note expected text to `wrong` and confirm failure, then restore it. The harmless apostrophe tests literal value binding; it is not a complete injection assessment. Missing and foreign-owned resources share status/body here; timing and other side channels are not tested. HTML escaping is correct for this HTML text-content context, not a universal JavaScript/URL/CSS sanitizer. Duplicate state-changing requests, persistence, HTTP transport, sessions and CSRF remain separate design/test work.
+
+Add a ninth independent test: learner B can read N02 but cannot read N01. Then write three **planned** integration checks: a forged submitted user field cannot replace session identity; a state-changing request without valid CSRF protection is rejected under the application's policy; expired/revoked sessions cannot read notes. Mark these NOT RUN until an actual approved HTTP application implements them. See [Python SQLite parameter binding](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries) and [OWASP authorization guidance](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html).
+
 ## 7. Worked result and checks
 
 An illustrative safe read query filters by both resource ID and authorized user ID. Unknown/mismatched ownership returns an indistinguishable denial without leaking another record's contents.
@@ -111,11 +197,11 @@ Common traps: Frontend-only authorization; trusting user-submitted owner ID; sto
 
 ## 11. Knowledge check and answers
 
-1. **Why begin with a clear outcome?** It lets you detect whether the exercise actually worked.
-2. **Why separate sample evidence from real evidence?** Fictional data cannot support claims about people or an actual deployed system.
-3. **How should an unperformed software action be recorded?** As **NOT RUN**, not PASS.
-4. **What makes a claim reproducible?** Inputs, assumptions, steps, environment and expected checks are available.
-5. **What must a good conclusion contain?** The specific result, correct scope, at least one limitation and an appropriately cautious claim.
+1. **Authentication versus authorization?** Establishing identity versus deciding permitted actions/objects.
+2. **Why filter by note ID and owner?** Knowing an identifier alone must not grant another user's data.
+3. **What do SQL placeholders protect here?** They bind values as data rather than constructing SQL from them.
+4. **Does HTML escaping solve CSRF?** No; output encoding and authenticated state-change protection address different risks.
+5. **What do these eight tests prove?** The stated local function behaviors, not deployed HTTP/session security.
 
 ## 12. Mastery rubric (30 points)
 
@@ -145,3 +231,7 @@ Offer a readable printed version, keyboard navigation or assisted input as neede
 - **Official resource for independent verification:** https://owasp.org/www-project-top-ten/
 
 **Publication note:** This authored lesson is supplied for internal teaching review; it is not evidence that external tools, APIs, users or real-world research have been tested.
+
+
+
+**Scoped verification (28 October 2026):** Executed the eight SEC04 unit tests, a deliberately failing expected result and the reverse-owner variation; executed SEC05 exact-content/hash file recovery and a changed-backup failure; checked SEC03 event counts and its 40-second/61-second alert-window variants. Checked Python syntax and Markdown fences. These are synthetic local exercises. Network controls, actual patching, login/session/CSRF integration, deployed role enforcement, browser rendering and independent learner use remain unverified.

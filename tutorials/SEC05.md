@@ -7,8 +7,8 @@
 **Estimated time:** 5–7 hours  
 **Primary tool:** Paper incident form and fictional timeline  
 **Cost / account / platform:** Free, offline; no incident-response changes on real assets without assignment  
-**Content status:** Authored Markdown, NOT independently learner-validated or tool-version verified.  
-**Last software test:** Not yet tested for this lesson; report local versions and observed outcomes separately.  
+**Content status:** Written lesson with scoped local exercise checks; independent learner and deployed-system validation pending.  
+**Last software test:** 28 October 2026, selected offline Python fixtures; see scoped verification record. No real-system or independent learner test claimed.  
 
 ## 1. Start with a familiar problem
 
@@ -25,7 +25,7 @@ By the end, you should be able to (1) explain the process in everyday language, 
 ## 3. Diagram and plain-text explanation
 
 ~~~mermaid
-flowchart LR
+flowchart TD
   A["Notice signal"]
   B["Check authorization and urgency"]
   C["Preserve relevant records"]
@@ -85,6 +85,55 @@ When a tool or account is unavailable, first complete the table-and-diagram alte
 
 
 
+### Supplied incident packet and checking guide
+
+Case IR-LAB-01 is entirely fictional. Source A (UTC event log): 09:00 five failed sign-ins to demo-17; 09:10 an authenticated session for demo-17 requested export EX01; 09:11 export job marked complete with 12 synthetic records. Source B (instructor note, UTC): noticed alert at 09:20, did not authorize an export personally. Source C (change calendar): routine training exports may occur, but no matching approval is yet located. Preserve each source separately with who supplied it and when; absence from this partial calendar is not proof that approval never existed.
+
+| Ticket field | Model entry |
+| --- | --- |
+| Detection / first known event | 09:20 / 09:00 UTC, fictional date 28 October 2026 |
+| Affected asset / scope | PORTAL-DEMO, demo-17 session and EX01; wider scope unknown |
+| Facts | failed-login events, authenticated export request, completion record |
+| Hypotheses | account misuse, legitimate scheduled work, or mistaken/incomplete approval record |
+| Initial priority | prompt restricted review due to possible export; severity provisional |
+| Owner / escalation | fictional incident lead; account admin and data owner assist |
+| Next evidence | verify approval, session lifecycle and job audit; avoid exporting additional records |
+| Containment decision | authorized responder considers revoking the implicated dummy session while assessing impact |
+| Communication | investigation open; unauthorized disclosure not yet confirmed |
+
+Delay from first event to detection is 20 minutes; export request to detection is 10 minutes. Neither is recovery duration. A successful job record does not alone establish who received the data or whether disclosure was unauthorized. Do not assert an attacker's identity, confirmed theft or “all clear.” Classroom reports use synthetic labels; a real incident's restricted originals may require identifiers that should not be copied into a public report.
+
+Recovery acceptance plan: confirm the access issue is corrected, revoke/rotate affected authorized sessions or credentials when warranted, restore only if data recovery is needed and approved, verify expected records and normal access boundaries, observe for recurrence, then obtain the incident owner's closure decision. Restoring an older backup does not undo an exported copy and may discard newer legitimate records.
+
+For an executable isolated file-recovery exercise, save this as `recover_file.py`, run `python recover_file.py`, and retain its console output. It uses temporary synthetic files only; it is not forensic acquisition or organizational incident evidence handling.
+
+```python
+import hashlib
+from pathlib import Path
+import tempfile
+
+with tempfile.TemporaryDirectory(prefix='sec05-') as folder:
+    root = Path(folder)
+    original = b'PRACTICE ONLY\nN01: A note\n'
+    live = root / 'live.txt'
+    backup = root / 'backup.txt'
+    restored = root / 'restored.txt'
+    live.write_bytes(original)
+    backup.write_bytes(live.read_bytes())
+    expected_hash = hashlib.sha256(backup.read_bytes()).hexdigest()
+    live.write_bytes(b'PRACTICE ONLY\nchanged for drill\n')
+    assert live.read_bytes() != original
+    restored.write_bytes(backup.read_bytes())
+    assert restored.read_bytes() == original
+    assert hashlib.sha256(restored.read_bytes()).hexdigest() == expected_hash
+    assert live.read_bytes() != original  # changed source remains available
+    print('verified restored content:', restored.read_text().strip())
+    print('restored SHA-256:', expected_hash)
+    print('changed live file preserved; temporary files removed on exit')
+```
+
+Use ordinary Python execution, without `-O` (assertions are teaching checks). Expected: exact original content is recovered to a different path; the changed file is preserved until temporary cleanup. Alter the backup bytes before restoration and confirm the original-content assertion fails. Matching hashes identify equal bytes relative to the recorded digest, not trustworthy origin. Same-machine temporary copying does not prove durable backups, evidence custody, malware eradication or service recovery. Record that scope explicitly.
+
 ## 7. Worked result and checks
 
 The observed fictional sequence justifies investigation and protective controls but not a public claim that a named person stole data.
@@ -111,11 +160,11 @@ Common traps: Destroying evidence; naming an attacker without proof; reporting i
 
 ## 11. Knowledge check and answers
 
-1. **Why begin with a clear outcome?** It lets you detect whether the exercise actually worked.
-2. **Why separate sample evidence from real evidence?** Fictional data cannot support claims about people or an actual deployed system.
-3. **How should an unperformed software action be recorded?** As **NOT RUN**, not PASS.
-4. **What makes a claim reproducible?** Inputs, assumptions, steps, environment and expected checks are available.
-5. **What must a good conclusion contain?** The specific result, correct scope, at least one limitation and an appropriately cautious claim.
+1. **Fact versus hypothesis?** A sourced observation versus a possible explanation needing evidence.
+2. **Why preserve originals?** Later authorized review needs provenance and unchanged relevant records.
+3. **Does a hash prove trustworthy origin?** No; it identifies bytes relative to a recorded reference.
+4. **Does restoring a backup undo disclosure?** No; an exported copy can remain outside the service.
+5. **Who decides real containment/closure?** Assigned authorized responders under the organization's procedures.
 
 ## 12. Mastery rubric (30 points)
 
@@ -145,3 +194,7 @@ Offer a readable printed version, keyboard navigation or assisted input as neede
 - **Official resource for independent verification:** https://csrc.nist.gov/pubs/sp/800/61/r3/final
 
 **Publication note:** This authored lesson is supplied for internal teaching review; it is not evidence that external tools, APIs, users or real-world research have been tested.
+
+
+
+**Scoped verification (28 October 2026):** Executed the eight SEC04 unit tests, a deliberately failing expected result and the reverse-owner variation; executed SEC05 exact-content/hash file recovery and a changed-backup failure; checked SEC03 event counts and its 40-second/61-second alert-window variants. Checked Python syntax and Markdown fences. These are synthetic local exercises. Network controls, actual patching, login/session/CSRF integration, deployed role enforcement, browser rendering and independent learner use remain unverified.
