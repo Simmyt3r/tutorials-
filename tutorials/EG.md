@@ -88,6 +88,34 @@ Do not assign careers based on gender, accent, disability or social background.
 
 The recommendation cites actual sampler evidence and constraints rather than prestige or outside pressure alone.
 
+### Reconcile the breadth review with the written brief
+
+The [curriculum graph](../tutorial%20graph.md) recommends E01, E03, E04, E05, E06 and E07 plus two additional samplers before EG, rather than requiring all 13. Review that breadth of work in the evidence matrix. The independent brief's “at least four artifacts” means four detailed citations in the write-up, not permission to silently claim the wider exploration was completed.
+
+If the learner has fewer experiences, record an interim decision and the missing samplers/access arrangements. Do not invent artifacts, turn equipment barriers into low aptitude, or force a final specialization prematurely.
+
+### Evidence matrix you can copy
+
+| Sampler | Artifact/location | Route and help | Work enjoyed / difficulty | Next useful test |
+| --- | --- | --- | --- | --- |
+| E01 | Local index.html and style.css | Device practice; one path clarification | Enjoyed structure; CSS path confusing | Build a second page independently |
+| E03 | Cleaned synthetic survey and chart | Paper/calculator | Enjoyed comparing totals; denominator needed review | Recalculate a changed rating |
+| E04 | Three sketches and flyer | Paper mock-up | Enjoyed layout; export not observed | Try an available editor |
+
+These are **fictional example entries**, not this learner's record. Replace them with actual work and assistance. Use NOT RUN/unavailable where appropriate.
+
+### Optional comparison calculation
+
+For a purely illustrative discussion, rate enjoyment (E), desire to practise (P) and present access (A) from 1–5. A higher access rating means fewer current barriers.
+
+| Candidate | E | P | A | 0.5E + 0.3P + 0.2A |
+| --- | ---: | ---: | ---: | ---: |
+| Web | 4 | 5 | 3 | 4.1 |
+| Data analysis | 5 | 4 | 4 | 4.5 |
+| Visual design | 3 | 3 | 5 | 3.4 |
+
+With access prioritized as **0.2E + 0.2P + 0.6A**, the scores become **3.6**, **4.2**, **4.2**: data and design tie. Discuss what changed. These learner-chosen weights are a conversation aid, not a validated aptitude test, salary prediction or automated career assignment. A score cannot override consent or explain away missing evidence.
+
 ## 7. Repeat with a different example
 
 Redo the decision with a different weighting: prioritize access constraints first, then compare whether the chosen path changes.
@@ -123,6 +151,21 @@ flowchart TD
 ## 10. Model answer / checking guidance
 
 A strong brief says what work the learner enjoyed, what was difficult, what access is available, which prerequisites are next and what evidence would justify revisiting the choice.
+
+### Worked 30-day plan, with an explicit review point
+
+**Illustrative choice:** Data analysis first, web as a possible complement. The learner cites their actual sampler artifacts; do not substitute the fictional comparison scores for that evidence.
+
+| Period | Concrete task | Evidence / decision |
+| --- | --- | --- |
+| Days 1–7 | Review F04 and the E03 cleaning log; read DAN01 prerequisites | Correct one changed-data summary and list remaining gaps |
+| Days 8–14 | Start [DAN01](DAN01.md) after prerequisites are met | A narrow question and synthetic data-quality plan |
+| Days 15–21 | Practise a second small dataset on paper or an available spreadsheet | Original/cleaned table, justified changes, checked totals |
+| Days 22–30 | Explain one chart and collect consenting feedback if available | Revised explanation and a recorded interest/access review |
+
+Adjust sessions to available time; this is not a guarantee of finishing a track in 30 days. A complementary web route begins with the prerequisites in [WEB01](WEB01.md), not an assumption that selecting a track grants readiness.
+
+**Review/switch condition:** If another two tasks show sustained interest in a different work type, or access still blocks core practice after alternatives are explored, compare fresh evidence and plan the appropriate bridge. An incomplete exercise is a target for support, not a permanent judgement.
 
 ## 11. Common mistakes and recovery
 
@@ -163,6 +206,15 @@ Do not mark the gate complete if the path is chosen without sampler evidence, un
 4. What is a bridge?
 5. Why do access constraints matter?
 6. What is a complementary track?
+
+### Review answers
+
+1. A focused learning pathway in a field.
+2. It connects a choice to experienced work, not prestige alone.
+3. Yes; use new evidence and prerequisite bridges.
+4. A prerequisite route enabling movement between pathways.
+5. They affect the practice plan, not a person's inherent potential.
+6. An optional second track supporting the primary one.
 
 ## 15. Next step
 
