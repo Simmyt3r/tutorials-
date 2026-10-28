@@ -8,7 +8,7 @@
 **Tools/access:** Paper cards or beginner code; optional Python/JavaScript.  
 **Safety/ethics:** Use synthetic records only.  
 **Status:** Complete written tutorial; live learner validation remains pending  
-**Reviewed:** 19 October 2026
+**Reviewed:** 28 October 2026
 
 > The correct data structure is mostly a question of what you need to do with the data, not which vocabulary word sounds most computer-science-shaped.
 
@@ -28,7 +28,7 @@ Programs organize data so common operations are clear and efficient. Lists, stac
 ## 3. Core model
 
 ~~~mermaid
-flowchart LR
+flowchart TD
     P[Problem] --> I[Inputs and assumptions]
     I --> M[Method or representation]
     M --> O[Output]
@@ -84,6 +84,62 @@ Model networks, roads, dependencies and social relationships; edges can be direc
 5. Attempt a duplicate job ID and decide the rule.
 6. Draw a graph of four services where arrows show dependency, such as scan → edit → print.
 7. State the invariant for queue order and unique IDs.
+
+### Supplied queue, map, stack and graph trace
+
+Invented jobs J01–J05 arrive in that order with summaries Print 2 pages, Scan 1 page, Bind 1 set, Print 4 pages and Scan 3 pages. Then J06=Bind 2 sets and J07=Print 1 page arrive. Removing two jobs must return J01 then J02, leaving `[J03,J04,J05,J06,J07]`. Reject duplicate IDs across the **whole exercise history**, including completed jobs. Empty dequeue raises IndexError. The catalog retains completed job summaries for lookup; a missing lookup reports absence, not a fabricated record.
+
+Save the following as `structures.py` and run `python structures.py` without `-O`:
+
+```python
+from collections import deque
+
+pending = deque()
+catalog = {}
+def enqueue(job_id, summary):
+    if job_id in catalog:
+        raise ValueError('duplicate job ID')
+    catalog[job_id] = summary
+    pending.append(job_id)
+
+def dequeue():
+    if not pending:
+        raise IndexError('empty queue')
+    return pending.popleft()
+
+for job_id, summary in [('J01','Print 2 pages'), ('J02','Scan 1 page'),
+                        ('J03','Bind 1 set'), ('J04','Print 4 pages'),
+                        ('J05','Scan 3 pages'), ('J06','Bind 2 sets'),
+                        ('J07','Print 1 page')]:
+    enqueue(job_id, summary)
+assert [dequeue(), dequeue()] == ['J01', 'J02']
+assert list(pending) == ['J03','J04','J05','J06','J07']
+try:
+    enqueue('J01', 'duplicate completed ID')
+except ValueError:
+    pass
+else:
+    raise AssertionError('duplicate must be rejected')
+assert len(catalog) == 7 and len(pending) == 5
+assert catalog.get('J99') is None
+stack = ['home', 'catalog', 'job']
+assert stack.pop() == 'job' and stack[-1] == 'catalog'
+for _ in range(5):
+    dequeue()
+try:
+    dequeue()
+except IndexError:
+    pass
+else:
+    raise AssertionError('empty queue must be rejected')
+print('FIFO, duplicate, empty-queue, map and LIFO checks passed')
+```
+
+Invariants: pending IDs are unique, each pending ID has one catalog entry, completed IDs stay in the catalog, and dequeue preserves remaining arrival order. A Python dictionary assignment alone overwrites an existing key; explicit duplicate checks enforce this lesson's policy. This single-process example does not make concurrent enqueue/dequeue atomic or persistent.
+
+Graph card: directed edges indicate workflow order, **not prerequisites in the reverse direction**. `scan → edit`, `edit → print`, `print → bind`; adjacency list is `{'scan':['edit'], 'edit':['print'], 'print':['bind'], 'bind':[]}`. Four nodes, three directed edges. A direct edge scan→bind is absent; a three-edge path exists. If arrows instead meant “depends on,” the direction would need to be redefined consistently. For browser-back practice, visiting home, catalog, job then Back returns catalog under this simplified stack model; real browser navigation has additional history behavior.
+
+Independent variation: enqueue K01,K02,K03, dequeue once, enqueue K04; expected pending `[K02,K03,K04]`. Explain why using list positions as permanent job IDs breaks when removals shift indices. Compare a queue-only design to queue+catalog: lookup and duplicate history become explicit at the cost of retained catalog memory.
 
 ### Expected evidence
 
@@ -165,6 +221,10 @@ Do not mark mastery if the learner cannot predict basic push/pop or enqueue/dequ
 5. What is an invariant?
 6. Why should operations guide structure choice?
 
+### Review answer key
+
+FIFO removes first arrival; LIFO removes most recent arrival. A map fits stable-key lookup. Keys must follow a defined duplicate/missing policy. A graph represents nodes and relationships. Required operations, not vocabulary preference, determine a useful structure.
+
 ## 15. Next step
 
 **Previous / related:** [CSC02: Algorithms, Inputs, Outputs, Correctness and Test Cases](CSC02.md)  
@@ -174,3 +234,6 @@ Do not mark mastery if the learner cannot predict basic push/pop or enqueue/dequ
 ---
 
 **Editorial status:** Complete written tutorial with two Mermaid diagrams, guided and independent practice, checking guidance, accessibility alternatives and a 30-point rubric. Live learner validation remains pending.
+
+
+**Scoped verification (28 October 2026):** Executed UTF-8/binary/image checks; the three largest-value test methods, deliberate failure and both algorithms against all 3,905 lists of lengths 1–5 with integer values −2 through 2; queue/stack/map checks; and operation-count/timing code on CPython 3.12.14. Checked Python syntax and Markdown fences. Bounded enumeration is not proof for every input, and local timing is not a universal performance claim. Independent learner use and alternate runtimes/platforms remain unvalidated.
