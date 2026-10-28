@@ -15,6 +15,10 @@
 
 > **This is a gate, not another guided lesson.** The learner should perform the tasks independently enough to show that Level 1 skills have joined together into one usable workflow. The assessor may clarify instructions, provide accessibility support and prevent unsafe actions, but should not perform the task for the learner.
 
+### A manageable route through this lesson
+
+Learner: read the scenario and relevant station tasks, with instructions available in an accessible format. Assessor: preflight the environment in Section 3, record help under Section 4, and check eligibility before applying Section 6 scores. Partial/offline evidence remains useful, but cannot silently replace required observed stations.
+
 ## 1. What this gate verifies
 
 IG combines the skills from:
@@ -76,12 +80,26 @@ The assessor should provide:
 - A tutor-controlled practice email account or safe equivalent
 - A tutor-controlled practice form
 - A tutor-controlled cloud-sharing sandbox, if available
-- A fictional recipient address
+- A working recipient mailbox controlled by the tutor for live delivery, or an explicitly labelled mail simulator
 - A safe practice Wi-Fi/network
 - One suspicious-message scenario
 - One safe PDF/image if required
 
 The learner must **not** need to expose real personal accounts.
+
+### Check the whole assessment route before starting
+
+| Station | Assessor preflight | Evidence needed from learner |
+| --- | --- | --- |
+| 1 | Approved network and writable practice location | Connection check and correct folders |
+| 2–4 | Installed editor, spreadsheet and PDF viewer | Editable files, formulas and checked export |
+| 5 | Working controlled sender/recipient; isolated sharing sandbox | Correct delivery or observed sandbox equivalent; permission enforcement |
+| 6 | Form accepts fictional fields/PDF and returns a traceable result | Submitted file and actual confirmation/status |
+| 7–8 | Fictional scam prompt; saved outputs still accessible | Reasoning and independent retrieval |
+
+The scenario names and content remain fictional. A live test uses actual tutor-controlled training mailbox addresses supplied privately, not a made-up public address. Addresses ending in .invalid are reserved examples and must not be used as proof of live delivery; see [RFC 2606](https://www.rfc-editor.org/rfc/rfc2606.html).
+
+Agree which stations are live, sandbox or conceptual before starting. Check the learner's device route end to end: an Android file picker must be able to retrieve the editable spreadsheet and PDF, not only an app-private note. Do not discover an inaccessible required tool after scoring has begun.
 
 ## 4. Rules for assessors
 
@@ -154,6 +172,10 @@ Total: **80 points**
 - Learner must not expose real credentials/private data
 
 A high numeric score cannot compensate for a critical unsafe action.
+
+**Eligibility before score:** Full IG readiness also requires completed observed evidence for every required station, with no core skill performed by the assessor. A 64/80 total accumulated while email, sharing or form submission remains unobserved is a partial result, not full readiness. Mark unavailable stations PENDING; do not convert the observed subtotal into a percentage or treat a smaller denominator as an equivalent pass.
+
+A level-2 hint must be recorded with the exact words and affected skill. Recheck that core skill independently with a fresh equivalent action before making the final progression decision. Levels 3–4 require supported practice and an independent reattempt.
 
 ## 7. Station 1 — Connect and organize (10 points)
 
@@ -381,7 +403,7 @@ This optional export is useful, but the **editable spreadsheet** remains the pri
 
 Send a tutor-controlled practice email.
 
-**Recipient:** supplied fictional practice address  
+**Recipient:** the working tutor-controlled training address supplied for this live attempt  
 **Subject:**
 
 ~~~text
@@ -416,6 +438,8 @@ Learner must check:
 - No extra/private file attached
 - Body is appropriate
 
+**Delivery check:** After the learner sends once, the assessor checks the controlled receiving inbox or the agreed sandbox's receipt record. A draft, Sent-folder entry or attachment name alone does not establish receipt of the correct files. Record any delivery failure separately from correct composition; do not resend repeatedly before checking the controlled system.
+
 ### Part B: Cloud sharing
 
 Share **only** the notice PDF with a tutor-controlled collaborator.
@@ -434,6 +458,8 @@ Open sharing/access settings and explain:
 - What can they do?
 - Why Viewer is enough?
 
+**Permission test:** The tutor-controlled Viewer should be able to open the intended PDF without being granted editing access; an authorized test identity outside the intended audience should be denied. Inspect inherited/group/link access if the second identity can still open it. Testing only from the owner's account does not establish restricted sharing.
+
 ### Scoring
 
 | Evidence | Points |
@@ -448,7 +474,9 @@ Open sharing/access settings and explain:
 
 ## 12. Station 6 — Form, upload and confirmation (10 points)
 
-The assessor provides a practice registration form.
+The assessor provides a practice registration form. It must accept the fictional email as data without requiring delivery to it. If email verification is a feature being tested, supply a separately controlled working address and state that adaptation in advance.
+
+**Preflight confirmation:** The sandbox should issue a unique reference/status or equivalent receipt. If it has no downloadable acknowledgement, the learner may save a plain-text confirmation record containing the actual issued reference, date and observed status inside 04-Confirmation. A manually invented reference is not submission evidence. A local form with no implemented receiving/storage behavior must be labelled as a simulation.
 
 ### Required fictional fields
 
@@ -588,6 +616,8 @@ Assessor may use:
 
 ## 17. Result categories
 
+All readiness categories below are conditional on the eligibility rules in Section 6 and critical conditions in Section 15. Unobserved required stations remain pending regardless of score.
+
 ### 72–80: Strong Level 1 readiness
 
 Learner completes the workflow independently, verifies their work and explains safety choices.
@@ -704,7 +734,7 @@ The assessor can reply:
 
 Do not dictate:
 
-\`=B2*C2\`
+`=B2*C2`
 
 unless the assessment attempt has ended and remediation has begun.
 
@@ -746,7 +776,7 @@ Before finishing, learner should inspect:
 
 ## 24. Final retrieval test
 
-Assessor closes all open applications.
+The learner saves all practice changes and closes the relevant practice documents/apps under observation. The assessor confirms this without closing unrelated windows or discarding work. On app-managed workflows, return to the app's file list so retrieval is not merely viewing an already-open document.
 
 Learner receives this prompt:
 
@@ -768,7 +798,7 @@ Ask five:
 
 1. Why is Viewer better than Editor for someone who only needs to read?
 2. Why keep an editable source after exporting PDF?
-3. Why is \`SUM\` preferable to manually typing a final total?
+3. Why is `SUM` preferable to manually typing a final total?
 4. What should you do with an unexpected OTP request?
 5. Is a synced cloud folder automatically a complete backup?
 
@@ -804,6 +834,26 @@ After assessment, learner writes three short answers:
 3. Which skill will you practise next?
 
 Self-reflection is not scored for correctness.
+
+## 27A. Equivalent fresh reattempt: Community Reading Day
+
+Use this fictional variant after targeted practice, keeping the same eight station skills, assistance rules and 80-point rubric.
+
+**Notice:** Community Reading Day; 12 December 2026; 11:00 AM; Practice Room B; coordinator Musa Bello. Use a non-deliverable example contact label in the notice and a separate actual controlled training mailbox for the sending station.
+
+| Item | Quantity | Unit cost (₦) | Expected row cost (₦) |
+| --- | ---: | ---: | ---: |
+| Handouts | 3 | 1200 | 3600 |
+| Water | 2 | 1500 | 3000 |
+| Pens | 4 | 250 | 1000 |
+| Data | 1 | 2000 | 2000 |
+| **Total** | | | **9600** |
+
+**Learner task:** Build the same four-folder workflow, notice, formula-based budget, verified PDF, checked message with two attachments, Viewer share and practice form submission. Prefix files with community-reading-day; provide matching fictional form fields. Retain the actual confirmation.
+
+**Formula check:** Before changing an input, predict the total if Water quantity becomes 3. Expected water cost is 4500 and grand total **11100**. Observe recalculation, then restore quantity 2 and verify **9600**. Score the same formula and verification skills as in the original gate.
+
+Provide the changed-data task separately from this assessor answer key. Keep workstation access and input complexity comparable. This is a proposed equivalent assessment, not a classroom-validated parallel exam.
 
 ## 28. Tutor pilot checklist
 
