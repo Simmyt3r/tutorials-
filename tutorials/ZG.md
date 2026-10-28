@@ -14,6 +14,14 @@
 
 > **This gate measures something real:** Can the learner safely use a device, create a short note, save or retain it, **find it again**, and recover from an ordinary mistake? A learner who can explain the steps on paper but has not demonstrated device use has useful conceptual understanding, but is **not yet verified for the practical device gate**.
 
+### Read this differently from a teaching lesson
+
+**Learner:** read the task in Section 4, the requirements for your device route in Section 5 or 6, and the readiness checklist in Section 17. You may ask for the task to be read aloud.
+
+**Assessor:** prepare Section 3, choose an equivalent task in Section 12, and use Sections 8–9 to record and score observations. Keep worked examples in Section 13 for assessor calibration after task instructions have been set.
+
+The gate measures skills already practised in Z01–Z06. Explain the task and arrange access before the attempt; button-by-button teaching during the attempt becomes recorded supported practice.
+
 ## 1. Why do we need a practical gate?
 
 Reading six tutorials is valuable, but reading alone does not prove a learner can perform the tasks.
@@ -98,8 +106,8 @@ The assessor reads or provides this in an accessible format:
 >
 > On the approved practice device, open a safe writing app. Create a short note titled **My First Digital Task**, with these two lines:
 >
-> \`I can use technology carefully.\`  
-> \`I can find my work again.\`
+> `I can use technology carefully.`  
+> `I can find my work again.`
 >
 > Make and correct one harmless typing mistake. Save or retain the note using the app's supported method. Leave the app, then find and reopen **the same note**. Read or show both lines. Recover from one additional safe mistake chosen by your tutor. Explain one safety rule and finish by protecting the session appropriately.
 
@@ -131,7 +139,7 @@ I can find my work again.
 10. Demonstrates an additional ordinary recovery, such as returning from the wrong harmless app or cancelling a harmless empty note.
 11. Locks the device or hands it back in the state specified by the instructor.
 
-**Observed pass conditions:** The note was verifiably retained and found again; a typo was corrected; navigation and safe handling were demonstrated. **Do not insist that an internally stored Notes document must exist as a visible \`.txt\` file.** Z05 taught that distinction.
+**Observed pass conditions:** The note was verifiably retained and found again; a typo was corrected; navigation and safe handling were demonstrated. **Do not insist that an internally stored Notes document must exist as a visible `.txt` file.** Z05 taught that distinction.
 
 **If the Notes app cannot reliably retain notes:** The assessor chooses another available safe app/file workflow **before** starting or records an equipment barrier. The learner is not penalized for unsuitable test equipment.
 
@@ -144,7 +152,7 @@ I can find my work again.
 3. Uses **Start** or an equivalent accessible method to open **Notepad**.
 4. Types the practice title and two lines.
 5. Makes one deliberate typo and corrects it using cursor/backspace, selection or an equivalent input method.
-6. Uses **Save As** to save \`my-first-digital-task.txt\` inside the designated **MyPractice** folder (or another specified, permitted location).
+6. Uses **Save As** to save `my-first-digital-task.txt` inside the designated **MyPractice** folder (or another specified, permitted location).
 7. Closes the practice document, ensuring the save completed.
 8. Opens **File Explorer**, navigates to the chosen folder and finds the file by name/type.
 9. Opens it and verifies the exact title and both lines.
@@ -244,10 +252,10 @@ flowchart TD
     Threshold -->|"Yes"| Pass["Record Level 0 demonstrated"]
     Diagnose --> Relearn["Targeted practice with fresh example"]
     Relearn --> Observe
-    Pass --> Next["Recommend I01 when its tutorial is available"]
+    Pass --> Next["Continue to I01: Files, folders and storage"]
 ~~~
 
-**Text alternative:** Prepare an accessible assessment, observe, score, check critical conditions and numerical threshold. Missing skills lead to targeted practice and another attempt; demonstrated mastery recommends the next beginner ICT module when available.
+**Text alternative:** Prepare an accessible assessment, observe, score, check critical conditions and numerical threshold. Missing skills lead to targeted practice and another attempt; demonstrated mastery leads to the authored I01 lesson.
 
 **What the diagram is:** A decision flowchart for teaching operations, not a DFD. The separate DFD course covers information flows between processes/stores.
 
@@ -275,8 +283,8 @@ To avoid measuring memory of a single script, the tutor should alternate simple 
 **Title:** My First Digital Task  
 **Line 1:** I can use technology carefully.  
 **Line 2:** I can find my work again.  
-**Error to correct:** Change \`carefully\` to \`carefuly\`, then fix it.  
-**File name (Windows):** \`my-first-digital-task.txt\`  
+**Error to correct:** Change `carefully` to `carefuly`, then fix it.  
+**File name (Windows):** `my-first-digital-task.txt`  
 **Recovery demonstration:** Wrong harmless app opened first.
 
 ### Version B: School practice
@@ -284,11 +292,34 @@ To avoid measuring memory of a single script, the tutor should alternate simple 
 **Title:** My School Practice  
 **Line 1:** I can write a simple note.  
 **Line 2:** I can correct a mistake.  
-**Error to correct:** Change \`mistake\` to \`mistkae\`, then fix it.  
-**File name (Windows):** \`my-school-practice.txt\`  
-**Recovery demonstration:** Wrong harmless folder opened first.
+**Error to correct:** Change `mistake` to `mistkae`, then fix it.  
+**File name (Windows):** `my-school-practice.txt`  
+**Recovery demonstration:** On Windows, open the wrong approved practice folder first. On Android, open a second harmless app rather than the agreed writing app, then return to the intended app. Do not require a file-manager folder task for an app-managed note route.
 
 **Equivalent difficulty:** Both require app selection, short typing, correcting a typo, saving/retention, independent reopening and safe navigation recovery. Names and subject matter differ; assessed outcomes do not.
+
+### Equivalent fresh Version C: library practice
+
+**Title:** My Library Practice  
+**Line 1:** I can keep a reading note.  
+**Line 2:** I can open the same note again.  
+**Error to correct:** Add an unwanted final letter to “note”, then remove it without altering the surrounding words.  
+**File name (Windows):** my-library-practice.txt  
+**Recovery:** Choose the same route-appropriate wrong-app or wrong-folder task used for the earlier attempt, with different harmless targets.
+
+Use Version C after targeted practice if A and B have become memorized. Keep access conditions and required skills comparable.
+
+### Calibrate prompts before scoring
+
+| Assessor action | How to record it | Scoring implication |
+| --- | --- | --- |
+| Rereads “find and reopen your note” without naming a control | Instruction clarification | Minor non-substitutive prompt; may fit the 4-point band |
+| Says “open File Explorer, choose Documents, then MyPractice” | Skill instruction for retrieval | Meaningful help; do not record independent retrieval |
+| Uses the mouse and reopens the file for the learner | Assessor performed the essential action | Critical independent-performance condition is unmet |
+| Configures the learner's usual switch/voice tool before the task | Access preparation | No deduction merely for using an accommodation |
+| Stops a device failure unrelated to the learner's decisions | Equipment interruption | Record the barrier and resume fairly or mark Not assessed |
+
+**Observe recognition of a stop-and-ask situation:** Read this fictional prompt: “An unexpected screen asks for a payment or someone else's password. What would you do?” A satisfactory response is to stop and ask the authorized owner/tutor without supplying credentials or paying. Do not cause a real payment or security prompt.
 
 ## 13. Worked observation examples
 
