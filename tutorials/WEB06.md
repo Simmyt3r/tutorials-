@@ -5,8 +5,8 @@
 **Audience:** First-time learners after the stated prerequisites; instructor support or a paper alternative where devices are limited.  
 **Prerequisites:** [WEB05](WEB05.md)  
 **Estimated learning time:** 4–6 hours (guided and independent tasks)  
-**Practical goal:** Use Git and manual browser checks safely to produce, explain, troubleshoot and verify a tangible learning artifact.  
-**Tool/version:** Follow the linked official documentation for the installed version; no local tool session was run by the author in this commit.  
+**Practical goal:** Create a local Git history, identify a regression, revert a disposable practice commit and prepare an evidence-based release decision.
+**Tool/version:** Record the installed environment and the specific checks actually performed; browser, assistive-technology and novice validation remain separate.
 **Cost and access:** Free teaching materials; software requirements, data usage and device availability must be checked locally. Real exercises require a permitted device; the paper option develops concepts but is not proof of tool mastery.  
 **Editorial status:** Authored Markdown, untested with actual novices and unverified on individual software installations.
 
@@ -19,11 +19,11 @@ A web app that ran once on a developer laptop can still break when hosted or upd
 ## 2. Learning outcomes
 
 After this lesson the learner should be able to:
-1. Explain at least four key terms without reading definitions aloud.
-2. Follow the supplied example on a permitted device or correctly trace it on paper.
-3. Predict and assess a changed-data variation.
-4. Document one failure, one recovery path and what has or has not been tested.
-5. Present the work accessibly without exposing private information.
+1. Initialize a disposable local repository and inspect a change before committing.
+2. Record an exact revision with an associated test result.
+3. Introduce and identify one staged regression in practice code.
+4. Use revert to add an inverse commit without rewriting history.
+5. Decide whether to release and plan retesting after rollback.
 
 ## 3. Visual workflow
 
@@ -108,6 +108,60 @@ Produce an eight-test release packet and two-week maintenance plan for a fiction
 
 A critical keyboard failure blocks release; restore visible focus, retest keyboard operation and neighboring controls. A deployment claim requires observed public behavior, not just a checklist or successful build.
 
+### Concrete local Git exercise
+
+Use a **new disposable practice folder outside any other Git repository**. Place a harmless index.html copied from your own WEB01 practice there. If Git is unavailable, trace the states on paper and mark commands NOT RUN.
+
+From that folder, run:
+
+~~~bash
+git init
+git config user.name "Practice Learner"
+git config user.email "learner@example.invalid"
+git status
+git add index.html
+git diff --cached
+git commit -m "Add practice notice"
+git log --oneline -1
+~~~
+
+These config settings apply to this new repository, not globally. The example address is not a sending destination. Inspect the staged file before committing; a clean status means no pending change, not that the page is correct.
+
+**Staged regression:** In the editor change the notice title to an intentionally wrong fictional title, save, inspect git diff and commit only that file:
+
+~~~bash
+git diff
+git add index.html
+git diff --cached
+git commit -m "Stage wrong-title practice regression"
+git log --oneline -2
+git status
+git revert --no-edit HEAD
+git log --oneline -3
+git status
+~~~
+
+Run revert only with a clean working tree in this two-commit exercise. It adds an inverse commit preserving history; it does not erase the earlier commit. Reopen index.html and verify the intended original title. If a conflict or unexpected change appears, stop and inspect the state rather than use a destructive reset.
+
+**Source reference:** [git revert documentation](https://git-scm.com/docs/git-revert).
+
+### Eight-test release packet
+
+| Test | Expected evidence |
+| --- | --- |
+| Initial load | Correct heading and visible demo disclosure |
+| CSS path | Intended styling loads; wrong-path drill diagnosed |
+| Script initialization | Handler installed; no runtime error during intended flow |
+| Valid fictional input | Correct local-only feedback |
+| Invalid/boundary input | Empty/range/fractional cases rejected as specified |
+| Keyboard flow | Focus visible; controls operable without pointer |
+| Narrow/zoom view | No clipped required content; readable wrapping |
+| Refresh/rollback | Persistence limitation explained; restored revision retested |
+
+Record actual revision, environment, expected result, observation and PASS/FAIL/NOT RUN for each. A blocked essential row keeps the release decision BLOCK; optional unavailable hosting remains DEPLOYMENT NOT RUN.
+
+**Two-week maintenance example:** Day 1 inspect the exact release; day 3 check links and outstanding issues; day 7 rerun boundary/keyboard/layout checks after any approved change; day 14 review outdated content, access and backup/restore evidence. Assign an owner and retest date. This is a written plan, not a scheduled automation or proof that those checks occurred.
+
 **Acceptance checks:** The answer must match the stated constraints, include reproducible evidence where tool operation is claimed, identify any missing functionality and never label simulated evidence as production performance.
 
 ## 11. Common mistakes and practical recovery
@@ -158,9 +212,11 @@ A learner may explain diagrams through typed, spoken, signed or accessible means
 You have learned the vocabulary, worked through a complete example, handled a changed-data case and identified the boundary between demonstration and real execution.
 
 **Published prerequisites:** [WEB05](WEB05.md).  
-**Next in reverse-authoring queue:** WEB05 (verify the relevant lesson exists before linking).  
+**Next learning step:** [WEB-C: Web capstone](WEB-C.md)
 **Official reading:** https://docs.github.com/en/get-started/using-git/about-git  
 **Curriculum:** [Tutorial graph](../tutorial%20graph.md) · [Production checklist](../TODO.md).
+
+**Targeted verification, 28 October 2026:** The documented local Git sequence was exercised in a temporary disposable repository: two commits followed by revert restored the original file, retained three commits and left a clean worktree. Hosting, rollback of a deployment and browser release checks were not run.
 
 **Author verification status:**
 - [x] Full sample, instructions, independent changed-data task, answer key, safe recovery, rubric and diagram are present.

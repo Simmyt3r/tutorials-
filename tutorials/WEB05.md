@@ -5,8 +5,8 @@
 **Audience:** First-time learners after the stated prerequisites; instructor support or a paper alternative where devices are limited.  
 **Prerequisites:** [WEB04](WEB04.md)  
 **Estimated learning time:** 4–6 hours (guided and independent tasks)  
-**Practical goal:** Use Python local HTTP demo safely to produce, explain, troubleshoot and verify a tangible learning artifact.  
-**Tool/version:** Follow the linked official documentation for the installed version; no local tool session was run by the author in this commit.  
+**Practical goal:** Run a loopback-only health endpoint, inspect success/error responses and separate a working demo from a backend design.
+**Tool/version:** Record the installed environment and the specific checks actually performed; browser, assistive-technology and novice validation remain separate.
 **Cost and access:** Free teaching materials; software requirements, data usage and device availability must be checked locally. Real exercises require a permitted device; the paper option develops concepts but is not proof of tool mastery.  
 **Editorial status:** Authored Markdown, untested with actual novices and unverified on individual software installations.
 
@@ -19,11 +19,11 @@ A page may accept a form without storing it anywhere. The browser is not the ser
 ## 2. Learning outcomes
 
 After this lesson the learner should be able to:
-1. Explain at least four key terms without reading definitions aloud.
-2. Follow the supplied example on a permitted device or correctly trace it on paper.
-3. Predict and assess a changed-data variation.
-4. Document one failure, one recovery path and what has or has not been tested.
-5. Present the work accessibly without exposing private information.
+1. Start and stop the supplied loopback HTTP server.
+2. Check JSON body, HTTP status and route/query behavior.
+3. Explain why an unimplemented method does not create a record.
+4. Design a library schema and server-side access checks separately.
+5. Record which endpoint behavior was run versus designed only.
 
 ## 3. Visual workflow
 
@@ -62,17 +62,31 @@ flowchart LR
 
 ~~~python
 from http.server import BaseHTTPRequestHandler, HTTPServer
+from urllib.parse import urlsplit
 import json
+
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
-        found = self.path == '/health'
-        body = json.dumps({'status':'ok'} if found else {'error':'not found'}).encode()
+        path = urlsplit(self.path).path
+        found = path == '/health'
+        payload = {'status': 'ok'} if found else {'error': 'not found'}
+        body = json.dumps(payload).encode('utf-8')
         self.send_response(200 if found else 404)
-        self.send_header('Content-Type','application/json')
-        self.send_header('Content-Length',str(len(body)))
+        self.send_header('Content-Type', 'application/json; charset=utf-8')
+        self.send_header('Content-Length', str(len(body)))
         self.end_headers()
         self.wfile.write(body)
-HTTPServer(('127.0.0.1',8766),Handler).serve_forever()
+
+def main():
+    with HTTPServer(('127.0.0.1', 8766), Handler) as server:
+        print('Practice server: http://127.0.0.1:8766/health')
+        try:
+            server.serve_forever()
+        except KeyboardInterrupt:
+            pass
+
+if __name__ == '__main__':
+    main()
 ~~~
 
 **Database schema example, not used by the server:**
@@ -90,7 +104,7 @@ SELECT course_id, title FROM courses ORDER BY course_id;
 3. If Python 3 is available, save the code above as server.py in an isolated practice folder. Otherwise use the paper transcript without claiming execution.
 4. Run python server.py (or py server.py where configured). It binds to local 127.0.0.1, port 8766, not to the public internet.
 5. Open http://127.0.0.1:8766/health and verify the returned JSON status ok with HTTP 200 if observable.
-6. Open /not-here and expect a 404 with an error JSON object. Record precise behavior instead of inventing screenshots.
+6. Open /not-here and expect a 404 with an error JSON object. Compare /health?probe=1 and /health/ using the checking table. Record precise behavior instead of inventing screenshots.
 7. Stop the server with Ctrl+C; inspect what happens when you attempt a request afterward.
 8. Study the separate synthetic SQL design and explain why the sample HTTP server does **not** create that table or store anything.
 9. Contrast authentication (who are you?) and authorization (can you access this record?). Server-side permission checks and parametrized SQL are necessary for real applications.
@@ -118,7 +132,29 @@ Design a fictional library backend: GET /health, GET /books and POST /loan; defi
 
 ## 10. Worked answer and checking guide
 
-The example replies 200 JSON on /health, 404 for other GET paths, has no login, no database and no POST. Authentication is identity, authorization is access rights. A production POST would require validation, CSRF/session policy as applicable, safe transactions and authorization.
+The example replies 200 JSON on /health, 404 for other GET paths, and has no login, database or POST implementation. Authentication is identity, authorization is access rights.
+
+### Exact endpoint checks
+
+| Request | Expected status/body | Meaning |
+| --- | --- | --- |
+| GET /health | 200, {"status":"ok"} | Implemented health route |
+| GET /health?probe=1 | 200, same status object | urlsplit separates the path from query |
+| GET /health/ | 404, {"error":"not found"} | Trailing slash is a different route here |
+| GET /not-here | 404, error object | Route not implemented |
+| POST /loan | 501 from the base handler | Method not implemented; no loan created |
+
+The base handler's unsupported-method response is not necessarily JSON. Do not infer a uniform API or access-control system from a health-only demo. Stop with Ctrl+C and close the server before ending practice. If port 8766 is already in use, stop this attempt and inspect your own prior process; do not kill an unrelated service.
+
+**Scope of the server:** It binds only to loopback, does not process POST data and does not implement HTTPS, authentication or production hardening. Python's [http.server documentation](https://docs.python.org/3/library/http.server.html) describes its limits.
+
+### Concrete independent library design
+
+**DESIGN ONLY:** GET /books could return fictional B01 “Practice Handbook” and B02 “Reading Guide”. POST /loan would need authenticated identity, book availability and permission checks before an atomic record change. A malformed request must not create a loan; a user requesting another user's private loan must be denied. A public read route and a private write route need different policies.
+
+A possible minimal data model is Books(book_id primary key, title) and Loans(loan_id primary key, book_id reference, borrower_reference, status). Repeated requests and unavailable books need explicit handling. Choosing table names does not make the current server store records.
+
+**Five design tests:** valid permitted request, invalid book identifier, unauthenticated write, another borrower's record, and repeated submission after uncertain response. For each, state whether any record should change and how the caller would learn the outcome. All remain NOT RUN until implemented in an authorized sandbox.
 
 **Acceptance checks:** The answer must match the stated constraints, include reproducible evidence where tool operation is claimed, identify any missing functionality and never label simulated evidence as production performance.
 
@@ -170,9 +206,11 @@ A learner may explain diagrams through typed, spoken, signed or accessible means
 You have learned the vocabulary, worked through a complete example, handled a changed-data case and identified the boundary between demonstration and real execution.
 
 **Published prerequisites:** [WEB04](WEB04.md).  
-**Next in reverse-authoring queue:** WEB04 (verify the relevant lesson exists before linking).  
+**Next learning step:** [WEB06: Git and release checks](WEB06.md)
 **Official reading:** https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview  
 **Curriculum:** [Tutorial graph](../tutorial%20graph.md) · [Production checklist](../TODO.md).
+
+**Targeted verification, 28 October 2026:** The supplied Handler was imported under Python 3.12.14 and served five actual requests on an ephemeral loopback test port: health and health/query returned 200 JSON; trailing-slash/missing paths returned 404; unsupported POST returned 501. This does not establish database, authentication, production or browser behavior.
 
 **Author verification status:**
 - [x] Full sample, instructions, independent changed-data task, answer key, safe recovery, rubric and diagram are present.

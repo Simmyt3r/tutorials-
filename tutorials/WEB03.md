@@ -5,8 +5,8 @@
 **Audience:** First-time learners after the stated prerequisites; instructor support or a paper alternative where devices are limited.  
 **Prerequisites:** [WEB02](WEB02.md)  
 **Estimated learning time:** 4–6 hours (guided and independent tasks)  
-**Practical goal:** Use Browser JavaScript safely to produce, explain, troubleshoot and verify a tangible learning artifact.  
-**Tool/version:** Follow the linked official documentation for the installed version; no local tool session was run by the author in this commit.  
+**Practical goal:** Implement and trace a bounded counter with Increase and Reset, including limit and refresh behavior.
+**Tool/version:** Record the installed environment and the specific checks actually performed; browser, assistive-technology and novice validation remain separate.
 **Cost and access:** Free teaching materials; software requirements, data usage and device availability must be checked locally. Real exercises require a permitted device; the paper option develops concepts but is not proof of tool mastery.  
 **Editorial status:** Authored Markdown, untested with actual novices and unverified on individual software installations.
 
@@ -19,11 +19,11 @@ HTML explains content, CSS makes it readable, and JavaScript responds to actions
 ## 2. Learning outcomes
 
 After this lesson the learner should be able to:
-1. Explain at least four key terms without reading definitions aloud.
-2. Follow the supplied example on a permitted device or correctly trace it on paper.
-3. Predict and assess a changed-data variation.
-4. Document one failure, one recovery path and what has or has not been tested.
-5. Present the work accessibly without exposing private information.
+1. Distinguish changing state from a fixed limit and displayed text.
+2. Attach button event handlers and update text with textContent.
+3. Guard an increment so the count never exceeds its limit.
+4. Implement Reset and trace click/reset/refresh sequences.
+5. Explain why this counter has no persistence.
 
 ## 3. Visual workflow
 
@@ -61,7 +61,7 @@ flowchart LR
 ## 6. Guided worked example and exact expected output
 
 ~~~html
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Counter</title></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Counter</title></head><body>
 <main><h1>Three practice tasks</h1><button id="complete" type="button">Complete one</button>
 <p id="progress" role="status">0 of 3 finished</p></main>
 <script>
@@ -113,7 +113,43 @@ Create a 4-item fictional library-stock progress counter with Increase and Reset
 
 ## 10. Worked answer and checking guide
 
-Expected states: 0→1→2→3→3 after four clicks. With Reset state returns to 0. This sample does not use local storage or a database.
+**Guided three-task sample:** states are 0→1→2→3→3 after four clicks. With the proposed Reset action, state returns to 0. This sample does not use local storage or a database.
+
+### Complete independent four-item model
+
+Save this as a fresh index.html; the limit is four for this assignment.
+
+~~~html
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Library progress demo</title></head>
+<body><main>
+  <h1>Four practice stock checks</h1>
+  <button id="increase" type="button">Increase</button>
+  <button id="reset" type="button">Reset</button>
+  <p id="progress" role="status">0 of 4 finished</p>
+</main>
+<script>
+let completed = 0;
+const total = 4;
+const output = document.querySelector('#progress');
+function update() {
+  output.textContent = completed + ' of ' + total + ' finished';
+}
+document.querySelector('#increase').addEventListener('click', () => {
+  if (completed < total) completed += 1;
+  update();
+});
+document.querySelector('#reset').addEventListener('click', () => {
+  completed = 0;
+  update();
+});
+</script></body></html>
+~~~
+
+**Trace:** Increase twice → 2 of 4; Reset → 0 of 4; Increase five times → 4 of 4; Reset twice → 0 of 4. Refresh starts a fresh 0 state because the source initializes it rather than reading saved data.
+
+**Debug explanation:** Changing the variable without calling update changes program state but leaves stale displayed text. A console/runtime check and an observed browser check address different parts of that problem. This is a progress demonstration, not a persistent stock-management system.
 
 **Acceptance checks:** The answer must match the stated constraints, include reproducible evidence where tool operation is claimed, identify any missing functionality and never label simulated evidence as production performance.
 
@@ -165,9 +201,11 @@ A learner may explain diagrams through typed, spoken, signed or accessible means
 You have learned the vocabulary, worked through a complete example, handled a changed-data case and identified the boundary between demonstration and real execution.
 
 **Published prerequisites:** [WEB02](WEB02.md).  
-**Next in reverse-authoring queue:** WEB02 (verify the relevant lesson exists before linking).  
+**Next learning step:** [WEB04: Forms and validation](WEB04.md)
 **Official reading:** https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting  
 **Curriculum:** [Tutorial graph](../tutorial%20graph.md) · [Production checklist](../TODO.md).
+
+**Targeted verification, 28 October 2026:** Selected scripts were executed with Node.js v24.22.1 in a minimal DOM harness: guided/independent limit and Reset traces passed. This does not test real browser event behavior, keyboard operation, layout or status announcements.
 
 **Author verification status:**
 - [x] Full sample, instructions, independent changed-data task, answer key, safe recovery, rubric and diagram are present.
