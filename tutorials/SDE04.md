@@ -7,8 +7,8 @@
 **Estimated time:** 5–7 hours  
 **Primary tool:** Git command-line client (tests may use unittest)  
 **Cost / account / platform:** Free Git; local repo needs no GitHub account  
-**Content status:** Authored Markdown, NOT independently learner-validated or tool-version verified.  
-**Last software test:** Not yet tested for this lesson; report local versions and observed outcomes separately.  
+**Content status:** Authored manuscript with scoped local checks described below; independent learner validation pending.  
+**Verification scope:** See the targeted verification record; record learner/device execution separately.  
 
 ## 1. Start with a familiar problem
 
@@ -18,14 +18,19 @@ Version control records the history of changes. A passing test gives evidence fo
 
 ## 2. Learning outcomes
 
-By the end, you should be able to (1) explain the process in everyday language, (2) perform the guided sequence on **fictional** data, (3) check the expected result and spot one misleading conclusion or failure, and (4) independently transfer the skill to another scenario.
+By the end, you should be able to:
+
+1. Run meaningful unittest cases from a reproducible project layout.
+2. Inspect staged changes and record exact Git revisions.
+3. Expose a staged validation regression with a failing test.
+4. Write a review tied to an observed diff and retest.
 
 **Prerequisite check:** If a term is unfamiliar, revisit [SDE03](SDE03.md). An ID names an authored lesson, not a claim that every learner has mastered it.
 
 ## 3. Diagram and plain-text explanation
 
 ~~~mermaid
-flowchart LR
+flowchart TD
   A["Define expected behaviour"]
   B["Initialize repo"]
   C["Add test"]
@@ -103,7 +108,7 @@ if __name__ == '__main__':
     unittest.main()
 ~~~
 
-Run code only in a local, personally owned or explicitly approved practice environment. The expected outputs below are reasoned checks; no runtime execution is claimed in this lesson.
+Run code only in a local, personally owned or explicitly approved practice environment. Expected outputs are predictions. See the scoped verification record for author checks; record your own execution separately.
 
 
 ## 7. Worked result and checks
@@ -120,7 +125,37 @@ Create a separate late-fee project from SDE02's exercise; initialize a Git repos
 
 ## 9. Model answer or checking guide
 
-A defensible submission contains source, test file, Git history screenshot or log only if real, reviewed diff, and failed/untested states rather than fictitious evidence.
+### Independent late-fee test module
+
+Place late_fee.py from SDE02 beside this test_late_fee.py:
+
+~~~python
+import unittest
+from late_fee import late_fee
+
+class LateFeeTests(unittest.TestCase):
+    def test_grace_boundaries(self):
+        for days, expected in [(0, 0), (3, 0), (4, 25), (7, 100)]:
+            with self.subTest(days=days):
+                self.assertEqual(late_fee(days), expected)
+
+    def test_rejects_invalid(self):
+        for days in [-1, 1.5, True, "4"]:
+            with self.subTest(days=days):
+                with self.assertRaises(ValueError):
+                    late_fee(days)
+
+if __name__ == '__main__':
+    unittest.main()
+~~~
+
+Run python -m unittest -v from this directory. This contains **two test methods**, with eight subtest inputs; do not report eight separate discovered test methods.
+
+**Make the regression observable:** First record a passing baseline. In a disposable branch change the formula to days*25. The grace-boundary test must fail for days 3 and others. Inspect the diff, explain the omitted grace subtraction, restore the intended formula and rerun. Label this as a staged regression drill.
+
+**Local Git commands:** In a fresh folder, run git init; configure a local practice author if needed; create .gitignore; inspect git status and git diff; explicitly add late_fee.py, test_late_fee.py, README.md and .gitignore; inspect git diff --cached; commit the tested baseline. Run git switch -c practice/grace-regression before the drill. A commit is history, not a deployment.
+
+**Review record:** Requirement/grace rule; exact changed line; failing input and expected/actual value; repaired revision; test command/count/result; remaining untested cases. If no second reviewer is available, label self-review honestly instead of inventing sign-off.
 
 **Extension:** Teach this topic to a classmate using a new non-sensitive example. Ask them to identify one edge case and one limitation. Record the feedback rather than changing the evidence retrospectively.
 
@@ -132,11 +167,11 @@ Common traps: Committing .env; forgetting to run tests; assuming a commit means 
 
 ## 11. Knowledge check and answers
 
-1. **Why begin with a clear outcome?** It lets you detect whether the exercise actually worked.
-2. **Why separate sample evidence from real evidence?** Fictional data cannot support claims about people or an actual deployed system.
-3. **How should an unperformed software action be recorded?** As **NOT RUN**, not PASS.
-4. **What makes a claim reproducible?** Inputs, assumptions, steps, environment and expected checks are available.
-5. **What must a good conclusion contain?** The specific result, correct scope, at least one limitation and an appropriately cautious claim.
+1. **What is a regression test?** A check that exposes the loss of previously required behavior.
+2. **Do eight subtest inputs equal eight discovered test methods?** No; the supplied late-fee suite has two methods with eight subtest inputs.
+3. **Why inspect git diff --cached?** It shows what is actually staged for the next commit.
+4. **What should a review say about a staged bug?** The requirement, changed line, failing input and verified correction.
+5. **Does a commit or green test report prove deployment correctness?** No; each establishes only its specific history/check evidence.
 
 ## 12. Mastery rubric (30 points)
 
@@ -158,11 +193,15 @@ Offer a readable printed version, keyboard navigation or assisted input as neede
 
 **Safety boundary:** Run locally in a private fictional repo unless explicitly authorized; never upload live secrets.
 
+### Targeted verification — 28 October 2026
+
+Python 3.12.14 ran five test methods across quote/late-fee projects. Git 2.51.1 exercised a temporary baseline, intentional failing-regression branch and passing repair with three commits. No remote review or deployment was performed.
+
 ## 14. References and next step
 
-- **Next in this writing batch:** [SDE05](SDE05.md)
+- **Next learning step:** [SDE05](SDE05.md)
 - **Curriculum map:** [Tutorial Graph](../tutorial%20graph.md)
 - **Repository checklist:** [TODO](../TODO.md)
 - **Official resource for independent verification:** https://git-scm.com/docs/gittutorial
 
-**Publication note:** This authored lesson is supplied for internal teaching review; it is not evidence that external tools, APIs, users or real-world research have been tested.
+**Publication note:** Verification covers only the recorded examples and environment. It does not establish independent novice success, deployed-service behavior or a real-world security review.
