@@ -7,8 +7,8 @@
 **Estimated time:** 6–8 hours  
 **Primary tool:** Python sqlite3 and standard-library JSON (offline simulation)  
 **Cost / account / platform:** Free Python; a networked web framework is optional, not required for safe demonstration  
-**Content status:** Authored Markdown, NOT independently learner-validated or tool-version verified.  
-**Last software test:** Not yet tested for this lesson; report local versions and observed outcomes separately.  
+**Content status:** Authored manuscript with scoped local checks described below; independent learner validation pending.  
+**Verification scope:** See the targeted verification record; record learner/device execution separately.  
 
 ## 1. Start with a familiar problem
 
@@ -18,14 +18,19 @@ A client request is not automatically trustworthy. The server validates input, c
 
 ## 2. Learning outcomes
 
-By the end, you should be able to (1) explain the process in everyday language, (2) perform the guided sequence on **fictional** data, (3) check the expected result and spot one misleading conclusion or failure, and (4) independently transfer the skill to another scenario.
+By the end, you should be able to:
+
+1. Separate offline request validation/authorization contracts from actual HTTP behavior.
+2. Use parameterized SQL and report success only after a committed write.
+3. Map invalid, duplicate and unavailable-storage cases to a stated response policy.
+4. Verify that failed operations leave no unintended database changes.
 
 **Prerequisite check:** If a term is unfamiliar, revisit [SDE04](SDE04.md), [DBE01](DBE01.md), [F06](F06.md). An ID names an authored lesson, not a claim that every learner has mastered it.
 
 ## 3. Diagram and plain-text explanation
 
 ~~~mermaid
-flowchart LR
+flowchart TD
   A["Define API contract"]
   B["Validate input"]
   C["Authorize caller"]
@@ -87,21 +92,74 @@ When a tool or account is unavailable, first complete the table-and-diagram alte
 ### Executable or inspectable practice fragment
 
 ~~~python
+from contextlib import closing
+from pathlib import Path
 import sqlite3
-con = sqlite3.connect(':memory:')
-con.execute('CREATE TABLE orders (order_id TEXT PRIMARY KEY, copies INTEGER NOT NULL CHECK (copies >= 0))')
-con.execute('INSERT INTO orders (order_id, copies) VALUES (?, ?)', ('A01', 3))
-con.commit()
-assert con.execute('SELECT copies FROM orders WHERE order_id = ?', ('A01',)).fetchone()[0] == 3
-con.close()
+
+def initialize_orders(path):
+    path = Path(path)
+    if path.exists():
+        raise FileExistsError("choose a new practice database")
+    with closing(sqlite3.connect(path)) as con, con:
+        con.execute("""CREATE TABLE orders (
+            order_id TEXT PRIMARY KEY,
+            copies INTEGER NOT NULL
+              CHECK(typeof(copies) = 'integer' AND copies >= 0)
+        )""")
+
+def create_order(path, payload, trusted_role):
+    # trusted_role is a supplied server-context simulation, NOT a JSON field.
+    if trusted_role is None:
+        return 401, {"error": "authentication required"}
+    if trusted_role != "operator":
+        return 403, {"error": "not permitted"}
+    if type(payload) is not dict or set(payload) != {"order_id", "copies"}:
+        return 400, {"error": "expected order_id and copies"}
+    oid, copies = payload["order_id"], payload["copies"]
+    if (type(oid) is not str or not oid.strip() or len(oid) > 40 or
+            type(copies) is not int or copies < 0):
+        return 400, {"error": "invalid fields"}
+    if not Path(path).is_file():
+        return 500, {"error": "storage unavailable"}
+    try:
+        with closing(sqlite3.connect(path)) as con, con:
+            con.execute("INSERT INTO orders VALUES (?, ?)", (oid.strip(), copies))
+        # The connection context committed successfully before reaching here.
+        return 201, {"order_id": oid.strip(), "copies": copies}
+    except sqlite3.IntegrityError:
+        return 409, {"error": "conflicting or constrained record"}
+    except sqlite3.Error:
+        return 500, {"error": "storage failure"}
+
+if __name__ == '__main__':
+    db = Path(__file__).with_name("practice.db")
+    initialize_orders(db)
+    print(create_order(db, {"order_id": "A01", "copies": 3}, "operator"))
+    print(create_order(db, {"order_id": "A01", "copies": 3}, "operator"))
 ~~~
 
-Run code only in a local, personally owned or explicitly approved practice environment. The expected outputs below are reasoned checks; no runtime execution is claimed in this lesson.
+Run code only in a local, personally owned or explicitly approved practice environment. Expected outputs are predictions. See the scoped verification record for author checks; record your own execution separately.
 
 
 ## 7. Worked result and checks
 
-With in-memory SQLite and order A01=3, read-back returns 3. Duplicate ID would violate PRIMARY KEY; no actual HTTP service is claimed.
+Save the fragment as orders_demo.py in a new practice folder and run python orders_demo.py. On the first run, a new practice.db is created; the two calls return status tuples **201 then 409**. Reopen the database separately and check that exactly one A01 row has copies=3.
+
+This is a **local function-based API simulation**, not an HTTP endpoint. The role argument represents trusted application context for a test; accepting an operator role from arbitrary request JSON would not authenticate anyone. No password/session system is implemented.
+
+Initialization refuses an existing path rather than reset previous work. To repeat from empty state, use another new practice path and retain earlier data for comparison. The transaction context commits before the function returns 201; constraint/storage errors do not return success. Connection closing is explicit: a transaction context alone does not close a SQLite connection.
+
+| Test | Expected simulated status | Database effect |
+| --- | ---: | --- |
+| New A01, 3, trusted operator | 201 | One row |
+| Repeat A01 | 409 | Still one original row |
+| copies=-1, "three", 1.5 or True | 400 | No row |
+| No trusted identity | 401 | No row |
+| Trusted viewer role | 403 | No row |
+| Extra payload role field | 400 | No row |
+| Missing storage path | 500 | No new database created |
+
+An order_id containing an apostrophe is a value bound through a placeholder, not executable SQL. Test such a synthetic value and confirm the table remains intact. This educational error mapping is not a complete production API contract.
 
 **Checkpoint:** Compare the produced artifact against this result. Mark the checkpoint **PASS** only if you observed it in the relevant environment, **FAIL** if observed outcome differs, or **NOT RUN / SIMULATED** when you only traced the steps. Correct errors before moving on.
 
@@ -113,7 +171,19 @@ Design a fictional library returns API using book_id, condition and owner role. 
 
 ## 9. Model answer or checking guide
 
-Valid authorized update may return 200; missing authentication 401; forbidden role 403; invalid condition 400; non-existent ID 404. No successful update without durable write.
+**Independent return contract, DESIGN ONLY:** book_id identifies an existing fictional loaned book; condition is exactly good or damaged; caller context must be an authorized clerk/owner according to the chosen policy. A trusted identity is not supplied by changing a client-side role field.
+
+| Case | Expected | Change |
+| --- | --- | --- |
+| Valid permitted return | 200 after commit | Record return/condition once |
+| Missing identity | 401 | None |
+| Forbidden role | 403 | None |
+| Invalid condition | 400 | None |
+| Unknown book/loan | 404 | None |
+| Already-returned operation | Declared 200 idempotent result or 409 conflict | No second stock increment |
+| Storage failure | Declared failure, never success | Roll back partial changes |
+
+Choose and document the repeated-return policy before implementation. Treat “durable” here as committed/readable under the stated local environment, not a guarantee against all hardware or filesystem failures.
 
 **Extension:** Teach this topic to a classmate using a new non-sensitive example. Ask them to identify one edge case and one limitation. Record the feedback rather than changing the evidence retrospectively.
 
@@ -125,11 +195,11 @@ Common traps: Treating frontend checks as security; unsafe SQL string interpolat
 
 ## 11. Knowledge check and answers
 
-1. **Why begin with a clear outcome?** It lets you detect whether the exercise actually worked.
-2. **Why separate sample evidence from real evidence?** Fictional data cannot support claims about people or an actual deployed system.
-3. **How should an unperformed software action be recorded?** As **NOT RUN**, not PASS.
-4. **What makes a claim reproducible?** Inputs, assumptions, steps, environment and expected checks are available.
-5. **What must a good conclusion contain?** The specific result, correct scope, at least one limitation and an appropriately cautious claim.
+1. **Why use SQL placeholders?** They bind values separately from SQL syntax.
+2. **When may the simulator return 201?** After its transaction context commits successfully.
+3. **Why is a role in JSON not trusted identity?** An arbitrary caller can change it; real identity/authorization needs trusted enforcement.
+4. **What happens on a duplicate ID?** The declared simulator returns 409 and leaves the original record unchanged.
+5. **Does with con close the connection?** No; use explicit closing separately from the transaction context.
 
 ## 12. Mastery rubric (30 points)
 
@@ -151,11 +221,15 @@ Offer a readable printed version, keyboard navigation or assisted input as neede
 
 **Safety boundary:** Use only invented records and local test databases; do not probe third-party APIs.
 
+### Targeted verification — 28 October 2026
+
+Python 3.12.14 exercised eleven offline simulator status cases, apostrophe-containing bound data and reopened read-back/no-mutation checks. No HTTP authentication or deployed API was implemented or tested.
+
 ## 14. References and next step
 
-- **Next in this writing batch:** [SDE06](SDE06.md)
+- **Next learning step:** [SDE06](SDE06.md)
 - **Curriculum map:** [Tutorial Graph](../tutorial%20graph.md)
 - **Repository checklist:** [TODO](../TODO.md)
 - **Official resource for independent verification:** https://docs.python.org/3/library/sqlite3.html
 
-**Publication note:** This authored lesson is supplied for internal teaching review; it is not evidence that external tools, APIs, users or real-world research have been tested.
+**Publication note:** Verification covers only the recorded examples and environment. It does not establish independent novice success, deployed-service behavior or a real-world security review.
