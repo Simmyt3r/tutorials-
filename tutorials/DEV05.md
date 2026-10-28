@@ -7,8 +7,8 @@
 **Estimated time:** 3–5 hours with independent practice  
 **Access:** Free local commands when tools are installed; a computer is recommended; paper alternative below. Provider download may require internet.  
 **Safety:** Use authorized, disposable local labs, synthetic data, no production credentials, no unauthorized availability tests.  
-**Status:** Authored Markdown lesson; technical and novice-lab review pending  
-**Last tested:** Not yet independently executed with learners, platform-specific behavior must be verified in a supervised lab.
+**Status:** Written lesson with scoped local verification; container, platform and novice review pending  
+**Last tested:** 28 October 2026, selected local Git/Python/HTTP/SQLite routes; see verification record. No independent learner or container execution claimed.
 
 ## 1. What you will learn
 
@@ -69,6 +69,53 @@ Unverified: no production system or real database was involved
 ~~~
 
 Do not claim disaster recovery was tested if only a static image was restarted.
+
+### Executable isolated backup and restore drill
+
+Save as `restore_drill.py` and run `python restore_drill.py`. It uses a fresh temporary directory each time, synthetic bookings and SQLite's backup API. It never deletes a shared database. The restored database is a different file; losing booking B03 is intentional because it was added after the backup. An assertion failure stops the drill; do not run with `python -O`, which disables assertions.
+
+```python
+from datetime import datetime, timezone
+from pathlib import Path
+import sqlite3
+import tempfile
+import time
+
+with tempfile.TemporaryDirectory(prefix='dev05-') as folder:
+    root = Path(folder)
+    source = sqlite3.connect(root / 'live.db')
+    source.execute('CREATE TABLE bookings(id TEXT PRIMARY KEY, slot TEXT NOT NULL)')
+    source.executemany('INSERT INTO bookings VALUES (?,?)',
+                       [('B01', '09:00'), ('B02', '10:00')])
+    source.commit()
+    backup_time = datetime.now(timezone.utc)
+    with sqlite3.connect(root / 'backup.db') as backup:
+        source.backup(backup)
+    source.execute("INSERT INTO bookings VALUES ('B03','11:00')")
+    source.commit()
+    failure_time = datetime.now(timezone.utc)
+    started = time.perf_counter()
+    with sqlite3.connect(root / 'backup.db') as backup:
+        with sqlite3.connect(root / 'restored.db') as restored:
+            backup.backup(restored)
+            assert restored.execute('PRAGMA integrity_check').fetchone() == ('ok',)
+            rows = restored.execute('SELECT id,slot FROM bookings ORDER BY id').fetchall()
+            assert rows == [('B01','09:00'), ('B02','10:00')]
+            # A compatible old application can still read the expected column.
+            assert restored.execute('SELECT slot FROM bookings WHERE id=?', ('B01',)).fetchone() == ('09:00',)
+    source_rows = source.execute('SELECT id,slot FROM bookings ORDER BY id').fetchall()
+    assert len(source_rows) == 3 and source_rows[-1] == ('B03','11:00')
+    source.close()
+    print('backup UTC:', backup_time.isoformat())
+    print('simulated failure UTC:', failure_time.isoformat())
+    print('restore-and-check seconds:', round(time.perf_counter() - started, 6))
+    print('recovered rows:', rows)
+    print('known post-backup loss: B03; original source still has three rows')
+```
+
+Expected: integrity and compatibility checks pass, two bookings recovered, the separate source remains three rows. Record actual elapsed time and timestamps; do not copy invented measurements. The printed interval measures this local restore/check segment, not full service RTO (detection, decision, deployment and observation are excluded). The backup timestamp marks this exercise's snapshot step, not proof of a scheduled production RPO. Identify B03 as known lost state in the restored copy and decide whether that would meet the fictional owner's stated objective.
+
+Independent compatibility variation: in a new disposable copy rename `slot` to `starts_at`, then run A's `SELECT slot ...`. Expected: missing-column error. Stop blind code rollback; propose a tested compatibility column/view or reviewed fix-forward with read/write checks. A backup is not a license to silently discard writes made after its recovery point. The drill uses same-machine temporary files and deletes them on exit; it does not establish encrypted/off-device backup durability, concurrent-write recovery, disaster survival or end-to-end application availability. For a retained lab evidence pack, save the observed console output outside the temporary folder.
 
 ## 6. State and restore: a critical distinction
 
@@ -142,4 +189,8 @@ Use two labelled paper releases and a fictional booking table. Mark all measurem
 - [Docker official documentation](https://docs.docker.com/)
 - [Python standard library](https://docs.python.org/3/library/)
 
-**Author verification:** Markdown authored; classroom novice testing, tool-version review, and actual lab-run evidence remain open.
+**Author verification:** See the scoped verification record below. Independent novice/platform validation remains pending.
+
+
+
+**Verification record (28 October 2026):** Executed local Git tagging, placeholder ignore checks and heading-change revert; five strict calculator tests plus a deliberately failing assertion; ZIP rebuild equality, unpacked tests and dirty-source build refusal; loopback HTTP A/B markers, wrong-marker and stopped-server failures; and the isolated SQLite integrity/row/compatibility restore drill. Checked supplied metric arithmetic, Python syntax and Markdown fences. Docker is unavailable in the verification environment: image build/run, container networking, hosted Actions execution, independent novice use and cross-platform behavior remain unverified. The local HTTP route is not container evidence.
