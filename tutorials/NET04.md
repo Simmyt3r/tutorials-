@@ -3,9 +3,9 @@
 **Module ID:** NET04  
 **Track:** Networking, Cloud and Operations · Level 4  
 **Prerequisites:** [NET03](NET03.md), [DEV04](DEV04.md)  
-**Outcome:** Explain and perform safe, repeatable networking and infrastructure tasks using fictional or authorized practice systems.  
+**Outcome:** Restore supplied synthetic JSON to a separate path, verify exact content and distinguish file recovery from service/RPO/RTO evidence.  
 **Time:** 3–6 hours  
-**Status:** Written tutorial authored; classroom and real infrastructure execution pending.  
+**Status:** Written tutorial with scoped local checks; classroom, Windows, browser and real infrastructure validation pending.  
 **Safety:** No scanning, privileged changes or deployment against unowned devices/services; credentials stay secret.
 
 ## 1. Familiar task
@@ -24,7 +24,7 @@ flowchart TD
  E-->|Yes|G[Monitor and document]
 ~~~
 
-**Text description:** Begin with a permitted client or practice project, identify responsible components, make only scoped changes, verify failures/results and retain a recovery path.
+**Text description:** Verify recovery inputs before the release, deploy the approved version, check health/content and either investigate a compatible rollback/restore or continue monitoring.
 
 ## 3. Beginner vocabulary
 
@@ -43,6 +43,49 @@ flowchart TD
 9. Show manual restore drill of dummy text: remove local practice copy then recreate from backup and compare contents/checksum if available. Mark simulated when not actually done.
 10. Prepare incident report timeline with detection, impact, containment, repair, restored status and prevention. Do not claim RPO/RTO achieved without measured recovery.
 11. Include access review and budget alerts; logging must avoid passwords and unnecessary student information.
+
+### Supplied three-row data and executable restore
+
+Use this explicitly **public synthetic** file as `sample-data.json`; do not put any private records in the served folder.
+
+```json
+[{"id":"L01","title":"Networks"},{"id":"L02","title":"Files"},{"id":"L03","title":"Recovery"}]
+```
+
+Save the Python below as `restore_json.py` outside any served directory and run `python restore_json.py`. It creates a fresh temporary lab, uses three-row JSON, changes only its disposable live copy, and restores to a separate path without destroying failure evidence. Run without `-O` because assertions are instructional checks.
+
+```python
+import hashlib
+import json
+from pathlib import Path
+import tempfile
+import time
+
+with tempfile.TemporaryDirectory(prefix='net04-') as folder:
+    root = Path(folder)
+    expected = [{'id':'L01','title':'Networks'}, {'id':'L02','title':'Files'},
+                {'id':'L03','title':'Recovery'}]
+    live = root / 'live.json'
+    backup = root / 'backup.json'
+    restored = root / 'restored.json'
+    live.write_text(json.dumps(expected), encoding='utf-8')
+    original = live.read_bytes()
+    backup.write_bytes(original)
+    digest = hashlib.sha256(original).hexdigest()
+    live.write_text('[]', encoding='utf-8')
+    started = time.perf_counter()
+    restored.write_bytes(backup.read_bytes())
+    assert hashlib.sha256(restored.read_bytes()).hexdigest() == digest
+    assert json.loads(restored.read_text(encoding='utf-8')) == expected
+    assert json.loads(live.read_text(encoding='utf-8')) == []
+    print('restored three expected rows; changed live copy retained')
+    print('restore-and-check seconds:', time.perf_counter() - started)
+    print('SHA-256:', digest)
+```
+
+Expected: three exact recovered rows and an unchanged failure copy. Change the backup bytes to `b'[]'` just before restoration and confirm failure; a readable JSON file alone is insufficient. Save actual console output outside the temporary folder, which is removed on exit. This is same-machine content recovery, not two independent disaster-resistant copies, encrypted storage, RPO compliance or full-service RTO. The measured interval excludes detection, approval and service redeployment.
+
+Health evidence card: homepage HTTP 200 with wrong release marker → wrong version, not a pass; homepage 200 but JSON missing → partial service failure; JSON parses but has two rows → content check failure; no monitoring records → unknown health, not zero errors. Use [NET-C's starter and checker](NET-C.md) for a concrete local HTTP route. Never conclude restored service from file-copy success alone.
 
 ## 5. Guided variation
 
@@ -91,3 +134,7 @@ Draw topology and labelled sample files without connecting to any network. Use p
 **Reference:** https://docs.github.com/en/actions
 
 **Verification boundary:** Software provider changes and operating-system-specific behavior require supervised real tests before institutional release.
+
+
+
+**Scoped verification (28 October 2026):** Executed supplied subnet calculations, Bash file copy/rename/compare and named-file cleanup, JSON restore plus changed-backup failure, portal generation/overwrite refusal, link/data/public-inventory checks, local HTTP responses and broken-link 404, separate-tree byte comparison and post-restore HTTP checks, and Git stage/branch/commit/revert. Checked fictional cost arithmetic, Python syntax and Markdown fences. Windows/PowerShell, browser layout/keyboard/accessibility, real DNS/TLS/router/cloud behavior, independent backup storage and learner handoff remain unverified. Local HTTP/content recovery is not production deployment or full RPO/RTO evidence.
