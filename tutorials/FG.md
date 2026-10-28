@@ -42,15 +42,15 @@ Create a decision table or flowchart for reminder delivery. Example questions: I
 
 ### Station 3: Numeracy
 
-Given a fictional pilot budget of ₦45,000, allocate costs and calculate percentages. Include one 10 percent contingency scenario.
+Given a fictional pilot budget of ₦45,000, allocate costs and calculate percentages. Use a reserve of 10% of the total ceiling inside that ceiling; distinguish this from adding 10% on top of a base cost. State which interpretation you use.
 
 ### Station 4: Data
 
-Clean a supplied 10-row fictional registration/attendance table containing one blank, one inconsistent category and one possible duplicate. Do not invent missing data.
+Clean a supplied 10-row fictional registration/attendance table containing one blank, one inconsistent category and one possible duplicate. Do not invent missing data. Add a labelled chart of attendance by the supplied attendance categories, keeping an unresolved/unknown category visible.
 
 ### Station 5: Software/system model
 
-Draw input → process → output and identify what happens locally versus through a remote service.
+Draw input → process → output and identify what happens locally versus through a remote service. Include a client/request/response trace, an example of structured response data and one network failure. Write pseudocode for checking each registration's consent/contact and deciding whether a reminder is eligible; trace at least three contrasting rows.
 
 ### Station 6: Design
 
@@ -66,7 +66,7 @@ Review a supplied AI-generated reminder. Verify dates/facts, remove unsupported 
 
 ### Station 9: Business/value
 
-Explain who benefits, what the centre spends, what success means and two risks.
+Explain who benefits, what the centre spends, what success means and two risks. Compare the pilot's spending with hypothetical revenue (which may be zero); distinguish revenue, cost and surplus/deficit rather than treating allocated funding as profit.
 
 ### Station 10: Research/team communication
 
@@ -105,6 +105,64 @@ For a sample ₦45,000 ceiling, a **10% reserve equals ₦4,500**, leaving ₦40
 
 **Assessor note:** A learner may propose other defensible allocations if each sum and contingency is explained. Real contact permissions, accessibility and novice performance remain separate evidence gates.
 
+### Ready-to-use synthetic assessment pack
+
+All records, notes and sources below are invented for this gate. They are neither real participant data nor completed field research.
+
+**Roster:** Unknown means not supplied. “Present”/“Absent” describe the fictional practice session, not the future pilot. A repeated ID is only a possible duplicate until the supplied ledger note is consulted.
+
+| Row | Learner ID | Channel | Opted in? | Attendance |
+| --- | --- | --- | --- | --- |
+| R1 | L01 | Paper | Yes | Present |
+| R2 | L02 | Email | Yes | Absent |
+| R3 | L03 | Paper | No | Present |
+| R4 | L04 | Email | Yes | present |
+| R5 | L05 | UNKNOWN | Yes | Absent |
+| R6 | L06 | Paper | Yes | Present |
+| R7 | L07 | Email | No | Absent |
+| R8 | L08 | Paper | Yes | Absent |
+| R9 | L09 | Email | Yes | Present |
+| R10 | L09 | Email | Yes | Present |
+
+**Synthetic ledger note:** R9 and R10 refer to the same session/registration and R10 was entered twice accidentally. Retain raw R10 in the audit copy; exclude it from the cleaned analytical copy. Standardize lowercase present to Present. Do not invent L05's contact channel. After confirmed de-duplication there are **9 records: 5 Present and 4 Absent**, with **1 unknown channel**. State that this small fictional pack is not evidence about all 30 future pilot learners.
+
+**Interview card U1, fictional learner:** “I check the paper notice when I come to class. I do not want personal phone details collected for this practice. A clearly labelled session date would help me.”
+
+**Interview card U2, fictional tutor:** “I can update one master session sheet. I cannot guarantee instant messages when the network is unavailable.”
+
+**Source S1, invented practice service log, 1 December 2026:** Of 12 simulated online reminder attempts, 3 timed out without a recorded receipt. No attendance effect was measured.
+
+**Source S2, invented class feedback summary, 2 December 2026:** Of 8 fictional respondents, 5 requested a visible date/time notice. The respondents were not linked to the service-log attempts.
+
+For Station 10, cite S1/S2 as synthetic pack items with their dates. Compare attempts with respondents; do not combine their denominators. A 150-word summary may conclude that a visible fallback merits testing, not that reminders already improved attendance.
+
+**Authoritative fictional session brief:** Community Practice Session; 12 December 2026; 10:00 AM; Practice Room B; no fee; bring a notebook; no certificate promised.
+
+**Simulated AI reminder to repair:** “Community Practice Session is on 13 December at noon in Room C. Pay ₦2,000 to receive a guaranteed professional certificate. Send a photo of your ID.”
+
+**Expected correction:** Restore the date, time and room from the brief; remove the fee, certificate promise and ID request. Record unsupported claims individually. Do not upload any real roster or contact details to an AI service.
+
+### Assessor logic and system checking guide
+
+A defensible reminder rule is: if consent is not Yes, do not send; if the channel is unknown, flag clarification; otherwise prepare the approved channel's reminder using the current session brief. This is preparation logic, not proof that a message was delivered.
+
+~~~text
+FOR EACH record IN cleaned_roster
+    IF record.opted_in != YES
+        decision = NO_REMINDER
+    ELSE IF record.channel = UNKNOWN
+        decision = NEEDS_CLARIFICATION
+    ELSE
+        decision = PREPARE_APPROVED_CHANNEL
+    END IF
+    RECORD record.id, decision
+END FOR
+~~~
+
+**Trace checks:** L03 → no reminder; L05 → clarification; L02 → prepare Email; L01 → prepare Paper. None should be recorded as “delivered” without actual evidence. A system model can show the local draft/queue and a separately authorized remote service receiving a request and returning an accepted/error status. A timeout leaves delivery uncertain; it does not authorize endless duplicate retries.
+
+**Budget interpretation:** At a 45000 ceiling, reserve 4500 and allocate 40500. If the class is free and no other revenue is included in the model, revenue is 0 and modeled cost consumes funding; calling the entire grant “profit” is incorrect. State how your proposal is financed and which costs are omitted.
+
 ## 6. Assessment rubric (100 points)
 
 | Area | Points |
@@ -125,6 +183,12 @@ For a sample ₦45,000 ceiling, a **10% reserve equals ₦4,500**, leaving ₦40
 | **Total** | **100** |
 
 **Suggested gate:** 75/100 overall, at least 5/8 in every F01–F12 row, and all critical conditions passed.
+
+**Map evidence before scoring:** Station 5 must supply both the F06 request/response explanation and the F07 pseudocode/trace, rather than scoring those rows from an unrelated diagram. Station 4 supplies the chart checked by the data-literacy critical condition. Station 9 must include the cost/revenue distinction checked in F11.
+
+For each 8-point row, use: **7–8** accurate independent application with verification; **5–6** mostly correct application with minor omissions; **3–4** partial understanding requiring meaningful skill prompts; **1–2** fragmentary supported evidence; **0** no evidence. Record exact help and which action it supplied. Accessibility setup and reading instructions aloud are not substitutions for reasoning.
+
+Do not mark an unattempted row as passed based on the overall total. A paper trace can establish this gate's conceptual reasoning, while any digital-tool execution claim needs its own actual observation. Preserve that distinction in the result record.
 
 ## 7. Critical conditions
 
@@ -173,6 +237,15 @@ Paper simulation can support conceptual evidence, but live digital competence sh
 - [ ] Costs/value/risks are explained.
 - [ ] Sources are identifiable.
 - [ ] Learner can answer why each design choice exists.
+- [ ] F06 and F07 each have separately identifiable trace evidence.
+- [ ] Every 8-point row has evidence, score, assistance notes and a remediation action if below 5.
+- [ ] Synthetic cards, assumptions and actual observations are labelled distinctly.
+
+### Fresh reattempt without memorizing the pack
+
+Keep the same station requirements but replace the session brief with **Reading Practice, 19 December 2026, 2:00 PM, Practice Room C**. Ask the learner to inspect a new reminder containing the old room/time and an invented prize. Change the budget ceiling to **50000**: a 10% internal reserve is **5000**, leaving **45000** to allocate. Use a newly permuted synthetic roster with one unknown channel and one ledger-confirmed duplicate; score the cleaning method, not memory of row numbers.
+
+This reattempt is a proposed variant with comparable tasks, not a validated parallel examination.
 
 ## 11. Final reflection questions
 
