@@ -8,7 +8,7 @@
 **Tools/access:** SQLite, PostgreSQL sandbox, browser SQL playground or paper query simulation.  
 **Safety/ethics:** Use local/synthetic practice data only. No production credentials or destructive queries on real databases.  
 **Status:** Complete written tutorial; live learner/system validation remains pending  
-**Reviewed:** 19 October 2026
+**Reviewed:** 28 October 2026
 
 > SQL is very good at answering exactly the question you wrote, including the wrong question.
 
@@ -28,7 +28,7 @@ Relational data stores connected entities in separate tables. Analysts need enou
 ## 3. Core model
 
 ~~~mermaid
-flowchart LR
+flowchart TD
     Q[Question or requirement] --> E[Evidence and assumptions]
     E --> M[Method]
     M --> O[Output]
@@ -86,6 +86,55 @@ Check row counts and one simple total before trusting a complex query.
 7. Add a second one-to-many table such as OrderItems and observe how naive joins can duplicate order totals.
 8. Fix the aggregation by querying at the correct grain.
 9. Verify one customer's total manually.
+
+### Runnable SQLite fixture and checked queries
+
+Use a new local in-memory SQLite database. If no SQLite terminal is installed, save the SQL below as `orders.sql`, run `python`, then enter `import sqlite3; db = sqlite3.connect(":memory:")` and `db.executescript(open("orders.sql").read())`. Print individual query results using `print(db.execute("SELECT ...").fetchall())`; `executescript` alone does not print SELECT output. Paper learners can trace the same rows.
+
+```sql
+PRAGMA foreign_keys=ON;
+CREATE TABLE customers(customer_id TEXT PRIMARY KEY, name TEXT NOT NULL);
+CREATE TABLE orders(order_id TEXT PRIMARY KEY,
+ customer_id TEXT NOT NULL REFERENCES customers(customer_id),
+ status TEXT NOT NULL CHECK(status IN ('completed','pending')),
+ amount INTEGER NOT NULL CHECK(amount>=0));
+CREATE TABLE items(item_id TEXT PRIMARY KEY,
+ order_id TEXT NOT NULL REFERENCES orders(order_id), label TEXT NOT NULL);
+INSERT INTO customers VALUES ('C1','Ada'),('C2','Bala'),('C3','Chika');
+INSERT INTO orders VALUES
+ ('O1','C1','completed',200),('O2','C1','completed',300),
+ ('O3','C2','pending',400),('O4','C2','completed',200);
+INSERT INTO items VALUES
+ ('I1','O1','Print'),('I2','O1','Scan'),('I3','O2','Bind'),
+ ('I4','O3','Print'),('I5','O4','Print');
+```
+
+Order amount is an order-level total in naira; items contain labels, not additive amounts. Run these six questions individually and save the results:
+
+```sql
+-- 1. Which orders are completed? O1=200, O2=300, O4=200.
+SELECT order_id,amount FROM orders WHERE status='completed' ORDER BY order_id;
+-- 2. How many and how much? 3 orders, 700 naira.
+SELECT COUNT(*),SUM(amount) FROM orders WHERE status='completed';
+-- 3. Completed revenue by customer? C1=500, C2=200.
+SELECT customer_id,SUM(amount) FROM orders WHERE status='completed'
+ GROUP BY customer_id ORDER BY customer_id;
+-- 4. Include customers without completed orders? Ada=500, Bala=200, Chika=0.
+SELECT c.name,COALESCE(SUM(o.amount),0) AS revenue
+FROM customers c LEFT JOIN orders o
+ ON o.customer_id=c.customer_id AND o.status='completed'
+GROUP BY c.customer_id,c.name ORDER BY c.customer_id;
+-- 5. Item counts per order? O1=2, O2=1, O3=1, O4=1.
+SELECT o.order_id,COUNT(i.item_id) FROM orders o
+ LEFT JOIN items i ON i.order_id=o.order_id
+GROUP BY o.order_id ORDER BY o.order_id;
+-- 6. Completed orders containing Print? O1, O4: total 400, not all Print revenue.
+SELECT order_id,amount FROM orders o WHERE status='completed'
+ AND EXISTS (SELECT 1 FROM items i WHERE i.order_id=o.order_id AND i.label='Print')
+ORDER BY order_id;
+```
+
+Wrong-grain demonstration: `SELECT SUM(o.amount) FROM orders o JOIN items i ON i.order_id=o.order_id WHERE o.status='completed';` returns 900, because O1's 200 appears twice. Correct completed order revenue is 700 from orders alone. `SUM(DISTINCT amount)` is also wrong: it gives 500 by collapsing O1 and O4's equal but legitimate 200 totals. The LEFT JOIN's status filter belongs in ON to preserve Chika; moving it to WHERE removes unmatched customers. `COUNT(*)` counts the unmatched left-join row whereas `COUNT(i.item_id)` counts actual matching items. Manually verify Ada's 200+300 before accepting grouped totals.
 
 ### Expected evidence
 
@@ -166,6 +215,10 @@ Do not mark mastery if the learner cannot explain key relationships or reports d
 5. Why can joins duplicate values?
 6. Why verify totals manually?
 
+### Review answer key
+
+A primary key uniquely identifies a row. WHERE filters rows. GROUP BY defines aggregation groups. JOIN connects records by a relationship. A one-to-many join can repeat a parent amount. Independent row-count and amount checks reveal incorrect grains, filters or joins.
+
 ## 15. Next step
 
 **Previous / related:** [DAN04: Descriptive Statistics, Sampling and Misleading Comparisons](DAN04.md)  
@@ -175,3 +228,6 @@ Do not mark mastery if the learner cannot explain key relationships or reports d
 ---
 
 **Editorial status:** Complete written tutorial with two Mermaid diagrams, guided and independent practice, verification/recovery guidance, accessibility alternatives and a 30-point rubric. Live learner/system validation remains pending.
+
+
+**Verification record (28 October 2026):** Local checks reproduced the supplied attendance/café totals, queue statistics, all six SQLite query results and the two wrong-grain examples. The DAN06 Python route reproduced its summary on repeated runs, preserved input and rejected a duplicate service-week. Markdown fences were checked. These checks do not establish spreadsheet application behavior, chart accessibility or successful independent learner/stakeholder use; those remain pending.
