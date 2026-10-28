@@ -7,8 +7,8 @@
 **Estimated time:** 5–7 hours  
 **Primary tool:** Markdown, pencil and optional diagrams.net  
 **Cost / account / platform:** Free offline design task  
-**Content status:** Authored Markdown, NOT independently learner-validated or tool-version verified.  
-**Last software test:** Not yet tested for this lesson; report local versions and observed outcomes separately.  
+**Content status:** Authored manuscript with scoped local checks described below; independent learner validation pending.  
+**Verification scope:** See the targeted verification record; record learner/device execution separately.  
 
 ## 1. Start with a familiar problem
 
@@ -18,14 +18,19 @@ The simplest system that correctly solves the user's actual problem is often bet
 
 ## 2. Learning outcomes
 
-By the end, you should be able to (1) explain the process in everyday language, (2) perform the guided sequence on **fictional** data, (3) check the expected result and spot one misleading conclusion or failure, and (4) independently transfer the skill to another scenario.
+By the end, you should be able to:
+
+1. Define component interfaces with inputs, outputs and failure contracts.
+2. Write an architecture decision with alternatives and trade-offs.
+3. Map a rule change to affected code, tests and documentation.
+4. Design an independent queue with safe cancellation semantics.
 
 **Prerequisite check:** If a term is unfamiliar, revisit [SDE05](SDE05.md), [SDE01](SDE01.md). An ID names an authored lesson, not a claim that every learner has mastered it.
 
 ## 3. Diagram and plain-text explanation
 
 ~~~mermaid
-flowchart LR
+flowchart TD
   A["Clarify user goal"]
   B["Write acceptance criteria"]
   C["Separate responsibilities"]
@@ -99,7 +104,22 @@ Architect a fictional appointment queue with arrival, token number, wait status 
 
 ## 9. Model answer or checking guide
 
-A sound model separates user interaction, queue rules, authorization and persistence; cancellation cannot accidentally delete unrelated tokens.
+### Complete appointment-queue design case
+
+**Fictional scope:** Local queue tokens for a classroom desk. No real patient/client identities or payment. Roles are receptionist (create/cancel under the practice policy) and viewer (read the permitted status view only).
+
+| Interface | Input | Result | Failure contract |
+| --- | --- | --- | --- |
+| create_token | request_id, fictional reference | New token/status after save | Duplicate request returns existing result or explicit conflict, never two tokens |
+| queue_status | token_id | Waiting/cancelled/completed | Unknown token is not invented |
+| cancel_token | token_id, trusted caller context | Cancel only that waiting token | Viewer denied; unknown token rejected; no unrelated mutation |
+| next_waiting | Authorized service action | Next waiting token by stated order | Empty queue returns none, not a fake token |
+
+**ADR-001 example:** Use one local SQLite database for the learning version. Alternative: CSV is easy to inspect but harder to update consistently across related records. Consequences: offline reproducibility and simple setup; concurrent multi-user operation, authentication and deployment need separate design/testing. Revisit if those requirements change.
+
+**Acceptance trace:** Q01 and Q02 are waiting. Cancelling Q01 leaves Q02 waiting. Cancelling Q01 again follows the documented idempotent/conflict policy; it does not cancel Q02. A failed database write must not show a completed cancellation.
+
+**Change-impact example:** Changing print cost 40→50 affects the quote rule, parameter/default configuration, expected totals (3 bound: 420→450), displayed price documentation and regression tests. It should not require changing unrelated token-cancellation logic. Label diagrams as design rather than evidence that these components were implemented.
 
 **Extension:** Teach this topic to a classmate using a new non-sensitive example. Ask them to identify one edge case and one limitation. Record the feedback rather than changing the evidence retrospectively.
 
@@ -111,11 +131,11 @@ Common traps: One monolithic file handles every responsibility; no error contrac
 
 ## 11. Knowledge check and answers
 
-1. **Why begin with a clear outcome?** It lets you detect whether the exercise actually worked.
-2. **Why separate sample evidence from real evidence?** Fictional data cannot support claims about people or an actual deployed system.
-3. **How should an unperformed software action be recorded?** As **NOT RUN**, not PASS.
-4. **What makes a claim reproducible?** Inputs, assumptions, steps, environment and expected checks are available.
-5. **What must a good conclusion contain?** The specific result, correct scope, at least one limitation and an appropriately cautious claim.
+1. **What belongs in an interface contract?** Inputs, output, validation, owner and failure behavior.
+2. **What should an ADR compare?** The chosen approach, alternatives, reasons, constraints and consequences.
+3. **Why test Q01 cancellation against Q02?** To detect accidental mutation of an unrelated token.
+4. **What changes when the print rate rises?** The configurable rule, expected totals, displayed documentation and relevant tests.
+5. **Does a design diagram prove implementation or security?** No; those claims need actual implementation and verification.
 
 ## 12. Mastery rubric (30 points)
 
@@ -137,11 +157,15 @@ Offer a readable printed version, keyboard navigation or assisted input as neede
 
 **Safety boundary:** Architecture exercise is not a production security sign-off; never describe simulations as operational outcomes.
 
+### Targeted verification — 28 October 2026
+
+The supplied pricing-change arithmetic and interface examples were reviewed as design artifacts. No queue service, multi-user architecture or production-security assessment was executed.
+
 ## 14. References and next step
 
-- **Next in this writing batch:** [SDE-C](SDE-C.md)
+- **Next learning step:** [SDE-C](SDE-C.md)
 - **Curriculum map:** [Tutorial Graph](../tutorial%20graph.md)
 - **Repository checklist:** [TODO](../TODO.md)
 - **Official resource for independent verification:** https://arc42.org/
 
-**Publication note:** This authored lesson is supplied for internal teaching review; it is not evidence that external tools, APIs, users or real-world research have been tested.
+**Publication note:** Verification covers only the recorded examples and environment. It does not establish independent novice success, deployed-service behavior or a real-world security review.
