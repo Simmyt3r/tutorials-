@@ -3,9 +3,9 @@
 **Module ID:** NET05  
 **Track:** Networking, Cloud and Operations · Level 4  
 **Prerequisites:** [NET04](NET04.md), [DEV01](DEV01.md)  
-**Outcome:** Explain and perform safe, repeatable networking and infrastructure tasks using fictional or authorized practice systems.  
+**Outcome:** Commit the actual changed files, run a local release gate, capture deliberate failures and verify a reviewed recovery.  
 **Time:** 3–6 hours  
-**Status:** Written tutorial authored; classroom and real infrastructure execution pending.  
+**Status:** Written tutorial with scoped local checks; classroom, Windows, browser and real infrastructure validation pending.  
 **Safety:** No scanning, privileged changes or deployment against unowned devices/services; credentials stay secret.
 
 ## 1. Familiar task
@@ -15,7 +15,7 @@ Reliable digital services depend on understandable systems and evidence. Every e
 ## 2. Architecture or workflow diagram
 
 ~~~mermaid
-flowchart LR
+flowchart TD
  A[Small source change]-->B[Local Git commit]
  B-->C[Review diff and tests]
  C-->D[CI check]
@@ -23,7 +23,7 @@ flowchart LR
  E-->F[Log, monitor and revert]
 ~~~
 
-**Text description:** Begin with a permitted client or practice project, identify responsible components, make only scoped changes, verify failures/results and retain a recovery path.
+**Text description:** Review a small source change, stage and commit its intended files, run the defined local/CI gate, then authorize a release with monitoring and a verified recovery path.
 
 ## 3. Beginner vocabulary
 
@@ -50,6 +50,35 @@ git log -1 --oneline
 8. Demonstrate safe failure: automated build fails for broken link. The remedy is update file and rerun checks, not deleting the failing test.
 9. Note that history rewriting to "hide" exposed credentials does not replace revocation/rotation. Secret exposure requires an incident response.
 10. Compare manual release and controlled automated release, explaining trade-offs and ownership. Use least privilege and environment protections.
+
+### Runnable local gate and corrected staging sequence
+
+Use [NET-C's supplied starter](NET-C.md) in a new disposable project. Its generator writes `public/`, README and TESTS; save its checker as `check_site.py` at the project root. Add `.gitignore` containing `__pycache__/`, `.env`, `.env.*` and `!.env.example`. Use only dummy placeholders in `.env.example`. Local Git identity can be configured for this lab with `git config user.name "Lab Learner"` and `git config user.email "learner@example.invalid"` after initialization.
+
+```bash
+git init
+git add README.md TESTS.md public check_site.py make_portal.py .gitignore
+git diff --cached
+git commit -m "feat: add synthetic local portal and checks"
+python check_site.py public
+git switch -c clarify-practice-title
+```
+
+Now change the heading in `public/index.html` from `Study Note Portal A` to `Study Note Portal B`; the checker verifies structural/content rules, while the HTTP smoke check must verify the chosen release marker independently. Run the checker, then stage the file you actually changed:
+
+```bash
+git add public/index.html
+git diff --cached
+git commit -m "docs: clarify practice portal heading"
+git log -2 --oneline
+git status --short
+```
+
+The original short sequence above stages README only: it is correct only when README was the intended changed file. Do not claim a page change was committed when only README was staged. Expected here: two commits, reviewed page diff, clean worktree. Save the known-good commit ID from the initial commit in the release record.
+
+For the failure gate, change `lessons/network.html` in the homepage link to `lessons/missing.html` in this disposable branch. `python check_site.py public` must exit nonzero. Preserve the result, repair the link, and rerun successfully before committing/promoting. Changing the test to ignore the missing file bypasses the learning goal. Add a second failure: remove one synthetic data record and confirm rejection. The checker is limited to this starter's contract, not a universal web audit, credential scanner or browser test.
+
+A local gate is a CI **simulation** until an approved hosted workflow actually executes it. A proposed hosted job can run `python check_site.py public` from the checkout with minimal read permissions and no deployment credentials. Record command, exit code, commit, checks, reviewer and promotion decision; do not invent a hosted run or production approval. For recovery use a reviewed `git revert` of the page-change commit on a clean lab tree and verify the marker again. A revert preserves history but does not revoke leaked secrets or restore unrelated runtime data.
 
 ## 5. Guided variation
 
@@ -98,3 +127,7 @@ Draw topology and labelled sample files without connecting to any network. Use p
 **Reference:** https://docs.github.com/en/get-started/using-git/about-git
 
 **Verification boundary:** Software provider changes and operating-system-specific behavior require supervised real tests before institutional release.
+
+
+
+**Scoped verification (28 October 2026):** Executed supplied subnet calculations, Bash file copy/rename/compare and named-file cleanup, JSON restore plus changed-backup failure, portal generation/overwrite refusal, link/data/public-inventory checks, local HTTP responses and broken-link 404, separate-tree byte comparison and post-restore HTTP checks, and Git stage/branch/commit/revert. Checked fictional cost arithmetic, Python syntax and Markdown fences. Windows/PowerShell, browser layout/keyboard/accessibility, real DNS/TLS/router/cloud behavior, independent backup storage and learner handoff remain unverified. Local HTTP/content recovery is not production deployment or full RPO/RTO evidence.

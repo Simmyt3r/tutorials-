@@ -3,9 +3,9 @@
 **Module ID:** NET03  
 **Track:** Networking, Cloud and Operations · Level 4  
 **Prerequisites:** [NET02](NET02.md), [F11](F11.md)  
-**Outcome:** Explain and perform safe, repeatable networking and infrastructure tasks using fictional or authorized practice systems.  
+**Outcome:** Choose a hosting design for stated requirements, calculate fixed/variable fictional costs and separate public configuration from private operator material.  
 **Time:** 3–6 hours  
-**Status:** Written tutorial authored; classroom and real infrastructure execution pending.  
+**Status:** Written tutorial with scoped local checks; classroom, Windows, browser and real infrastructure validation pending.  
 **Safety:** No scanning, privileged changes or deployment against unowned devices/services; credentials stay secret.
 
 ## 1. Familiar task
@@ -15,7 +15,7 @@ Reliable digital services depend on understandable systems and evidence. Every e
 ## 2. Architecture or workflow diagram
 
 ~~~mermaid
-flowchart LR
+flowchart TD
  A[Define service demand]-->B[Compare hosting options]
  B-->C[Estimate resource costs]
  C-->D[Plan secure config]
@@ -23,7 +23,7 @@ flowchart LR
  E-->F[Document ownership]
 ~~~
 
-**Text description:** Begin with a permitted client or practice project, identify responsible components, make only scoped changes, verify failures/results and retain a recovery path.
+**Text description:** Define service demand, compare hosting designs, estimate costs, plan secure configuration, deploy only if authorized and record operational ownership.
 
 ## 3. Beginner vocabulary
 
@@ -41,6 +41,22 @@ flowchart LR
 8. Write minimum operations plan: owner, access permissions, backup and restore test, deployment log, billing cap/alert and how to revoke team access.
 9. Evaluate single-point failures: lost account, database misconfiguration, expired domain, provider outage and accidental deletion. Define recovery responsibility for each.
 10. Present reasoned choice: use static hosting for public written lessons; delay user account/database features until security, privacy and support processes are ready.
+
+### Hosting decision cards and variable-cost check
+
+These are invented option characteristics for comparison, not current provider offers or prices. Requirements: three public lessons, 500 visits/month assumed, no logins or private submissions, one learner maintains content, offline copies desirable.
+
+| Option | Maintenance / fit | Check before any real selection |
+| --- | --- | --- |
+| Static hosting | publishes files; no application runtime needed | terms, domain/TLS support, transfer limits, deletion/export path |
+| Managed application platform | runtime managed partly by provider; useful if a backend is later justified | runtime support, data protection, usage metering and restore responsibilities |
+| VPS | full OS/runtime administration needed; excessive for this public-file scope | patch owner, firewall/access, backups, billing and recovery capacity |
+
+Worked decision: choose a static **design** because files meet the stated need. This does not select a real vendor or authorize spending/deployment. Public config: site title and public base URL. Private operator material: access token, account recovery information and any future database password; keep it outside the published directory and Git. An environment variable is not automatically secret if a frontend build embeds it into browser code.
+
+Cost scenario: fixed fictional costs remain ₦4,000. Included transfer is 10 GB/month; excess costs ₦100/GB, measured in whole GB for this exercise. At 25 GB, excess is 15 GB, surcharge ₦1,500, total ₦5,500, a 37.5% increase. At 8 GB, surcharge is zero and total remains ₦4,000. These rates are teaching inputs, not market quotes. Define owner and alerts at ₦4,500 and ₦5,000. A billing **alert** merely notifies; it is not necessarily an enforced cap and cannot guarantee no overrun. State what action follows each alert and whether a provider actually supports hard limits before relying on one.
+
+Failure plan: expired domain → renewal owner verifies account/records; lost operator account → documented recovery route and alternate authorized owner; provider outage → approved static export and alternate deployment plan; accidental deletion → separately checked restore. None is solved by a cost table alone. Re-estimate if authentication/private data enters scope; do not reuse static-only assumptions.
 
 ## 5. Guided variation
 
@@ -89,3 +105,7 @@ Draw topology and labelled sample files without connecting to any network. Use p
 **Reference:** https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works
 
 **Verification boundary:** Software provider changes and operating-system-specific behavior require supervised real tests before institutional release.
+
+
+
+**Scoped verification (28 October 2026):** Executed supplied subnet calculations, Bash file copy/rename/compare and named-file cleanup, JSON restore plus changed-backup failure, portal generation/overwrite refusal, link/data/public-inventory checks, local HTTP responses and broken-link 404, separate-tree byte comparison and post-restore HTTP checks, and Git stage/branch/commit/revert. Checked fictional cost arithmetic, Python syntax and Markdown fences. Windows/PowerShell, browser layout/keyboard/accessibility, real DNS/TLS/router/cloud behavior, independent backup storage and learner handoff remain unverified. Local HTTP/content recovery is not production deployment or full RPO/RTO evidence.
