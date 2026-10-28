@@ -8,7 +8,7 @@
 **Tools/access:** Paper/pseudocode, optional Python/JavaScript/Scratch.  
 **Safety/ethics:** Use synthetic data. Do not confuse passing a few tests with mathematical proof of correctness for all possible inputs.  
 **Status:** Complete written tutorial; live learner validation remains pending  
-**Reviewed:** 19 October 2026
+**Reviewed:** 28 October 2026
 
 > An algorithm that works for the one example in the slide is technically a demo, not yet a trustworthy algorithm.
 
@@ -28,7 +28,7 @@ Algorithms turn inputs into outputs through finite steps. Computer science asks 
 ## 3. Core model
 
 ~~~mermaid
-flowchart LR
+flowchart TD
     P[Problem] --> I[Inputs and assumptions]
     I --> M[Method or representation]
     M --> O[Output]
@@ -79,12 +79,82 @@ Two algorithms can produce the same correct result while differing in clarity, m
 
 1. Define input as a non-empty list of numbers and output as the largest value.
 2. Algorithm A: start with the first value and scan once, updating best when a larger value appears.
-3. Algorithm B: repeatedly compare all candidates or sort first, then select the last value.
+3. Algorithm B: sort a copy in ascending order, then select the last value.
 4. Trace both on [4, 9, 2, 9, 1].
 5. Write tests for one item, all equal, negative values and invalid empty input.
 6. Check each output against expected values.
 7. Compare number of repeated operations conceptually.
 8. State which algorithm you prefer and why.
+
+### Exact algorithm contract, traces and runnable comparison
+
+For this exercise narrow “numbers” to a **nonempty Python list of integers**; booleans, floats, strings and nested lists are invalid. Empty input raises ValueError; wrong container or element type raises TypeError. Neither algorithm changes the caller's list. Algorithm B specifically sorts a copy; it is not an unspecified repeated comparison routine.
+
+| Processed item | A's current best |
+| --- | ---: |
+| initial 4 | 4 |
+| 9 | 9 |
+| 2 | 9 |
+| 9 | 9 |
+| 1 | 9 |
+
+B's sorted copy is `[1,2,4,9,9]`; its final item is 9. A's invariant: after each processed prefix, best equals the largest value in that prefix. Initialization covers the first item; comparing the next preserves the invariant; the finite list shrinks the unprocessed suffix until all items are covered. This is a correctness argument under the contract, stronger than simply reporting test success.
+
+Save as `largest.py`:
+
+```python
+def validate(values):
+    if type(values) is not list or any(type(x) is not int for x in values):
+        raise TypeError('expected a list of integers')
+    if not values:
+        raise ValueError('list must not be empty')
+
+def largest_scan(values):
+    validate(values)
+    best = values[0]
+    for index in range(1, len(values)):
+        if values[index] > best:
+            best = values[index]
+    return best
+
+def largest_sorted(values):
+    validate(values)
+    return sorted(values)[-1]
+```
+
+Save as `test_largest.py`, then run `python -m unittest -v` from the same folder:
+
+```python
+import unittest
+from largest import largest_scan, largest_sorted
+
+class LargestTests(unittest.TestCase):
+    def test_valid_inputs_and_preservation(self):
+        cases = [([4,9,2,9,1],9), ([7],7), ([3,3],3),
+                 ([-8,-2,-5],-2), ([0,-1],0), ([2,1],2)]
+        for function in (largest_scan, largest_sorted):
+            for values, expected in cases:
+                with self.subTest(function=function.__name__, values=values):
+                    before = values.copy()
+                    self.assertEqual(function(values), expected)
+                    self.assertEqual(values, before)
+
+    def test_empty(self):
+        for function in (largest_scan, largest_sorted):
+            with self.subTest(function=function.__name__), self.assertRaises(ValueError):
+                function([])
+
+    def test_invalid_types(self):
+        for function in (largest_scan, largest_sorted):
+            for values in (None, (1,2), [True], [1.5], ['2'], [[2]]):
+                with self.subTest(function=function.__name__, values=values), self.assertRaises(TypeError):
+                    function(values)
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+Expected: **three test methods**, containing multiple subcases, pass. Temporarily change the sample's expected 9 to 8 and confirm failure; restore the original expected value afterward. A common broken algorithm initializes best=0: the all-negative case exposes it. A does n−1 maximum comparisons plus input validation; B adds sorting work and a copied list. A's index loop avoids a slice allocation, but exact runtime depends on implementation/input. These tests are evidence, not a universal proof.
 
 ### Expected evidence
 
@@ -166,6 +236,10 @@ Do not mark mastery if expected outputs are retroactively changed to match incor
 5. Does six passing tests prove all cases?
 6. Why compare two correct algorithms?
 
+### Review answer key
+
+An algorithm is a finite unambiguous procedure. Inputs are supplied values; outputs are produced results. A precondition defines assumed valid starting conditions. Expected results written first provide an independent target. Six passing tests do not prove every possible case. Compare correct algorithms for clarity, work, memory and assumptions.
+
 ## 15. Next step
 
 **Previous / related:** [CSC01: Information Representation](CSC01.md)  
@@ -175,3 +249,6 @@ Do not mark mastery if expected outputs are retroactively changed to match incor
 ---
 
 **Editorial status:** Complete written tutorial with two Mermaid diagrams, guided and independent practice, checking guidance, accessibility alternatives and a 30-point rubric. Live learner validation remains pending.
+
+
+**Scoped verification (28 October 2026):** Executed UTF-8/binary/image checks; the three largest-value test methods, deliberate failure and both algorithms against all 3,905 lists of lengths 1–5 with integer values −2 through 2; queue/stack/map checks; and operation-count/timing code on CPython 3.12.14. Checked Python syntax and Markdown fences. Bounded enumeration is not proof for every input, and local timing is not a universal performance claim. Independent learner use and alternate runtimes/platforms remain unvalidated.
