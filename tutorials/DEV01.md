@@ -7,8 +7,8 @@
 **Estimated time:** 2–3 hours with independent practice  
 **Access:** Free local commands when tools are installed; a computer is recommended; paper alternative below. Provider download may require internet.  
 **Safety:** Use authorized, disposable local labs, synthetic data, no production credentials, no unauthorized availability tests.  
-**Status:** Authored Markdown lesson; technical and novice-lab review pending  
-**Last tested:** Not yet independently executed with learners, platform-specific behavior must be verified in a supervised lab.
+**Status:** Written lesson with scoped local verification; container, platform and novice review pending  
+**Last tested:** 28 October 2026, selected local Git/Python/HTTP/SQLite routes; see verification record. No independent learner or container execution claimed.
 
 ## 1. What you will learn
 
@@ -17,7 +17,7 @@ Separate development, test and production concerns; trace a release from change 
 ## 2. Map of the workflow
 
 ~~~mermaid
-flowchart LR
+flowchart TD
   Work[Development: make a change] --> PR[Review and CI]
   PR --> Stage[Test environment: verify]
   Stage --> Decision{Release approved?}
@@ -83,6 +83,30 @@ __pycache__/
 6. Create `.env.example` containing `DEMO_API_TOKEN=replace-me`. **Do not create, print, or commit a real key**. Run `git add .gitignore .env.example`, check `git status --short` to ensure only intended files are staged, then run `git commit -m "docs: document safe local configuration"`.
 
 **Checkpoint:** The commit history records both demo versions; the release record identifies the actual commit; configuration is represented only by placeholders.
+
+### Concrete release and recovery checks
+
+Run these commands only in the disposable `hello-release` repository after committing Version 2. If Git requires identity, use `git config user.name "Lab Learner"` and `git config user.email "learner@example.invalid"` locally in this repository. Do not change global identity for the exercise.
+
+```bash
+git status --short
+git rev-parse HEAD
+git tag -a lab-v2 -m "Local practice release, not production approval"
+git show lab-v2:index.html
+git log --oneline -- index.html
+```
+
+Expected: a clean status before tagging, an actual full commit ID, Version 2 content and two content commits. A tag labels a commit; it does not prove review or prevent later tag movement. Record the resolved ID in the release note. Create `.env` containing only `DEMO_API_TOKEN=not-a-real-secret`, then run `git check-ignore .env` (prints `.env`) and `git ls-files .env` (prints nothing). `.env.example` must remain tracked. Ignore rules do not untrack files already committed and do not scan history for leaked credentials.
+
+For a code-recovery rehearsal, first ensure the working tree is clean. Find the **Version 2 heading-change commit** using `git log --oneline -- index.html`, then run `git revert <actual-heading-change-commit-id>` (replace the angle-bracket placeholder; do not type it literally). Save the editor message. Reopen `index.html` and confirm Version 1, then inspect `git log -3 --oneline`. This creates a new reversal commit and preserves the original change. If a conflict appears, stop and inspect; in this disposable exercise `git revert --abort` returns to the pre-revert state. Do not use hard reset as a substitute for this shared-history recovery exercise.
+
+| Environment | Endpoint | Owner | Data/access |
+| --- | --- | --- | --- |
+| Development | local file | learner | synthetic, local user |
+| Staging | 127.0.0.1:8080 in later lab | lab reviewer | synthetic, local machine |
+| Production design only | no endpoint created | fictional service owner | authorization and real release controls required |
+
+Record actual tool versions, commit IDs and outputs. A locally self-reviewed tag and revert demonstrate version tracking, not production deployment, credential rotation or an independent approval.
 
 ## 6. Guided decision exercise
 
@@ -153,4 +177,8 @@ Draw the release flow and compare two hand-written HTML versions. Record an inve
 - [Docker official documentation](https://docs.docker.com/)
 - [Python standard library](https://docs.python.org/3/library/)
 
-**Author verification:** Markdown authored; classroom novice testing, tool-version review, and actual lab-run evidence remain open.
+**Author verification:** See the scoped verification record below. Independent novice/platform validation remains pending.
+
+
+
+**Verification record (28 October 2026):** Executed local Git tagging, placeholder ignore checks and heading-change revert; five strict calculator tests plus a deliberately failing assertion; ZIP rebuild equality, unpacked tests and dirty-source build refusal; loopback HTTP A/B markers, wrong-marker and stopped-server failures; and the isolated SQLite integrity/row/compatibility restore drill. Checked supplied metric arithmetic, Python syntax and Markdown fences. Docker is unavailable in the verification environment: image build/run, container networking, hosted Actions execution, independent novice use and cross-platform behavior remain unverified. The local HTTP route is not container evidence.

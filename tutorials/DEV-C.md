@@ -8,8 +8,8 @@
 **Outcome:** Deploy a small non-production service through a repeatable release path, observe it, introduce controlled lab failures, recover via rollback/restore and document the incident  
 **Tools:** Local containers or isolated test deployment, version control, CI simulation, logs/monitoring and backup artifacts  
 **Safety:** Lab/test environment only. No deliberate outage, destructive drill or credential testing on production/shared services. Use synthetic data and test secrets.  
-**Status:** Complete written capstone specification; DEV01–DEV05 and live lab validation remain pending prerequisites  
-**Reviewed:** 19 October 2026
+**Status:** Complete written capstone specification; Written DEV01–DEV05 lessons are available; independent live capstone validation remains pending  
+**Reviewed:** 28 October 2026
 
 > Reliability training should break things. The important phrase, naturally ignored by civilization whenever possible, is **things you are authorized to break**.
 
@@ -25,7 +25,7 @@ Use a tiny service such as:
 ## 2. Release pipeline
 
 ~~~mermaid
-flowchart LR
+flowchart TD
     Commit[Reviewed commit] --> Check[CI checks]
     Check --> Artifact[Versioned artifact]
     Artifact --> Deploy[Test deployment]
@@ -123,7 +123,7 @@ Do not pass if:
 
 ---
 
-**Editorial status:** Complete written DEV capstone specification for isolated deployment, monitoring, controlled failure, rollback/restore and incident review with a 100-point rubric. DEV01–DEV05 and live lab validation remain pending prerequisites.
+**Editorial status:** Complete written DEV capstone specification for isolated deployment, monitoring, controlled failure, rollback/restore and incident review with a 100-point rubric. Written DEV01–DEV05 lessons are available; independent live capstone validation remains pending.
 
 ## 10. Worked answer: isolated release-failure and rollback scenario
 
@@ -142,3 +142,25 @@ Do not pass if:
 **Model incident note:** Trigger: v2 fails its pre-defined smoke check. Immediate response: stop further promotion and protect stateful data. If the environment is fully isolated and approved, the team may restore the versioned v1 artifact and test both application health and stored-data integrity. If the rollback itself is untested, report RECOVERY UNVERIFIED rather than declaring success. Time to recovery can only be calculated from genuine timestamps, not invented numbers.
 
 **Independent variation:** A configuration change causes a failing dependency only on v2. The expected response is to verify scope, compare known-good configuration safely, avoid exposing environment secrets, and choose the smallest reviewed rollback or correction. Never introduce faults against real shared production resources for a classroom exercise.
+
+
+
+## 11. Concrete offline/local starting pack
+
+Use DEV01's disposable release repository, DEV02's tested calculator artifact, DEV03's static HTML and smoke script, DEV04's supplied alert windows and DEV05's separate SQLite restore drill. These demonstrate distinct components; do not claim the static web server uses the bookings database or calculator unless you implement and test that integration. A Python-only local HTTP route is available when Docker cannot run; record container work as NOT RUN.
+
+| Drill | Controlled change | Expected failure | Recovery proof |
+| --- | --- | --- | --- |
+| Wrong release | Serve Release X while the smoke check expects B | Nonzero smoke exit despite reachable HTTP | Serve known-good A; A smoke check passes |
+| Wrong configuration | Point smoke check at a different unused loopback port | Connection failure; verify port is unused first | Restore the documented endpoint; smoke passes |
+| Dependency unavailable | Stop only the disposable local HTTP server | Connection failure | Restart known-good server; smoke passes |
+| State recovery | Run DEV05's synthetic SQLite drill | Restored snapshot excludes post-backup B03 | Two expected rows, integrity/column checks and source unchanged |
+
+The wrong-port drill is a client configuration failure; the stopped server is a dependency from the smoke client's perspective. They do not demonstrate a multi-service application dependency outage. Record real commands, exit codes, versions, timestamps and outputs. For a paper route label every outcome simulated; an unexecuted simulation cannot prove live deployment or restoration.
+
+Define a separate change record for each drill: expected signal, owner, allowed scope, known-good commit/artifact, stop condition, action, verification and remaining uncertainty. Run a successful baseline first. A deliberately bad version belongs only to an explicitly approved isolated fault drill; a failed candidate must not be promoted as a successful release. Capture a failed test, corrected pass, artifact hash and unpacked-artifact test from DEV02. A source hash alone does not prove the running service has that source: compare the served marker and deployment identity too.
+
+For the 10 backup/restore rubric points, this starting route requires the standalone state exercise and its clearly scoped evidence even though the web page is stateless. A stateless-only alternative must agree an equivalent asset/configuration reconstruction assessment with the assessor in advance; never award database recovery points for restarting a container. Finish with three evidence-backed findings and two follow-up improvements. Copying the reference drill without independent changed-input reasoning and a reproducible handoff is insufficient for mastery.
+
+
+**Verification record (28 October 2026):** Executed local Git tagging, placeholder ignore checks and heading-change revert; five strict calculator tests plus a deliberately failing assertion; ZIP rebuild equality, unpacked tests and dirty-source build refusal; loopback HTTP A/B markers, wrong-marker and stopped-server failures; and the isolated SQLite integrity/row/compatibility restore drill. Checked supplied metric arithmetic, Python syntax and Markdown fences. Docker is unavailable in the verification environment: image build/run, container networking, hosted Actions execution, independent novice use and cross-platform behavior remain unverified. The local HTTP route is not container evidence.
