@@ -5,8 +5,8 @@
 **Audience:** First-time learners after the stated prerequisites; instructor support or a paper alternative where devices are limited.  
 **Prerequisites:** [WEB01](WEB01.md)  
 **Estimated learning time:** 4–6 hours (guided and independent tasks)  
-**Practical goal:** Use CSS safely to produce, explain, troubleshoot and verify a tangible learning artifact.  
-**Tool/version:** Follow the linked official documentation for the installed version; no local tool session was run by the author in this commit.  
+**Practical goal:** Style a three-card library page with readable spacing, responsive wrapping and visible keyboard focus.
+**Tool/version:** Record the installed environment and the specific checks actually performed; browser, assistive-technology and novice validation remain separate.
 **Cost and access:** Free teaching materials; software requirements, data usage and device availability must be checked locally. Real exercises require a permitted device; the paper option develops concepts but is not proof of tool mastery.  
 **Editorial status:** Authored Markdown, untested with actual novices and unverified on individual software installations.
 
@@ -19,11 +19,11 @@ A page might contain correct information but be hard to use on a phone. CSS impr
 ## 2. Learning outcomes
 
 After this lesson the learner should be able to:
-1. Explain at least four key terms without reading definitions aloud.
-2. Follow the supplied example on a permitted device or correctly trace it on paper.
-3. Predict and assess a changed-data variation.
-4. Document one failure, one recovery path and what has or has not been tested.
-5. Present the work accessibly without exposing private information.
+1. Explain a selector, declaration and the box model using this page.
+2. Link an external stylesheet and diagnose a wrong path.
+3. Make three related cards wrap without fixed-width overflow.
+4. Test narrow width, zoom and keyboard-visible focus separately.
+5. Retain meaningful HTML when the stylesheet is unavailable.
 
 ## 3. Visual workflow
 
@@ -120,6 +120,38 @@ Create a fictional library services layout using three cards, semantic headings,
 
 External CSS styles the page while semantic HTML remains meaningful. Cards should wrap based on available width; fixed widths that cause overflow should be avoided. Keyboard focus must remain visually identifiable.
 
+### Explain the supplied CSS before changing it
+
+| Rule | What it contributes | Small experiment |
+| --- | --- | --- |
+| box-sizing:border-box | Width includes padding/border | Inspect a card's box dimensions |
+| .wrap max-width | Limits line length on a wide window | Compare narrow and wide views |
+| .card padding | Space between card edge and contents | Change 1rem to 1.5rem in a copy |
+| display:grid and gap | Layout and spacing between cards | Compare gap with card padding |
+| auto-fit/minmax | Creates as many usable tracks as fit | Add a third card and resize |
+| :focus-visible | Visible keyboard focus | Tab to a link without removing its outline |
+
+### Independent library markup
+
+Keep the supplied style.css, but replace the body content in a fresh HTML file with this semantic structure:
+
+~~~html
+<main class="wrap">
+  <h1>Practice Library Services</h1>
+  <div class="cards">
+    <section class="card"><h2>Borrow</h2><p>Read the fictional borrowing guide.</p></section>
+    <section class="card"><h2>Study</h2><p>Find a quiet practice space.</p></section>
+    <section class="card"><h2>Ask</h2><p>Use the classroom help channel.</p></section>
+  </div>
+  <p><a href="#help">Read the practice help note</a></p>
+  <section id="help"><h2>Help note</h2><p>This page is a fictional layout exercise.</p></section>
+</main>
+~~~
+
+Retain the document head, language and viewport from the guided example. The fragment is not a complete document by itself.
+
+**Six checks:** stylesheet applied; all three card titles/content present; no horizontal overflow at a 320px test viewport; usable wrapping at a larger width; link receives visible keyboard focus and reaches Help note; text/heading order remains understandable with the stylesheet temporarily disconnected. Test zoom separately. Exact column count depends on available width and font settings, so report the measured layout rather than assume a particular device model.
+
 **Acceptance checks:** The answer must match the stated constraints, include reproducible evidence where tool operation is claimed, identify any missing functionality and never label simulated evidence as production performance.
 
 ## 11. Common mistakes and practical recovery
@@ -170,7 +202,7 @@ A learner may explain diagrams through typed, spoken, signed or accessible means
 You have learned the vocabulary, worked through a complete example, handled a changed-data case and identified the boundary between demonstration and real execution.
 
 **Published prerequisites:** [WEB01](WEB01.md).  
-**Next in reverse-authoring queue:** WEB01 (verify the relevant lesson exists before linking).  
+**Next learning step:** [WEB03: JavaScript basics](WEB03.md)
 **Official reading:** https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics  
 **Curriculum:** [Tutorial graph](../tutorial%20graph.md) · [Production checklist](../TODO.md).
 
