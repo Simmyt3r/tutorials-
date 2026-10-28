@@ -1,5 +1,45 @@
 # Tutorials
 
+Practical, step-by-step learning from first device use to technical specialization. Lessons combine explanations, guided work, independent tasks, worked answers and assessment rubrics.
+
+**Recorded inventory:** 561 authored Markdown lessons across foundations, cross-cutting strands and 37 specialization tracks, plus [25 Sacred infrastructure labs](Sacred/README.md). Authored material is available to read; software execution, specialist review and novice validation have separate evidence requirements.
+
+## Start learning
+
+| Your goal | Open |
+| --- | --- |
+| Choose a starting point and follow a practical route | [Learning guide](docs/LEARNING_GUIDE.md) |
+| Browse every main lesson by subject and ID | [561-lesson catalogue](docs/LESSON_CATALOG.md) |
+| Learn device basics from zero | [Z01: What is technology?](tutorials/Z01.md) |
+| Practise everyday digital tasks | [I01: Files, folders and storage](tutorials/I01.md) |
+| Understand prerequisites and choose a specialization | [Curriculum graph](tutorial%20graph.md) |
+| Explore cloud-platform internals through local simulations | [Sacred library](Sacred/README.md) |
+
+The main journey is **device confidence → everyday ICT → general foundations → field exploration → specialization → portfolio**. Learning-to-learn, communication, accessibility and digital citizenship accompany the technical work.
+
+For each lesson: check prerequisites, follow the example, attempt a changed-data task independently, compare results and keep evidence. Each lesson's own rubric determines readiness. The learning guide includes phone-first options, limited-data practice, progress tracking and recovery advice.
+
+## Contribute and verify
+
+See [CONTRIBUTING](CONTRIBUTING.md) for reporting problems, improving lessons and running checks. Use the [tutorial template](TUTORIAL_TEMPLATE.md) for new material.
+
+- [TODO and review checklist](TODO.md)
+- [Assessment evidence template](docs/ASSESSMENT_EVIDENCE_TEMPLATE.md)
+- [Beginner pilot protocol](docs/ICT_BEGINNER_PILOT.md)
+- [Rights and practice-data policy](docs/CONTENT_RIGHTS_AND_PRACTICE_DATA_POLICY.md)
+- [Structural CI workflow](.github/workflows/tutorial-integrity.yml)
+
+A passing structural check establishes file/link/dependency properties, not that a learner mastered a tool. This repository is a collection of learning manuscripts and local examples; it does not yet contain a runnable learning application.
+
+## Detailed inventory and historical release notes
+
+The retained notes below include older counts and authoring queues. Use the catalogue, current files and TODO for navigation; dated records describe their own snapshots.
+
+<details>
+<summary>Open the previous detailed index and release history</summary>
+
+## Retained detailed index
+
 **Curriculum inventory (22 October 2026):** 561 authored Markdown tutorials in `tutorials/`, including 20 fine-grained spreadsheet, AI-assistant and QGIS lessons. This is a manuscript count, not evidence of classroom-tested competencies. The Web Development series (WEB01–WEB06, WEB-C, WEB-T01–WEB-T13) is authored in full.
 
 **Historical-note convention:** Older batch summaries below record the status at the time they were written. For current authoring gaps, use the latest inventory and TODO checklist rather than a historical “next planned” sentence.
@@ -776,3 +816,5 @@ The automated pilot integrity workflow found three apparent broken links that we
 **QA controls:** [Curriculum-node audit](scripts/audit_curriculum_nodes.py) · [Node-audit tests](tests/test_curriculum_nodes.py) · [Manifest generator](scripts/build_curriculum_manifest.py) · [Manifest regression tests](tests/test_curriculum_manifest.py) · [Screenshot, licence and practice-data policy](docs/CONTENT_RIGHTS_AND_PRACTICE_DATA_POLICY.md) · [Editorial warning triage](docs/EDITORIAL_WARNING_REVIEW_2026-10-21.md) · [34-item release backlog](docs/QA_TASKS_2026-10-21.md) · [Assessment evidence template](docs/ASSESSMENT_EVIDENCE_TEMPLATE.md) · [Manuscript inventory snapshot](curriculum/manifest_snapshot_2026-10-21.json) · [Latest successful CI run](https://github.com/Simmyt3r/tutorials-/actions/runs/39783801142).
 
 **Release boundary:** New guides and structural checks are authored; most named-software execution, diagram-rendering/accessibility and novice pilots remain pending. A checked manuscript is not a certified course.
+
+</details>

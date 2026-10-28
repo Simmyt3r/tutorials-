@@ -117,7 +117,57 @@ Create a fictional student society page with doctype, lang, title, h1, two h2 se
 
 ## 10. Worked answer and checking guide
 
-A correct document separates metadata from visible content, includes main, one clear h1 and logical h2 sections. A semantic agenda uses ol/li or ul/li, not repeated line breaks. Styling comes in WEB02.
+### Complete model answer: a fictional student society
+
+Try section 9 before reading this answer. Save the following as `index.html` in a separate model-answer folder so it does not overwrite your attempt.
+
+~~~html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Makers Society</title>
+</head>
+<body>
+  <main>
+    <h1>Student Makers Society</h1>
+    <p>A fictional group for learning by building small projects.</p>
+    <section aria-labelledby="about">
+      <h2 id="about">About our meeting</h2>
+      <p>Meet in Practice Room B at 2:00 PM.</p>
+    </section>
+    <section aria-labelledby="agenda">
+      <h2 id="agenda">Agenda</h2>
+      <ol>
+        <li>Introduce one project idea.</li>
+        <li>Build a paper prototype.</li>
+        <li>Share feedback and choose a next step.</li>
+      </ol>
+    </section>
+    <p><a href="mailto:makers@example.invalid">Fictional society email (not active)</a></p>
+  </main>
+</body>
+</html>
+~~~
+
+**Why it satisfies the task:** the head contains the tab title and metadata; main contains visible content; one h1 identifies the page; two h2 headings identify sections; ol/li creates a real three-item agenda. Styling comes in WEB02.
+
+### Five checks with exact expectations
+
+| Action | Expected result | What a mismatch suggests |
+| --- | --- | --- |
+| Open index.html | Page displays content rather than raw source | Wrong extension or viewer |
+| Read browser tab | Student Makers Society | Missing/incorrect title, wrong file or unsaved edit |
+| Read page headings | One main title, then About our meeting and Agenda | Missing or incorrect heading elements |
+| Read agenda | Three numbered items in the supplied order | Text entered without ol/li or missing item |
+| Change Room B to Room C, save and refresh | Visible venue becomes Practice Room C | Wrong file open, edit unsaved or page not refreshed |
+
+These expectations have not been recorded as browser observations by this authoring change. Fill in your own actual observations. The fictional email is deliberately not a working delivery test.
+
+**Changed-data self-check:** set the time to 3:30 PM and add a fourth agenda item, “Record the next meeting task.” The page should show the changed time and four numbered items; the tab title should remain unchanged.
+
+**Useful failure experiment:** in a copy, change the title text only. Predict which visible text changes after refresh. Only the browser tab title changes; h1 remains Student Makers Society. This distinguishes document metadata from body content without needing a server.
 
 **Acceptance checks:** The answer must match the stated constraints, include reproducible evidence where tool operation is claimed, identify any missing functionality and never label simulated evidence as production performance.
 
@@ -169,7 +219,7 @@ A learner may explain diagrams through typed, spoken, signed or accessible means
 You have learned the vocabulary, worked through a complete example, handled a changed-data case and identified the boundary between demonstration and real execution.
 
 **Published prerequisites:** [E01](E01.md), [F07](F07.md).  
-**Next in reverse-authoring queue:** TWR-T03 (verify the relevant lesson exists before linking).  
+**Next learning lesson:** [WEB02](WEB02.md) — continue the web-development sequence after completing this lesson's independent task.  
 **Official reading:** https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content  
 **Curriculum:** [Tutorial graph](../tutorial%20graph.md) · [Production checklist](../TODO.md).
 
