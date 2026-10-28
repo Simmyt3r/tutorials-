@@ -8,7 +8,7 @@
 **Tools/access:** Spreadsheet/SQL files plus Markdown/document report; optional notebook.  
 **Safety/ethics:** Use authorized data and remove unnecessary personal information from deliverables.  
 **Status:** Complete written tutorial; live learner/system validation remains pending  
-**Reviewed:** 19 October 2026
+**Reviewed:** 28 October 2026
 
 > If a result can only be reproduced by asking the original analyst which hidden filter they clicked, the analysis has acquired oral tradition.
 
@@ -28,7 +28,7 @@ Analysis becomes operational when data sources, transformations, queries, assump
 ## 3. Core model
 
 ~~~mermaid
-flowchart LR
+flowchart TD
     Q[Question or requirement] --> E[Evidence and assumptions]
     E --> M[Method]
     M --> O[Output]
@@ -85,6 +85,51 @@ State what the analysis cannot establish and what new data would reduce uncertai
 6. Re-run one key total from raw to final.
 7. Write two recommendations with evidence and one risk each.
 8. Define the next metric/data collection step.
+
+### Concrete reproduction route and decision brief
+
+Use the four-row service CSV in [DAN03](DAN03.md) as `raw/service.csv`. Keep it unchanged. Create `queries`, `outputs` and `report` folders; save the program below as `queries/report.py`. Run from the package root with `python queries/report.py`. It uses only the standard library and writes a deterministic summary; do not manually edit generated output. The fixed fixture's expected totals are requests=360, completed=312, complaints=17.
+
+```python
+import csv
+import hashlib
+import io
+from collections import defaultdict
+from pathlib import Path
+
+raw = Path('raw/service.csv').read_bytes()
+reader = csv.DictReader(io.StringIO(raw.decode('utf-8')))
+assert reader.fieldnames == ['week', 'service', 'requests', 'completed', 'complaints']
+seen = set()
+totals = defaultdict(lambda: [0, 0, 0])
+for row in reader:
+    key = (row['week'], row['service'])
+    assert key not in seen, f'duplicate service-week: {key}'
+    seen.add(key)
+    assert row['week'] in {'2026-10-05', '2026-10-12'}
+    assert row['service'] in {'Print', 'Scan'}
+    values = [int(row[k]) for k in ('requests', 'completed', 'complaints')]
+    requests, completed, complaints = values
+    assert requests > 0 and 0 <= completed <= requests and 0 <= complaints <= requests
+    for i, value in enumerate(values):
+        totals[row['service']][i] += value
+assert len(seen) == 4, 'expected complete two-service, two-week fixture'
+assert [sum(v[i] for v in totals.values()) for i in range(3)] == [360, 312, 17]
+Path('outputs').mkdir(exist_ok=True)
+with Path('outputs/summary.csv').open('w', newline='', encoding='utf-8') as output:
+    writer = csv.writer(output)
+    writer.writerow(['service', 'requests', 'completed', 'complaints', 'completion_pct', 'complaint_pct'])
+    for service, (requests, completed, complaints) in sorted(totals.items()):
+        writer.writerow([service, requests, completed, complaints,
+                         f'{100*completed/requests:.2f}', f'{100*complaints/requests:.2f}'])
+Path('outputs/source.sha256').write_text(hashlib.sha256(raw).hexdigest() + '\n', encoding='utf-8')
+```
+
+Expected output rows: Print,300,260,13,86.67,4.33 and Scan,60,52,4,86.67,6.67. These assertions are teaching checks for this exact fixture, not a general data-validation library. Run without Python's `-O` option, which disables assertions. A failed run may leave outputs from an earlier run: do not publish them as fresh; resolve the failure and rerun successfully. Record the successful run and source hash in the README. The hash identifies bytes, not whether the source is true.
+
+README recipe: source=DAN03 synthetic fixture; allowed use=practice; period=two stated cohorts; grain=service-week; transformations=validate, group by service, sum counts, divide summed numerators by summed requests; parameters=the two weeks and two services in code; environment=your Python version; run command=above; expected output=above; limitations=small aggregate sample and seven-day follow-up only. Chart instructions and text alternatives remain required alongside this numeric reproduction route.
+
+Decision brief example: review Scan complaint categories next week because 4/60 (6.67%) exceeds Print's 13/300 (4.33%). Risk: small counts may shift sharply; one additional Scan complaint would give 5/60=8.33%. Measure the same seven-day complaint definition and denominator next week. Separately review the completion workflow because pooled completion fell 2.50 percentage points while requests doubled. That pattern supports investigation, not a claim that demand caused lower completion. A peer should rerun from a fresh output folder and compare byte-identical summary files, then deliberately duplicate a row and confirm the run fails.
 
 ### Expected evidence
 
@@ -167,6 +212,10 @@ Do not mark mastery if key results cannot be traced/reproduced or material limit
 5. What is sensitivity?
 6. Why state uncertainty?
 
+### Review answer key
+
+Reproducibility means rerunning the documented process on the same inputs to reconstruct results. Lineage traces output to source and transformations. Parameters make filters and scope explicit. An actionable recommendation names an action, supporting evidence, risk and next metric. Sensitivity asks how results change under alternative assumptions. Uncertainty prevents stronger claims than the evidence supports.
+
 ## 15. Next step
 
 **Previous / related:** [DAN05: SQL Basics and Relational Data](DAN05.md)  
@@ -176,3 +225,6 @@ Do not mark mastery if key results cannot be traced/reproduced or material limit
 ---
 
 **Editorial status:** Complete written tutorial with two Mermaid diagrams, guided and independent practice, verification/recovery guidance, accessibility alternatives and a 30-point rubric. Live learner/system validation remains pending.
+
+
+**Verification record (28 October 2026):** Local checks reproduced the supplied attendance/café totals, queue statistics, all six SQLite query results and the two wrong-grain examples. The DAN06 Python route reproduced its summary on repeated runs, preserved input and rejected a duplicate service-week. Markdown fences were checked. These checks do not establish spreadsheet application behavior, chart accessibility or successful independent learner/stakeholder use; those remain pending.
