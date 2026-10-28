@@ -28,7 +28,7 @@ Data engineering depends on controlled movement from source to trustworthy desti
 ## 3. Core model
 
 ~~~mermaid
-flowchart LR
+flowchart TD
     Source[Source or requirement] --> Validate[Validate inputs]
     Validate --> Transform[Transform safely]
     Transform --> Load[Load or apply]
@@ -42,7 +42,7 @@ flowchart LR
 
 | Term | Plain meaning |
 | --- | --- |
-| Staging table | Temporary area for raw imported data before final transformation. |
+| Staging table | Intermediate area retaining imported/raw records before final transformation; it may be durable for audit/retry. |
 | Schema mapping | Rule mapping source fields/types to destination fields. |
 | Transformation | Intentional conversion/derivation of data. |
 | Validation | Check that output meets expected rules. |
@@ -83,8 +83,8 @@ Compare source/stage/final counts, rejected counts, key uniqueness and selected 
 4. Profile blank order IDs, duplicate IDs, date formats and amount types.
 5. Write transformations for whitespace, dates and standardized status values.
 6. Quarantine rows with missing required order ID rather than inventing one.
-7. Load valid rows to final tables.
-8. Verify source = loaded + quarantined, unique key count and one amount total.
+7. Apply the declared publication policy: load a validated subset only if partial publication is explicitly permitted; otherwise block the whole batch when any row fails.
+8. Verify source = accepted + rejected in staging, unique key count and one amount total. Use source = published + quarantined only for an explicitly permitted partial load; under a strict failed batch, final remains empty.
 9. Document all rules.
 
 ### Expected evidence
@@ -128,6 +128,46 @@ flowchart TD
 
 A strong pipeline accounts for invalid rows explicitly rather than deleting them silently.
 
+### Reproducible forty-row independent fixture
+
+Save as make_fixture.py in an empty practice folder. Exclusive creation refuses to replace an existing source.
+
+~~~python
+import csv
+from pathlib import Path
+
+def make_fixture(path):
+    with Path(path).open('x', newline='', encoding='utf-8') as fh:
+        writer = csv.writer(fh)
+        writer.writerow(['order_id', 'qty', 'unit_price', 'service'])
+        for i in range(1, 41):
+            oid = f"A{i:02d}"
+            qty = str(1 + i % 3)
+            if i == 7:
+                oid = ''
+            if i == 9:
+                qty = 'UNKNOWN'
+            if i == 11:
+                oid = 'A10'
+            writer.writerow([oid, qty, '100', ' printing ' if i % 2 else 'Printing'])
+
+if __name__ == '__main__':
+    make_fixture('sales.csv')
+~~~
+
+**Declared duplicate policy:** Reject every row involved in a repeated order ID until evidence resolves the collision; do not silently retain the first. The two A10 rows therefore both fail. Together with the missing ID and UNKNOWN quantity, this gives **40 source/staged =36 accepted +4 rejected**.
+
+Normalize surrounding spaces and service case into Printing only in transformed data. Accepted quantity totals **72** and accepted revenue **7200**. These are accepted-subset control totals, not the complete source revenue. Preserve raw values and a reason for each rejected row.
+
+### Choose a publication policy explicitly
+
+- **Permitted partial load:** An authorized policy may publish the validated subset, labelled with rejected counts and scope. Then 40 =36 published +4 quarantined.
+- **Strict whole batch:** Any rejected row blocks publication. Then 40 =36 valid staged +4 rejected, while final/published rows remain 0.
+
+These are different contracts. The [DBE05 reference](DBE05.md) and capstone below use the **strict** policy. Do not cite the partial-load count as proof a strict batch succeeded.
+
+For dates, declare a source format and reject ambiguous/unparseable values rather than silently guessing. A pipeline supporting another dataset must document its own mapping and checks.
+
 ## 11. Common mistakes
 
 | Mistake | Better response |
@@ -167,6 +207,19 @@ Do not mark mastery if rows disappear without accounting, source data is destroy
 4. What is schema mapping?
 5. What does idempotent mean?
 6. Why verify control totals?
+
+### Review answers
+
+1. An intermediate representation of source records for inspection and controlled transformation.
+2. A recorded location/status for rejected data and its reason.
+3. To retain evidence and enable reproducible correction/reprocessing.
+4. Declared field/type/unit transformations between source and target.
+5. Repeating the intended operation does not create unintended additional effects.
+6. Counts alone can match while keys, quantities or amounts are wrong.
+
+### Targeted verification — 28 October 2026
+
+The exact fixture generator and DBE05 validator produced 40 staged rows, 36 accepted and 4 rejected, accepted quantity 72 and amount 7200; strict publication produced zero final rows and retained the source bytes.
 
 ## 15. Next step
 

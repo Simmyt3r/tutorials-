@@ -2,7 +2,7 @@
 
 **Module ID:** DBE01  
 **Field / stage:** DBE · Database Administration and Data Engineering  
-**Prerequisites:** [DAN05](DAN05.md) and SDE03 or equivalent database foundations  
+**Prerequisites:** [DAN05](DAN05.md) and [SDE03](SDE03.md) or equivalent database foundations  
 **Outcome:** Design a small relational schema from a messy flat record, assign keys and relationships, and normalize obvious repeated data without overcomplicating the model.  
 **Estimated time:** 2–4 hours plus independent practice  
 **Tools/access:** Paper ER diagram, diagrams.net or SQL schema notes.  
@@ -28,7 +28,7 @@ Database design starts by identifying entities, stable identifiers and relations
 ## 3. Core model
 
 ~~~mermaid
-flowchart LR
+flowchart TD
     Q[Question or requirement] --> E[Evidence and assumptions]
     E --> M[Method]
     M --> O[Output]
@@ -126,6 +126,56 @@ flowchart TD
 
 A strong design uses tables because the data has distinct entities/relationships, not because normalization vocabulary demands arbitrary fragmentation.
 
+### Complete fourteen-column flat input
+
+All labels/contacts below are synthetic. Empty second-product fields mean no second line item; they are not an unknown quantity for an existing line.
+
+~~~csv
+order_id,order_date,customer_id,customer_name,contact,ship_to,p1_id,p1_title,p1_qty,p1_price,p2_id,p2_title,p2_qty,p2_price
+O01,2026-12-01,C01,Learner A,CONTACT-A,PLACE-A,P01,Notebook,2,100,P02,Pen,3,50
+O02,2026-12-02,C01,Learner A,CONTACT-OLD,PLACE-A,P01,Notebook,1,120,P03,Folder,1,80
+O03,2026-12-02,C02,Learner B,CONTACT-B,PLACE-B,P02,Pen,4,50,,,,
+~~~
+
+**Supplied registry note:** contact is defined as the customer's current contact label, and C01's approved label is CONTACT-A. Preserve the raw O02 value in a cleaning note before applying that correction. Do not infer a correction merely because another row differs.
+
+### Worked relational design
+
+~~~sql
+PRAGMA foreign_keys = ON;
+CREATE TABLE customers (
+  customer_id TEXT PRIMARY KEY NOT NULL,
+  display_name TEXT NOT NULL,
+  current_contact TEXT NOT NULL
+);
+CREATE TABLE products (
+  product_id TEXT PRIMARY KEY NOT NULL,
+  title TEXT NOT NULL
+);
+CREATE TABLE orders (
+  order_id TEXT PRIMARY KEY NOT NULL,
+  order_date TEXT NOT NULL,
+  customer_id TEXT NOT NULL REFERENCES customers(customer_id),
+  ship_to_snapshot TEXT NOT NULL
+);
+CREATE TABLE order_items (
+  order_id TEXT NOT NULL REFERENCES orders(order_id),
+  line_no INTEGER NOT NULL CHECK(line_no > 0),
+  product_id TEXT NOT NULL REFERENCES products(product_id),
+  qty INTEGER NOT NULL CHECK(typeof(qty) = 'integer' AND qty > 0),
+  unit_price INTEGER NOT NULL CHECK(typeof(unit_price) = 'integer' AND unit_price >= 0),
+  PRIMARY KEY(order_id, line_no)
+);
+~~~
+
+This is a **SQLite** schema; check syntax and constraints separately for other engines. PRAGMA foreign_keys must be enabled on each SQLite connection before transaction work, then tested.
+
+**Expected mapping:** 2 customers, 3 products, 3 orders and 5 order_items. Order totals: O01 **350**, O02 **200**, O03 **200**, grand total **750**. Order-item prices are historical sale snapshots: Notebook at 100 and later 120 is not automatically an error. Shipping snapshots can also deliberately differ from a customer's current address.
+
+**Relationships:** Customer→Orders and Order→Items are one-to-many; Products→Items is one-to-many; Order↔Product is many-to-many through Items. The composite key prevents duplicate line numbers within an order. Do not overwrite transaction history with a later catalogue price.
+
+**Independent variation:** Model Learners, Courses and Enrolments. A learner may join several courses, and each course has several learners; Enrolments stores the pair of keys plus enrollment status. Explain why a comma-separated course list would make referential checks harder.
+
 ## 11. Common mistakes
 
 | Mistake | Better response |
@@ -165,6 +215,19 @@ Do not mark mastery if the learner cannot identify unique rows/relationships or 
 4. What is a junction table?
 5. What is an update anomaly?
 6. Why normalize?
+
+### Review answers
+
+1. A distinct thing/concept whose facts are stored.
+2. The declared value(s) uniquely identifying one row.
+3. A declared reference to a parent key, enforced when the engine/connection supports it.
+4. A table resolving a many-to-many relationship.
+5. One repeated fact changes in one place but remains inconsistent elsewhere.
+6. To represent dependencies/relationships clearly and reduce unintended redundancy—not to split every column.
+
+### Targeted verification — 28 October 2026
+
+SQLite schema and supplied normalization mapping were executed under Python 3.12.14 / SQLite 3.53.1: 2 customers, 3 products, 3 orders, 5 line items and totals 350/200/200 were checked. This is not independent learner validation.
 
 ## 15. Next step
 
