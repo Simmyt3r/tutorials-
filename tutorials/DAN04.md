@@ -8,7 +8,7 @@
 **Tools/access:** Spreadsheet, calculator or paper tables.  
 **Safety/ethics:** Use synthetic or authorized data. Do not infer sensitive traits or causal claims from descriptive summaries.  
 **Status:** Complete written tutorial; live learner/system validation remains pending  
-**Reviewed:** 19 October 2026
+**Reviewed:** 28 October 2026
 
 > The average is wonderfully useful right up until five people earn ₦50,000 and one billionaire joins the room.
 
@@ -28,7 +28,7 @@ Means, medians, percentages and rates can summarize data, but each hides differe
 ## 3. Core model
 
 ~~~mermaid
-flowchart LR
+flowchart TD
     Q[Question or requirement] --> E[Evidence and assumptions]
     E --> M[Method]
     M --> O[Output]
@@ -77,7 +77,7 @@ Choosing only a favorable period, hiding missing groups or averaging incompatibl
 
 ## 6. Guided activity: compare two fictional service queues
 
-1. Use two 8-value waiting-time lists supplied by the tutor.
+1. Use the two eight-value waiting-time lists supplied below.
 2. Calculate mean, median and range for each.
 3. Identify an outlier and recalculate the median interpretation.
 4. Compute completion rate using completed/requested counts.
@@ -85,6 +85,26 @@ Choosing only a favorable period, hiding missing groups or averaging incompatibl
 6. Read a biased survey sampled only from satisfied repeat customers.
 7. Explain why its percentage should not represent all customers.
 8. Write a cautious recommendation.
+
+### Supplied queues, rates and sampling critique
+
+Waiting times are minutes for eight observed completed requests in each fictional queue:
+
+```text
+A: 2, 3, 3, 4, 4, 5, 5, 30
+B: 5, 5, 6, 6, 6, 7, 7, 8
+```
+
+| Queue | Sum | Mean | Median | Mode | Range |
+| --- | ---: | ---: | ---: | --- | ---: |
+| A | 56 | 7 | 4 | 3, 4, 5 | 28 |
+| B | 50 | 6.25 | 6 | 6 | 3 |
+
+A has lower typical waiting by median but a higher mean and extreme delay. Do not discard 30 just because it is inconvenient. As an explicitly labelled sensitivity check, removing it gives A mean 26/7≈3.71 and median 4; it does not replace the primary result. Multiple modes are possible.
+
+For the same Monday, A completed 8 of 10 requests (80%) and B completed 8 of 16 (50%). Waiting times above describe only completed requests, so they omit potentially long waits among incomplete requests. Repeat the comparison if B's denominator is discovered to cover two days: withdraw the direct same-period conclusion until aligned data exists.
+
+Survey card: staff invited 50 satisfied repeat customers; 45 answered and 42 rated service good. 42/45=93.33% of respondents and 45/50=90% response are different measures. Neither establishes satisfaction among all customers; first-time, dissatisfied and nonresponding customers may differ. Model recommendation: inspect A's extreme delay and outstanding requests before reallocating staff; collect consistently sampled waits and comparable daily volumes. For independent practice, combine three explicitly labelled synthetic days of eight observations each (24 rows); document invented values and supply your own sums and sorted lists.
 
 ### Expected evidence
 
@@ -166,6 +186,10 @@ Do not mark mastery if the learner knowingly uses a misleading denominator or bi
 5. Why state denominators?
 6. Can descriptive statistics prove causation?
 
+### Review answer key
+
+Mean uses all values; median is the middle of the sorted values. Range is maximum minus minimum. A sample is the observed subset of a population. Selection bias arises when inclusion systematically favors particular observations. Denominators define what rates measure. Descriptive statistics alone do not prove causation.
+
 ## 15. Next step
 
 **Previous / related:** [DAN03: Charts, Storytelling and Dashboards](DAN03.md)  
@@ -175,3 +199,6 @@ Do not mark mastery if the learner knowingly uses a misleading denominator or bi
 ---
 
 **Editorial status:** Complete written tutorial with two Mermaid diagrams, guided and independent practice, verification/recovery guidance, accessibility alternatives and a 30-point rubric. Live learner/system validation remains pending.
+
+
+**Verification record (28 October 2026):** Local checks reproduced the supplied attendance/café totals, queue statistics, all six SQLite query results and the two wrong-grain examples. The DAN06 Python route reproduced its summary on repeated runs, preserved input and rejected a duplicate service-week. Markdown fences were checked. These checks do not establish spreadsheet application behavior, chart accessibility or successful independent learner/stakeholder use; those remain pending.
