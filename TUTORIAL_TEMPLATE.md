@@ -9,7 +9,7 @@
 **Module ID:** [e.g., Z01, DFD02, WEB-T01, AIA-T01]  
 **Track / level:** [Level and specialization or cross-cutting strand]  
 **Audience:** [No experience assumed? What must they already know?]  
-**Prerequisite lesson IDs:** [Exact real IDs or "None"]  
+**Prerequisites:** [Replace with Markdown links to exact existing lesson IDs, using sibling targets such as Z01.md from within tutorials/, or write "None".]  
 **Practical outcome:** [A learner can…]  
 **Estimated learning time:** [Reading + doing + independent practice]  
 **Required software/device:** [If none, state paper alternative]  
