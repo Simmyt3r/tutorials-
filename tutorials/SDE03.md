@@ -7,8 +7,8 @@
 **Estimated time:** 5–7 hours  
 **Primary tool:** Python 3 standard library and text editor  
 **Cost / account / platform:** Free offline Python 3; no third-party package required for the core exercise  
-**Content status:** Authored Markdown, NOT independently learner-validated or tool-version verified.  
-**Last software test:** Not yet tested for this lesson; report local versions and observed outcomes separately.  
+**Content status:** Authored manuscript with scoped local checks described below; independent learner validation pending.  
+**Verification scope:** See the targeted verification record; record learner/device execution separately.  
 
 ## 1. Start with a familiar problem
 
@@ -18,14 +18,19 @@ Data organization is a software-engineering decision. A list preserves order, a 
 
 ## 2. Learning outcomes
 
-By the end, you should be able to (1) explain the process in everyday language, (2) perform the guided sequence on **fictional** data, (3) check the expected result and spot one misleading conclusion or failure, and (4) independently transfer the skill to another scenario.
+By the end, you should be able to:
+
+1. Read an exact CSV schema and validate every row before producing output.
+2. Reject missing fields, duplicates and invalid counts with useful errors.
+3. Keep raw input unchanged and avoid silently overwriting a previous report.
+4. Explain module boundaries and file paths independently of working directory.
 
 **Prerequisite check:** If a term is unfamiliar, revisit [SDE02](SDE02.md). An ID names an authored lesson, not a claim that every learner has mastered it.
 
 ## 3. Diagram and plain-text explanation
 
 ~~~mermaid
-flowchart LR
+flowchart TD
   A["Inspect file format"]
   B["Choose data structure"]
   C["Parse and validate"]
@@ -89,32 +94,67 @@ When a tool or account is unavailable, first complete the table-and-diagram alte
 ~~~python
 import csv
 from pathlib import Path
-base = Path(__file__).parent
-seen, total = set(), 0
-with (base / 'data' / 'orders.csv').open(newline='', encoding='utf-8') as fh:
-    for row in csv.DictReader(fh):
-        oid = row['order_id'].strip()
-        if not oid or oid in seen or not row['copies'].isdigit():
-            raise ValueError('bad or duplicate row')
-        seen.add(oid)
-        total += int(row['copies'])
-(base / 'output').mkdir(exist_ok=True)
-(base / 'output' / 'summary.txt').write_text(f'Total copies: {total}\n', encoding='utf-8')
-print(total)
+
+def total_copies(source):
+    seen, total = set(), 0
+    with Path(source).open(newline='', encoding='utf-8') as fh:
+        rows = csv.DictReader(fh)
+        if rows.fieldnames != ['order_id', 'copies']:
+            raise ValueError("expected header order_id,copies")
+        for row in rows:
+            line = rows.line_num
+            if None in row or any(value is None for value in row.values()):
+                raise ValueError(f"line {line}: expected exactly two fields")
+            oid, raw = row['order_id'].strip(), row['copies'].strip()
+            if not oid or len(oid) > 40 or oid in seen:
+                raise ValueError(f"line {line}: invalid or duplicate ID")
+            if not raw or not raw.isascii() or not raw.isdigit():
+                raise ValueError(f"line {line}: use nonnegative ASCII integer copies")
+            seen.add(oid)
+            total += int(raw)
+    return total
+
+def write_summary(source, destination):
+    source, destination = Path(source), Path(destination)
+    if source.resolve() == destination.resolve():
+        raise ValueError("output must not be the input file")
+    total = total_copies(source)  # validate the entire file first
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    with destination.open('x', encoding='utf-8') as fh:
+        fh.write(f"Total copies: {total}\n")
+    return total
+
+if __name__ == '__main__':
+    base = Path(__file__).resolve().parent
+    print(write_summary(base / 'data' / 'orders.csv',
+                        base / 'output' / 'summary.txt'))
 ~~~
 
-Run code only in a local, personally owned or explicitly approved practice environment. The expected outputs below are reasoned checks; no runtime execution is claimed in this lesson.
+Run code only in a local, personally owned or explicitly approved practice environment. Expected outputs are predictions. See the scoped verification record for author checks; record your own execution separately.
 
 
 ## 7. Worked result and checks
 
-A01=2, A02=3, A03=0 => total 5 copies. The original file remains unchanged.
+Create data/orders.csv with exactly:
+
+~~~csv
+order_id,copies
+A01,2
+A02,3
+A03,0
+~~~
+
+Save the Python fragment as main.py. From the project folder run python main.py (or your configured Python command). Expected printed total: **5**; a new output/summary.txt contains “Total copies: 5”. The raw file is unchanged.
+
+**Failure contract:** Header/order must match exactly; missing/extra fields, duplicate/blank IDs, negative/fractional/Unicode-digit counts are rejected with ValueError. Leading/trailing field spaces are trimmed for validation, while raw content is retained. An empty data section with a correct header totals 0; an absent/wrong header is invalid.
+
+The output is opened in exclusive creation mode: running again with an existing summary raises FileExistsError rather than silently replace it. Choose a new report filename for another run. If validation fails, an older report is still an older report, not evidence for this attempt. A later filesystem write failure can leave an incomplete newly created report; treat that run as failed. This small example is not an atomic crash-safe export pipeline.
 
 **Checkpoint:** Compare the produced artifact against this result. Mark the checkpoint **PASS** only if you observed it in the relevant environment, **FAIL** if observed outcome differs, or **NOT RUN / SIMULATED** when you only traced the steps. Correct errors before moving on.
 
 ## 8. Independent assignment: a different example
 
-Use a fictional stock CSV P01,4; P02,1; P03,2, detect an injected duplicate P02 and output total for valid unique rows.
+Use a fictional stock CSV with the same order_id,copies headers and rows P01,4; P02,1; P03,2. Expected clean total: 7. In a separate test copy inject a duplicate P02: reject the whole file before creating a new summary. Do not silently skip the duplicate and present a partial unique-row total as a successful run.
 
 **Submit:** Your own source document/code or explicitly labelled paper simulation; labelled diagram; completed sample input/output table; at least four test cases or verification checks; error/recovery note; and an evidence record (command/action, expected, observed or NOT RUN, date, tool version if used).
 
@@ -132,11 +172,11 @@ Common traps: Working directory mismatch; duplicate ID overwritten; invalid nume
 
 ## 11. Knowledge check and answers
 
-1. **Why begin with a clear outcome?** It lets you detect whether the exercise actually worked.
-2. **Why separate sample evidence from real evidence?** Fictional data cannot support claims about people or an actual deployed system.
-3. **How should an unperformed software action be recorded?** As **NOT RUN**, not PASS.
-4. **What makes a claim reproducible?** Inputs, assumptions, steps, environment and expected checks are available.
-5. **What must a good conclusion contain?** The specific result, correct scope, at least one limitation and an appropriately cautious claim.
+1. **Why inspect the CSV header?** A row's keys depend on it; wrong/missing fields must be rejected explicitly.
+2. **Why reject duplicate IDs before final output?** Overwriting or skipping them can silently change the meaning of the total.
+3. **Does every isdigit string convert under the intended contract?** No; this exercise deliberately requires nonempty ASCII digits.
+4. **Why use exclusive output creation?** To avoid silently replacing a previous report.
+5. **What does a failed run imply about an old summary?** It remains a previous artifact, not evidence that the new input was processed.
 
 ## 12. Mastery rubric (30 points)
 
@@ -158,11 +198,15 @@ Offer a readable printed version, keyboard navigation or assisted input as neede
 
 **Safety boundary:** Use invented identifiers; maintain backups before real file work and avoid executing untrusted package setup scripts.
 
+### Targeted verification — 28 October 2026
+
+Python 3.12.14 checked three valid and nine malformed CSV fixtures, unchanged raw input, refusal to replace output, same-path rejection and an actual run from another working directory. Crash-safe atomic export and arbitrary file sizes/formats were not validated.
+
 ## 14. References and next step
 
-- **Next in this writing batch:** [SDE04](SDE04.md)
+- **Next learning step:** [SDE04](SDE04.md)
 - **Curriculum map:** [Tutorial Graph](../tutorial%20graph.md)
 - **Repository checklist:** [TODO](../TODO.md)
 - **Official resource for independent verification:** https://docs.python.org/3/library/csv.html
 
-**Publication note:** This authored lesson is supplied for internal teaching review; it is not evidence that external tools, APIs, users or real-world research have been tested.
+**Publication note:** Verification covers only the recorded examples and environment. It does not establish independent novice success, deployed-service behavior or a real-world security review.
