@@ -5,8 +5,8 @@
 **Audience:** First-time learners after the stated prerequisites; instructor support or a paper alternative where devices are limited.  
 **Prerequisites:** [E01](E01.md), [F07](F07.md)  
 **Estimated learning time:** 4–6 hours (guided and independent tasks)  
-**Practical goal:** Use Plain text editor and browser safely to produce, explain, troubleshoot and verify a tangible learning artifact.  
-**Tool/version:** Follow the linked official documentation for the installed version; no local tool session was run by the author in this commit.  
+**Practical goal:** Create and reopen a semantic HTML notice; distinguish metadata from visible content and independently build a society page.
+**Tool/version:** Record the installed environment and the specific checks actually performed; browser, assistive-technology and novice validation remain separate.
 **Cost and access:** Free teaching materials; software requirements, data usage and device availability must be checked locally. Real exercises require a permitted device; the paper option develops concepts but is not proof of tool mastery.  
 **Editorial status:** Authored Markdown, untested with actual novices and unverified on individual software installations.
 
@@ -19,11 +19,11 @@ An online notice should explain what something is, where it happens and whom to 
 ## 2. Learning outcomes
 
 After this lesson the learner should be able to:
-1. Explain at least four key terms without reading definitions aloud.
-2. Follow the supplied example on a permitted device or correctly trace it on paper.
-3. Predict and assess a changed-data variation.
-4. Document one failure, one recovery path and what has or has not been tested.
-5. Present the work accessibly without exposing private information.
+1. Place title/charset/language metadata in the correct HTML locations.
+2. Use h1/h2, sections, paragraphs, lists and meaningful link text.
+3. Save a real .html file, reopen it and verify a changed visible detail.
+4. Build the independent society page and check its required structure.
+5. Explain what the fictional contact link does and retain source/test notes.
 
 ## 3. Visual workflow
 
