@@ -7,8 +7,8 @@
 **Estimated time:** 4–6 hours  
 **Primary tool:** Local OS update settings and synthetic log worksheet  
 **Cost / account / platform:** Free; changes to real managed systems require administrator approval  
-**Content status:** Authored Markdown, NOT independently learner-validated or tool-version verified.  
-**Last software test:** Not yet tested for this lesson; report local versions and observed outcomes separately.  
+**Content status:** Written lesson with scoped local exercise checks; independent learner and deployed-system validation pending.  
+**Last software test:** 28 October 2026, selected offline Python fixtures; see scoped verification record. No real-system or independent learner test claimed.  
 
 ## 1. Start with a familiar problem
 
@@ -25,7 +25,7 @@ By the end, you should be able to (1) explain the process in everyday language, 
 ## 3. Diagram and plain-text explanation
 
 ~~~mermaid
-flowchart LR
+flowchart TD
   A["Inventory software"]
   B["Review desired baseline"]
   C["Stage approved patch"]
@@ -85,6 +85,36 @@ When a tool or account is unavailable, first complete the table-and-diagram alte
 
 
 
+### Supplied baseline, patch card and event evidence
+
+This fictional kiosk baseline is a policy worksheet, not an instruction to change the learner's computer.
+
+| Setting | Required baseline | Supplied current record | Action / owner |
+| --- | --- | --- | --- |
+| Interactive account | standard user | administrator | plan least-privilege change / kiosk owner |
+| Screen lock | after 5 minutes idle | disabled | stage lock and accessibility checks / facilitator |
+| Firewall | enabled, approved inbound exceptions only | enabled, exceptions unreviewed | review exceptions / administrator |
+| Updates | trusted vendor source, reviewed applicability | review date missing | inventory first / administrator |
+| Backups | separate restore-verified copy | job reports success only | isolated restore drill / recovery owner |
+
+Patch card PATCH-LAB-01: a **fictional** vendor bulletin says DemoReader's installed training build is affected and its replacement addresses the issue. No actual product/version/CVE is asserted. Dependencies: kiosk document opening and printer workflow. Approver: fictional kiosk owner; maintenance window: 30 minutes; stop condition: failed normal-user document open, failed printing or unexpected privilege demand. Preserve approved configuration and backup first, stage the update, run the same smoke checks before/after, then approve promotion or a reviewed recovery path. If rollback would restore a known vulnerable build, document temporary isolation/compensating controls and obtain the owner's decision rather than silently declaring it safe.
+
+Copy the six synthetic events below into `events.csv`. UTC is explicit; every row is one event, not a count inferred from another row.
+
+```csv
+time_utc,event_id,account,event,result,change_id
+2026-10-28T08:00:00Z,E01,trainer,login,success,
+2026-10-28T08:02:00Z,E02,unknown,login,failure,
+2026-10-28T08:02:20Z,E03,unknown,login,failure,
+2026-10-28T08:02:40Z,E04,unknown,login,failure,
+2026-10-28T08:03:00Z,E05,trainer,update,success,PATCH-LAB-01
+2026-10-28T08:04:00Z,E06,trainer,password_reset,success,
+```
+
+The earlier three-line example and this six-row fixture are separate scenarios. This fixture contains three failed logins, one successful login, one update event and one credential-management event. Illustrative rule: review at least three failed logins for the same account in any 60-second inclusive window. E02–E04 trigger review at 08:02:40. Shared account labels do not identify a person; typing mistakes, stale saved credentials and automated activity are alternative explanations. E05's change ID permits comparison to a change record but does not prove approval or successful business smoke tests. E06 requires context, not an automatic compromise label.
+
+Preserve the raw fixture, record source/time zone and keep a sanitized review copy. In a real system use approved retention and access policies; do not invent a universal legal retention period. A minimal review note includes event IDs, rule/window, observed count, alternatives, owner, next evidence and decision. Repeat with E04 moved to 08:03:01: the three failures no longer fit a 60-second window, so that particular rule must not trigger. Do not change the rule retrospectively to force an alert.
+
 ## 7. Worked result and checks
 
 Five failures for an unknown account suggest a review queue; they are not sufficient to identify an attacker or justify changing other users' devices.
@@ -111,11 +141,11 @@ Common traps: Patching production without authorization; deleting logs; assuming
 
 ## 11. Knowledge check and answers
 
-1. **Why begin with a clear outcome?** It lets you detect whether the exercise actually worked.
-2. **Why separate sample evidence from real evidence?** Fictional data cannot support claims about people or an actual deployed system.
-3. **How should an unperformed software action be recorded?** As **NOT RUN**, not PASS.
-4. **What makes a claim reproducible?** Inputs, assumptions, steps, environment and expected checks are available.
-5. **What must a good conclusion contain?** The specific result, correct scope, at least one limitation and an appropriately cautious claim.
+1. **What is a baseline?** An agreed desired configuration, distinct from observed current state.
+2. **Does patch installation complete validation?** No; check ordinary user workflows and dependencies afterward.
+3. **Do failed logins prove compromise?** No; triage contextual evidence and plausible benign causes.
+4. **When can rollback be risky?** When it restores a vulnerable version or conflicts with changed data/configuration.
+5. **What belongs in an alert record?** Event IDs, time zone/window, rule, observations, alternatives, owner and next action.
 
 ## 12. Mastery rubric (30 points)
 
@@ -145,3 +175,7 @@ Offer a readable printed version, keyboard navigation or assisted input as neede
 - **Official resource for independent verification:** https://www.cisa.gov/resources-tools/resources/known-exploited-vulnerabilities-catalog
 
 **Publication note:** This authored lesson is supplied for internal teaching review; it is not evidence that external tools, APIs, users or real-world research have been tested.
+
+
+
+**Scoped verification (28 October 2026):** Executed the eight SEC04 unit tests, a deliberately failing expected result and the reverse-owner variation; executed SEC05 exact-content/hash file recovery and a changed-backup failure; checked SEC03 event counts and its 40-second/61-second alert-window variants. Checked Python syntax and Markdown fences. These are synthetic local exercises. Network controls, actual patching, login/session/CSRF integration, deployed role enforcement, browser rendering and independent learner use remain unverified.
