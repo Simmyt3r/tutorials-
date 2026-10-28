@@ -7,8 +7,8 @@
 **Estimated time:** 3–5 hours with independent practice  
 **Access:** Free local commands when tools are installed; a computer is recommended; paper alternative below. Provider download may require internet.  
 **Safety:** Use authorized, disposable local labs, synthetic data, no production credentials, no unauthorized availability tests.  
-**Status:** Authored Markdown lesson; technical and novice-lab review pending  
-**Last tested:** Not yet independently executed with learners, platform-specific behavior must be verified in a supervised lab.
+**Status:** Written lesson with scoped local verification; container, platform and novice review pending  
+**Last tested:** 28 October 2026, selected local Git/Python/HTTP/SQLite routes; see verification record. No independent learner or container execution claimed.
 
 ## 1. What you will learn
 
@@ -17,7 +17,7 @@ Build a tiny container from reviewed files, publish its port to local loopback o
 ## 2. Map of the workflow
 
 ~~~mermaid
-flowchart LR
+flowchart TD
   Source[Reviewed source] --> Image[Build image]
   Image --> Container[Local container]
   Port[127.0.0.1 host port] --> Container
@@ -86,7 +86,51 @@ docker run --rm --name dev03-lab -p 127.0.0.1:8080:8000 dev03-lab:a
 
 Open `http://127.0.0.1:8080` in your browser. **Expected:** "DEV03 lab service" and "Release A". Stop the container with Ctrl+C in its running terminal.
 
-**Port safety:** The host bind address `127.0.0.1` limits this example to the local machine. An `EXPOSE` line by itself does not publish a port. Do not remove local-only binding just to make the demo public.
+**Port safety:** The host bind address `127.0.0.1` requests loopback publication; observe the engine-version and network assumptions below. An `EXPOSE` line by itself does not publish a port. Do not remove local-only binding just to make the demo public.
+
+### Repeatable HTTP smoke check and container evidence
+
+Save the following as `smoke.py` outside the served directory. Run `python smoke.py http://127.0.0.1:8080/ "Release A"` in a second terminal while A runs; repeat with B and its expected marker. Exit 0 means HTTP 200 plus the expected marker; a network error or wrong version exits nonzero. Inspect the page separately for layout/accessibility: this script checks response bytes only.
+
+```python
+import sys
+import urllib.error
+import urllib.request
+from urllib.parse import urlsplit
+
+if len(sys.argv) != 3:
+    raise SystemExit('usage: python smoke.py URL EXPECTED_MARKER')
+url, expected = sys.argv[1:]
+parts = urlsplit(url)
+if parts.scheme != 'http' or parts.hostname != '127.0.0.1' or parts.username or parts.password:
+    raise SystemExit('this lab accepts only http://127.0.0.1 URLs')
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), NoRedirect())
+try:
+    with opener.open(url, timeout=3) as response:
+        body = response.read(65537)
+        if response.status != 200 or len(body) > 65536 or expected.encode('utf-8') not in body:
+            raise SystemExit('FAIL: status, response size or version marker differs')
+except (urllib.error.URLError, TimeoutError, OSError) as error:
+    raise SystemExit(f'FAIL: {type(error).__name__}')
+print(f'PASS: HTTP 200 contains {expected}')
+```
+
+Before starting, run `docker version` and record the **server** version. This lesson assumes a current supported engine and ordinary bridge/NAT configuration, without custom direct routing. Docker documents that releases older than 28.0.0 can allow same-L2 hosts to reach ports published to localhost; use an updated authorized engine for a local-only lab. See [Docker port-publishing documentation](https://docs.docker.com/engine/network/port-publishing/). Loopback publication is not a substitute for auditing host/network configuration.
+
+With the named container running, these read-only commands provide identity evidence:
+
+```bash
+docker image inspect dev03-lab:a --format '{{.Id}}'
+docker inspect dev03-lab --format '{{.Image}}'
+docker port dev03-lab
+```
+
+Expected: the two image IDs agree for A, and the mapping includes `127.0.0.1:8080`. Record actual values, not copied sample digests. Stop A with Ctrl+C before running B. After stopping, rerun the smoke check: it should fail unless another process owns the port; inspect ownership rather than assuming success is your container. The broad claim “unmapped port is unreachable” needs scope: the Docker host or containers on the same bridge can have direct access to container ports. No published port means no published host endpoint, not universal network isolation.
+
+No-Docker execution route: save the supplied HTML in an otherwise empty `site/` directory and run `python -m http.server 8080 --bind 127.0.0.1 --directory site`. Run the same smoke script, change A to B, verify each marker and stop with Ctrl+C. Report this as a local HTTP test; it does not prove the image built, container permissions worked or Docker isolated the service. The Docker base tag can change; record the actual image identity and review a digest pin for reproducible builds. This lab uses a development static server and does not define a production hosting configuration.
 
 ## 6. Guided release variation
 
@@ -103,7 +147,7 @@ For an invented school notice page, create two releases, a simple environment/co
 | A image started and port mapped | Browser displays Release A |
 | B image started after A stopped | Browser displays Release B |
 | No running container | Browser cannot reach the lab page |
-| Unmapped port | No externally reachable local endpoint |
+| Unmapped port | No published host endpoint; direct container access depends on network configuration |
 | Rebuild from unchanged source | Same page content, though image metadata/digest can differ without fully pinned dependencies |
 
 ## 9. Troubleshooting
@@ -158,4 +202,8 @@ Draw the Dockerfile → image → container → browser path; hand-trace release
 - [Docker official documentation](https://docs.docker.com/)
 - [Python standard library](https://docs.python.org/3/library/)
 
-**Author verification:** Markdown authored; classroom novice testing, tool-version review, and actual lab-run evidence remain open.
+**Author verification:** See the scoped verification record below. Independent novice/platform validation remains pending.
+
+
+
+**Verification record (28 October 2026):** Executed local Git tagging, placeholder ignore checks and heading-change revert; five strict calculator tests plus a deliberately failing assertion; ZIP rebuild equality, unpacked tests and dirty-source build refusal; loopback HTTP A/B markers, wrong-marker and stopped-server failures; and the isolated SQLite integrity/row/compatibility restore drill. Checked supplied metric arithmetic, Python syntax and Markdown fences. Docker is unavailable in the verification environment: image build/run, container networking, hosted Actions execution, independent novice use and cross-platform behavior remain unverified. The local HTTP route is not container evidence.
