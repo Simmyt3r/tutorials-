@@ -87,7 +87,53 @@ When a tool or account is unavailable, first complete the table-and-diagram alte
 
 ## 7. Worked result and checks
 
-Scenario 'teacher accidentally shares private draft publicly' -> restrict permissions, review share links, log updates, rehearse revocation. Even after restrictions, wrong-recipient mistakes remain possible.
+### A completed synthetic portal model
+
+**Scope:** A fictional school portal stores practice assignments. Learners access their own files; teachers review assigned work. The model covers the portal and its backups, not every device in a school.
+
+| Asset | Why protect it? | Example owner |
+| --- | --- | --- |
+| Practice files | Prevent unauthorized reading or alteration | Teacher |
+| Login identities | Prevent impersonation | Account administrator |
+| Backups | Recover deleted or damaged work | Backup custodian |
+| Audit history | Investigate changes without exposing unnecessary personal data | Authorized reviewer |
+| Service availability | Keep lessons usable | Service operator |
+
+**Example permissions matrix:** “Assigned” means only the class/submissions allocated to that teacher. A technical administrator's account-management role does not automatically justify reading all file contents.
+
+| Action | Learner | Teacher | Account administrator |
+| --- | --- | --- | --- |
+| Read practice submission | Own only | Assigned only | No routine content access |
+| Edit submission | Own, before submission closes | Feedback only | No routine content edit |
+| Change another user's role | No | No | Approved role changes |
+| Review audit events | No | Relevant classroom events only | Authorized account/security events |
+| Restore a backup | Request only | Request only | Approved operator procedure |
+
+If one person holds several roles, document each separately. Real services may need different permissions; verify the available controls rather than assume this worksheet configures them.
+
+### Worked qualitative risk register
+
+Use Low, Medium and High as discussion categories, not measured probabilities. In this example, **High impact + Medium likelihood** is treated as a high review priority. Explain rankings; do not multiply category labels or report invented percentages.
+
+| Scenario | Vulnerability and effect | Initial likelihood / impact | Control and owner | Expected verification | Residual risk |
+| --- | --- | --- | --- | --- | --- |
+| Account takeover | Reused password permits impersonation and altered submissions | Medium / High | Unique credentials and MFA; account administrator | In a sandbox, a learner account cannot change another learner's file | Session theft and recovery mistakes remain possible |
+| Public draft exposure | Broad share setting exposes an internal draft | Medium / High | Restricted sharing and access review; teacher | An unauthorized test identity is denied; intended teacher can still read | A permitted reader can copy content |
+| Lost laptop | Unlocked or unencrypted local files can be read | Medium / Medium | Encryption, locking and minimal local copies; device custodian | Record lock/encryption settings on an authorized device; do not lose a device as a test | An already unlocked session may remain exposed |
+| Ransomware damages copies | Writable online backups share the same failure path | Medium / High | Separated backup access and restore drills; backup custodian | Restore one fictional file to a separate location and compare contents | Recent work since last backup may be lost |
+
+These are **expected tests**, not observed outcomes. Fill in the evidence record only after execution.
+
+### Response and recovery example: wrong sharing permission
+
+1. Stop sharing the affected practice file using the authorized owner's controls.
+2. Record the file, permission change and discovery time without copying sensitive contents into the incident log.
+3. Notify the designated responsible person using the school's approved procedure.
+4. Review who had access and what logs can establish. Lack of a download event is not proof that nobody copied the file.
+5. Correct the permission, test with intended and unintended identities, and preserve evidence.
+6. Review why the broad permission was possible and assign a follow-up action.
+
+Revoking access prevents later access through that permission; it does not recall copies already made. A backup can help recover damaged content but cannot undo a confidentiality breach.
 
 **Checkpoint:** Compare the produced artifact against this result. Mark the checkpoint **PASS** only if you observed it in the relevant environment, **FAIL** if observed outcome differs, or **NOT RUN / SIMULATED** when you only traced the steps. Correct errors before moving on.
 
@@ -99,7 +145,18 @@ Make a threat model for a fictional digital café with 5 assets, 4 risks, roles 
 
 ## 9. Model answer or checking guide
 
-Strong submission separates asset, threat, vulnerability, impact and control; uses least privilege; includes backup restoration rather than backup existence alone.
+One defensible fictional digital-café answer contains:
+
+- **Five assets:** practice customer documents, till records, workstation configurations, router configuration and backup copies.
+- **Four risks:** previous user's file left visible, accidental deletion, unauthorized router-setting change and malware damaging local files.
+- **Roles:** customer can access only their own practice session; attendant manages printing and session cleanup; manager approves configuration and restore work. An ordinary customer cannot administer the router.
+- **Restore plan:** choose a fictional file, keep an untouched reference, restore a backup to a different folder, compare its contents and record the recovery time. Document which recent changes were absent from that backup.
+
+For the “previous user's file” risk, distinguish the **asset** (document), **threat** (another customer reads it), **vulnerability** (session data was retained) and **control** (isolated sessions with verified cleanup). A shared password is not a complete solution.
+
+**Four minimum verification checks:** a customer cannot open another customer's practice file; a customer cannot change router settings; session cleanup removes only the intended fictional data; and a restored practice file matches its saved reference. Record each as an expected check until actually performed.
+
+Other justified answers are acceptable. A role matrix that grants every user administrator access, or a restore plan that only says “make backups,” fails the least-privilege or recovery requirement.
 
 **Extension:** Teach this topic to a classmate using a new non-sensitive example. Ask them to identify one edge case and one limitation. Record the feedback rather than changing the evidence retrospectively.
 
@@ -111,11 +168,12 @@ Common traps: Calling a threat a vulnerability; believing MFA prevents every inc
 
 ## 11. Knowledge check and answers
 
-1. **Why begin with a clear outcome?** It lets you detect whether the exercise actually worked.
-2. **Why separate sample evidence from real evidence?** Fictional data cannot support claims about people or an actual deployed system.
-3. **How should an unperformed software action be recorded?** As **NOT RUN**, not PASS.
-4. **What makes a claim reproducible?** Inputs, assumptions, steps, environment and expected checks are available.
-5. **What must a good conclusion contain?** The specific result, correct scope, at least one limitation and an appropriately cautious claim.
+1. **A teacher's draft is the asset. What are a threat and a vulnerability?** Unauthorized reading is a threat; an overly broad share permission is a vulnerability that makes it possible.
+2. **Should a learner receive administrator rights to submit homework?** No. Grant only the actions and file scope required for submission.
+3. **Does MFA eliminate account takeover?** No. It reduces some credential risks; session theft and unsafe recovery can still undermine access.
+4. **Why restore a fictional file instead of only checking that a backup exists?** Existence does not establish that the copy is readable, complete enough or recoverable.
+5. **Does revoking a public link erase downloaded copies?** No. Restriction limits future access through that link, while earlier disclosure may remain.
+6. **Can a paper risk table prove a permission setting works?** No. It explains the plan; verifying enforcement requires an actual authorized test and observed result.
 
 ## 12. Mastery rubric (30 points)
 
