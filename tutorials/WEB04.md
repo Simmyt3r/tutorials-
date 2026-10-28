@@ -5,8 +5,8 @@
 **Audience:** First-time learners after the stated prerequisites; instructor support or a paper alternative where devices are limited.  
 **Prerequisites:** [WEB03](WEB03.md)  
 **Estimated learning time:** 4–6 hours (guided and independent tasks)  
-**Practical goal:** Use HTML and JavaScript safely to produce, explain, troubleshoot and verify a tangible learning artifact.  
-**Tool/version:** Follow the linked official documentation for the installed version; no local tool session was run by the author in this commit.  
+**Practical goal:** Build a local-only labelled form checker with native constraints, JavaScript validation and a safe no-script state.
+**Tool/version:** Record the installed environment and the specific checks actually performed; browser, assistive-technology and novice validation remain separate.
 **Cost and access:** Free teaching materials; software requirements, data usage and device availability must be checked locally. Real exercises require a permitted device; the paper option develops concepts but is not proof of tool mastery.  
 **Editorial status:** Authored Markdown, untested with actual novices and unverified on individual software installations.
 
@@ -19,11 +19,11 @@ An event seat checker must reject empty titles and invalid quantities. Form labe
 ## 2. Learning outcomes
 
 After this lesson the learner should be able to:
-1. Explain at least four key terms without reading definitions aloud.
-2. Follow the supplied example on a permitted device or correctly trace it on paper.
-3. Predict and assess a changed-data variation.
-4. Document one failure, one recovery path and what has or has not been tested.
-5. Present the work accessibly without exposing private information.
+1. Associate labels and controls and explain native validity rules.
+2. Keep the demonstration disabled until its JavaScript handler is installed.
+3. Trim text and validate a whole-number count in a separate function.
+4. Distinguish native rejection, script rejection and local success.
+5. Explain why client validation cannot secure a real backend.
 
 ## 3. Visual workflow
 
@@ -61,20 +61,46 @@ flowchart LR
 ## 6. Guided worked example and exact expected output
 
 ~~~html
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Seats</title></head>
-<body><main><h1>Seat checker (demo)</h1><p>No registration is sent or stored.</p>
-<form id="check"><label for="name">Event</label><input name="name" id="name" maxlength="40" required>
-<label for="seats">Seats (1–4)</label><input name="seats" id="seats" type="number" min="1" max="4" step="1" required>
-<button>Check</button></form><p id="feedback" role="status" aria-live="polite"></p>
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Seat checker</title></head>
+<body><main>
+<h1>Seat checker (demo)</h1>
+<p>No registration is sent or stored. Use fictional text.</p>
+<noscript><p>JavaScript is unavailable. This practice checker stays disabled.</p></noscript>
+<form id="check">
+  <fieldset id="controls" disabled>
+    <legend>Practice event details</legend>
+    <label for="event-title">Event</label>
+    <input name="eventTitle" id="event-title" maxlength="40" required>
+    <label for="seats">Seats (1–4)</label>
+    <input name="seats" id="seats" type="number" min="1" max="4" step="1" required>
+    <button type="submit">Check locally</button>
+  </fieldset>
+</form>
+<p id="feedback" role="status" aria-live="polite">Checker unavailable until the practice script loads.</p>
 </main><script>
-const form=document.querySelector('#check');
-form.addEventListener('submit',function(event){
- event.preventDefault();
- const name=form.elements.name.value.trim();
- const seats=Number(form.elements.seats.value);
- const ok=name.length>0&&name.length<=40&&Number.isInteger(seats)&&seats>=1&&seats<=4;
- document.querySelector('#feedback').textContent=ok?'Demo: '+name+', '+seats+' seats. Nothing sent.':'Enter event and 1–4 whole-number seats.';
+const form = document.querySelector('#check');
+const output = document.querySelector('#feedback');
+function validateRequest(title, rawSeats) {
+  const name = title.trim();
+  const seats = Number(rawSeats);
+  const ok = name.length > 0 && name.length <= 40 &&
+    Number.isInteger(seats) && seats >= 1 && seats <= 4;
+  return {ok, name, seats};
+}
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  const result = validateRequest(
+    form.elements.namedItem('eventTitle').value,
+    form.elements.namedItem('seats').value
+  );
+  output.textContent = result.ok
+    ? 'Demo: ' + result.name + ', ' + result.seats + ' seats. Nothing sent.'
+    : 'Enter event and 1–4 whole-number seats.';
 });
+document.querySelector('#controls').disabled = false;
+output.textContent = 'Ready for a local-only check. Nothing will be sent.';
 </script></body></html>
 ~~~
 
@@ -83,13 +109,13 @@ form.addEventListener('submit',function(event){
 ## 7. Step-by-step guided practical
 
 1. Create form-lab/index.html with the complete example and save it as real HTML.
-2. Identify form, the two label-for/input-id pairs, button and role=status feedback region.
+2. Identify form, fieldset, legend, both label-for/input-id pairs, button and role=status feedback region. Explain why the fieldset starts disabled and where the script enables it.
 3. Open the page. Enter Coding Basics and 2, submit and check for local-only confirmation.
 4. Test blank name, seat count 0, 5 and 2.5. Browser constraints can block submission before script executes; record which layer rejected.
 5. Navigate using Tab and Enter. Confirm focus order follows document order.
 6. Try a fictional title containing <b>Class</b>. The output uses textContent and must show it as text rather than HTML.
 7. Temporarily break the form selector, view any Console error in your own browser, then restore.
-8. Write six expected/observed tests with status PASS, FAIL or NOT RUN.
+8. Write six expected/observed tests with status PASS, FAIL or NOT RUN. Add a no-script/missing-script check: the practice fields stay disabled. Record native validity feedback separately from script-generated feedback.
 9. Explain that malicious clients can bypass native/browser checks, so a real backend needs its own rules and data-safety controls.
 
 **Observation log template:**
@@ -114,7 +140,26 @@ Build a fictional printing request checker with a job title and copies 1–20, p
 
 ## 10. Worked answer and checking guide
 
-The script's range requires integer 1–4. Browser native validation may prevent handler execution for invalid inputs. textContent displays input as text; no data is transmitted.
+The script's range requires integer 1–4. Browser native validation may prevent handler execution for invalid inputs. textContent displays input as text.
+
+### Trace both validation layers
+
+| Input | Native layer | Script layer if reached |
+| --- | --- | --- |
+| Coding Basics, 2 | Pass | Valid local message |
+| Empty title, 2 | Required field blocks submit | Would be invalid |
+| Spaces-only title, 2 | Non-empty HTML text may pass | trim() makes it empty; reject |
+| Coding Basics, 0 or 5 | Range constraint blocks | Range check rejects |
+| Coding Basics, 2.5 | Step constraint blocks | Integer check rejects |
+| <b>Class</b>, 1 | Pass | Literal text, not an inserted bold element |
+
+**Why initially disabled?** The fieldset is enabled only after the handler is registered. With JavaScript unavailable, the controls stay disabled and the noscript message explains why. If the script fails before initialization finishes, do not enable controls manually merely to complete the lesson. This avoids normal form-navigation fallback in the intended demo; it is not a server-security mechanism.
+
+**Named lookup:** form.elements.namedItem('eventTitle') explicitly finds a control by its name/id. Keep these names aligned when adapting the example.
+
+### Independent printing checker recipe
+
+In a separate copy, rename Event to Job title and Seats to Copies. Update the label/input pairs, names, legend, feedback and rules. Copies must be whole numbers **1–20** in both HTML and JavaScript. Tests must include 0, 1, 20, 21, 1.5, spaces-only title and a valid fictional job. The boundary answer is 1 and 20 accepted, the others rejected as appropriate. The interface must continue to say that nothing is sent or stored.
 
 **Acceptance checks:** The answer must match the stated constraints, include reproducible evidence where tool operation is claimed, identify any missing functionality and never label simulated evidence as production performance.
 
@@ -166,9 +211,11 @@ A learner may explain diagrams through typed, spoken, signed or accessible means
 You have learned the vocabulary, worked through a complete example, handled a changed-data case and identified the boundary between demonstration and real execution.
 
 **Published prerequisites:** [WEB03](WEB03.md).  
-**Next in reverse-authoring queue:** WEB03 (verify the relevant lesson exists before linking).  
+**Next learning step:** [WEB05: Backends and HTTP](WEB05.md)
 **Official reading:** https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms  
 **Curriculum:** [Tutorial graph](../tutorial%20graph.md) · [Production checklist](../TODO.md).
+
+**Targeted verification, 28 October 2026:** Selected scripts were executed with Node.js v24.22.1 in a minimal DOM harness: eight rule cases, prevention of default submission and literal-text feedback passed. Native validation UI, actual no-script behavior and assistive-technology handling remain untested.
 
 **Author verification status:**
 - [x] Full sample, instructions, independent changed-data task, answer key, safe recovery, rubric and diagram are present.
