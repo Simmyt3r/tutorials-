@@ -14,6 +14,8 @@ This guide helps you use the [lesson catalogue](LESSON_CATALOG.md) and [curricul
 
 Experienced learners can demonstrate the relevant gate rather than reread every page. An unmet prerequisite is a place to resume learning.
 
+For facilitators and learners moving between levels, see the [Level 0 to Level 1 handoff](LEVEL0_TO_LEVEL1_HANDOFF.md) for assessment evidence, recovery guidance and the transition from ZG to I01.
+
 ## Four practical routes
 
 ### Everyday confidence, including a phone-first route
