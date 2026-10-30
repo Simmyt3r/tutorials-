@@ -50,6 +50,8 @@ Record whether each rubric criterion was **independently demonstrated**, **demon
 
 For facilitators, the protocol includes a reusable anonymous observation record and a revision workflow for content, usability, access and assessment defects. Classroom pilots and tool verification must still be performed before reporting those statuses as complete.
 
+For extra independent practice after the first four Essential ICT modules, use the [I01–I04 transfer task pack](ICT_INDEPENDENT_TRANSFER_I01_I04.md). These exercises use new situations and do not replace lesson-specific rubrics.
+
 ## A repeatable study session
 
 1. Read the outcome and check device, account, data and time requirements.
