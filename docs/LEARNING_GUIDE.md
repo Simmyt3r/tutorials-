@@ -40,6 +40,14 @@ Read the prerequisites in [AIA-T01](../tutorials/AIA-T01.md). Use [AIA-T01.1](..
 
 **Finish:** preserve a safe prompt, a checked answer, a corrected error and your own explanation. An assistant's confidence is not verification.
 
+## Check your mastery, not just completion
+
+Use the [learner practice and feedback protocol](LEARNER_PRACTICE_AND_FEEDBACK.md) alongside the lesson-specific assessment rubric. For every lesson, predict the result, complete the guided task, independently repeat with changed inputs, explain the outcome, and practise recovery from a safe error.
+
+Record whether each rubric criterion was **independently demonstrated**, **demonstrated with a hint**, or **not yet demonstrated**. A completed reading or copied worked answer is not an independent pass. Accommodations such as read-aloud instructions or accessible input methods do not by themselves reduce mastery; distinguish access support from help that supplies the answer.
+
+For facilitators, the protocol includes a reusable anonymous observation record and a revision workflow for content, usability, access and assessment defects. Classroom pilots and tool verification must still be performed before reporting those statuses as complete.
+
 ## A repeatable study session
 
 1. Read the outcome and check device, account, data and time requirements.
