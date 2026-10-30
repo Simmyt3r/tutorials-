@@ -18,7 +18,7 @@ Experienced learners can demonstrate the relevant gate rather than reread every 
 
 ### Everyday confidence, including a phone-first route
 
-Start with Z01–ZG, then I01–IG. For smaller Android steps, use [ICT-T01.1](../tutorials/ICT-T01.1.md) through [ICT-T01.6](../tutorials/ICT-T01.6.md). Use [ICT-T04](../tutorials/ICT-T04.md) for typing practice. For spreadsheets, try [ICT-T10.1](../tutorials/ICT-T10.1.md) through [ICT-T10.6](../tutorials/ICT-T10.6.md), then [ICT-T10-G](../tutorials/ICT-T10-G.md).
+Start with Z01–ZG, then I01–IG. Before ZG, try the [Level 0 independent transfer tasks](ZERO_LEVEL_TRANSFER_TASKS.md) with new examples. Apply ZG's own rubric for the final assessment. For smaller Android steps, use [ICT-T01.1](../tutorials/ICT-T01.1.md) through [ICT-T01.6](../tutorials/ICT-T01.6.md). Use [ICT-T04](../tutorials/ICT-T04.md) for typing practice. For spreadsheets, try [ICT-T10.1](../tutorials/ICT-T10.1.md) through [ICT-T10.6](../tutorials/ICT-T10.6.md), then [ICT-T10-G](../tutorials/ICT-T10-G.md).
 
 **Finish:** complete the fictional community-event workflow in IG. Its rubric and safety conditions determine readiness; this guide does not introduce a substitute score.
 
