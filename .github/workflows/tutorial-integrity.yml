@@ -9,6 +9,7 @@ on:
       - "tutorial graph.md"
       - "scripts/check_tutorial_integrity.py"
       - "scripts/build_curriculum_manifest.py"
+      - "scripts/check_ict_assessment_references.py"
       - "scripts/review_editorial_flags.py"
       - "scripts/audit_curriculum_nodes.py"
       - "tests/test_curriculum_nodes.py"
@@ -16,6 +17,7 @@ on:
       - "Sacred/**"
       - "tests/test_tutorial_integrity.py"
       - "tests/test_curriculum_manifest.py"
+      - "tests/test_ict_assessment_references.py"
       - "tests/test_micro_curriculum.py"
       - "docs/**"
       - ".github/workflows/tutorial-integrity.yml"
@@ -27,8 +29,10 @@ on:
       - "tutorial graph.md"
       - "scripts/check_tutorial_integrity.py"
       - "scripts/build_curriculum_manifest.py"
+      - "scripts/check_ict_assessment_references.py"
       - "tests/test_tutorial_integrity.py"
       - "tests/test_curriculum_manifest.py"
+      - "tests/test_ict_assessment_references.py"
       - "tests/test_micro_curriculum.py"
       - "scripts/review_editorial_flags.py"
       - "scripts/audit_curriculum_nodes.py"
@@ -59,6 +63,8 @@ jobs:
         run: python scripts/check_tutorial_integrity.py --strict --output reports/tutorial-integrity.json
       - name: Build evidence-honest manifest and prerequisite graph
         run: python scripts/build_curriculum_manifest.py --strict --output reports/curriculum-manifest.json
+      - name: Check Level 1 practice links and IG assessment references
+        run: python scripts/check_ict_assessment_references.py --strict --output reports/ict-assessment-references.json
       - name: Record current named editorial flags for manual triage
         run: python scripts/review_editorial_flags.py --output reports/editorial-flags.json
       - name: Upload inventory, structural and editorial review evidence
