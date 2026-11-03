@@ -895,3 +895,19 @@ That is the practical meaning of completing Level 1.
 ---
 
 **Editorial status:** Complete written Level 1 gate with eight observed stations, an 80-point rubric, critical safety conditions, remediation mapping, accessibility rules and explicit separation between offline conceptual evidence and live practical mastery. Classroom piloting and inter-rater validation remain pending.
+
+## Independent practice alignment (I01–I11)
+
+Before attempting this gate, learners may use the [I01–I04 practice pack](../docs/ICT_INDEPENDENT_TRANSFER_I01_I04.md) and [I05–I11 practice pack](../docs/ICT_INDEPENDENT_TRANSFER_I05_I11.md). The packs are rehearsal activities with changed examples; **IG's eight observed stations, 80-point rubric, and critical safety conditions remain authoritative**.
+
+| Preparatory skills | Gate evidence to observe |
+| --- | --- |
+| I01 file organization; I06 document creation | Project folder and reopened notice |
+| I02 connectivity; I03 source checking; I04 account safety | Authorized access, verified information and safe authentication decisions |
+| I05 messaging; I08 PDF export | Clear email with intended attachment and readable exported file |
+| I07 spreadsheet budget | Correct formulas, recalculation and checked totals |
+| I09 online forms | Appropriate fields, authorized submission and retained confirmation |
+| I10 scam recognition | Safe response to suspicious communication |
+| I11 collaboration | Correct sharing permissions and retrieval |
+
+**Assessment rule:** Never reuse the practice-pack answers as evidence of a passed IG station. Observe a fresh version of the gate scenario and record independent versus assisted actions. If a station cannot run because the network or equipment is unavailable, record NOT RUN and apply the existing eligibility rules; do not award live proficiency for a paper simulation. Revisit the matching I01–I11 lesson after a failed station, then reassess using changed fictional data.
